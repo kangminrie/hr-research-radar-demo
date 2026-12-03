@@ -1,0 +1,1402 @@
+[[page 1]]
+Please do not remove this page
+Looking Back and Looking Forward: Thirty Years
+of Evidence on Strategic HRM Systems and
+Performance (1995–2025)
+Zhai, Xiaoxuan Eleanor; Zhu, Jiuhua Cherrie; Zhang, Mingqiong
+https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Looking-Back-and-Looking-Forward-Thirty/991005879654907891/filesAndLinks
+?index=0
+Zhai, X. E., Zhu, J. C., & Zhang, M. (2026). Looking Back and Looking Forward: Thirty Years of Evidence on
+Strategic HRM Systems and Performance (1995–2025). Human Resource Management, Article Early View.
+https://doi.org/10.1002/hrm.70074
+Published Version: https://doi.org/10.1002/hrm.70074
+Downloaded On 2026/11/19 06:58:53 +0800
+© 2026 The Author(s).
+Open
+CC BY-NC-ND V4.0
+
+[[page 2]]
+Human Resource Management, 2026; 0:1–23
+https://doi.org/10.1002/hrm.70074
+1
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+Looking Back and Looking Forward: Thirty Years of 
+Evidence on Strategic HRM Systems and Performance 
+(1995–2025)
+Xiaoxuan Zhai1 | Cherrie Jiuhua Zhu2 | Mingqiong Mike Zhang2
+1College of Business, Murdoch University, Perth, Australia | 2Monash Business School, Monash University, Melbourne, Australia
+Correspondence: Xiaoxuan Zhai (eleanor.zhai@murdoch.edu.au)
+Received: 7 July 2025 | Revised: 11 April 2026 | Accepted: 17 April 2026
+Keywords: algorithmic HRM | bibliometric review | high- performance work systems | human resource management | human resource 
+management systems | mediators | moderators | organizational performance
+ABSTRACT
+Research on how to leverage high- performance work systems (HPWS) and other strategic human resource management (HRM) 
+systems to improve performance outcomes has long been a cornerstone of the HRM discipline. This study offers a comprehen -
+sive mapping of the field through bibliometric analysis and a thematic synthesis of 3503 peer- reviewed articles published across 
+156 leading journals from 1995 to 2025. By revisiting the HRM- performance relationship and tracing the evolving trajectories 
+of scholarly inquiry, the review identifies four major thematic domains: (1) configurational HRM architectures, (2) multilevel 
+HRM- performance impacts, (3) “black box” mechanisms that mediate and moderate the HRM- performance link, and (4) emerging topics in HRM systems in responding to crises and socio- technological changes. The review finds evidence for complex transmitting patterns through which HRM systems improve performance, characterized by a horizontally interwoven and vertically 
+multi- level nature. The study addresses longstanding conceptual fragmentation by clarifying the structure and theorization of 
+HRM systems and contributes a synthesized framework to guide future research. It also highlights promising but underexplored 
+avenues, such as the role of algorithmic HRM, methodological pluralism, and configurational logics, in advancing the under -
+standing of HRM- performance dynamics. Practical implications are elaborated, translating theoretical findings into actionable 
+guidance for practitioners.
+1 | Introduction
+In 2025, strategic HRM systems research marked 30 years since 
+Huselid's (1995) seminal work on high- performance work sys -
+tems (HPWS), prompting extensive scholarship on how human 
+resource management (HRM) systems shape performance 
+and broader stakeholder outcomes. Over the past three de -
+cades, scholars have examined the effects of HPWS and other 
+HRM systems on individual and organizational outcomes (e.g., 
+Messersmith and Guthrie  2010; Wang and Chen  2022), generating robust evidence that distinct yet complementary HRM 
+practices function as synergistic systems rather than as isolated 
+interventions. This systemic perspective is further reinforced by 
+research on high- involvement (Pil and MacDuffie  1996; Wood 
+and Ogbonnaya  2018), high- commitment (MacDuffie  1995; 
+McClean and Collins 2011), and high- investment HRM systems 
+(Lepak et  al.  2007; Jiang et  al.  2025), which collectively em -
+phasize both horizontal fit among HRM practices and vertical 
+alignment with organizational strategy (Delery and Doty  1996; 
+Kehoe 2021). Across these traditions, broad consensus holds that 
+HRM systems improve employee (Cafferkey and Dundon 2015), 
+organizational (Jiang, Lepak, Hu, and Baer  2012), and social 
+outcomes (Zhang et al. 2014).
+Despite this apparent consensus, the field remains conceptually 
+fragmented. Scholars continue to debate what constitutes an 
+This is an open access article under the terms of the Creative Commons Attribution- NonCommercial- NoDerivs License, which permits use and distribution in any 
+medium, provided the original work is properly cited, the use is non- commercial and no modifications or adaptations are made.
+© 2026 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 3]]
+2 Human Resource Management, 2026
+HRM system, how HRM practices should be grouped or configured, and whether their effectiveness derives from universal best 
+practices, internal complementarities, or contextual contingen -
+cies (Delery and Doty 1996). At the same time, evidence increasingly highlights the potential dark sides of HPWS, suggesting 
+that practices aimed at enhancing performance may simultaneously intensify employees' physical and psychological demands, 
+thereby undermining well- being and, ultimately, motivation 
+and performance outcomes (Han et al.  2020). The coexistence 
+of these competing theorizations across commitment- oriented, 
+control- based, and well- being- focused perspectives has impeded 
+theoretical integration, leaving unresolved questions concern -
+ing configuration, measurement, and generalizability (Boon 
+et al. 2019). Without clearer conceptual boundaries, HPWS and 
+related HRM systems risk being treated as “one- size- fits- all” 
+solutions, thereby undermining theoretical precision and ex -
+planatory power.
+Building on these debates, recent research has moved beyond 
+direct HRM- performance linkages to examine the processes 
+through which HRM systems shape employee capabilities, at -
+titudes, and behaviors, which subsequently aggregate into organizational outcomes (Boxall and Macky 2009; Jiang et al. 2013). 
+This “black box” literature highlights cognitive, social, and relational mechanisms (Takeuchi et al. 2009), and demonstrates that 
+HRM effects are contingent upon national, organizational, and 
+workforce characteristics (e.g., Rabl et al. 2014; Okay- Somerville 
+and Scholarios  2019). Although these process- oriented insights 
+have increasingly been integrated with configurational and 
+contingency perspectives, the dynamic co- evolution of process 
+mechanisms and contextual boundaries remains underdevel -
+oped, resulting in the absence of a coherent framework that reconciles these critical elements into a systematic explanation of 
+HRM effectiveness.
+Given this fragmentation and ambiguity, a field- level road -
+map is needed to clarify how these strands relate and where 
+theoretical gaps persist. To address this need, we conduct a 
+bibliometric mapping combined with a focused thematic analysis to reveal the intellectual structure of HPWS and strategic 
+HRM systems research. Rather than offering an exhaustive 
+inventory of studies, our synthesis identifies persistent unre -
+solved tensions and articulates where cumulative knowledge 
+has stalled.
+This review makes four primary contributions. First, through 
+bibliometric mapping, we systematically chart the intellectual 
+structure of HPWS and strategic HRM systems research, iden -
+tifying dominant thematic clusters and their underlying explanatory logics. Second, through a focused thematic review, we 
+clarify key conceptual distinctions and points of tension among 
+performance- focused, configurational, process- based, and 
+emerging crisis- oriented perspectives. Third, we propose an in -
+tegrative framework that explicitly distinguishes variance- based 
+and process- based explanations while specifying how they can 
+be analytically connected, thereby offering a clearer line of sight 
+from HRM system design and implementation to performance 
+outcomes. Fourth, grounded in the conceptual insights devel -
+oped in this review, we articulate practice- oriented guidance 
+that operationalizes the study's theoretical conclusions for pro -
+fessional use, ensuring their relevance to contemporary HRM 
+practices. Together, this study offers a consolidated foundation 
+for advancing theory and equips scholars and practitioners with 
+a more nuanced understanding of how and why HRM systems 
+succeed or fail across contexts over time.
+2 | Mapping the Field
+2.1 | Study Search
+We first conducted a bibliometric review of relevant scholarly 
+work to map the key themes in the HRM systems literature. 
+The search process was performed in December 2025. We set 
+1995, the year in which the foundational study on HPWS was 
+published (Huselid 1995), as the starting point for our search to 
+capture 30 years of accumulated evidence on HPWS and HRM 
+systems. Given the substantial overlap of articles across aca -
+demic databases, the primary search was performed in Web of 
+Science, which is widely recognized for its extensive coverage of 
+social science research (Fan et al. 2020). The University Library 
+catalogue and Google Scholar were also consulted to identify potentially missing articles. Multiple strings were used in search 
+of titles, abstracts and keywords, including “high performance”, 
+“high involvement”, “high commitment”, “high investment”, 
+“human resource”, and “HR”, appearing within three words to 
+“system”, “practice”, “bundle”, or “ecosystem”. Asterisk signs (*) 
+were applied where appropriate to capture variations of these 
+terms. We restricted the search to English- language, peer- 
+reviewed articles indexed in the Social Science Citation Index 
+(SSCI) within the fields of business, management, industrial relations and labor, and applied psychology to ensure relevance to 
+our research focus. Book chapters and conference proceedings 
+were excluded, as they often duplicate content published in journal articles or are later developed into journal publications by 
+the same authors, and are subject to restricted full- text acces -
+sibility (Fan et al.  2021). To further enhance the rigor and rele -
+vance of the review, we limited the sample to articles published 
+in journals ranked 3 or above in the Chartered Association of 
+Business Schools' Academic Journal Guide (2024) and those 
+rated A* or A in the Australian Business Deans Council Journal 
+Quality List (2022). We deliberately encompassed all relevant 
+outlets rather than only human resource or industrial relations 
+journals to obtain a comprehensive yet necessarily bounded representation of HRM systems literature. This refinement process 
+enables us to balance breadth and depth, although trade- offs 
+are inevitable, particularly between embracing conceptual di -
+versity and preserving a focused, analytically coherent review. 
+The final sample comprises 3503 articles published across 156 
+leading journals, which formed the basis of this review study.
+Further details on the search terms and PRISMA processes are 
+provided in S1.
+2.2 | Bibliometric Review
+To provide an overview of HRM systems research to date, we 
+conducted a descriptive analysis of all studies identified through 
+the search process. As illustrated in Figure  1, this area has re -
+ceived continuous research attention and has grown steadily 
+over the past 30 years, with a particularly strong surge in the 
+
+[[page 4]]
+3Human Resource Management, 2026
+2010s. This trend is evidenced by the marked rise in both publications and citations over the subsequent decades.
+We then adopted the Visualization of Similarities Viewer 
+(VOSviewer, Van Eck and Waltman  2010), a well- established 
+scientific bibliometric mapping tool, to identify representative 
+themes and conceptual connections in HPWS and HRM sys -
+tems research. Specifically, we imported the titles and abstracts 
+of sampled articles into VOSviewer to detect co- occurrences 
+among key terms, examine their relationships, and visualize thematic clusters. Consistent with prior methodological guidance, 
+these clusters should be interpreted as heuristic structures rather 
+than fixed categories (Zupic and Čater  2015). Accordingly, they 
+are not mutually exclusive but reflect dense conceptual inter -
+connections, with terms frequently spanning multiple clusters. 
+This overlap is theoretically informative, as co- word analysis is 
+designed to reveal the field's underlying structure, including la -
+tent linkages, tensions, and complementarities across research 
+streams. The resulting bibliometric networks and overlay maps 
+are presented in Figure 2a,b.
+As depicted in Figure  2a, five clusters emerged from the vi -
+sualization. The red cluster represents configurational HRM 
+architecture, examining how constituent practices are synergis -
+tically combined to form coherent HRM strategies that contrib -
+ute to sustainable performance, while also engaging with the 
+long- standing convergence- divergence debate in international 
+HRM. The blue cluster captures multilevel HRM- performance 
+effects, typically framed through ability- motivation- opportunity 
+(AMO) framework (Appelbaum et  al.  2000), resource- based 
+view (Barney 1991), intellectual capital (Fu et al. 2017), and systemic synergy arguments (Boxall and Macky  2009), and often 
+adopting variance- based links between HRM configurations 
+and outcomes. The green cluster focuses on the “ black box” 
+mechanisms of HRM systems . This cluster incorporates multi -
+ple typologies, such as high- performance and high- involvement 
+work systems, and foregrounds transactional and transforma -
+tional mechanisms, as well as causal complexity across multiple 
+levels of analysis. Boundary conditions are treated mainly as 
+moderators that shape such mechanisms, rather than as HRM 
+configurations themselves. The yellow and purple clusters are 
+relatively small and occupy peripheral positions in the mapping. 
+Subsequent examination of their constituent terms reveals a convergence around emerging topics in HRM systems in response to 
+crises and socio- technological changes, signaling a shift toward 
+conceptualizing HRM as an adaptive capability for navigating 
+volatile, uncertain, complex, and ambiguous (VUCA) environ -
+ments. Given their conceptual proximity and shared focus, we 
+analytically combine these two clusters into a single thematic 
+category capturing emerging topics.
+Descriptive statistics of the reviewed articles and the VOSviewer 
+parameters used for bibliometric mapping can be found in 
+Supporting Information.
+3 | The Evolution of HRM Systems Research: A 
+Four- Cluster Trajectory
+Since 1995, research on HPWS and HRM systems has expanded 
+dramatically. Seminal studies anchored HRM within strategic 
+management discourse by demonstrating its firm- level performance effects and establishing theoretical foundations shaping 
+the field. Huselid's  ( 1995) landmark study indicates that inte -
+grated bundles of HRM practices matter for firm- level outcomes 
+such as productivity, turnover, and profitability, reframing 
+HRM as a strategically aligned, mutually reinforcing archi -
+tecture rather than a set of discrete practices. This period also 
+FIGURE 1 | Publications and citations (1995–2025).
+
+[[page 5]]
+4
+ Human Resource Management, 2026
+introduced competing theoretical lenses in terms of universal -
+istic, contingency, and configurational perspectives, setting up 
+enduring debates about whether HRM effects are context- free, 
+context- dependent, or synergy- driven (Delery and Doty 1996).
+With performance linkages established, research in the 2000–
+2009 period shifted from questions of “whether” and “what” 
+to “how” and “why”. Scholars unpacked “black box” mecha -
+nisms and processes linking HRM systems to individual and 
+FIGURE 2 | (a) Bibliometric mapping of HRM systems research in ABS 3+ and ABDC A*/A journals: a network visualization by term co- 
+occurrence. (b) Bibliometric mapping of HRM systems research in ABS 3+ and ABDC A*/A journals: an overlay visualization by average publication 
+year.
+
+[[page 6]]
+5
+Human Resource Management, 2026
+organizational outcomes (Ramsay et  al.  2000), highlighting ca -
+pability- , attitudinal- , and behavioral- based pathways such as 
+human capital (Takeuchi et  al.  2007), commitment (Takeuchi 
+et al. 2009), and organizational citizenship behavior (Evans and 
+Davis  2005). Comparative and cross- industry research became 
+more prevalent (Björkman et al.  2007), and early configurational 
+arguments began to surface (Verburg et al.  2007), foreshadowing 
+the synergy logic that would later dominate the field. This era featured a shift toward viewing HRM systems not as static inputs 
+but as dynamic architectures shaping employee sensemaking and 
+action.
+Research surged in the 2010s, accounting for approximately 
+43% of the studies reviewed. This period solidified the config -
+urational perspective, emphasizing that complementary and 
+synergistic combinations provide more robust explanations 
+of performance outcomes (Jiang, Lepak, Hu, and Baer  2012). 
+While mechanism- focused research continued, multilevel and 
+longitudinal designs integrated macro- level institutional diffu -
+sion with micro- level processes, reinforcing that HRM systems 
+are socially embedded rather than universally transferable (Rabl 
+et al. 2014). Meanwhile, mechanisms became increasingly “psychologized” (Godard 2014), connecting HRM system designs to 
+outcomes such as job satisfaction (Zhang et al.  2013), empow -
+erment (Messersmith et al. 2011), resilience (Cooke et al.  2019), 
+and engagement (Barrick et  al.  2015). Sustainability concerns 
+also gained traction, clarifying HRM's role in environmental, 
+social, and economic outcomes (Longoni et  al.  2018). Overall, 
+this decade marked a shift toward embracing complexity, with 
+synergy, context, and process increasingly viewed as interde -
+pendent rather than competing explanations, alongside growing 
+calls for more rigorous and stakeholder- inclusive approaches 
+(Jackson et al. 2014).
+Since 2020, research has diversified and reflects a broader reori -
+entation toward integrating process strength, sustainability, and 
+adaptability into HRM system design under VUCA conditions 
+and technological change. Studies increasingly adopt human- 
+centric, digital, and context- sensitive frameworks that shape em -
+ployee perceptions and proactive behaviors (e.g., job crafting, Hu 
+et al. 2022), emphasizing interpretive processes like climate and 
+shared meaning. Parallel work extends configurational and con -
+tingency logics to sustainability, with green HRM pathways pre -
+dicting pro- environmental behavior via multi- step mediation and 
+leadership- and context- based moderation (Zhang et  al.  2023). 
+A more inclusive paradigm reframes HRM as a common- good 
+ecosystem aimed at societal and psychological value creation, 
+challenging firm- centric models (Aust et  al.  2020; Cooke  2025). 
+Concurrently, digitalization and AI- driven change are redefining 
+priorities around hybrid work, well- being, and diversity, equity, 
+and inclusion (DEI), often operationalized through psycholog -
+ical capital and analytics- enabled decision- making (Avey and 
+Holley  2024). Together, these developments signal a shift from 
+efficiency toward resilience and human- centered transformation, 
+while highlighting tensions between algorithmic control and em -
+powerment, configurational complexity and implementability, 
+and competitiveness and societal imperatives.
+Figure  3 illustrates the evolution of HRM systems research, 
+showing how cluster structures developed across four stages and 
+highlighting influential studies in each period.
+4 | Thematic Clustering Analysis
+In this section, we critically synthesize the literature by organizing 
+insights around the dominant themes that emerged from biblio -
+metric mapping. This approach serves as a theory- building device 
+to enhance interpretability, facilitate conceptual integration, and 
+enable the identification of higher- order patterns, trajectories, and 
+boundary- spanning logics rather than imposing rigid categorical 
+distinctions or implying thematic independence.
+4.1 | Configurational HRM Architecture
+The red cluster in the bibliometric mapping is anchored in con -
+figurational perspectives of HRM architecture, with particu -
+lar emphasis on how bundles of HRM practices are diffused, 
+adapted, and prescribed across national contexts, as well as 
+between multinational enterprises and their subsidiaries in dif -
+ferent locations. This cluster highlights how institutional con -
+texts and globalization pressures shape HRM strategies and how 
+HRM configurations generate context- specific synergies.
+4.1.1 | Internal Consistency Versus External 
+Adaptability
+At its core, this cluster is grounded in the internal coherence of 
+HRM practice bundles as a foundational source of organizational 
+effectiveness. Despite the prominence of the universalistic per -
+spective, which endorses a “best practice” approach suggesting 
+that certain practices are universally optimal for all organizations, 
+mainstream research typically conceptualizes HRM systems as 
+interdependent practices whose performance effects stem from 
+complementarities rather than isolated interventions (Delery and 
+Doty 1996). This holistic “bundle” logic, often framed as horizon -
+tal fit (Delery 1998), emphasizes the interdependency and mutual 
+reinforcement of practices such as recruitment, pay and incentive, 
+performance appraisal, and training and development. Empirical 
+research further demonstrates that systemic effectiveness is con -
+tingent on their alignment within broader HRM architecture, suggesting that HRM systems function as coordinated mechanisms 
+that simultaneously discipline behavior and cultivate employee 
+motivation and capability (Chadwick 2010).
+Within the logic of internal coherence, this cluster also in -
+corporates vertical fit, defined as the alignment of HRM con -
+figurations with organizational strategies. As illustrated in 
+Figure  2a, this cluster substantially overlaps with the blue 
+cluster, which focuses on the effects of HRM systems on 
+performance outcomes. Although the performance catego -
+ries examined across these clusters are largely similar, the 
+significance of this cluster lies less in identifying distinct 
+performance effects than in clarifying the configurational 
+patterns through which comparable outcomes are realized. 
+Theoretically, this overlap signals a convergence of interest 
+in both horizontal fit within HRM architecture and vertical 
+alignment with organizational strategies, highlighting the 
+interplay between HRM systems and broader organizational 
+goals (Jiang, Lepak, Han, et al. 2012). It also reflects the maturation of the field, moving beyond fragmented or additive 
+models toward a more integrated perspective that emphasizes 
+
+[[page 7]]
+6
+ Human Resource Management, 2026
+both structural coherence and contextual adaptability in ex -
+plaining how organizations create and sustain competitive 
+edge through HRM systems.
+Extending beyond organizational boundaries, this cluster un -
+derlines external fit, particularly the alignment of HRM systems 
+with broader institutional environments. A defining feature is 
+the focus on how HRM configurations are shaped by formal and 
+informal institutions, including industry affiliation, legitimacy 
+pressure, and national cultural orientations (Rabl et  al.  2014; 
+Zhai and Tian  2023). This situates the cluster within the long- 
+standing debate on convergence, divergence, and hybridization 
+in international HRM (Zhu and Warner  2019). Meta- analytic 
+evidence further demonstrates the positive impact of HRM sys -
+tems on both employee and organizational outcomes across di -
+verse contexts (Combs et al. 2006; Zhai et al. 2025). Rather than 
+assuming a single optimal model, this research shows that dif -
+ferent HRM bundles, when aligned with contextual contingen -
+cies (e.g., innovation strategy, environmental uncertainty), can 
+be equally effective, consistent with the principle of equifinality 
+(Xi et al. 2025).
+4.1.2 | Control Versus Commitment Approaches 
+in Established Market Economies and (Former) 
+Socialist Countries
+Informed by the configurational perspective, a key next step 
+is to explore how HRM systems vary across national contexts 
+and management traditions, and how they sustain performance 
+through balancing internal consistency and external adaptabil -
+ity. Institutional contexts define the boundaries within which 
+HRM configurations operate, shaping both their form and le -
+gitimacy (Han et al.  2019). Accordingly, this cluster advances a 
+multi- level configurational lens in which HRM effectiveness depends on the joint alignment of internal fit, strategic alignment, 
+and institutional embeddedness.
+Growing evidence suggests that HRM systems in established 
+market economies and former socialist countries are undergo -
+ing distinct yet interrelated transformations shaped by evolv -
+ing institutional pressures and managerial philosophies (Su 
+and Wright  2012). In many industrialized capitalist economies 
+(typically OECD countries), HRM systems have shifted from 
+predominantly control- oriented approaches rooted in Taylorist 
+principles of close supervision, standardized procedures, and extrinsic incentives (Amosse & Coutrot, Amossé and Coutrot 2011) 
+toward more commitment- based methods that prioritize em -
+ployee involvement, skill development, and discretionary effort 
+(Su et al. 2018; Wood 1999; Zhou et al. 2012). This shift reflects 
+broader changes in competitive dynamics, knowledge intensity, 
+and labor market expectations, rendering purely control- based 
+systems less effective and, in some cases, counterproductive 
+(Snell and Youndt 1995).
+By contrast, firms in (former) socialist economies, most notably 
+China, have exhibited a partially reverse trajectory. Historically, 
+many Chinese organizations operated under commitment- 
+heavy, paternalistic arrangements embodied in the “iron rice 
+bowl” system, which provided cradle- to- grave welfare but 
+FIGURE 3 | Evolution periodization of HRM systems research. Studies were identified as the most influential articles based on their average annual citations in Web of Science (more than 40 citations per year) and were then mapped according to each study's major theme.
+
+[[page 8]]
+7
+Human Resource Management, 2026
+weakened effort- reward linkages (Friedman and Lee  2010). 
+While fostering a naturally high- commitment environment, 
+such systems often suffered from inefficiency and overstaff -
+ing (Ding et al.  2000). Since the late- 1990s reforms, China has 
+shifted toward a more market- driven regime, replacing lifetime 
+employment with flexible contracts. In response to intensified 
+competition, firms, especially state- owned enterprises, have 
+increasingly adopted formalized control mechanisms by es -
+tablishing stricter performance appraisals, performance- based 
+rewards, and termination rules to reinforce accountability and 
+performance (Xia et al. 2020).
+At a conceptual level, this pattern exposes limitations in dom -
+inant theorization of control- oriented HRM systems. Classical 
+accounts define control in terms of input, throughput (process), 
+and output mechanisms that reduce discretion and structure behavior (Shin and Konrad  2017). While analytically useful, this 
+framework tends to portray control primarily as constraining. 
+Contemporary forms, particularly output- based and algorithmic 
+control in the gig economy, illustrate that control can coexist 
+with, and even depend on, employee skill, autonomy, and self- 
+regulation (Guest  2025), opening avenues for examining how 
+control may complement, rather than undermine, commitment- 
+oriented practices.
+Similarly, commitment- based HRM literature often relies 
+on idealized assumptions about internalization, reciprocity, 
+and shared interests. By emphasizing capability development 
+and affective attachment, it underplays how commitment it -
+self functions as a mode of regulation. Commitment does not 
+eliminate control but reconfigures it, shifting regulation from 
+managerial supervision to internalized expectations and self- 
+discipline (Kerfoot and Knights 1992). Such forms of regulation 
+may intensify work pressure, blur boundaries between the self 
+and the organization, and privilege managerial interests (Zhang 
+et al. 2022). Thus, commitment- based HRM can substitute bu -
+reaucratic with normative control, raising questions about its 
+emancipatory claims and highlighting the need to examine 
+commitment not only as a motivational resource, but also as a 
+potentially intrusive form of governance (Guest 2011).
+These tensions have prompted a shift beyond binary catego -
+rizations toward a more pluralistic understanding of HRM 
+systems. Rather than asking whether systems are control- or 
+commitment- based, recent studies examine how practices are 
+combined and layered to achieve system strength, defined by 
+distinctiveness, consistency, and consensus with which HRM 
+practices are communicated, experienced, and enacted (Ostroff 
+and Bowen  2016). Empirical evidence increasingly identifies 
+hybrid HRM systems that integrate compliance- oriented and 
+commitment- enhancing configurations, enabling organiza -
+tions to address simultaneous pressures unlikely to be met by 
+any single logic (Su et al. 2018). This challenges the assumption 
+that control and commitment are opposing endpoints of HRM 
+design (Wright and Ulrich 2017). Yet, the existing literature still 
+lacks clarity on how such hybrids are structured, legitimized, 
+and sustained, calling for more conceptually grounded analyses 
+that treat hybrid HRM systems not as transitional phenomena, 
+but as enduring and strategically consequential architectures 
+for addressing individual, organizational, and societal concerns 
+(Wright and Essman 2021).
+4.1.3 | Inside- Out Versus Outside- In Orientations
+While the control- commitment distinction captures the behav -
+ioral logic through which HRM regulates employee effort and 
+discretion, the inside- out versus outside- in perspective distin -
+guishes whether such systems are driven primarily by firms' 
+internal strategic priorities or by external institutional pressures 
+(Aust et al. 2020). These lenses explain why HRM systems across 
+established market economies and (former) socialist countries 
+neither simply diverge nor converge, but instead evolve through 
+selective hybridization as organizations recalibrate control and 
+commitment in response to shifting strategic and institutional 
+demands.
+Viewed longitudinally, HRM research has oscillated between 
+inside- out and outside- in orientations (Wright and Ulrich 2017), 
+although the meaning of “outside- in” has itself changed over 
+time. In established capitalist economies, early HRM systems 
+(e.g., Taylorism), while ostensibly firm- centric, were funda -
+mentally outside- in in origin, emerging as responses to societal 
+and market conditions associated with industrialization. These 
+control- oriented systems stabilized production, imposed order, 
+and compensated for limited human capital and weak labor 
+regulations, manifesting tight managerial control over stan -
+dardized, low- skilled work (Guest  2025). Similarly, in (former) 
+socialist countries, particularly pre- reform China, HRM sys -
+tems were heavily shaped by state ideology and administrative 
+control, with personnel decisions embedded in centralized planning and overseen by party authorities (Zhu and Warner  2019). 
+In both contexts, early HRM was largely outside- in, constrained 
+by institutional structures and oriented toward administrative 
+compliance rather than strategic choice.
+The emergence of strategic HRM marked a clear inside- out turn, 
+repositioning HRM systems as internally driven mechanisms 
+for gaining competitive advantage through enhanced commit -
+ment and performance. More recently, the field has undergone 
+a renewed outside- in reorientation toward broader societal out -
+comes, mutual gains, and responses to grand challenges such as 
+environmental sustainability within complex, multi- stakeholder 
+contexts (Aust et al. 2020; Dumont et al. 2017). Rather than displacing strategic HRM, this paradigm re- embeds itself within a 
+broader ecosystem perspective, signaling a qualitative transfor -
+mation rather than a return to earlier institutional models.
+The evolving trajectories of HRM system configurations are il -
+lustrated in Figure 4.
+4.2 | Multilevel HRM- Performance Effects
+The blue cluster centers on the impact of HRM systems on di -
+verse performance dimensions across multiple levels of analysis. 
+A substantial body of research documents a positive relationship 
+between HRM systems and organizational performance (e.g., 
+Chen et al. 2016; Zhou et al. 2019). What has evolved more substantially, however, is not the existence of this relationship but 
+the conceptualization of “performance” itself. Contemporary research increasingly distinguishes between shareholder- oriented 
+and stakeholder- oriented outcomes. This broader framing aligns 
+with the “triple bottom line” logic of profit, people, and planet, 
+
+[[page 9]]
+8
+ Human Resource Management, 2026
+recognizing HRM systems not merely as tools for shareholders' 
+economic gain but as institutionalized arrangements shaping 
+organizational value and legitimacy among multiple stakehold -
+ers (Westerman et al. 2020).
+4.2.1 | Shareholder- Oriented Outcomes
+Financial performance remains the most established benchmark 
+for evaluating HRM effectiveness. Foundational studies (e.g., 
+Delery and Doty 1996; Huselid 1995), along with subsequent research, consistently link well- aligned HRM systems to improved 
+returns on assets and equity, profit margins, and earnings per 
+share (Han et al. 2019; Schneider et al. 2003). At more proximal 
+levels, HRM systems are also associated with employee- driven 
+financial metrics, such as labor productivity and profit per em -
+ployee (Chowhan 2016; Iverson and Zatzick 2011).
+By contrast, market- based outcomes (e.g., market share, cus -
+tomer loyalty, repeat business) remain underexamined, notwithstanding their centrality to competitive advantages. Existing 
+studies suggest that HRM systems influence customer- facing 
+outcomes through service quality and employee- customer 
+interactions (Hong et  al.  2017; Kutaula et  al.  2022). Although 
+“market” emerges as a prominent term in bibliometric mapping, 
+most research focuses on labor market conditions (e.g., Sun 
+et  al.  2007) or institutional variations across economies, such 
+as liberal versus coordinated systems (Farndale et al.  2017) or 
+mature versus emerging markets (Darwish et al.  2013), leaving 
+customer and product- market metrics remains exceptions rather 
+than norm.
+However, the extent to which financial and market outcomes 
+can be causally attributed to HRM systems remains contro -
+versial. Financial outcomes are sensitive to exogenous shocks 
+(e.g., macroeconomic cycles, technological disruption, regula -
+tory changes) and endogenous firm- specific factors (e.g., prior 
+performance and strategic positioning) beyond HRM's direct 
+control (Zhai and Tian 2020 ). Isolating HRM's unique contri -
+bution is therefore difficult, even in large- scale quantitative 
+studies (Schmidt and Pohler  2018). Moreover, the emphasis 
+on shareholder value often privileges short- term, accounting- 
+based indicators while under- theorizing distributional effects. 
+Performance gains may thus reflect not only value creation but 
+also value extraction or cost shifting, particularly when achieved 
+at the expense of employees, society, or the environment. As a 
+result, scholars caution against relying exclusively on financial 
+metrics to evaluate HRM effectiveness (Paauwe  2009) and call 
+for more balanced evaluations (Kaufman 2015).
+4.2.2 | Stakeholder- Oriented Outcomes
+Stakeholder- oriented outcomes provide a more relational and 
+long- term lens for HRM research. This literature extends be -
+yond operational indicators, such as customer satisfaction (Rogg 
+FIGURE 4 | Evolving HRM system configurations.
+
+[[page 10]]
+9
+Human Resource Management, 2026
+et al. 2001), organizational ambidexterity (Chen et al. 2016), and 
+innovation capacity (Do and Shipton  2019), to encompass em -
+ployee well- being (Okay- Somerville and Scholarios 2019), social 
+legitimacy (Moore et al. 2017), and environmental sustainability 
+(Ren and Chowdhury 2026). These outcomes have gained prominence amid rising societal, regulatory, and environmental pressures, emphasizing value creation for employees, customers, 
+environment, and society at large, rather than solely for share -
+holders (Cooke 2025).
+Within this perspective, HRM systems are viewed as infra -
+structures through which firms operationalize responsible 
+practices, ethical standards, and sustainability commitments. 
+Corporate social responsibility (CSR) and corporate social per -
+formance (CSP) thus become key outcomes shaped by institu -
+tional and stakeholder standards (Guerci et al.  2015; Shen and 
+Benson  2016). The legitimacy of CSR and CSP is grounded in 
+regulatory regimes, societal norms, and employee- centric governance logics that condition firms' license to operate (De Stefano 
+et al. 2018). By embedding these principles into HRM systems, 
+organizations can enhance their social positioning and repu -
+tation, strengthen employee identification, and ensure closer 
+alignment between organizational conduct and stakeholder ex -
+pectations (Newman et al. 2016).
+However, stakeholder- oriented HRM also generates inherent 
+tensions. Social and environmental initiatives often yield dif -
+fused, long- term, or externally captured benefits while impos -
+ing short- term costs unevenly distributed across stakeholders 
+(Höllerer  2013). Although such practices strengthen relational 
+stability and organizational standing, they remain constrained 
+by firms' continuing need for financial viability. Firms' ability 
+to sustain employment, invest in people, and pursue broader social commitments is therefore both enabled and bound by their 
+financial capacity. Without sufficient economic returns, even 
+well- intentioned practices lose their operational footing and risk 
+being decoupled, highlighting the paradoxical interdependence 
+of shareholder and stakeholder logics.
+These dynamics challenge assumptions of automatic mutual 
+gains. Stakeholder investments may enhance legitimacy and resilience while dampening short- term financial returns, whereas 
+shareholder- focused strategies may erode employee well- being 
+or incentivize symbolic compliance (Parmar et  al.  2022). 
+Recognizing the centrality of financial performance does not diminish the importance of stakeholder outcomes. Rather, it em -
+phasizes the need for HRM to demonstrate credible pathways 
+through which such systems contribute to operational and fi -
+nancial performance over time. Stakeholder performance should 
+therefore be treated not as an extension of shareholder perfor -
+mance, but as a distinct and potentially competing logic that interacts with financial objectives in context- dependent ways.
+Despite growing theoretical sophistication, causal inference 
+remains a persistent challenge. Endogeneity, reverse causality, 
+and model specification issues complicate conclusions about 
+whether HRM systems generate stakeholder value or co- evolve 
+with organizational performance (Schmidt and Pohler  2018). 
+Many stakeholder- oriented outcomes, such as capability devel -
+opment, employee well- being, and CSR fulfillment, are closely 
+intertwined with prior success and resource availability, raising 
+the possibility that high- performing organizations are better positioned to invest in advanced HRM practices and to be perceived 
+as attractive and responsible employers (Shin and Konrad 2017).
+Overall, the literature reveals a fundamental tension between 
+shareholder efficiency imperatives and stakeholder goals of 
+well- being and sustainability, with HRM systems often reinforcing control and cost reduction at the expense of inclusive value 
+creation (Benassi 2024; Hammonds 2005). Advancing the field, 
+therefore, requires a more balanced understanding of when 
+HRM systems generate economic, social, and relational returns, 
+for whom, and under what conditions they fall short.
+4.3 | “Black Box” Mechanisms of HRM Systems
+The green cluster centers on efforts to unpack the “black box” 
+in the HRM- performance relationship. Unlike configurational 
+approaches, which offer variance- based explanations of what 
+works for whom and under what boundaries, this stream adopts 
+a process lens focused on how HRM systems operate once 
+implemented.
+HRM systems do not exert uniform or simultaneous effects 
+(Jiang, Lepak, Han, et al. 2012). Rather, their impacts are differentiated, sequential, and often uneven across levels, progressing 
+from individual responses to unit- level routines and ultimately 
+to firm- level outcomes and societal effects (Boselie and van der 
+Wiele 2002). Individual attitudes, behaviors, and competencies 
+thus act as bridging mechanisms shaping collective processes 
+and performance. Although this literature incorporates bound -
+ary conditions, these are typically modeled as moderators that 
+enable, constrain, or amplify HRM processes rather than as al -
+ternative system configurations, leaving them conceptually distinct from configurational approaches.
+4.3.1 | Competing and Tension- Laden Mechanisms
+With a focus on mediation, this literature reveals multiple, often 
+competing mechanisms. HRM systems simultaneously activate 
+achievement, satisfaction, and engagement that enhance performance (Brunetto et al. 2012; Liao et al. 2009), while also generating anxiety, emotional exhaustion, and burnout (Ang et al. 2013; 
+Jensen et  al.  2013). The coexistence of positive and negative 
+pathways, together with substantial variation across contexts, 
+indicates that the HRM- performance relationship is governed 
+by multiple tension- laden mechanisms rather than a single 
+causal logic. These tensions help explain inconsistent findings 
+and point to the need to move beyond linear mediation toward 
+examining how mechanisms interact or offset one another and 
+are strategically balanced to achieve desired outcomes.
+4.3.2 | Capability Enhancement Versus 
+Capability Extraction
+A central mechanism in this cluster concerns capabilities. 
+Drawing on the resource- based view (Barney  1991), HRM sys -
+tems are often seen as enhancing employee knowledge, skills, 
+and abilities (Takeuchi et  al.  2007) as well as higher- order 
+
+[[page 11]]
+10
+ Human Resource Management, 2026
+capabilities such as learning agility, flexibility and knowledge 
+integration (Chen and Huang  2009; Kang et  al.  2012; Úbeda- 
+García et al. 2018).
+However, this logic coexists with a less explicit capability- 
+extraction dynamic. A number of studies treat capabilities 
+as proxies for performance (e.g., Chang et  al.  2014; Chen 
+et al. 2016), emphasizing intensified utilization of existing skills 
+over long- term development. In this view, HRM systems func -
+tion as efficiency- enhancing mechanisms that accelerate the exploitation of existing human capital. This raises questions about 
+the durability of performance gains and suggests that divergent 
+findings may reflect whether systems build or deplete capabili -
+ties over time.
+4.3.3 | Attitudinal Alignment Versus 
+Behavioral Compliance
+Commitment- based perspectives, often grounded in the AMO 
+framework, assume that HRM systems enhance performance 
+by fostering attitudinal alignment, reflected in internalized 
+commitment (Zhang et al. 2014), engagement (Alfes et al. 2013), 
+and job embeddedness (Tian et al. 2016). By contrast, behavioral 
+perspectives enhance performance through behavioral control, 
+standardization, and reinforcement, often independent of deep 
+attitudinal alignment (Schuler and Jackson  1987). Here, performance arises through compliance, as formal procedures and incentives reduce behavioral variance (Su et al.  2018). This logic 
+directs attention to observable outcomes rather than psycholog -
+ical endorsement, explaining why HRM systems elicit in- role 
+and extra- role behaviors through transactional mechanisms and 
+contingent reinforcement (Hu et al.  2025), even when attitudes 
+remain ambivalent or commitment is instrumental.
+This juxtaposition challenges the assumption that sustainable 
+high performance depends on attitudes alignment and intrinsic 
+motivation. In many contexts, particularly routinized settings, 
+organizations achieve improved performance through tightly 
+coupled control systems that prioritize predictability and con -
+formity over commitment (Hauff et al.  2014), yet commitment- 
+based models often treat such outcomes as inferior. This bias 
+obscures the possibility that compliance represents a deliberate 
+and institutionally reinforced mode of organizing work, while 
+its longer- term consequences, such as quiet quitting, emotional 
+withdrawal, and reduced adaptability, remain under- theorized. 
+The critical issue, therefore, is not which logic is superior, but 
+under what conditions each logic dominates, how they coexist 
+within hybrid HRM systems, and what organizational costs 
+arise when behavioral compliance substitutes for genuine atti -
+tudinal alignment.
+4.3.4 | Mutual Gains Versus Asymmetric Value Capture
+Another dominant assumption in this cluster is that HRM 
+systems simultaneously enhance performance and safeguard 
+employee well- being, generating mutual gains. Drawing on 
+positive psychology (Seligman and Csikszentmihalyi  2000) and 
+positive organizational scholarship (Cameron et  al.  2003), re -
+search on empowerment (Zhai et al.  2023), engagement (Cooke 
+et al. 2019), and well- being (Ho and Kuvaas 2020) supports this 
+view. However, outcome- driven HRM systems, such as HPWS 
+and HIWS, may also intensify work and undermine well- being 
+(Macky and Boxall  2008; Topcic et al.  2016), leading to dissat -
+isfaction, withdrawal, or unethical behavior (Heffernan and 
+Dundon 2016; Ma and Long 2025). This “dark side” perspective 
+suggests that overly instrumental HRM systems can produce 
+unequal value capture, whereby economic gains accrue to or -
+ganizations, while psychological costs fall on employees (Han 
+et al. 2020).
+Theoretically, this reframes HRM systems as distributional re -
+gimes that govern who captures value, when, and at what cost. 
+Power asymmetries shape employees' capacity to resist or rene -
+gotiate these value exchanges. Accordingly, greater attention is 
+required to examine how HRM systems redistribute value across 
+stakeholder groups over time and structural constraints that 
+shape these dynamics, shifting analysis toward a political economy perspective that moves beyond managerialist assumptions.
+4.3.5 | Internal Mediation Versus Institutional 
+Conditioning
+While emphasizing internal psychological and behavioral me -
+diators, this literature also recognizes that HRM effectiveness 
+is inseparable from institutional and contextual settings. The 
+effectiveness of HRM systems depends heavily on their align -
+ment with both external and internal contingencies, clarifying 
+why HRM practices are not universally transferable and rein -
+force the context- dependent nature of HRM systems (Macky 
+and Boxall 2007).
+Macro level factors, such as national culture reflecting shared 
+values and behavioral norms (Rabl et al.  2014); industry dyna -
+mism capturing technological volatility and market turbulence 
+(see Chadwick et al.  2013); and environment shocks associated 
+with public health crisis, natural disasters, economic recessions, 
+or geopolitical turmoil, all shape how HRM practices are enacted 
+and experienced (Dastmalchian et al. 2020; Kim et al. 2022).
+Importantly, context is not merely a neutral backdrop, but it 
+also configures the very mechanisms through which HRM 
+exerts influence. Meso- and micro- level factors, such as orga -
+nizational climate and employee perceptions, can operate both 
+as pathways that transmit HRM effects and as conditions that 
+shape their strength and direction. For instance, trust in lead -
+ership can simultaneously transmit and condition HRM effects 
+(Farndale et al. 2011; Macky and Boxall 2007), and interactional 
+justice has been found to mediate and moderate the relation -
+ship between HPWS and employee attitudes (Heffernan and 
+Dundon 2016; Miao et al. 2021).
+This overlap calls for reconceptualizing mediation and moderation as dynamic, co- evolving processes. Employee attitudes, 
+behaviors, and interpretive climates are produced through 
+HRM practices and subsequently condition how those prac -
+tices are amplified or diluted over time. These relationships 
+are also likely to be multilevel: individual sensemaking may 
+mediate HRM effects, while shared perception and attitude 
+can crystallize into team- or firm- level norms that moderate 
+
+[[page 12]]
+11
+Human Resource Management, 2026
+system strength and impact (Nishii et  al.  2008). Feedback 
+loops and nonlinear effects further complicate causal infer -
+ence, as intensifying HRM practices beyond certain thresh -
+olds may reverse initially positive outcomes (Lai et al.  2025; 
+Shin and Konrad 2017). These insights call for treating HRM 
+as complex adaptive systems, establishing conditional- process 
+models to integrate mediation and moderation within multi- 
+level, longitudinal frameworks.
+In essence, the green cluster reveals that the HRM- 
+performance “black box” involves multiple interacting mech -
+anisms that generate inherent tensions. Recognizing these 
+tensions shifts the theoretical task from identifying ever more 
+mediators and moderators to clarifying which mechanisms 
+dominate, under what conditions, and with what distribu -
+tional and temporal consequences. This reframing opens new 
+avenues for strategic HRM research that moves beyond addi -
+tive models toward more dynamic, conditional, and conflict- 
+aware understandings.
+4.4 | Emerging Topics in HRM Systems in 
+Response to Crises and Socio- Technological Changes
+The yellow and purple clusters capture an emerging stream 
+examining how HRM systems respond to crises, technological 
+disruption, and evolving societal expectations. Though rela -
+tively small, these clusters signal a paradigmatic shift toward 
+more responsive, normative, and forward- looking research 
+agendas addressing grand challenges such as the COVID- 19 
+pandemic and advances in AI. As shown in Figure  2b, con -
+structs like green HRM, environmental performance, digita -
+lization, and job crafting that appeared across the other three 
+clusters also display relatively recent publication activity, in -
+dicating that sustainability- and future- oriented concerns are 
+diffusing across the field.
+4.4.1 | VUCA Environments, ESG, 
+and Sustainable HRM
+Over the past decade, strategic HRM has broadened beyond its 
+traditional focus on shareholder value to encompass multiple 
+stakeholders and societal outcomes. This shift aligns with en -
+vironmental, social, and governance (ESG) priorities and is re -
+flected in growing attention to CSR (De Stefano et al.  2018) and 
+common- good values (Aust et al. 2020), recasting HRM as a contributor to environmental sustainability and long- term societal 
+resilience (Cooke 2025).
+The COVID- 19 pandemic accelerated this reorientation, prompting renewed attention to employee support, remote work, and 
+well- being. More broadly, HRM systems have long shaped how 
+employees anticipate, interpret, and respond to change, posi -
+tioning HRM as a central agent in change management. Strong 
+HRM systems provide clear signals of organizational commit -
+ment, fostering confidence and engagement under uncertainty 
+(Song et al. 2023). During crises or major changes, such signals 
+become more salient, reinforcing reciprocity and reducing resistance to change (Neves et al.  2018). Accordingly, scholars em -
+phasize HRM's role in sustaining employee and organizational 
+resilience (Kim et  al.  2024; Lu et  al.  2023), mental health 
+(Minbaeva and Navrbjerg 2023), and performance under VUCA 
+conditions (Wood and Ogbonnaya  2018). This reframes HRM 
+from an administrative stabilizer to a proactive enabler, high -
+lighting the need for built- in flexibility in HRM systems that 
+can be rapidly reconfigured to support strategic agility and or -
+ganizational continuity in disruptive and fast- changing environments (Doz 2020).
+Central to this shift is the rise of socially responsible and green 
+HRM. Socially responsible HRM embeds fairness, dignity, 
+and voice into organizational practices (Ehnert et  al.  2016), 
+while green HRM promotes pro- environmental capabili -
+ties and collective ecological awareness (Ren et  al.  2022). 
+Complementarily, triple bottom line HRM emphasizes balancing economic, social, and environmental goals (Bush  2020). 
+However, an underlying challenge for such approaches is 
+their tendency to downplay contradictions, trade- offs, and 
+political dynamics inherent in these domains (Cooke  2025), 
+while overestimating HRM's capacity to harmonize compet -
+ing priorities among economic, social, and environmental ob -
+jectives. Rather than resolving tensions, HRM may be better 
+understood as an institutionalized arena in which competing 
+temporal horizons (short- term pressures versus long- term 
+responsibilities) and divergent value systems intersect. Its 
+role lies in creating information- sharing mechanisms and 
+governance processes that make these tensions visible and 
+manageable over time. This highlights HRM's contribution 
+to organizational learning, moral deliberation, and collective 
+responsibility while raising questions about its limits and the 
+criteria for evaluating effectiveness when organizational suc -
+cess cannot be reduced to a unified or uncontested outcome.
+4.4.2 | AI and Algorithmic HRM Systems
+Advances in AI and machine learning have intensified research 
+interest in algorithmic HRM, particularly since 2020, due to 
+their transformative potential (Zhang et  al.  2025). Although 
+such technologies promise efficiency and scalability, the key 
+challenge is moving beyond bandwagon adoption toward delib -
+erate design and integration, leveraging AI to augment human 
+capabilities while safeguarding well- being and inclusion.
+Empirical evidence suggests that algorithmic HRM are often 
+perceived as impersonal and dehumanizing, limiting voice and 
+relational support (Tandon et al.  2025). By translating manage -
+rial logics into data- driven rules, these systems shape employee 
+sensemaking and collective routines, ultimately influencing 
+organizational capabilities. Without robust governance or suffi -
+cient digital human capital (i.e., individual expertise in interpreting and evaluating algorithmic outputs; see Grimpe et al. 2023), 
+algorithmic systems may reproduce biases or intensify control 
+under the guise of objectivity (Beigi et al.  2026), undermining 
+employee trust and engagement. Accordingly, scholars empha -
+size governance frameworks that prioritize transparency, ac -
+countability, and employee involvement to ensure algorithmics 
+strengthens rather than fragments HRM processes.
+The nature of algorithmic power, however, remains under- 
+theorized. Existing perspectives, from socio- technical 
+
+[[page 13]]
+12
+ Human Resource Management, 2026
+process (Jarrahi et al.  2021) and paradox theory (De Vaujany 
+et al. 2021) in social science to political economy (see Marxist- 
+rooted frameworks like socio- materiality in the work of 
+Vassilopoulou et  al.  2024 and power resources theory of 
+Krzywdzinski et  al.  2025), often operate in parallel rather 
+than in dialogue. Key questions remain unresolved: Do algo -
+rithmic systems reinforce existing hierarchies or create new 
+forms of authority? How should algorithmic “agency” be conceptualized? Under what conditions can algorithmic decisions 
+gain legitimacy comparable to human judgment? Addressing 
+these questions requires interdisciplinary integration and 
+fine- grained empirical analysis. For example, decision- tree algorithms used in promotion decisions may entrench systemic 
+bias when trained on historically skewed datasets (Langer and 
+König 2023), while clustering algorithms that group employees 
+by performance metrics risk reinforcing stereotypes and nar -
+rowing opportunities for marginalized groups (Vassilopoulou 
+et al. 2024).
+Equally underexplored is how employees adapt to AI and 
+algorithmic authority. Emerging evidence points to mixed 
+responses, including both trust and frustration (Budhwar 
+et  al.  2023), as well as expanded and reduced autonomy 
+(Kellogg et  al.  2020). This highlights the need for research 
+on effective human- algorithm collaboration, particularly in 
+hybrid work contexts (Zhang et  al.  2025), while accounting 
+for cross- cultural and generational variations in responses to 
+algorithmic HRM. These issues intersect with broader trans -
+formations in work design driven by digitalization and crisis- 
+induced disruption. The pandemic exposed the limits of HRM 
+models based on stability and physical co- presence, prompting redesign of jobs, teams, and performance systems in de -
+centralized, technologically mediated contexts (Hesselbarth 
+et al. 2024). Yet hybrid work also introduces new forms of control, surveillance, and inequality (Petani and Mengis 2023), as 
+flexibility- enhancing technologies intensify expectations for 
+availability and self- regulation. These underexplored tensions 
+call for research that moves beyond abstract discussions of “AI 
+in HRM” to examine algorithmic systems not as inherently 
+enabling but as embedded within contested organizational, 
+social, and technological dynamics.
+Overall, these emerging topics suggest that the future of HRM 
+lies not only in adopting new technologies or expanding stake -
+holder rhetoric, but in addressing the deeper tensions among 
+sustainability, digitalization, and power. While earlier clusters 
+lay the foundation for understanding configurations, mech -
+anisms, and outcomes, this stream sparks core theoretical de -
+bates surrounding the purpose, governance, and societal role of 
+HRM systems in an increasingly complex world.
+5 | Discussion
+As consistently demonstrated across clusters in our bibliometric 
+analysis, the relationship between HRM systems and perfor -
+mance outcomes is foundational in the literature, supported by 
+extensive empirical evidence across multiple outcome dimen -
+sions. Yet, persistent conceptual and empirical gaps, together 
+with emerging themes, call for more critical and future- oriented 
+research.
+5.1 | Theoretical Foundations 
+of the HRM- Performance Research
+Across the four thematic categories, scholars draw on diverse 
+theoretical lenses to structure their inquiries and guide in -
+vestigations. Table  1 summarizes the most frequently applied 
+theories in HRM systems research, highlighting the field's multidisciplinary foundations.
+Four key observations emerge from Table  1. First, although 
+approximately 60 theories appear in the literature, a small 
+set, that is, social exchange theory, the resource- based view, 
+the AMO framework, contingency theory, and behavioral 
+perspective, dominates, offering foundational lenses for un -
+derstanding the value of HRM systems. Second, this diver -
+sity reflects the field's interdisciplinary nature, drawing on 
+management, psychology, economics, and sociology. Third, 
+theories are often applied in varied and sometimes competing 
+ways. For instance, the AMO framework is used both to clas -
+sify HRM practices into ability- , motivation- , and opportunity- 
+enhancing bundles (Ogbonnaya and Messersmith 2018) and to 
+specify mediating mechanisms such as human capital, discretionary effort, and voice behavior (Shahzad et al.  2019). This 
+flexibility also introduces ambiguity, highlighting the need 
+for clearer alignment between theory and research design. 
+Finally, despite theoretical plurality, studies converge around 
+three core aims: identifying HRM system components, ex -
+plaining causal pathways to performance, and unpacking 
+“black box” mechanisms. Future research may benefit from 
+integrating underutilized theories or developing pluralist 
+frameworks to better capture the complexity and context sensitivity of HRM systems.
+Building on these insights, we propose an integrative frame -
+work to guide future research. As illustrated in Figure  5, this 
+framework conceptualizes HRM systems as configurational 
+and adaptive infrastructures that balance tensions between 
+internal consistency and external adaptability, commitment 
+and control logics, and inside- out and outside- in orientations. 
+Rather than exerting direct, linear effects, HRM systems 
+create structural conditions for performance, with outcomes 
+emerging through multilevel enactment and producing differentiated and sometimes competing effects across stakeholder 
+groups. Central to this are generative “black box” processes in 
+which capability, attitudes, behavior, and well- being are both 
+shaped by and mediate HRM configurations. As shared norms 
+emerge, they create feedback loops that condition future HRM 
+effectiveness, while external environments further shape 
+system design, mechanisms, expectations, and outcomes. 
+Collectively, the framework integrates configurational, mul -
+tilevel, and process perspectives, shifting the focus from ex -
+plaining observable variance to understanding how HRM 
+systems are designed, enacted, interpreted, and reconfigured 
+in dynamic contexts.
+5.2 | Opportunities for Future Research
+First, research highlights the importance of temporality. HRM 
+effects unfold through phases of design, implementation, in -
+ternalization, and routinization (Ahlvik and Björkman 2015). 
+
+[[page 14]]
+13
+Human Resource Management, 2026
+TABLE 1 | Major theories and explanatory logics in HRM research.
+Theory
+Major 
+application Explanatory logic Example studies
+Agency theory Recognize black 
+box issues
+Stakeholders have various interests 
+in business operations. HRM 
+systems demonstrate a stronger 
+effect on performance when they 
+are designed and implemented 
+by agents with aligned interests.
+Hong et al. (2017)
+AMO Identify HRM 
+practices and 
+patterns
+Recognize black 
+box issues
+Employee performance is 
+determined by ability, motivation 
+and opportunity; therefore, 
+HRM systems attentive to these 
+three dimensions can improve 
+performance effectively.
+Employee ability, motivation 
+and opportunities to perform 
+are critical mediators of 
+performance improvement.
+Ogbonnaya and Messersmith (2018)
+Shahzad et al. (2019)
+Attribution theory Explain causality 
+of HRM- 
+performance 
+relationship
+Employees process available 
+information to make attributions 
+about the causes of HRM practices 
+and determine corresponding 
+behaviors that influence 
+performance outcomes.
+Sanders and Yang (2016)
+Behavioral perspective Explain causality 
+of HRM- 
+performance 
+relationship
+Recognize black 
+box issues
+An effective HRM system 
+engenders the desired attitudes 
+and behaviors necessary to 
+enhance performance.
+Performance outcomes depend on 
+employees' emotional responses 
+and discretionary behaviors 
+stimulated by HRM practices.
+Wang and Shyu (2008)
+Shahzad et al. (2019)
+Configurational perspective Identify HRM 
+practices and 
+patterns
+A consistent set of internally 
+aligned HRM practices is more 
+effective than individually 
+implemented practices for 
+performance improvement.
+García- Chas et al. (2014)
+Contingency perspective Recognize black 
+box issues
+The HRM- performance 
+relationship is contingent 
+on contextual conditions.
+Fan et al. (2014)
+Dynamic capabilities theory Recognize black 
+box issues
+HRM systems develop a firm's 
+adaptive capability, thereby 
+enhancing performance.
+Fu et al. (2017)
+Human capital theory Identify HRM 
+practices and 
+patterns
+Recognize black 
+box issues
+HRM practices that aim to 
+enhance workforce KSAs 
+enable an organization to 
+improve performance.
+HRM systems improve 
+performance through the 
+enhancement of human capital.
+Yang and Lin (2009)
+(Continues)
+
+[[page 15]]
+14
+ Human Resource Management, 2026
+Theory
+Major 
+application Explanatory logic Example studies
+Institutional theory Identify HRM 
+practices and 
+patterns
+HRM practices should be 
+consistent with institutional 
+requirements for an organization 
+to gain legitimacy.
+Zhang et al. (2016)
+Job demands- resources model Recognize black 
+box issues
+HRM practices can simultaneously 
+enhance employee motivation 
+through job resources and 
+increase strain through job 
+demands, shaping both well- being 
+and performance outcomes.
+Stirpe et al. (2018)
+Knowledge- based theory Recognize black 
+box issues
+HRM systems enable an 
+organization to manage knowledge 
+effectively and establish a 
+foundation for goal achievement.
+Wang and Chen (2013)
+Positive psychology Recognize black 
+box issues
+Employee well- being, happiness, 
+and constructive cognitions are 
+critical routes toward enhanced 
+performance outcomes.
+Cooper et al. (2019)
+Psychological contract theory Recognize black 
+box issues
+As an informal contract, 
+employees' perceptions of 
+their psychological contract 
+influence their well- being and 
+consequent performance.
+Zhang et al. (2013)
+Resource- based view Identify HRM 
+practices and 
+patterns
+Recognize black 
+box issues
+Valuable and firm- specific HRM 
+practices/systems enhance firm 
+performance and provide a source 
+of competitive advantage.
+Valuable, rare, inimitable, and 
+non- substitutable resources 
+are intermediaries through 
+which HRM systems facilitate 
+performance improvement.
+Chen et al. 2016
+Mansour et al. (2014)
+Self- determination theory Recognize black 
+box issues
+HRM practices that satisfy 
+inherent psychological needs 
+may inspire employees' 
+intrinsic motivation toward 
+performance goals.
+Jo et al. (2020)
+Signaling theory Recognize black 
+box issues
+HRM systems send a signal to 
+employees about the organization's 
+respect and recognition, which 
+increases their well- being and 
+encourages them to perform better.
+Heffernan and Dundon (2016)
+Social exchange theory Recognize black 
+box issues
+HRM practices motivate 
+trust and commitment in 
+exchanging employees' effort for 
+performance improvement.
+Iverson and Zatzick (2011)
+Social identity theory Recognize black 
+box issues
+When people identify themselves 
+as members of the in- group, they 
+may devote extra effort to the 
+collective interests of the group.
+Kilroy et al. (2017)
+(Continues)
+TABLE 1 | (Continued)
+
+[[page 16]]
+15
+Human Resource Management, 2026
+In this sense, static models risk obscuring how effects evolve 
+over time (Boon et al. 2025). A temporal lens surfaces several 
+researchable tensions, beginning with the fact that different 
+HRM practices likely operate on distinct time horizons, rais -
+ing the question of how long specific components take to generate observable changes. For instance, training investments 
+pay off only when new skills are enacted and reinforced in 
+everyday work, and performance management systems influ -
+ence behavior only after iterative calibration and sustained 
+support.
+Temporality also draws attention to dynamic trajectories, as 
+HRM systems may escalate, plateau, or deteriorate, particularly 
+during periods of crisis, restructuring, or digital transformation. 
+Longitudinal designs, including panel data, growth- curve or 
+latent- change modeling, and sequence analysis are well suited to 
+capturing such trajectories, while longitudinal configurational 
+approaches and temporal qualitative comparative analysis (Xi 
+et al. 2025) offer additional leverage. Moreover, employee interpretations and behaviors evolve over time and can prompt ongoing 
+reconfiguration or unplanned drift in system design. Examining 
+these recursive top- down and bottom- up processes calls for multilevel modeling with time- varying covariates, dynamic panel models, or mixed- method process tracing.
+Second, growing evidence points to unintended and adverse 
+consequences of HRM systems. HRM practices may intensify 
+work demands and generate burnout when they are experi -
+enced as controlling or misaligned (Jensen et al.  2013; Zhang 
+et  al.  2013). Critiques of “psychologization” caution that re -
+ducing structural issues to individual responses can inad -
+vertently problematize employees while concealing systemic 
+dysfunction (Kaufman  2020). For instance, HRM systems 
+may function as moral instruments that define the “good” or 
+“legitimate” employee in ways that shift accountability onto 
+individuals and potentially legitimize inequality, exclusion, or 
+self- blame as expectations escalate.
+Advancing this line of inquiry requires moving beyond net- 
+effect models to examine which specific HRM features are most 
+likely to trigger negative experiences and psychologizing inter -
+pretations, and how these dynamics are amplified or buffered. 
+Methodologically, institutional ethnographic (Samnani and 
+Singh 2013), dyadic and triadic, and multilevel designs (Gooty 
+and Yammarino 2011) are particularly effective for tracing how 
+responsibility and risk are moralized and redistributed, and 
+uncovering latent or cumulative harms beyond immediate per -
+ceptions. These methods enable scholars to theorize and test 
+performance- wellbeing trade- offs as distributive and sociopolitical processes rather than merely psychological outcomes.
+Third, the link between HRM and CSR/CSP outcomes remains 
+underdeveloped. While some research connects HRM to ethi -
+cal climate, sustainability, and community engagement (Guerci 
+et al. 2015; Zhang et al.  2014), evidence on environmental per -
+formance, responsible labor practices, workplace safety, and 
+corporate volunteering is comparatively scarce. As ESG frame -
+works gain prominence in corporate strategy, a promising direction is to reinforce information management as a strategic HRM 
+capability. It involves examining how HRM systems generate, 
+structure, and institutionalize CSR- relevant information, ensuring eco- friendly, inclusive, or other prosocial initiatives are routinized rather than episodic or symbolic.
+Multi- source data combining HRM system audits with multi- 
+stakeholder surveys enables direct tests of how HRM interven -
+tions translate information into individual and organizational 
+effects. Quasi- experimental approaches, such as Difference- in- 
+Differences, provide powerful tools for comparing treatment and 
+control groups before and after HRM interventions (Jiraporn 
+et  al.  2019), which are capable of capturing the temporal and 
+contextual effects of HRM on CSR and CSP following regulatory 
+shocks or ESG policy adoption.
+Fourth, construct clarity and methodological coherence remain 
+ongoing challenges. The lack of consensus on core practices comprised in HRM systems limits theoretical generalizability and 
+practical relevance (Guest 2025; Zhang et al. 2014). Algorithmic 
+HRM offers a promising path forward by enabling more pre -
+cise modeling techniques. Widely used in engineering, project 
+management, and finance, Genetic algorithms (GAs; Bruderer 
+and Singh  1996) can simulate and evaluate alternative HRM 
+bundles to solve combinatorial problems and identify optimal 
+solutions (Zhang et al.  2021). By iteratively refining configura -
+tions using defined fitness functions (e.g., maximizing perfor -
+mance or well- being), GAs can uncover nonlinear, synergistic, 
+and context- sensitive patterns that are difficult to detect with 
+conventional regression- based approaches. This provides a basis 
+for theorizing more adaptive systems tailored to dynamic and 
+heterogeneous contexts.
+Theory
+Major 
+application Explanatory logic Example studies
+Social information processing 
+theory
+Recognize black 
+box issues
+When employees perceive HRM 
+as the organization's care and 
+support, it may guide them to 
+translate HRM practices into 
+socially acceptable beliefs, 
+attitudes, and behaviors.
+Cooper et al. (2019)
+Universalistic perspective Identify HRM 
+practices and 
+patterns
+There are some best HRM 
+practices that are universally 
+beneficial for performance 
+improvement.
+Zhang and Morris (2014)
+TABLE 1 | (Continued)
+
+[[page 17]]
+16
+ Human Resource Management, 2026
+More broadly, emerging machine- learning approaches, includ -
+ing unsupervised clustering and reinforcement learning, pro -
+vide additional opportunities to address unresolved questions 
+in HRM research. These methods can detect latent decision 
+criteria, model complex patterns, and enable adaptive or personalized interventions (Garg et al. 2022). However, they also introduce new tensions regarding how algorithms infer effectiveness 
+criteria among competing orientations, such as individual- versus team- level optimization (Du and Na 2023). Addressing these 
+issues requires fine- grained data tracing, experimental or quasi- 
+experimental designs capable of real- time adaptation, and ethi -
+cal algorithmic principles. Another potential research direction, 
+therefore, centers on examining how HRM algorithms can bal -
+ance predictive accuracy with fairness, transparency, and user 
+empowerment, including through algorithm- audit designs, bias 
+detection protocols, and human- in- the- loop evaluation (Yuan 
+et al. 2025).
+5.3 | Practical Implications
+These theoretical insights offer practical guidance for manag -
+ers navigating complex business environments. Effective HRM 
+leadership requires a broader and more dynamic view of performance, context, and system design. Thriving organizations in -
+creasingly position HRM as a strategic partner that shapes value 
+creation rather than merely supporting it. This empowers HRM 
+leaders to expand performance scorecards beyond financial metrics, integrating capability development, culture shaping, and 
+ESG priorities into long- term planning to strengthen employee 
+well- being and organizational resilience (Kim et al. 2024).
+Balancing external pressures with internal realities is also im -
+perative. Organizations face heightened demands from regula -
+tors, markets, technological change, and societal expectations, 
+while employees seek stability, clarity, and fair treatment (Poon 
+and Law  2022). To manage these tensions, managers should 
+align HRM practices with business strategy through ongoing 
+monitoring and recalibration, while actively scanning the ex -
+ternal environment for emerging risks and opportunities, allowing timely adjustments before pressures escalate into structural 
+problems.
+Another implication is that HRM systems deliver the strongest 
+impact when designed and implemented as integrated archi -
+tecture rather than implemented piecemeal. Training is more 
+impactful when job design reinforces it, performance manage -
+ment gains credibility when rewards reflect it, and recruitment 
+succeeds when paired with onboarding and career pathways. 
+However, integration depends not only on system design but 
+also on implementation quality (Fu et  al.  2020). Investing in 
+line- manager capability, simplifying communication, and pay -
+ing close attention to employee interpretations are critical to 
+translating HRM systems into meaningful experiences.
+Research increasingly emphasizes that behavioral change, 
+capability development, and cultural shifts unfold over time 
+rather than producing immediate effects (Boon et al. 2025). This 
+FIGURE 5 | Conceptual framework for the HRM system- performance relationship.
+
+[[page 18]]
+17
+Human Resource Management, 2026
+temporal perspective reminds managers to establish structured 
+learning and reflection routines, such as pulse surveys or cross- 
+level dialogue, to detect early warning signals and refine HRM 
+practices as employees interpret and respond to them. These initiatives also help managers determine whether issues such as 
+work intensification or role ambiguity stem from systemic de -
+sign features or individual- level factors, avoiding misattributing 
+problems to employee deficiencies.
+Moreover, as HR data becomes increasingly integrated into 
+broader organizational and network- level systems, advanced analytics and AI- enabled tools offer new opportunities anticipate 
+workforce dynamics and streamline complex HRM processes 
+(Garg et  al.  2022). To deploy these technologies responsibly, 
+organizations should invest in data literacy, strengthen ethical 
+awareness, and establish robust governance frameworks. These 
+measures are critical to ensure that analytic outputs remain ex -
+plainable and aligned with organizational values, rather than 
+allowing opaque systems to erode confidence in HRM practices.
+Finally, it remains crucial for managers to address environmental changes that extend far beyond traditional VUCA condi -
+tions. Given unexpected geopolitical instability, climate shocks, 
+and public health disruptions, volatility and complexity are 
+likely to continue accelerating. HRM can shift from reactive 
+problem- solving to proactive capability- building by cultivating 
+a culture of continuous learning, empowering decentralized 
+decision- making, and designing modular HRM architectures 
+that can be rapidly reconfigured as conditions evolve (Matej and 
+Amadeja 2025).
+6 | Conclusion
+HRM systems research stands at a pivotal juncture, grounded 
+in strong theoretical traditions yet evolving in response to or -
+ganizational, societal, and technological change. This review 
+synthesizes the field's intellectual structure and emerging directions, offering a roadmap for future research. It shows how the 
+field has progressed from focusing on direct HRM- performance 
+linkages to examining mediating mechanisms, contextual con -
+tingencies, and broader societal challenges.
+Going forward, HRM research should continue to interrogate 
+foundational assumptions, embrace methodological innovation, 
+and engage with the changing nature of work. By integrating 
+past insights with emerging perspectives, the field can better 
+reconcile performance imperatives with human well- being, organizational resilience, and ethical responsibility.
+Acknowledgments
+We sincerely thank the Editor, Professor Bard Kuvaas, and the three 
+anonymous reviewers for their constructive feedback and collegial en -
+gagement throughout the review process, encouraging us to sharpen 
+the manuscript's theoretical framing, clarify its core arguments, and 
+strengthen its implications for HRM research and practice. We are 
+grateful for the time, effort, and expertise they devoted to supporting 
+the development of this manuscript. Open access publishing facilitated 
+by Murdoch University, as part of the Wiley - Murdoch University agreement via the Council of Australasian University Librarians.
+Funding
+The authors have nothing to report.
+Ethics Statement
+The authors have nothing to report.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+The data that supports the findings of this study are available in 
+Supporting Information of this article. The Supporting Information 
+Excel file includes the literature search process, PRISMA flowchart, 
+a list of all included studies for the bibliometric mapping and the -
+matic analysis, key bibliographic parameters, thesaurus, and cluster 
+assignments.

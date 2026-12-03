@@ -1,0 +1,1052 @@
+[[page 1]]
+Human Resource Management Journal
+-
+RESEARCH ARTICLE
+OPEN ACCESS
+Worker Voice and Mutual Gains From Remote
+Performance Management: Evidence From Digitalized
+Services in North America and Germany
+SeanO'Brady1
+ | VirginiaDoellgast2
+ | JelenaStarcevic3
+1DeGrooteSchoolofBusiness,McMasterUniversity,Hamilton,Canada | 2ILRSchool,CornellUniversity,Ithaca,NewYork,USA | 3SchoolofLabor
+Studies,McMasterUniversity,Hamilton,Canada
+Correspondence:SeanO'Brady(obradys@mcmaster.ca)
+Received:11June2024 | Revised:20March2025 | Accepted:22March2025
+Funding:ThisstudywassupportedbyArtsResearchBoard,McMasterUniversity;AFL‐CIOTechInstitute;andSocialSciencesandHumanitiesResearch
+Council.
+Keywords:callcenters | coaching | collectivevoice | performancemanagement | performancemonitoring | remotework | workfromhome
+ABSTRACT
+Theexpansionofremoteworkingarrangementshasrequiredmanagerstoadjusttheirapproachtomanagingperformance,as
+theytransitionfromin‐persontotechnology‐mediatedtoolsandpractices.Pastresearchhasidentifiednegativeworkerimpacts
+associatedwithintensifieddigitalmonitoringanddiscipline‐basedcoaching.However,fewstudieshaveinvestigatedtheantecedentsofmoreworker‐friendlyarrangements.Thispaperexaminestheroleofcollectiveworkervoiceinshapingremote
+work performance management choices, based on a comparative study of telecommunications call centers in Canada, the
+United States, and Germany. Findings suggest that strong collective voice, especially when backed by institutional power,
+fosters a balanced approach to remote performance management by constraining the intensity of electronic performance
+monitoringanduseofdisciplinarypractices,aswellasbysupportingmoredevelopmentalcoaching.
+1 | Introduction
+At the onset of the COVID‐19 pandemic, large numbers of
+workers worldwide switched to working from home. Human
+Resource Management (HRM) scholars have debated the implications of this shift for both employers and workers. Work
+from home or remote work can provide greater work‐life balance and task autonomy (Franken et al. 2021) potentially
+leading to improved labor productivity (Galanti et al. 2021).
+However, in a context of increased uncertainty and distance
+between supervisors and workers, employers often introduce
+new forms of intensive remote performance monitoring and
+discipline‐basedcoaching—whichcanreduceemployeeautonomy,heightenstress,andprovokework‐familyconflicts(Yang
+etal.2023;Maddox‐Daines2023;Galantietal.2021).Research
+drawing on the job demand‐resources (JD‐R) framework has
+established that management‐provided “resources” can help
+workers to buffer against or better cope with growing work
+“demands” associated with remote HRM (Galanti et al. 2021;
+Becker et al. 2022). Concurrently, employment relations (ER)
+scholarshavefoundthatthisbalancedapproachisoftenviewed
+astoocostlyoruncertain,leadingtoahighincidenceofmanagementchoicesthatintensifyremotesurveillanceandrestrict
+employee discretion (Aloisi and De Stefano 2021; Delfino and
+VanDerKolk2021;Hodder2020).
+These contradictory trends raise the question: Under what
+conditions do employers adopt an approach to remote performance management that balances employer interests in flexibilityandproductivitywithworkerinterestsinautonomyand
+ThisisanopenaccessarticleunderthetermsoftheCreativeCommonsAttributionLicense,whichpermitsuse,distributionandreproductioninanymedium,providedtheoriginalworkisproperly
+cited.
+©2025TheAuthor(s).HumanResourceManagementJournalpublishedbyJohnWiley&SonsLtd.
+864 HumanResourceManagementJournal,2025;35:864–878
+https://doi.org/10.1111/1748-8583.12601
+
+[[page 2]]
+wellbeing?ThisbalancebetweenHRMpracticesthatservethe
+welfare of both organizations and their employees has been
+termed a “mutual gains” approach (Kochan and Osterman1994).ERresearchhasestablishedthatcollectiveworker
+voicethroughunionsorworkscouncilscanplayacentralrole
+in helping to achieve these more balanced outcomes, both
+throughclosingoff“lowroad”cost‐cuttingpracticesandgiving
+managers resources to resolve conflicts, invest in skills, and
+solveshopfloorproblems.ComparativeERresearchhasfurther
+shown that mutual gains HRM models are more common in
+countries with national institutions that support labor's countervailingpower via bargainingor co‐determinationrights, inclusive bargaining structures, and support for union
+membership and collective action—as well as investment in
+skills and job security (Streeck 1997; Wilkinson et al. 2014).
+However,workers'capacitytoexercisestrongandindependent
+collectivevoiceisbeingdisruptedbynewdigitaltechnologies—
+includingremoteworkcapabilities—andassociatedchangesin
+workorganization(Krzywdzinskietal.2024;Payneetal.2023).
+Thissuggeststheneedtorevisitpastquestionsconcerningthe
+impact of worker voice on management strategies in the
+increasinglycommoncontextofdigitalized,remoteworkplaces.
+In this paper, we analyze the conditions for mutual gains in
+remoteworkthroughacomparativequalitativestudyofhowthe
+shift to “work from home” arrangements was managed in
+similar unionized telecommunications call centers in Canada,
+Germany, and the US. We compare Canada and the US with
+Germany, as these countries represent distinctive “varieties of
+capitalism” characterized by different sets of institutions
+supporting collective worker voice at the national level—but
+alsoshowingsubstantial(andincreasing)subnationaldiversity
+(G.WoodandLane2011).Wefocusonperformancemanagementpractices,astheyareacentralconcernbothofmanagement in adapting monitoring and coaching tools to a more
+challengingremoteenvironment;andofworkerrepresentatives
+in defending workers' job security and promoting fairness in
+compensation,training,andpromotiondecisions(Doellgastand
+Marsden2019;Marsden2007;S.J.WoodandWall2007).
+Our findings demonstrate that the German cases put in place
+practices most consistent with mutual gains, limiting monitoring intensity while supporting developmental coaching.
+However, outcomes also varied across employers and bargaining units within all three countries. We explain these differences in outcomes as due to worker representatives' varying
+capacitytomobilizeinstitutionalpowerresourcestostrengthen
+workers' collective voice, in the face of eroding structural and
+associationalpower.
+Theframeworkandargumentadvancedinthispaperintegrate
+twoliteratures.First,HRMJD‐Rtheoryestablishesthe“mutual
+gains”benefitstoemployersandworkersofbalancingintensified demands from monitoring with investments in coaching
+resources.Second,pluralistERtheoryholdsthatthismutually
+beneficial balance between management and worker interests
+willnotbeachievedviamarketsormanagerialself‐interestdue
+to their uneven power relationships (Budd 2004). Thus, to
+achieve mutual gains, labor must draw on or mobilize additional sources of countervailing power to exercise collective
+voicethroughnegotiationsorrepresentation.
+Thefollowingsectionreviewsdifferentstrandsofliteratureon
+the antecedents to mutual gains outcomes in HRM in the
+contextofremoteperformancemanagement.Wethendevelop
+ourframeworkandargument.Third,wegiveanoverviewofour
+methodology. Fourth, we present our cases and provide a
+comparativeanalysisofthefindings.Thepaperconcludeswith
+asummaryoffindingsandimplicationsfortheoryandpractice.
+2 | Literature Review
+2.1 | Mutual Gains HRM and Remote
+Performance Management: JD‐R and ER
+Perspectives
+The COVID‐19 pandemic sparked considerable interest in
+HRM's role in facilitating positive outcomes for organizations
+and employees in remote workplaces. We analyze these outcomesthroughthelensof“mutualgains”approachestoHRM
+thatseektobalanceorganizationalperformancewithemployee
+wellbeing(KochanandOsterman1994;Guest2017).Wefocus
+on performance management, as it is a central HRM issue in
+remote workplaces with considerable implications for both
+performanceandemployeeoutcomes(Hamouche2023).
+We engage two literatures that have sought to analyze approaches to remote performance management during the
+pandemic.ThefirststrandisHRMresearchthatdrawsonJD‐R
+Summary
+� Whatiscurrentlyknown?
+◦ Remote performance management practices can increasework“demands”thatharmworkerwellbeing
+andperformance.
+◦ HR practices can make remote performance management less demanding and offset demands with
+investmentsin“resources”tohelpworkerscopewith
+associatedchallenges.
+◦ Managers tend to introduce harmful remote performance management practices and to provide inadequateresourcestocopewiththem.
+� Whatthispaperadds?
+◦ Evidence on how collective worker voice fosters
+more balanced approaches to remote performance
+management.
+◦ Empirical findings on the challenges call center
+workers and managers have faced with remote performancemanagementsincethepandemic.
+◦ Evidenceonhowunionsandworkscouncilsimpact
+remote performance management in different
+countries.
+� ImplicationsforHRpractitionersandorganizations
+◦ Managers alone cannot be relied on to institute
+effective and sustainable remote performance managementsystems.
+◦ Greater engagement with worker representatives to
+co‐designremoteperformancemanagementpractices
+shouldbeencouraged.
+HumanResourceManagementJournal,2025 865
+
+[[page 3]]
+theory. This literature contends that HRM practices impose
+work“demands”(e.g.,workloads,monitoring)whileproviding
+workers with “resources” (e.g., job autonomy, training, and
+development) to cope with those demands (Bakker and
+Demerouti 2007).Striking the rightbalancebetween demands
+and resources is the key to achieving mutually beneficial HR
+outcomes for employees and organizations, particularly under
+conditionswheredemandsareharmfulandescalating.
+HRMresearchsuggeststhatmanymanagershavesuccessfully
+balanceddemandsandresourcesinmanagingtheperformance
+of remote workers during the COVID‐19 pandemic. Franken
+et al. (2021) found that mandatory work‐from‐home led to
+detrimental reductions of resources for many employees (e.g.,
+supports from co‐workers). However, managers could counter
+this with supervisory support, relationships, technologies, and
+training—which, in turn, improved remote communications,
+built online team interactions, and ensured that work‐life
+boundaries were respected. In a study of university remote
+work,ChowhanandPike(2022)foundthathavingamanageableandfairworkload(demands),aswellasclearexpectations,
+employersupport,andjobsecurity(resources)wereassociated
+with improved wellbeing and performance. Others advance
+similar findings (Laß et al. 2025; Straus et al. 2023; Shirmohammadietal.2022).
+Employment relations researchers have been more critical of
+claimsthatmutualgainscanbestbeachievedthroughunilateralHRMpractices,basedonevidencethatmanagersadapting
+toremoteworkhavemoreoftenprovidedinadequateresources
+or counter‐productive policies that interfere with workers'
+ability to manage escalating demands. This has particularly
+beenthecaseforperformancemanagement,asinvasivedigital
+monitoring tools substitute for informal or personal forms of
+supervision. Studies show that many employers adapted to
+pandemic‐induced remote work through intensifying remote
+surveillance and constricting employee discretion (Aloisi and
+DeStefano2021;DelfinoandvanderKolk2021;Hodder2020).
+Aloisi and De Stefano (2021) suggest that the pandemic was
+used to justify the “extensification” of employee monitoring
+through sophisticated digital technologies that track worker
+activity and alter managers' use of monitoring information,
+whichcanformthebasisforemployeediscipline.Iannuzziand
+Campolongo(2023)foundthatthelossofin‐personsupervision
+wasoftenoffsetthroughtheincreasedrigidityandintensificationofbureaucraticpractices(e.g.strictertaskandscheduling
+controls,moremeetings).
+Insum,empiricalresearchfromthesetwofieldshasproduced
+complementaryfindings.HRMresearchmobilizingJD‐Rtheory
+showsthatworkermotivation,performance,andwellbeingare
+improved by HRM practices that provide workers with resourcestomanageescalatingdemandsfromremotework—and
+that some firms (or managers) do adopt these best practices.
+However, ER scholars observe that this balanced approach is
+notuniversal:concernswithmaintainingcontrolandreducing
+costs can often lead management to intensify demands while
+under‐investinginresources.Thus,underwhatconditionsare
+managersmoreorlesslikelytoadoptamutualgainsapproach
+to performance management that balances demands with resourcesinremoteworkplaces?
+In the following section, we develop an original analytical
+frameworkspecifyingtheseconditions.
+2.2 | Analytical Framework
+Thestartingpointforourframeworkisthepluralistobservation
+that the employment relationship involves a mixture of common and conflicting interests between management and
+workers;andthatabalancebetweentheseinterestswillnotbe
+achievedviamarketsormanagerialself‐interestduetouneven
+relationshipsofpower(Budd2004).Thus,acoreconcernisthe
+conditionsunderwhichpowercanbemoreevenlydistributed
+between labor and management; and particularly the institutional arrangements that underpin these power relations
+throughsupporting“collectivevoice”groundedinthecollective
+organizationofworkers.Throughcollectivevoice,workerscan
+challenge unilateral management prerogatives and encourage
+HRM policies that advance worker interests (Dundon
+etal.2004;FreemanandMedoff1984).
+Our analytical framework isillustrated in Figure 1 below. We
+investigatetheeffectsofcollectivevoiceontworelatedperformancemanagementpractices: monitoring and coaching. Monitoring intensity refers to the number of observations used to
+monitoremployeeactivity.Italsoreferstothescopeofmonitoringandnumberofmodesemployedtomonitorworkers(e.g.
+in‐person, screenshots, voice recordings) at a given time.
+Monitoring intensity can strongly and negatively impact
+employeewellbeing,particularlywhensuchmonitoringactivity
+invades worker privacy and reduces autonomy (Aloisi and De
+Stefano2021;O’BradyandDoellgast2021;Abrahametal.2019).
+InthecontextofHRM,coachingisaprocessbywhichamanager or supervisor facilitates feedback to and evaluation of
+employees aimed at improving their skills, competencies, and
+performance (Hamlin et al. 2008). Research has found that
+developmentalcoachingisintegraltoemployeewellbeinginthe
+context of remote work (Shirmohammadi et al. 2022; Jarosz2021).Coachinghelpsworkersaligntheirexpectationsand
+experiences with remote work, adapt work practices to the
+home environment, and better understand how their performance will be evaluated at a distance. However, workers' experienceswithcoachingcanvarydependingonhowcoaching
+practicesintersectwith,orrelyon,monitoringanddiscipline.In
+the context of digitally monitored work, monitoring for the
+“evaluation of employee productivity”—typically associated
+withsanctionsordiscipline—hasbeenfoundtoleadtopoorer
+wellbeing than monitoring for the sake of “feedback on
+employeeperformance”(O’BradyandDoellgast2021;Holman
+etal.2002).
+Monitoring and coaching practices can be designed in such a
+wayastoharmworkerwellbeing,throughconstrainingworker
+autonomyandenforcingdiscipline;ortosupportworkersinco‐
+designing more adaptable remote work practices that increase
+discretionandcontrol.TheERliteraturediscussedabovefound
+that remote work is often associated with an increase in
+monitoring intensity and frequency—as managers substitute
+homesurveillancetechnologiesformorepersonalizedin‐person
+866 HumanResourceManagementJournal,2025
+
+[[page 4]]
+coaching(AloisiandDeStefano2021;Hodder2020).TheJD‐R
+literaturesuggeststhisintensifiedmonitoringwillincreasedemands on workers. At the same time,management faces new
+challengesinmanagingremotecoaching.Thismayencourage
+the use of coaching methods that use performance‐based incentivesanddiscipline(linkedtoelectronicperformancedata)
+rather than more developmental approaches based on time‐
+intensive training and personalized feedback—reducing
+workers'resourcestoadjusttoincreaseddemands.
+We build on Ringqvist (2023), who conceptualizes collective
+voice as an antecedent of job demands and job resources. He
+argues that voice can help to better balance the two by supplementing resources, particularly under conditions of high
+demands. In our framework, we provide a more fine‐grained
+application to remote performance management. First, we
+arguethatcollectiveworkervoiceislikelytobemosteffectivein
+aremoteworksettingwhereitcanbemobilizedto:(a)reduce
+demands associated with remote performance management
+through negotiating constraints on monitoring intensity and
+frequency; and (b) increase resources for workers through
+supportingmoredevelopmentalcoachingandlimitingtheuse
+ofdisciplinetomotivateworkers(seeFigure1).
+Second, we argue that collective voice can best achieve these
+outcomes when backed by strong power resources. These can
+taketheformofstructural,associational,orinstitutionalpower
+(ArnholtzandRefslund2024).Theshifttoworkfromhomecan
+weakenstructuralpower,whichisbasedonthestructuralpositionofworkers—howeasytheyaretoreplace,howmobileis
+capital, and how disruptive is collective action in their workplace to capital (Greer 2024). A strike in a single‐home workplaceisnotaseffectiveasastrikeshuttingdownacallcenter;
+whereasemployersmayfinditeasiertoshiftremoteandcloud‐
+based call center work to other individuals, contractors, or
+countries. Associational power is rooted in workers' collective
+organizationandcapacitytomobilizeandisoftennecessaryto
+leverage structural power. Associational power may also be
+weakenedbytheshifttoworkfromhome,asworkersarenot
+abletointeractwiththeirco‐workersandunionsasfrequently.
+Butthisisalsolikelytovaryacrossfirms,locals,andbargaining
+units,dependingonlabor,andmanagementstrategies.
+Institutionalpowerresources,incontrast,aremorestableand
+varysystematicallyacrosscountries,regions,oremployersand
+bargainingunitsastheyarebasedinformallawsandcollective
+agreementsthatprovideworkerswithgreatercapabilitiestoinfluencechange(O’Brady2024).Theycanamplifyworkervoice
+by reducing the mobilization costs associated with collective
+action,creatingnewchannelsforworkerstocommunicatewith
+management,andprovidingworkerswithformal(andevenveto)
+authority over key aspects of management decision‐making.
+Stronginstitutionalpowerresourcescanempowerworkerswhen
+contextual factors such as public health crises and disruptive
+technologiesweakenstructuralorassociationalpower.
+Past research suggests that institutional power should be a
+crucial factor affecting labor’s capacity to negotiate “constraints” on management's discretion over HRM, while also
+providingdistinctive“resources”tohelpworkerscopewithnew
+challengesintheworkplace(Streeck1997;Schotteretal.2021;
+Benassi2024).Studieshaveshownthatworkerrepresentatives'
+capacitytobothnegotiaterulesandimprovecommunicationis
+shaped by the broader context of bargaining rights and establishedcollectiveagreements(Doellgast2022).
+Both legal rights and agreements are stronger overall in Germany due to the presence of works councils with strong co‐
+determination rights—particularly in the area of performance
+monitoring.Thissuggeststhatstrongerinstitutionalpowerheld
+by German unions and works councils will enable them to
+secure more constraints on monitoring and discipline, and
+supportforcoachingcomparedtothoseintheUSandCanada—
+particularly where works councils are backed by a well‐
+organizedunionandhistoricallystrongcollectiveagreements.
+Concurrently,USandCanadianunionslackbroadrightstoco‐
+determination, and hence must rely on rules negotiated via
+FIGURE 1 | Analyticalframework.[Colourfigurecanbeviewedatwileyonlinelibrary.com]
+HumanResourceManagementJournal,2025 867
+
+[[page 5]]
+collective bargaining. This entails the application of existing
+agreementsandthenegotiationofnewprovisions.Theseefforts
+tomobilizeinstitutionalpoweratthelevelofbargainingunits
+are impactful, yet narrower in scope, as North American collective agreements only regulate performance management
+practices that management and labor can agree on and negotiate. In contrast, German co‐determination rights provide
+workerrepresentativeswithextensiveauthorityovertheuseof
+remote monitoring technologies. Applying the above framework, we show that mutual gains approaches to performance
+managementaremostlikelywhereworkers'collectivevoiceis
+strengthened by strong bargaining rights and collective
+agreements.
+3 | Methodology
+3.1 | Overview of Research Design
+Our methodological approach is one of “slow comparativism”
+which endorses long, deep,and reflexivefield research thatis
+sensitivetothegeographicalandinstitutionalcontextsinwhich
+the research was undertaken (Almond and Connolly 2020).
+Matched pair case studies allows us to compare how remote
+work was introduced and regulated in German companies
+governedunderadualsystemofindustrialrelations(i.e.,works‐
+councils and collective bargaining) with the North American
+experience which relies on establishment‐based collective bargaining. While we focus primarily on differences in national
+institutions,wearealsoabletodiscussintra‐nationalvariations
+acrosscallcentersbasedonthepresenceandstrengthoffirm‐
+levelcollectiveagreementsandworkerrepresentation.
+We examined remote performance management in the call
+centerenvironment.Estimatessuggestthat74.1%ofcallcenter
+agents worked from home globally in the initial phase of the
+pandemic(NemertesResearch2020).IntheUnitedStatesalone,
+theshareofworkersworkingfromhomenationallyspikedfrom
+14% in 2019 to 71% after the onset of the pandemic in (mid‐
+April) 2020 (ContactBabel 2020). The shift to remote work
+createdissuesforhowmanagersmeasure,evaluate,andenforce
+performancestandardsinthisenvironment.
+Wedrawondatacollectedfromunions,workers,andmanagers
+onthetransitiontoremoteworkandbroaderchangesintechnologythattookplaceduringandafterthepandemic.Ourcase
+base consisted of 11 telecommunications firms (Canada: 3,
+Germany:3,andUS:5),each“nested”intheircountrycontexts.
+Participantswererecruitedthroughtheassistanceofunionsin
+each country. This included focus groups and interviews with
+250 respondents (Table 1). In Germany, we only interviewed
+threeworkerrepresentativesintwoofthecases.However,we
+wereabletoconfirmdetailsfromarchivaldocuments,collective
+agreements,andfromnationalunionrepresentativeswhohad
+knowledgeofeachcompany.
+IntheUSandCanada,thefirstroundofinterviewsandfocus
+groups were conducted during the firsthalf of 2021,withtwo
+subsequentfollow‐uproundsinmid‐2022(May–June)andmid‐
+2023. This allowed us to discuss policies and outcomes in the
+second year of the pandemic, as well as changes over time as
+unionsnegotiatednewagreementsandemployersputinplace
+changing policies on hybrid or permanent remote work contracts. In Germany, interviews were conducted between Fall
+2021 and Spring 2022, when extended stay‐at‐home mandates
+wereinplace.
+Allinterviewswereconductedremotely,recordedwithparticipants' permission, and stored in accordance with ethical protocols. The duration of interviews varied between 27 and
+110min,withanaverageof64minperinterview.Adoptinga
+semi‐structured interview question approach enabled the
+TABLE 1 | Interviewsummary.
+Call center case study Interviews
+Canada CTelecom1—CBA 27workerrepresentatives
+CTelecom2—CBA 7workerrepresentatives
+CTelecom3—CBA 9workerrepresentatives
+Expertinterviews 3unionrepresentatives
+US USTelecom1a—CBA 23workerrepresentatives,4managers
+USTelecom1b—CBA 65workerrepresentatives
+USTelecom2—CBA 25workerrepresentatives
+USTelecom3—CBA 25workerrepresentatives
+USTelecom4—CBA 3workerrepresentatives
+USTelecom5—CBA 14workerrepresentatives
+Expertinterviews 4unionrepresentatives,7consultants
+Germany DeutscheTelekom—WC,CBA 12workscouncilors,4unionreps,4managers
+GTelecom2—WC,CBA 1workscouncilor,2unionrepresentatives
+GTelecom3—WC 1workscouncilor,2unionrepresentatives
+Expertinterviews 3unionreps,3consultants,2employerassociationreps
+Note:UnionrepresentativesintheGermancaseshadknowledgeofmultipleemployers;welistthemwiththeemployerthattheywereabletodiscussinmostdetail.
+Abbreviations:CBA = collectivebargainingagreement,WC = workscouncil.
+868 HumanResourceManagementJournal,2025
+
+[[page 6]]
+collectionofdatarelatedtothetransitiontoremoteworkand
+the broaderimpact of technological change while at the same
+time allowing flexibility for participants to share their rich
+experiences.
+The analysis in this paper also draws on 26 collective agreements from 11 telecom firms in the three countries: 9 union
+agreements in Canada, 15 union agreements in the United
+States, and 2 works agreements on teleworking in Germany.
+Observed CBAscover years 2016–2026. The US and Canadian
+telecom cases were all covered by collective bargaining agreements(CBAs);insomeunits,weexaminedtwoagreementsas
+they were renegotiated during the study period. In Germany,
+the workers in all cases were represented by works councils,
+whichnegotiate“worksagreements”;butunionrepresentation
+was uneven—one of the telecom firms did not have a union
+agreement; and CBAs in the remaining two cases were exclusivelycompany‐levelwithwidelyvaryingtermsandconditions
+acrossworkplaces.
+CBAswerecodedintwostages:first,wecodedallagreements
+dependingonwhethertheycontainedprovisionsthatprotected
+workersfrome‐monitoring,remotework‐relateddiscipline,and
+coaching. The second stage involved assessing whether the
+identified provisions had material consequences, that is,
+whether they constrained employers from using certain performance management practices. These provisions were
+compared across the company and bargaining unit cases to
+determine relative levels of protection. For confidentiality, we
+use pseudonyms to describe the telecom firms, and where
+appropriate pseudonyms for affiliated bargaining units (e.g.
+“unitA”)tocapturewithin‐firmvariations.
+Ourstudyhasgeneralizabilitylimitationscommontoqualitative
+research.Callcentersareamongthemostintensivelymonitored
+andtightlycontrolledworkplaces;andthustheissuesweidentify
+inthissettingmaynotapplytoothergroupsofremoteworkers,
+suchashigherskilledprofessionalswhohavemorecontrolover
+their work methods and timing. At the same time, remote
+monitoringisincreasinglycommonacrossarangeofjobs,from
+softwareengineeringtolegalandmanagementprofessions;while
+remotecoachinghasbecomeauniversalchallengeintheshift
+from remote work. Many groups of white collar professionals
+alreadyhaverobustworkscouncilsinGermanyandcollective
+bargaininginstitutionsinCanadaandtheUS;whileunionsare
+organizinggrowingnumbersoftech,media,andacademicemployeesintheUS.Finally,oursampleconsistedofmostly(butnot
+exclusively)workersandunionstaff.Thus,weacknowledgethat
+thisstudydelvesmoreheavilyintotheexperiencesofworkers,
+providinglessattentiontothatofmanagers.
+Severalstrategieswereemployedtoinstillrigorthroughtriangulationoftheresearchdata.Thisincludedaniterativeprocess
+of analyzing collective agreement provisions and then consulting interviewees on their function and importance. It also
+included contrasting feedback obtained from sole interviews,
+with that obtained from workshops and managers. We also
+producedareportfromthisfeedbackandconsultedunionstaff
+with unions from all country contexts to attest to the internal
+and construct validity of the study findings (Gibbert and
+Ruigrok2010).
+3.2 | Data Analysis
+Ourapproachtocomparativedataanalysiswasabductiveand
+iterative(TimmermansandTavory2012).Thefirststageofour
+analysis involved reading transcripts repeatedly and making
+notes to identify insights from the data. The second stage
+involved creating first‐level codes through case summaries to
+identify specific trends in performance management practices
+and union responses within the firms and bargaining units
+throughoutthepandemic.Thethirdstageinvolvedsecond‐level
+codingwherebythetranscriptdatawasorganizedaccordingto
+broader themes identified in the earlier two stages to inform
+comparisonsacrossthecases.Thiswasfollowedbythird‐level
+coding at higher levels of abstract. The complete coding
+scheme is provided in Figure 2. Responses were coded with
+qualitative software (NVIVO). After more than half of the
+transcripts were coded, they were reviewed and recoded to
+ensureconsistencyintheapplicationofthecodingprocedure,
+limit ambiguity, and that themes and causal factors of central
+interesttothisstudywereaccuratelycaptured.Clusteredsummarytableswerethenpreparedtoprovidethebasisforourcase
+comparisons.
+4 | Research Findings
+Below, we compare union and works council responses and
+outcomes in the North American (due to their similar experiences)andGermancases.Wefirstprovidebackgroundonthe
+transitiontoremoteworkarrangementsduringtheCOVID‐19
+pandemic. We then compare the impact of collective worker
+voice on two areas of performance management: monitoring
+andcoaching.Finally,wediscusstheroleofinstitutionalpower
+instrengtheningworkervoiceinbothareas.
+4.1 | Background: The Transition to Remote Work
+All the cases transitioned most of their workforces to remote
+workattheonsetofthepandemic.TheUSandCanadaexperienced a series of lockdowns throughout 2020, with some
+taking place in 2021, although the duration varies. Some US
+stateshadnolockdowns.InGermany,thefederalgovernment
+introduced a general lockdown with stay‐at‐home orders in
+March2020.ThiswasrelaxedinMay,butremoteworkoptions
+werelegallymandatedwherepossible.Thecaseswelookedat
+alladoptedpoliciesduringthistimetoshiftadministrativeand
+call center staff to remote work arrangements at least temporarily: company estimates ranged from 80% to 99% of their
+employees working from home in 2020. In North America, C
+Telecom 3 was unique in that it adopted a telework program
+prior to the pandemic, formalized in 2013; with an estimated
+65% of call center workers participating. All three German
+companieshadexperimentedwith“mobileworking”beforethe
+pandemic.
+The pandemic required rapid adaptation in most firms. Over
+MarchandApril2020,CanadianandUScompaniesnegotiated
+provisional agreements on remote work with their unions to
+facilitate the transition. While initially most workers were in
+HumanResourceManagementJournal,2025 869
+
+[[page 7]]
+temporary remote work arrangements, most companies began
+to shift workers onto or recruit into permanent remote work
+titles.AsmostoftheGermancompanies hadprevious experiencewith“mobileworking”,theirtransitionswereinformedby
+pastpoliciesandexperiments.DeutscheTelecompassedaworks
+agreement in July 2020 requiring managers to ensure that
+remoteworkingwasavailableandvoluntary.GTelecom2andG
+Telecom 3 already permitted employees to work one day at
+home per week, though this practice was less common in the
+latter.
+Across all of the cases, employees experienced improved
+working conditions with the shift to remote work. A union
+survey of those employed with C Telecom 1 and C Telecom 2
+foundthat9outof10workersweresatisfiedwithremotework.
+Inthe USand Canada, surveys ofcall center workers showed
+FIGURE 2 | Codingscheme.
+870 HumanResourceManagementJournal,2025
+
+[[page 8]]
+that remote employees had lower turnover intentions, lower
+rates of emotional exhaustion, and higher job satisfaction
+(Doellgast,O’Brady,etal.2023).Germanworkscouncilorsreported that worker surveys showed overall high rates of satisfaction with remote work. Across all three countries, worker
+representatives noted that most employees felt more autonomousathome,astheynowerenolongersubjecttoinformalin‐
+personobservationsbytheirsupervisors.However,performance
+managementledtoissueswithautonomyandcontroloverhow
+andwhereworkwasperformed.
+4.2 | Collective Worker Voice and Performance
+Management
+4.2.1 | Monitoring Frequency and Intensity
+Monitoring was reported as a key concern for worker representativesinallstudiedcases.Unionsandworkscouncilspredominantlyfocusedonlimitingtheintensityandfrequencyof
+monitoring,aswellasprotectingworkers'privacyintheirhome
+offices.
+Mostunionsreliedonexistinglanguageincollectiveandworks
+agreements to impose limits on monitoring. The transition to
+remoteworkinitiallybroughtnomajorchangesinmonitoring
+technologiesacrosstheNorthAmericancompanies,buttheuse
+ofsoftwarepreviouslyemployedin‐officecontinuedtoraiseissues over how employee behavior was tracked and evaluated.
+Remote monitoring, voice tracking, screengrabs, adherence
+monitoring, keyboard stroke, and mouse‐movement tracking
+remainedextensiveacrossthesecases.Thetransferofmonitoring
+technologiestothehomeraisedissuesovermanagerscapturing
+conversationsbetween workersand theirfriendsand families.
+Thefactthatthecompaniesoftenprovidedlaptopsandwebcams
+onlyescalatedfearsthattheywereusedformonitoring.
+Issues relating to intensive monitoring were less prevalent
+whereNorthAmericanbargainingunitscouldrelyonlanguage
+frompastcollectiveagreementstoimposelimitsonmonitoring.
+Someagreementscappedthefrequencyofcallmonitoringto8
+(US Telecom 1b‐Units A and B), 10 (US Telecom 2‐Unit A, C
+Telecom 1—Unit B), or 25 (US Telecom 1a) calls per month.
+Othersrequiredthatworkersreceive“same day”(US Telecom
+1a)or“24h”(USTelecom2‐UnitA)noticebeforeinitiatingcall
+monitoring. US Telecom 1b‐Units A and B also had language
+guaranteeing “random” selection of monitored calls, ensuring
+that managers did not target calls where poorer performance
+wasanticipated.
+Abusive monitoring was common in call centers that never
+obtained provisions limiting monitoring. One manager in C
+Telecom3informedemployeesthat“we’rewatchingyou,everything you’re doing, so watch what you’re doing” (worker representative7,CTelecom3,May19,2022).Aunionrepresentative
+inCTelecom2describedhowmanagers“houndtheirreps”and
+“messagetheirrepscontinuouslyasking:what’sgoingon?areyou
+working? are you on task? you’ve been sitting idle for however
+long?”(unionrepresentative5CTelecom2,May19,2022).
+However, workers in North American bargaining units with
+moderate monitoring protections were subjected to less interferenceontheirautonomy.Forexample,thenewagreementat
+USTelecom1alimitingthenumberofmonitoredcallscurtailed
+theintensityofcallmonitoringandpreventedemployeesfrom
+beingunfairlytargetedbymonitoringtheirworstcalls:
+Ihavenotseenanycomplaintsaboutthenumberof
+monitorsgoingup.Priortoourmostrecentagreement
+there was no limit on the number of calls that they
+could monitor you on, which became a problem
+becauseitledtotargetingandthingsofthatnature.IfI
+wantedsomebodyout,allIhadtodowasstartfishing
+forcallsthatcouldbeviewedasdeficient,thentake
+actiononthoseindividuals.Itcreatedaproblem,and
+wewereabletogetthatresolvedthroughnegotiations.
+(workerrepresentative1,USTelecom1a,
+March29,2021)
+Workers also expressed concerns that employers were monitoring theirbehavior through webcams, promptinghalf of the
+NorthAmericanbargainingunitstointroducerestrictionstwo
+to3yearsafterthepandemic'sonset.Forexample,USTelecom
+1b‐Units A and B restricted “360°” scans of home workspace.
+Thepresenceandstrengthoftheserestrictionsrelatedtounion
+militancyduringthepandemicandpasttraditionsofbargaining
+for greater constraints on monitoring. One manager described
+howthecompany“would like to just have the video on and be
+abletoinspectit”,butthattheirunionpartnersopposedhavinga
+“live stream into their home” (manager 1 US Telecom 1a,
+December 13, 2021). Union officials at US Telecom 3‐Unit B
+reported fighting “tooth and nail” and refused to entertain
+proposalstopermitwebcamuseintheremoteworkagreements
+(unionrepresentative6USTelecom3‐UnitB,May18,2021).
+While webcam use was largely voluntary and utilized for
+meetings,researchparticipantsinworkplaceswithoutcollective
+agreementsrestrictingtheirusenotedthattherewasconsiderableuncertaintyovertheiruseandthatmanymanagerswould
+pressureemployeestoturnthemon.Asoneunionrepresentativeindicated,“Idon’twanttoputmyselfonvideo.Butthenthe
+managers will kind of like pressure people: Come on, turn the
+video,wewanttoseeyou”(workerrepresentative4,CTelecom3,
+May13,2022).Employeesacrossthecasesalsoexpressedconcernsaboutwebcamsbeingactivatedwithouttheirknowledge.
+Bargained limits on employee tracking resulted in positive
+outcomes for many workers. A union representative with US
+Telecom 1b described how managers are “not going to surveil
+you.AndiftheyhaveAIlookingatmydesk—goodluck.Youcan’t
+even use it because you can’t tellme about it”(worker representative,USTelecom1b,June12,2023).Accordingtoarepresentative at another local with negotiated webcam restrictions, “I
+haven’theardthemutilizingthecamerasforthatuseatall,clean
+desks and such…[they only use webcams] for virtual meetings”
+(workerrepresentative7,USTelecom2,May24,2022).
+Overall, US Telecom 1b‐Units A/B and US Telecom 2‐Unit A
+hadthestrongestprotections,especiallysincetheiragreements
+HumanResourceManagementJournal,2025 871
+
+[[page 9]]
+capped the number of monitored calls and restricted webcam
+surveillance,aswellasadditionalprotectionsinsomeinstances
+(e.g. randomized selection of monitored calls or a 24‐h notice
+requirement).USTelecom1a,USTelecom3‐UnitsAandB,andC
+Telecom 1—Unit B's agreements had relatively weaker protections,astheyhadfewerrestrictions.USTelecom2‐UnitB,US
+Telecom4,USTelecom5,CTelecom1—UnitsA/C,CTelecom2,
+andCTelecom3hadnoneofthesemonitoringprotections.
+In Germany, monitoring was also an issue for worker representatives.However,theGermanagreementswereconsiderably
+stronger. The German Works Constitution Act provides
+comprehensive co‐determination rights where technology is
+usedfor“performanceandbehaviorcontrol”,andmanyworks
+agreements banthe collectionof individualperformance data.
+At Deutsche Telekom, a works agreement already established
+thatperformancestatisticshadtobeaggregatedbygroupsofat
+least five employees. Thus, these provisions were extended to
+remoteworkarrangements.
+When, at the beginning of the pandemic, Deutsche Telekom
+managementrequestedtheabilitytomeasurethedifferencein
+employee performance metrics in the office compared to at
+home,theworkscouncilallowedthistobedoneattheaggregatebutnotindividuallevel.Thefiguresdemonstratedoverall
+eitherthesameorimprovedperformance.
+Like the North America cases, German employers wanted to
+monitorandevenconnecttocallswithoutpriornoticetoemployees.Thiswasdeniedbytheworkscouncil,whichenforced
+strictlimitationsforcingmanagerstofocusonthecontentfrom
+customers(andnotagents)todefinetheduration,timing,and
+purpose of monitoring; and preventing managers from being
+abletocriticizeemployees'work.
+Germanemployeesalsohadtherighttoturnofftheircameras
+during team meetings, with restrictions on recording of meetings and training. A works councilor explained how managementinitiallyresistedtheseconstraints,buttheworkscouncil
+was able to defend worker rights to privacy and “controlover
+theirimage”:
+Switching on the camera is still voluntary with us.
+Duringthepandemic,teamleaders,bosses,cameup
+with the idea of saying: Everyone has to have the
+cameraon when wehave ateam meeting.Then we
+said,‘firstofall,youhavetomakeabackgroundhere,
+because not everyone wants to show their own
+apartment,it’sprivate.’Buteveryonecanalsosay,‘I
+don’tdoit.’…Andwealsosaidthatifthereisaneed,
+therewillberecordings;andifthereisrecording,then
+thereisalawinGermany.Otherwise,nothingmaybe
+recorded.Andmeetings,soteammeetings,notatall.
+Andnottrainingeither.
+(workscouncilor1,DT,December4,2021)
+Theworkscounciltraceditsabilitytodefendworkers'privacy
+rights to its past works agreements and also Germany's data
+protection law, the DSGVO: Datenschutz‐Grundverordnung,
+2018—whichbuildsonthecountryhistoryofstrongdataprotectionrules.ThereisnoequivalentintheUSorCanada.
+4.2.2 | Coaching: Discipline‐Based Versus
+Developmental
+Employee coaching practices in all cases connected to monitoring, in that performance monitoring data can be used by
+“coaches” or supervisors to discipline employees for poor performance as well as for training and development purposes.
+Unionsandworkscouncilsworkedtoconstrainmanagement's
+ability to sanction employees for mistakes observed through
+performancemonitoringandtorevokeremoteworkasaformof
+discipline. Additionally, some worker representatives reported
+effortstoencouragedevelopmentalcoachingintheremotework
+environment.
+Many agreements constrained discipline based on employee
+monitoreddata.InNorthAmerica,USTelecom1b‐UnitAandB,
+USTelecom2‐UnitA,USTelecom3‐UnitB,andCTelecom1‐Unit
+Bprohibiteddismissalbasedonmonitoringinformationunless
+there was a major breach of policy; and prohibited discipline
+basedonmetricssuchasaverageworktime,adherence,average
+handlingtime.USTelecom1b‐UnitsA/B,USTelecom3‐UnitB,
+andUSTelecom5prohibiteddisciplineforfailurestomeetsales
+goals. One union representative described how there won't be
+disciplineunless“thecompanyhearsyoutellingthecustomertogo
+screworhanguponhimorsomething”(unionrepresentative2US
+Telecom1b,June21,2021).“Grossmisconduct”couldresultin
+terminationbutrequiresstrongjustificationsandsupportiveevidence.Wherepresent,theseprovisionsforcedmanagerstorely
+ontraininganddevelopmenttoimproveemployeeperformance.
+Whereabsent,disciplinarymonitoringposedimportantrisksto
+employeewellbeing.However,allcollectiveagreementsprovided
+NorthAmericanworkerswithrightsto“justcause”fordismissal,
+meaningthatemployersrequiredevidenceofpoorperformance
+orviolationsofcompanypoliciestoterminateemployees.
+One loophole involved revoking workers' rights to work from
+homeasaformofdiscipline.Provisionslimitingperformance‐
+related discipline did not apply to decisions over the location
+of workspace. Most managers had broad rights to terminate
+remote work arrangements based on poor employee performance. In fact, most work from home agreements contained
+languagereinforcingmanagerialdiscretionoverworkers'access
+toworkfromhome(e.g.USTelecom1:“participationwillbeat
+the discretion of Management”). Many agreements also facilitatedterminationsonshortnotice,suchas“nolaterthannoon
+thedaybefore”(USTelecom3).
+This new form of discipline instilled a sense of fear in many
+employees.Localunionleadersexpressedareductioninformal
+grievances and complaints. According to one representative,
+“they'reprettymuchwillingtoputupwithalotofcrapinorderto
+stayhome,whichisdisturbingtome”(unionrepresentative6US
+Telecom3,May24,2022).
+In 2022 and 2023, some North American bargaining units
+negotiated language to limit forced returns to the office.
+872 HumanResourceManagementJournal,2025
+
+[[page 10]]
+However, only US Telecom 3‐Unit B fully restricted such
+returns. C Telecom 1‐Units A and B's negotiated language
+restrictingtheuseof“arbitrary”decisionsoverremotework,but
+still permitted forced returns if fairly implemented and met
+some business justifications. Several agreements protected
+workersfrompaylossesduetoequipmentfailuresorinternet
+disruptions (US Telecom 3‐Units A and B, US Telecom 4, US
+Telecom 5, C Telecom 2),yettheseprotectionsdidnotprevent
+forcedreturns.
+Overall, very few cases negotiated protections against forced
+returns, and the majority had no restrictions on discipline,
+meaning that employees could face progressive discipline and
+eventualtermination.Unionleadershipexperiencedchallenges
+innegotiatingimprovementsinworkerrightstoremotework,
+particularly in an environment where employees feared that
+grievances, strike actions, or other forms of resistance would
+compromisetheiraccesstoremotework.
+In Germany, works agreements served a similar function; yet
+contained much stronger protections from discipline‐oriented
+coaching and forced returns to the office. All three German
+telecomcompanieshadworksagreementsexplicitlystatingthat
+performancedatacouldnotbeusedtodisciplineemployees—
+onlyfortraininganddevelopmentpurposes.At Deutsche Telekom,employeeshaveaccesstotheirperformancedataandcan
+choosewhethertoshareitwiththeirteamleader.Infact,their
+agreementstipulatesthatteamleadersare“expresslyprohibited”
+fromevenrequesting access toemployee data.Employeescan
+viewthe“status”[overallperformancemetrics,waittimes,etc.]
+of their performance “so that they can better understand and
+influence the results.” Whileteamleaderscouldencourageemployeestousethisdata,thedecisionrestswithemployees.And
+performancedatacouldonlybedisplayedforaminimumoffive
+employees—acommonruleacrossGermanworksagreements.
+Germanworkscouncilsalsohavestronglegalrightsoverindividual dismissals. Each dismissal must first be discussed with
+the works council, which is also required to consult with
+affectedemployees.Theworkscouncilcanthenopposeorveto
+“unwarranted” dismissals (e.g. where the employer did not
+considersocialaspects)andcontestdismissaldecisionsatalabor court (Grund et al. 2016). These rights extend those from
+Germany's employment protection laws, which provide
+considerablerestrictionsonperformance‐baseddismissals.
+IncontrasttotheNorthAmericanexperience,works‐councils’
+consultation and veto rights enabled them to impose greater
+limitsonmanagementrightstorevokeaccesstoremotework.
+In all three German companies, employees were given the
+choiceofworkingfromhomeorremaininginoffice,andworks
+councils oversaw this process. The Deutsche Telekom mobile
+working agreement allowed management to “temporarily or
+partially suspend” mobile working arrangements if an employee's performance “collapses”. However, the central works
+council must be informed by an “authorized employer representative”;andlocalworkscouncilshadtherighttodiscussor
+contestindividualcases.
+The works agreement also established a “joint culture team”
+(Kulturteam)withparitymanagement/workerrepresentationto
+help organize the rollout of work from home. In these teams,
+employerandworkerrepresentativeswouldsittogether,discuss
+issues relating to remote work, and provide employees with
+recourseformanagementdecisionsthattheydisagreedwith.In
+instanceswhereateamleaderattemptedaforcedreturntothe
+office,theworkercouldsay“I’llgotomycultureteamandtell
+them about it, and then we’ll discuss” (works councilor 2, DT,
+October 26, 2021). G Telecom 2 and 3 had similar, yet less
+comprehensive,provisions.Inbothcases,someconditionshad
+tobemetbeforeanemployeecouldworkremotely(e.g.proving
+theyhavespace andthattheirworkcouldbedone remotely);
+andmanagementreservedtherighttoendthesearrangements
+if the employee was not able to fulfill the terms of their
+employment contract or if their performance metrics
+“declined”. However, works councils retained the right to be
+consultedandcouldpersuademanagerstoreconsiderdecisions
+and even enhance coaching. Additionally, G Telecom 3 was
+uniqueinthatitdidnotestablishajointcultureteamtoprovide
+formalizedguidancetomanagersonhowtomeetworkerrights
+andexpectationsoverremotework.
+Alongside efforts to constrain the use of discipline to performancemanageremoteemployees,wefoundevidenceofunions
+facilitating developmental coaching to help employees cope
+with the demands of remote work. In North America, some
+managers were proactive at providing support online and
+focusedmoreonemployeedevelopmentoverdiscipline.However, others were consistently inaccessible. These problems
+affected employee training. Managers and more senior employeeswereoftenunavailabletoanswerquestions,andmeetingsthrough“Skype”wereperceivedaspoorsubstitutesforin‐
+person training. When facing urgent problems, some workers
+felt the need to break important company policies to acquire
+answers,leavingthemvulnerabletodiscipline.Inonecase:
+Let’ssayacoworkercalled,shewaslackingpower.She
+calledhermanager,therewasnoanswer.Shelivesin
+myneighborhood.ShewantstoknowifIhavepower,if
+I'maffectedbythesamething.IfItakethatcallandthe
+companylistens,thenI’mbreakingtheprotocolofthe
+companyandnotdoingmyjob.I’mputtingaclienton
+holdtospeaktoaco‐workeronmypersonalphone.
+Absolutely,outofthequestion,notallowed
+(workerrepresentative7,CTelecom3,
+June30,2022).
+Some unions sought to bridge the communication divide. For
+example,USTelecom2installedteamsthatworkerscouldgoto
+forhelp.Recognizingthelimitationsandriskstheseteamspose,
+the union mobilized text messaging, Facebook, and Zoom
+communications to ensure that their members can receive
+unioninputonissuestheyarefacingintheworkplace(union
+representative 2 US Telecom 2 May 25, 2023). Nonetheless,
+problemswithinsufficientcoachingpersisted.
+IntheGermancases,workscouncilsplayedamoreactiverole
+in shaping new coaching practices. Works agreements across
+the three companies contained provisions specific to remote
+coaching,includingrequirementsforadditionalmeetingswith
+team leaders. At Deutsche Telekom, these were more
+HumanResourceManagementJournal,2025 873
+
+[[page 11]]
+comprehensive compared to G Telecom 2 and 3. There were
+provisionsto supportcollaborative workin a“hybrid working
+world”,whichencouragedtheuseofvirtualteamboards(e.g.
+through OneNote or Virtual Whiteboards), and Teamchat—
+evenstating:“if thetool usedhas a camerafunction, teams are
+encouragedtouseittostrengthenteamcohesion”.However,the
+agreement also specified that cameras were voluntary, data
+protectionrulesshouldbeobservedwhenusingthesetools,and
+that“personaldataorevaluationsbasedonitmaynotbeusedas
+areasonorjustification”forsanctioningemployees.Inaddition,
+remotemeetingswithteamleaderswereencouraged—butwith
+amaximumoftwiceperweekandaconnectiontimelimitedto
+1hourintotal.
+TheDeutscheTelekomworkscouncilalsolaunchedaninitiative focused on improving coaching of remote workers, called
+“Leadership4.0”.Thegoalofthisinitiativewastoguidemanagers through “a transitional phase of management culture,
+wherethelossofvisibility,ofthepossibilityofcontrol,ofnumbers,
+data,facts,ofkeyfiguresisnolongerthere….”(workscouncilor1,
+DT, December 8, 2021). Workshops were organized for managers to learn new tools for managing employees under the
+“new normal” of remote or hybrid working. And the culture
+teams participated in designing the training and providing
+ongoingsupporttomanagersinimplementingnewbestpractice
+policies.
+Thus,thesituationwithcoachingwasverydifferentinGermany
+because works councilors were more integrated into adapting
+and improving coaching practices. At Deutsche Telekom, for
+example,trainingwasmorebroadlyseenaseffectiveinremote
+workand was beingcontinuously improvedin close consultation with the works council. Through this collaboration,
+training content was converted into digital formats, and e‐
+learning was perceived as important to employee development.Thiswasbolsteredbyacollectiveagreementthatentitled
+all employees to at least three full days of training per year—
+withacompanygoalof4–4.5daysperemployee.
+4.2.3 | Comparison
+Table2summarizesthedifferencesdescribedaboveinnegotiated provisions that constrain monitoring intensity and frequency and discipline‐based coaching while supporting
+developmental coaching. A more detailed summary of these
+provisions is included in the Supporting Information S1:
+appendix.
+In all three areas, constraints and supports are strongest in
+Germany—withDeutscheTelekomrepresentingthe“bestcase”
+based on comprehensive and detailed works agreements protectingworkers'rightstoprivacy,limitinghowandhowoften
+monitoring is carried out, prohibiting the use of performance
+data to discipline employees, and encouraging coaching practices that help to develop employee skills and encourage
+employeeexchangeswithteamleaders.TheCanadianandUS
+casesaremoremixed,withmoderatetoweakprotectionsacross
+thesedifferentareas.Thegreatestdivergenceisinsupportsfor
+developmentalcoaching,whichwefoundmarginalevidenceof
+in our North American cases in contrast to relatively strong
+initiativesinGermany.ThiswasagainmostevidentatDeutsche
+Telekom, with the works council playing an active role in a
+“Leadership 4.0” project and culture team to improve the
+qualityofremotecoaching.
+Wehavearguedthattheseprovisionsarecentraltoencouraging
+investments in additional HRresources and limitingexcessive
+demandsassociatedwithremoteperformancemanagement.The
+NorthAmericancasesshowsomeevidenceoflimitingdemands
+and encouraging developmental coaching via constraints on
+discipline. However, in the German cases—most notably the
+TABLE 2 | NegotiatedprovisionsencouraginginvestmentinadditionalHR“resources”andlimitingexcessive“demands”associatedwithremote
+performancemanagement.
+Call center case
+study
+Constraints on monitoring
+intensity & frequency
+Constraints on
+discipline‐based coaching
+Supports for developmental
+coaching
+CTelecom1 Weak(A,C)—Weak/moderate(B) Weak(A,C)—Moderate(B) Weak
+CTelecom2 Weak Moderate Weak
+CTelecom3 Weak Weak Weak
+USTelecom1a Weak/moderate Weak Weak
+USTelecom1b Moderate(A,B) Moderate(A,B) Weak
+USTelecom2 Moderate(A)—Weak(B) Weak(B)—Moderate(A) Weak
+USTelecom3 Weak(pre‐2022)—Weak/moderate(from
+2022)(A,B)
+Moderate(A)—Moderate/
+strong(B)
+Weak
+USTelecom4 Weak Weak Weak
+USTelecom5 Weak Moderate Weak
+DeutscheTelekom Verystrong Verystrong Verystrong
+GTelecom2 Strong Strong Weak/moderate
+GTelecom3 Strong/moderate Strong/moderate Weak/moderate
+Note:Letters(A,B,C)refertobargainingunitsineachcompany.MoredetailsareprovidedintheSupportingInformationS1:appendix.
+874 HumanResourceManagementJournal,2025
+
+[[page 12]]
+caseofDeutscheTelekom—negotiatedworksagreementsproved
+morepowerfulsupportsforperformancemanagementpractices
+that supported remote work call center workers in balancing
+demandswithresources.Thisinturnwascentraltoencouraging
+“mutual gains” outcomes. In more recent (2024) interviews,
+workscouncilorstoldusthatDeutscheTelekomhadsettledinto
+anapproachtoremoteworkinwhicheveryonehadthechoiceto
+work2–3daysfromhomeperweek—withthedaysintheoffice
+usedforcoachingandtraining:
+There were a few small disagreements at the beginning, where one or two managers suggested using
+[remotework]asarewardorpunishmentsystem.But
+we quickly made it clear that this was not what we
+wanted,butinsteadinsistedthatitshouldbefair.And
+thathassettleddownverywellandhashadapositive
+effectonustoo‐notjustforemployees,butinoureyes
+fortheemployertoo.Withallthefiguresthatwecan
+see,therearealsopositiveeffectsonalltheissuessuch
+assatisfaction,healthrate,productivity.
+(workscouncilor4,DT,August14,2024)
+We also found differences among the North American cases,
+connectedtostrongerorweakerconstraintsandsupportsoutlined in Table 2. Most notably, US Telecom 2‐Unit A and US
+Telecom1b‐UnitsAandBleveragedlanguageconstrainingthe
+frequencyofmonitoringtopreventworkersfrombeingsubject
+toendlessperformancemonitoringandbeingunfairlytargeted
+throughtheselectionofcallswhereperformancewaslowest.In
+approximatelyhalfoftheunits,webcamsurveillancewasnota
+major issue, as managers were restricted from requesting that
+webcamsbeturnedonexceptfortrainingpurposes.Inaddition,
+fearofdisciplinewaslessofathreatinUSTelecom3‐UnitBdue
+to the existence of various restrictions on discipline. Nonetheless, in Germany the protections were strongest, more effectively enforced, and complemented by supports for coaching
+ensuringthatemployeesunderstoodtheirrightsandobligations
+associatedwithremotework.
+Theseinter‐andintra‐countrydivergencesarebestexplainedas
+outcomes of unions' institutional power resources. Works
+councilorsrepresentingtheGermancasesnegotiatedthetransition to remote work at a lesser power disadvantage vis‐à‐vis
+managementthantheircounterpartsinNorthAmerica.Inthe
+context of COVID‐19, lockdowns, physical distancing requirements, and the attractiveness of remote work arrangements for improving work‐life balance kept workers isolated
+andfearfulthatcomplaintsagainstmanagementwouldleadto
+the revocation of rights to work from home. These problems
+created barriers to call center unions' ability to draw on associational and structural sources of power to influence the
+implementationofremotework.However,workscouncilorsin
+GermanycoulddrawontheWorksConstitutionActandexercise their rights to consult on and even veto performance
+management tools and practices that did not align with the
+interestsofworkers.
+Ofkeyimportancewasthatworkscouncilorscoulddrawthese
+co‐determination rights in a context where other power
+resourcesassociatedwithtraditionalcollectivebargainingwere
+thinly available. The resilience of this institutional power
+resource enabled worker representatives to retain stable influence over how performance was managed in remote workplaces. Introduced in 2021, the German Works Council
+Modernization Act amended the Works Constitution Act to
+reinforce works council authority over the management of
+remotework.Thisincludedprovisionsguaranteeingthatworks‐
+councils could operate online, clarifying that they have the
+authority to co‐determine remote working arrangements, and
+establishing works council rights to consult technology consultants (subsidized by employers) to better co‐determine the
+adoptionofdigitalandAItechnologies.Exceptforsomestate‐
+level initiatives in the US obliging employers to pay for
+certainwork‐relatedexpenses(e.g.internetandofficesupplies),
+no substantial legislative changes were made to alter union
+authority over remote work and digitalization in the North
+Americanjurisdictionsofinterest.Itisalsonoteworthythatthe
+German cases had better outcomes, even though their call
+centers tend to have lower union density than their North
+Americancounterparts(Doellgast2022).Thisdemonstratesthe
+importanceofstrong,institutionalizedbargainingrightsspecific
+to monitoring technologies and remote work as a key power
+resourcetoworkerrepresentativesastheyconfronttheshiftto
+remoteperformancemanagement.
+Finally, institutional power resources also explained intra‐
+national divergences in bargaining outcomes. In all countries,
+strongeragreementswereevidentincompaniesandworkplaces
+that had a history of more militant bargaining cultures and
+member mobilization that allowed them to negotiate strong
+workrulesovertheuseofperformancemanagement.Thus,the
+past agreements represent forms of institutional power that
+were built byworkers through theirpast “strugglesand negotiation processes based on structural power and associational
+power” (Schmalz et al. 2018, 121). Importantly, these agreementsretainedmuchoftheirstrengthandresilienceasdigitalization threatened the associational power of worker
+representatives. Despite some resistance from management,
+these rules remained in place—and in some cases were
+enhanced,enablingunionsandworkscouncilstorelyonthem
+asworktransitionedtothehome.
+5 | Conclusion
+This article contributes to debates on the antecedents to
+achievingmutualgainsfromdigitalHRM,withafocusonhow
+collective voice is shaping the adoption of digital remote performancemanagementsincethepandemic.Weinvestigatedthe
+efforts of call center unions to reduce harmful “demands”
+associatedwithemployee monitoringandperformance‐related
+discipline, as well as efforts to increase coping “resources” by
+encouraging investments in coaching. We drew on qualitative
+findingsfromCanadian,German,andUStelecommunications
+companiestoanalyzeandexplainvariationinoutcomes.
+Our analytical framework integrates the contrasting JD‐R and
+ERliteraturesonhowmutualgainsfromremoteperformance
+managementcanbeachieved.ExtantJD‐Rresearchplacesthe
+HumanResourceManagementJournal,2025 875
+
+[[page 13]]
+onusonmanagerstocalibratetheirperformancemanagement
+practiceswithaninteresttowardsemployeewelfare.Consistent
+with the ER literature, however, we found little evidence that
+managers pursued mutual gains arrangements on their own
+accord.Workerinterestswereincorporatedmoreasaresponse
+tocollectiveworkerpowerthanasmanagerialinitiative.
+Thisstudyisdistinctiveindemonstratingtheimportantroleof
+institutionalpowerasaresourceforactivistunionsandworks
+councils to achieve mutual gains from remote performance
+management. The transition to remote work threatened
+workers' associational and structural power. Worker isolation,
+theindividualizationofcollectiveaction,andworkerfearsthat
+conflictcouldleadtotheabandonmentofcompanysupportfor
+work from home initiatives created barriers to worker mobilization for more worker‐friendly performance management
+practices.Codifiedrightstoco‐determinationcouldbeactivated
+withoutworkermobilizationandhenceenabledGermanunions
+to retain stable influence over management decisions on
+employee monitoring and tracking, data privacy, the use of
+performance‐related discipline, and digital remote coaching.
+Lacking such a strong and resilient source of institutional power,NorthAmericanunionshadnarrowerpathstoresistance
+as remote working and the pandemic created barriers to collective action. However, institutional power resources also
+explainedobserveddifferenceswithincountries—asmorepositive outcomes were observed in workplaces with histories of
+strongcollectiveagreementsonperformancemanagementwon
+throughmilitantbargainingculturesandcollectionaction.
+Thesefindingsareconsistentwithpastresearchontheroleof
+cross‐national,andwithin‐country,divergencesininstitutional
+support for collective worker voice on performance management(DoellgastandMarsden2019).However,ourcontribution
+extends these findings to the context of pandemic‐induced
+remote work arrangements; showing that worker representatives are creatively extending, repurposing, and innovating in
+theireffortstoapplyexistingpowerresourcestonewchallenges.
+Given the breadth of co‐determination and its capacities to
+addressotheraspectsofdigitalizationandAI(Doellgast,Wagner, et al. 2023; Rego 2022), we suspect that strong forms of
+voicebackedbyinstitutionalpowerwouldmakeadifferenceto
+workeroutcomesaffectedbyotherareasofdigitalHRM.
+More generally, we hope that the framework that we have
+developed encourages more cross‐disciplinary dialogue on
+conditions for a high‐road approach to remote work that balances employer demands for performance with worker demands for control and autonomy. Most research on
+managementpracticesandoutcomesduringthepandemictakes
+place in siloes, with many positioning remote work as either
+positivefororharmfultoworkers.Ourstudyshowsthatremote
+work can be a blessing or a curse, depending on how performancemanagementpracticesaredesignedandimplemented.
+Futureresearchshouldseektoapplytheframeworkandarguments developed here to diverse industry and occupational
+settings,toexaminesimilaritiesanddifferencesinhowworker
+representatives encourage investment in resources and help
+limit demands associated with remote work arrangements. In
+addition, survey‐based research could more systematically test
+theimpactofcollectiveagreementprovisionsandunionsupport
+on both performance management practices and worker outcomesassociatedwithremotework:includingmeasuresofwell‐
+being,control,anddiscretionorautonomy.
+Acknowledgments
+WewouldliketoexpressourdeepestthankstoAnnaSloots,Brittany
+Stevens,ColetteNyirakamana,DellaWalters,JeonghunKim,Rebecca
+Chung,ShannonKribbs,andSimonGimfortheirinvaluableworkon
+various aspects of the project. These include administering the focus
+groups,aswellascodingandanalyzingthecollectiveagreements,work
+from home agreements, and interviews. This study was supported by
+ArtsResearchBoard,McMasterUniversity;theAFL‐CIOTechInstitute;
+andSocialSciencesandHumanitiesResearchCouncil.
+Data Availability Statement
+Researchdataarenotshared.

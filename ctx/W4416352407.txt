@@ -1,0 +1,822 @@
+[[page 1]]
+https://doi.org/10.1177/00187267251394583
+human relations
+2026, Vol. 79(2) 215 –245
+© The Author(s) 2025
+Article reuse guidelines: 
+sagepub.com/journals-permissions
+DOI: 10.1177/00187267251394583
+journals.sagepub.com/home/hum
+human relations
+Precarious work: A critical review 
+and a proposal for future research
+Vijayta Doshi
+Indian Institute of Management Udaipur, India
+Paulina Segarra
+Universidad Anáhuac México, México
+Martyna Śliwa
+University of Bath, UK
+Abstract
+This paper provides an interdisciplinary critical integrative review of research on precarious work. Based on a review of 311 records, we develop an integrated framework 
+that brings together the antecedents, outcomes and responses to precarious work 
+found in the literature. We also explain the discrepancy between the ideas of key 
+influential thinkers about the existence of political potential of precarity, and the lack 
+of fieldwork evidence that would suggest that this potential is coming to fruition. We 
+highlight that prevailing theorisations do not take appropriate account of the historicocultural embeddedness, or the intersectional experiences, outcomes of and responses to 
+precarious work in different locations. We outline a pathway for future research, arguing 
+for: (1) shifting the empirical focus of studies towards greater inclusion of members 
+of currently under-represented geographical contexts, occupations and social groups, and 
+towards appreciation of the different, context-specific forms, impacts and responses 
+to precarious work; (2) developing a nuanced understanding of the experiences and 
+outcomes of precarious work as an intersectional phenomenon; (3) decolonising our 
+thinking about precarious work through engagement in reflexivity about the assumptions 
+underlying the extant knowledge. Finally, we put forward policy recommendations for 
+addressing the prevalence and impacts of precarious work worldwide.
+Corresponding author:
+Vijayta Doshi, Indian Institute of Management Udaipur, Balicha, Udaipur 313001, Rajasthan, India. 
+Email: vijayta.doshi@iimu.ac.in
+1394583HUM0010.1177/00187267251394583Human RelationsDoshi et al.
+research-article2025
+
+[[page 2]]
+216 Human Relations 79(2)
+Keywords
+critical review, decolonising, Global South, inclusive research, precarious work, 
+precarity
+Introduction
+Precarious work has become ubiquitous (e.g. Valenzuela et al., 2024), as work and labour 
+relations have been changing both in the Global North and the Global South (Hammer 
+and Ness, 2021; Munck, 2013; Shin et al., 2023). With these changes, the risks associated 
+with (un)employment and economic insecurity have increasingly been transferred to the 
+workers in the form of part-time/seasonal/temporary work, platform work or gig work 
+(Tirapani and Willmott, 2023). This trend is deepening, not least because advancements 
+in technology, such as the spread of digital platforms and artificial intelligence (AI) 
+across industries, continue to contribute to processes of precarisation (Miszczyński and 
+Zanoni, 2025; Shin et al., 2023).
+Over the past two decades, the topic of precarious work and, more broadly, precarity, 
+has attracted considerable scholarly attention. Contributions have been made in a range 
+of disciplines, including Anthropology, Cultural Studies, Economics, Industrial Relations, 
+Psychology, Sociology, as well as Management and Organisation Studies (MOS). This 
+growing interest has resulted in several special issues (e.g. Chan et al., 2019; Hammer 
+and Ness, 2021; Hewison and Kalleberg, 2012; Kreshpaj et al., 2020; Lazar and Sanchez, 
+2019; Munck et al., 2020; Shin et al., 2023). As MOS researchers, our focus in this paper 
+is on precarious work and workers. We draw inspiration from discussions across disciplines that highlight the importance of historical, socioeconomic and geographical contextualisation of precarious work (e.g. During, 2015; Kalleberg, 2011; Loustaunau et al., 
+2021; Munck, 2013); the gendered and racialised structures through which it is reproduced (e.g. Fasang and Aisenbrey, 2022; Lorey, 2015; Pech et al., 2021; Shemla et al., 
+2025); and its emancipatory political potential (Butler, 2004, 2012; Hardt and Negri, 
+2000, 2005; Standing, 2011, 2018).
+Previous research includes contributions that have addressed related concepts, such as 
+non-standard work (Ashford et al., 2007), temporary work (De Cuyper et al., 2008; 
+Imhof and Andresen, 2018), alternative work arrangements (Spreitzer et al., 2017), gig 
+work (Li et al., 2023; Nair, 2022) and contingent work (Retkowsky et al., 2023). These 
+have generated important insights. However, the literature is currently fragmented, and 
+we lack a nuanced interdisciplinary understanding of the antecedents of precarious work 
+in different geographical contexts (e.g. Global North and Global South), its outcomes for 
+individuals in different locations, occupations and social groups, as well as workers’ 
+responses to precarious work globally. Moreover, there is a tension between the theoretical argument – expressed by a range of authors (Butler, 2004, 2012; Hardt and Negri, 
+2000, 2005; Lorey, 2015; Standing 2011, 2018) – that precarity carries within it political 
+potential for positive social transformation, and the continued increase of precarious 
+work across the world.
+Therefore, in this critical review, we aim to: (a) take stock of, and critically reflect on, 
+the extant interdisciplinary research on precarious work; (b) address the tension between 
+
+[[page 3]]
+Doshi et al. 217
+the view that there is political potential in precarious work, and the limited empirical 
+evidence that this potential exists and is coming to fruition; and (c) provide pathways for 
+future research along with policy recommendations. We believe that such an interdisciplinary review, recognising insights generated through research drawing on related concepts, would make a much-needed contribution to advancing the MOS literature.
+The review makes the following contributions. First, we develop an integrated framework that brings together the antecedents, outcomes and responses to precarious work 
+found in the literature. Second, we explain the discrepancy between the views found in 
+the literature about the existence of an emancipatory, political potential of precarity and 
+the lack of fieldwork evidence that would suggest that this potential exists and is coming 
+to fruition. We highlight that prevailing theorisations do not take appropriate account of 
+the historico-cultural embeddedness, or the intersectional experiences of and responses 
+to precarious work in different locations. We argue that, even if, at present, precarity 
+across the world can be seen as driven by similar structural forces, precarious workers’ 
+capacity and willingness to engage in collective resistance vary among groups and geographical contexts. Third, we outline a pathway for future research, arguing for: (1) shifting the empirical focus of studies towards greater inclusion of members of currently 
+under-represented geographical contexts, occupations and social groups, and towards 
+appreciation of the different, context-specific forms, impacts and responses to precarious 
+work that can be observed across the world, especially in the Global South; (2) developing a nuanced understanding of the experiences and outcomes of precarious work as an 
+intersectional phenomenon; (3) decolonising our thinking about precarious work through 
+engagement in reflexivity about the assumptions underlying the extant knowledge. 
+Finally, we put forward policy recommendations for addressing the prevalence and 
+impacts of precarious work in ways that are context-specific and appropriately cognisant 
+of and responsive to local conditions.
+In the next section, we provide a critical overview of some of the key influential intellectuals’ theorisations of precarity and precarious work. We then explain the procedure 
+used for searching, screening and analysing the literature, and build an integrated framework of research on precarious work. Finally, we discuss our contributions and present a 
+research agenda and policy recommendations.
+Key ideas about precarity and precarious work: A critical 
+overview
+Research on precarity and precarious work has been influenced by the ideas of a range of 
+Western intellectuals. Below, we briefly review some of the key contributions that underpin much of extant research on precarious work, with a critical commentary on their 
+limitations.
+We begin with the feminist philosopher Judith Butler (2004, 2012), who conceptualises precarity beyond wage and labour relations, and elaborates on its existential dimension. Butler presents a distinction between precariousness understood as a universal 
+human condition, stemming from an inherent vulnerability and interdependency shared 
+by all, and precarity resulting from socio-economic conditions that create vulnerability, 
+while also minimising it for some and maximising it for others. Butler (2004) considers 
+
+[[page 4]]
+218 Human Relations 79(2)
+the precariousness of all lives as the foundation for building global solidarity and 
+justice.
+Building upon Butler’s work, political theorist Isabell Lorey (2015) highlights the 
+hierarchisation of precariousness in society through relations of inequality. Lorey (2015) 
+argues that this hierarchisation operates through processes of othering that deepens precarity for the ‘threatening other’: women, foreigners, the poor and those deemed ‘abnormal’. Drawing on Foucault, Lorey (2015) introduces the idea of governmental 
+precarisation: a mode of governing society that produces precarity through dismantling 
+the social welfare state and deregulating the labour market. Similar to Butler, Lorey 
+(2015) sees emancipatory political potential in precarity. Lorey argues for the possibilities of rejecting neoliberal self-conduct and replacing it with disobedience and resistive 
+practices focused on the commonalities among the precarious.
+Scholars within the autonomist tradition also emphasise precarity’s potential for positive social change. Here, precarity is considered primarily in relation to the world of work 
+and employment, and is viewed as both ‘a new system of exploitation’ and ‘a practice of 
+liberation from the previous system of exploitation’ (Graham and Papadopoulos, 2023: 
+650). In particular, Hardt and Negri (2005: 66) note the rise in immaterial labour – which 
+they see as precarious because of its tendency to ‘function without stable long-term contracts’ – and highlight its ‘enormous potential for positive social transformation’.
+Similarly, Guy Standing (2014, 2018) focuses on precarious workers – based on his 
+observations in relation to the United Kingdom, Western Europe and the United States 
+– to argue that precarity carries within it political potential. Standing (2014) identifies 
+three categories within the ‘precariat’. The first of these are the atavists – those, who and 
+whose families, belonged to the traditional working class – such as members of mining 
+or manufacturing communities. The second category are the nostalgists – mainly individuals from ethnic minorities and migrant backgrounds, who, in Standing’s (2014) 
+view, are disenfranchised and are losing rights but remain politically passive. The third 
+faction is the progressives – a rapidly growing group of young, educated people, often 
+women, who graduate from university with debt and low career prospects. Within the 
+progressives, Standing (2014) sees the potential to organise politically and to collectively 
+drive positive social change.
+While undoubtedly inspiring and influential, the above approaches to thinking about 
+precarity and its political potential have serious limitations. For example, Butler’s belief 
+in the possibility of global solidarity underpinned by recognition of ontological precariousness has been criticised as rooted in Western liberal thinking (Vij, 2019). As it prioritises individual autonomy, sovereignty and self-mastery, this way of thinking can be 
+considered as applicable to Western liberal subjectivity but not universal.
+Furthermore, a Foucault-inspired view of precarity, as shown in Lorey’s (2015) 
+work, may help explain how neoliberal precarisation operates in advanced capitalist 
+societies. However, its explanatory power regarding precarisation, and its political 
+potential in countries that never introduced social welfare provisions and labour market 
+regulations, is limited. Similarly, Standing’s and Hardt and Negri’s ideas are rooted in 
+Western experiences of the welfare state and non-precarious employment. Underpinned 
+by assumptions about the possibility and desirability of modes of life where stable 
+employment is central and available to all, they fail to take account of symbolic 
+
+[[page 5]]
+Doshi et al. 219
+constraints on individuals’ agency. Moreover, claims about the universality of precarity 
+have been criticised as ignoring the many differences and complexities characterising 
+Global North and Global South contexts, not least those associated with colonial and 
+imperial histories (Munck, 2013; Vij, 2025).
+Another aspect of thinking about precarity and its political potential, worthy of critical 
+reflection, relates to the interplay between structure and agency. Viewed through the lens 
+of Bourdieu’s (1977) notion of habitus, individuals embody and enact social structures. 
+Similarly, understood from the perspective of Giddens’ (1984) theory of structuration, 
+social structures shape individuals’ agency. Both in Bourdieu’s and Giddens’ terms, social 
+change – through modification of social structures via agency – is possible. However, 
+contrary to these traditional understandings of the structure-agency relationship, precarisation – even in the West – may be seen to give rise to a different agency formation, 
+whereby people use their agency to re-organise and de-organise how they go about their 
+everyday lives in ways that do not necessarily aim for or lead to social transformation 
+(Jokinen, 2015).
+In sum, the prevailing theorisations that have inspired much of the extant studies of 
+precarious work are underpinned by Western-centric assumptions about the nature of 
+subjectivity, and by a focus on the role of material forces such as labour markets. At the 
+same time, they do not account for non-Western subjectivities or the symbolic constraints 
+on individuals’ agency in different geographical contexts. To address this theoretical gap, 
+in our review, we pay close attention to the antecedents, outcomes and responses to precarious work in different contexts and in relation to individuals in different occupations 
+and social groups.
+We now turn to the procedure used for searching, screening and analysing the literature and provide an integrated framework of research on precarious work.
+Review procedure
+Searching and screening
+Following a systematic approach to an integrative literature review (Burke and Morley, 
+2016; O’Donnell et al., 2023; Ogbonnaya and Brown, 2023; van Baarle et al., 2024; van 
+der Kamp et al., 2023) and PRISMA 2020 guidelines (Page et al., 2021) (Figure 1), we 
+conducted a Web of Science (WoS) search using the ‘topic’ search functions ‘precariat’ 
+or ‘precarity’ or ‘precarious’ or ‘precariousness’ or ‘precarisation’.
+Aiming for an interdisciplinary review, we selected the WoS categories ‘Business’, 
+‘Management’ and allied fields, such as ‘Anthropology’, ‘Cultural Studies’, ‘Economics’, 
+‘Industrial Relations and Labour’, ‘Psychology’ and ‘Sociology’. We did not put constraints on the year of publication. We included published articles, early access articles, 
+editorial introductions, review articles, conference proceeding papers, book chapters, 
+edited collections and monographs. This search, executed in February 2025, yielded 
+4201 records in English.
+In the next step, the authors read each of the 4201 abstracts to decide if the document 
+should be included in the review or not. Our inclusion/exclusion criteria were as follows: 
+(a) whether the term ‘precarity’, or its aforementioned variants, is referred to in the 
+
+[[page 6]]
+220 Human Relations 79(2)
+source in passing (exclude), or does the source seem to engage with precarity (include) 
+as its central theme; (b) whether the term ‘precarity’ or its variants seem to be used in the 
+source in a work context (include) or in general (exclude). After this screening process, 
+we ended up with 306 records with an interrater agreement of 82%. In addition, we did a 
+focused search and identified six special issues related to precarious work (five in 
+Sociology journals and one in an Anthropology journal). We found that the majority 
+of these special issue articles were part of our initial screening pool. We also included 
+editorial introductions to these special issues in our review. Further, in August 2025, we 
+searched for sources published since February 2025 to ensure that our review remained 
+up to date during the revision process. This resulted in five additional sources. A total of 
+311 sources (available as Supplemental Material) were included in our review.
+As we read the full-text sources, we coded them using two types of coding: descriptive and analytical.
+Descriptive coding involved identifying whether the study was conducted in the 
+Global North or the Global South (if applicable) and classifying the reviewed research 
+Figure 1. Search and screening procedure (PRISMA flow diagram).
+
+[[page 7]]
+Doshi et al. 221
+into conceptual, qualitative, quantitative or mixed methods. 67.5% of the records covered the Global North context (primarily focusing on the United States (10.6%), United 
+Kingdom (10.3%), Germany (7.7%), Australia (6.1%) and Canada (6.1%)). Only 32.5% 
+covered the Global South (mainly focusing on India (6.1%) and China (3.8%)). In terms 
+of the research methods used in the literature, 61% of the reviewed records were based 
+on qualitative studies, 20% on quantitative studies, 18% were conceptual and 1% used 
+mixed methods.
+Analytical coding involved synthesising the reviewed sources into various emergent 
+themes. For example, we identified the concepts mobilised in the literature on precarious 
+work. We then aggregated them into themes to identify the key dimensions of precarious 
+work: employment uncertainty (presence/absence of work and/or continuity of work), 
+financial insecurity (income instability and/or insufficiency) and poor treatment of the 
+worker (presence or absence of worker rights and/or dignified treatment; see Table 1).
+We also analytically coded for the antecedents, outcomes and responses to precarious 
+work (see Figure 2). This process involved frequent meetings and constantly comparing 
+the literature that we had read to uncover what seemed to be recurring well-established 
+themes, as well as to identify gaps and under-developed areas.
+We reflected upon our own positionalities as women academics coming from different geographical contexts outside of the Global North, who have lived and worked in 
+various countries. Each of us has experienced precarious work and its consequences to 
+varying degrees. We have also observed the impacts of precarious work on others in 
+different locations and have been exposed to different local discourses and realities 
+associated with this type of work. Our backgrounds and past experiences sensitised us 
+to the existence of context-specific differences in how precarity manifests and how 
+individuals relate to it.
+We structured the findings of our review by synthesising and critically discussing the 
+emerging conceptualisations of precarious work, the geographical regions, occupations 
+and social groups studied, antecedents, as well as the outcomes and responses to precarious work.
+Dimensions of precarious work
+In the literature we reviewed, precarious work tends to be defined as ‘work that is uncertain, unstable, and insecure in which workers bear the risk of work (as opposed to business 
+or the government) and receive limited social benefits and statutory entitlements’ (Shin 
+et al., 2023: 3). This understanding is largely consistent with Standing’s (2011) explanation of conditions affecting the ‘precariat’ (i.e. the lack of seven types of labour security: 
+labour market, employment, job, work, skill reproduction, income and representation).
+Reflecting both Shin et al.’s (2023) and Standing’s (2011) conceptualisations, and 
+regardless of the theories and concepts drawn on, much of the empirical research defines 
+precarious work through reference to its objective aspects. For example, studies focus on 
+work based on temporary employment contracts; working arrangements not underpinned 
+by employment contracts; and the (poor) ways that employers treat workers. Based on 
+the literature, we identify three aspects of precarious work that recur in the definitions: 
+employment uncertainty, financial security and poor treatment of workers.
+
+[[page 8]]
+222 Human Relations 79(2)
+Table 1. Dimensions of precarious work.
+Terms used in the literature Excerpts from reviewed sources Dimensions of 
+precarious work
+Unstable employment (Sim and 
+Bierema, 2025; St-Denia and 
+Hollister, 2024)
+Temporary employment (Fuller, 
+2011; Gonäs and Tyrkkö, 2015)
+Contingent employment 
+(Alacovska and Bissonnette, 
+2021; Doody et al., 2016)
+On-demand employment 
+(Hopwood, et al., 2024; van 
+Doorn, 2017)
+Dependent/involuntary selfemployment (Moisander et al., 
+2018; Pech et al., 2021)
+‘the predicament of those who live at the juncture of unstable contract labour and a loss of state provisioning’. (Han, 
+2018: 332)
+‘uncertain, unpredictable, and risky from the point of the worker’. (Kalleberg, 2009: 2)
+‘temporary or part-time employment, lack of social benefits, low wages and a generalized erosion of full employment’. 
+(Hari et al., 2024: 3)
+‘short and insecure employment relationships, poor employment terms, and low income’. (Pyykkönen et al., 2022: 477)
+‘contingent work i.e. workers who have short-term contracts with organizations’. (Retkowsky et al., 2023: 1)
+‘on-demand companies mobilize their Terms of Service (ToS) agreement to designate workers as independent 
+contractors rather than employees’. (van Doorn, 2017: 902)
+‘work in the grey zone between employment and self-employment work relationships where the workers are formally 
+self-employed but in fact dependent on or integrated into the organization for which they work’. (Moisander et al., 
+2018: 377)
+‘a situation where a person works for the same employer as a typical worker whilst on a self-employment contractual 
+basis, i.e. without a traditional employment contract and without certain rights granted to “regular” employees’. 
+(Dvouletý and Nikulin, 2023: 704)
+Employment 
+uncertainty
+Low income (Gregson and 
+Quinlan, 2020; Vosko, 2010)
+Under-compensation (Banerjee 
+and Wilks, 2022; Siebert and 
+Wilson, 2013)
+Unpaid or uncertain 
+compensation (Grant-Smith and 
+McDonald, 2018; Maury, 2020; 
+Pulignano et al., 2023)
+Limited/lack of benefits 
+(Matthews et al., 2015)
+‘low-income, and limited social benefits and statutory entitlements’. (Vosko, 2010: 2)
+‘large projects of work with no guaranteed benefits or professional use for them, often having to rely on others, savings, 
+or working other “flexible” jobs to sustain themselves on top of this work’. (Siebert and Wilson, 2013: 715)
+‘people not only feel fortunate to get work, to get hired, to get paid, but ever more tasks and projects are conducted as 
+competitions, which means those doing the work are not paid unless they win’. (Dean, 2012: 139)
+‘limited social benefits and statutory entitlements’. (Trappmann et al., 2024: 1000)
+‘not eligible for annual leave, sick leave, carer’s leave or maternity leave, and are not entitled to any notice before the 
+termination of their employment’. (Matthews et al., 2015: 69)
+Financial 
+insecurity
+Exploitation and Oppression 
+(Hunt, 2014; Sopranzetti, 2017; 
+Teixeira, 2024)
+Abuse (Mendonca et al., 2022; 
+Turner et al., 2021)
+Hostility and Degradation 
+(Doshi, 2021; Galič, 2025)
+‘poor and exploitative working and living conditions’. (Hamid and Tutt, 2019: 515)
+‘exploitation is normalized using “good worker” narrative’. (Mendonca et al., 2022: 21)
+‘oppression, misery and exploitation; it consists of ambivalent conditions and experiences’. (Agergaard and Ungruhe, 2016: 67)
+‘easy targets of abuse, creating a sense of devaluation, powerlessness and vulnerability’. (Mendonca et al., 2022: 14)
+‘deprivation of standard labour rights, and the inability of workers to voice concerns and demand their rights’. Galič, 2025: 1214)
+‘frequently negotiate ritual distancing, also termed avoidance behavior linked to enduring ideas about class/caste and 
+purity/pollution, whilst working in employers’ homes’. (Banerjee and Wilks, 2022: 1517)
+Poor treatment
+
+[[page 9]]
+Doshi et al. 223
+Research also addresses the subjective aspects of precarious work, such as the felt 
+vulnerability due to poor treatment (Butler, 2012; Campbell and Price, 2016; Valenzuela 
+et al., 2024) and uncertainty (Hardy, 2017; Li et al., 2023; Miszczyński and Zanoni, 
+2025) the workers experienced. We discuss these below in the section dedicated to outcomes of precarious work.
+In terms of employment uncertainty, research highlights that contractual work arrangements associated with precarious work tend to be either non-existent or are constructed 
+in such a way that they do not provide stability and continuity of employment, and 
+always carry the threat of lay-offs or discontinuity for the workers (Moisander et al., 
+2018; Ryan and Haslam, 2009; Wang and Seifert, 2022). Scholars have pointed to the use 
+of short-term, temporary employment contracts, zero-hour contracts and self-employment by workers who are hired as ‘contractors’ rather than employees (Karmowska 
+et al., 2017; Meuris and Gladstone, 2023). These types of arrangements do not provide 
+workers with employment-related benefits or social protection (Gerber, 2022; Mendonca 
+et al., 2022; Mesquita and Bezerra, 2020). An example of this is Moisander et al.’s (2018) 
+study of a global direct sales organisation, operating through a network of self-employed 
+‘Independent Business Owners’ (IBO), all of whom work under conditions of employment uncertainty.
+Another aspect of precarious work addressed in research is financial insecurity, 
+resulting from low and unpredictable income (Carr and Kelan, 2023; Mendonca et al., 
+2022; Mesquita and Bezerra, 2020). Authors also highlight under-compensation or even 
+a lack of compensation as features of precarious work (Alacovska, 2018; Lu et al., 
+2023; Mackenzie and McKinlay, 2021). The extent of under- and non-compensation is 
+Figure 2. Integrated framework of antecedents, outcomes and responses to precarious work.
+
+[[page 10]]
+224 Human Relations 79(2)
+illustrated through Mackenzie and McKinlay’s (2021) research with freelancers in the 
+‘creative’, ‘digital’ and ‘IT’ sectors in the North East of England. Their study with 224 
+freelancers revealed an average of 17 hours per week of unpaid labour and average pay 
+per hour as low as £2.
+Finally, research also points to poor treatment of workers as a dimension of precarious 
+working arrangements. Empirical studies draw attention to the lack of or limited career 
+development opportunities, algorithmic monitoring and prioritisation of cost-cutting 
+over workers’ welfare and well-being (Lu et al., 2023; Trif et al., 2023; Zanoni and 
+Miszczyński, 2024). At the extreme, poor treatment involves treating workers in a way 
+that demonstrates a lack of respect for their dignity as human beings, as argued by 
+Mendonca et al. (2022) in their analysis of a cleaner’s situation. The analysis highlights 
+how in addition to work and financial insecurity, there is also exploitation, abuse, and a 
+sense of being considered less human.
+Studies that discuss poor treatment of workers also offer insights into the extreme 
+power imbalance between the worker and the employer, and the lack of dignity workers 
+faced (Banerjee and Wilks, 2022; Galič, 2025; Varman et al., 2021; Zulfiqar and Prasad, 
+2022). For instance, Banerjee and Wilks (2022) argue that the COVID-19 pandemic led 
+to the erosion of already unequal power relations between Indian paid domestic workers 
+– the overwhelming majority of whom are women – and their employers. As a result, the 
+workers faced extreme difficulties in meeting basic livelihood needs, while also becoming subject to heightened levels of patriarchal control over their mobility and behaviour. 
+Precarity, therefore, can be read as an instrument of fear that produces workers’ consent 
+to employment exploitation.
+The above dimensions of precarious work recurring in the definitions found in the 
+literature are useful for establishing a common ground in discussions on the subject. 
+However, the ways in which precarious work manifests, is experienced and impacts 
+workers, vary across settings and social groups. Therefore, the dimensions of precarious 
+work included in the definitions are but a starting point from which to develop an understanding of what precarious work means for individuals in different contexts, how they 
+relate to it, and what can be done to prevent and eradicate its negative consequences. 
+Below, we present a synthesis of the literature with regard to geographical contexts, 
+occupations and social groups.
+Geographical contexts studied
+Research on precarious work has predominantly focused on individuals and organisations based in the Global North countries and regions. Of the 311 records, 210 address 
+Global North contexts (67.5%). However, the literature also includes important, insightful studies conducted in the Global South – including contributions to Hammer and 
+Ness’s (2021) Special Issue of Journal of Labour and Society on ‘Informal and Precarious 
+Work: Insights from the Global South’. Indeed, the term ‘precarious’ was already used 
+with reference to India over 50 years ago in Desai’s (1969) monograph Rural Sociology 
+in India.
+With few exceptions (e.g. Cooke and Jiang, 2017), empirical studies usually focus on 
+a single country context. Research suggests that precarious work is increasing both in the 
+
+[[page 11]]
+Doshi et al. 225
+Global North and the Global South. However, we know little as far as the context-specificity of the antecedents, manifestations and outcomes of precarious work, as well as 
+comparability between contexts, are concerned. Moreover, much of the literature tends 
+to narrate precarious work as a phenomenon that is replacing an era of non-precarious 
+work. This may be because, as discussed above, it is conceptually inspired by ideas of 
+Western thinkers, whose work is rooted in observations of and/or studies conducted in 
+Global North contexts (e.g. Butler, 2004, 2012; Hardt and Negri, 2005; Kalleberg, 2011; 
+Standing, 2011).
+This prevailing view of precarious work as a relatively new phenomenon requires 
+scrutiny through future research, including comparative studies, across and within contexts. As Lorey (2015) observes, even in the Global North, only white, propertied, men, 
+might have had a past experience of non-precarity. Furthermore, in Global South countries, precarious work has been the norm for vast number of people in many jobs (Munck, 
+2013; Munck et al., 2020; Nair, 2022; Shin et al., 2023), not least because traditionally, 
+the informal sector has been much bigger than the formal sector of the economy in these 
+countries (Barnes, 2012, 2018; Bhattacharya and Kesar, 2020; Doshi, 2021; Hammer 
+and Ness, 2021; International Labor Organisation, 2023).
+Notwithstanding the valuable insights that empirical studies offer into precarious 
+work in different geographical contexts, further research is required. In particular, we 
+need studies that would address the current under-representation of research from the 
+Global South, as well as issues of contextualisation and comparability (Hardy, 2017) 
+between contexts. At present, the similarities and differences, and their implications for 
+responses to precarious work in different locations, remain underexplored. Moreover, we 
+currently lack nuance in our understanding of the context-specificity of the experiences 
+and impacts of precarious work in different locations.
+Occupations and social groups studied
+Empirical studies of precarious work often focus on knowledge economy occupations, 
+especially creative workers (10%). This is the most highly represented category, consisting of a range of occupations, including film and theatre actors, musicians, stand-up 
+comedians and writers – and academics (10.6%). Beyond academics and creative workers, research addresses construction workers (Goswami, 2023; Qin et al., 2019), domestic workers (Durrheim et al., 2014; Segarra and Prasad, 2020), (women) corporate leaders 
+(Elsaid and Ursel, 2018; Ryan and Haslam, 2009) and taxi drivers (Choi, 2018). At the 
+same time, some occupations – such as, in the Global South, local and migrant workers 
+employed in domestic work, waste-picking, groceries-packing and street vending 
+(Anderson, 2013; Hammer and Fishwick, 2020; Pek et al., 2025; Segarra and Prasad, 
+2020), remain under-represented in the literature.
+The extent of precarious work varies between sectors. For example, in the cultural 
+and creative industries in many countries, there is a widespread ‘norm’ of unpaid work, 
+whereby engagement in work without remuneration is presented as necessary for skills 
+and network development (Gill and Pratt, 2008; Mackenzie and McKinlay, 2021). 
+There is also recognition in the literature that precarious work disproportionately affects 
+members of minoritised groups, who face systemic barriers to advancement and 
+
+[[page 12]]
+226 Human Relations 79(2)
+discrimination at work (Lerche, 2010; Mesquita and Bezerra, 2020; Noronha et al., 
+2020; Sapkal and Sundar, 2017). In extreme cases, precarious workers – often women 
+and children – work in conditions that some authors refer to as hyper-exploitation or 
+modern slavery (Barnes, 2012; Chalfin, 2019; Teixeira, 2024). Yet, at present, we lack 
+comparative studies that would help us understand the differences between the realities 
+of precarious work in different occupations and for different groups.
+Among the social groups studied, research has addressed, in particular, women as a 
+disadvantaged group due to unequal gender relations (Carr and Kelan, 2023; Chakraborty, 
+2021; James-Gallaway and Turner, 2021). For instance, the body of research on ‘glass 
+cliff’ (e.g. Elsaid and Ursel, 2018; Mulcahy and Linehan, 2014; Ryan and Haslam, 2005) 
+suggests that even when appointed to CEO positions, women are more likely than men 
+to be expected to engage in precarious (leadership) work. This is because they are put in 
+charge of organisations that might be ‘doomed to fail’ anyway, due to financial and performance downturn that occurred prior to the appointment of a woman CEO.
+Other studies have focused on (im)migrants (Cooke et al., 2022; Potter and Hamilton, 
+2014; Theodoropoulos, 2025), refugees (Ozturk et al., 2019), individuals from lowercaste backgrounds (Jagannathan et al., 2016; Soundararajan et al., 2023), individuals 
+with disabilities (Jetha et al., 2023; Santinele Martino et al., 2024), young individuals 
+(Dordoni, 2022; Perlin, 2012; Trappmann et al., 2024) and older individuals (Hale et al., 
+2021; Lain et al., 2020).
+Research also points to the importance of intersectionality for understanding the compounded barriers to stable employment and livelihood that individuals with more than 
+one minoritised identity encounter. As intersectionality theory teaches us, multiple categories of social difference coexist and inform the experience of individuals, producing 
+disadvantage and discrimination as a result of intersecting systems of oppression 
+(Crenshaw, 1989).
+Studies of precarious work show that it disproportionately affects individuals at the 
+intersection of gender and race (Fasang and Aisenbrey, 2022), gender, ethnicity and 
+refugee status (Ozturk et al., 2019) and gender and caste (Saxena, 2024). For example, 
+Fasang and Aisenbrey’s (2022) intersectional analysis of National Longitudinal Survey 
+of Youth (NLSY79) data indicates significant gendered and racialised differences in the 
+prevalence of precarious work in the United States. Other examples include research on 
+the experience of racism and symbolic violence by female Nigerian doctors and nurses 
+in the United Kingdom (Edeh et al., 2022), or the adverse effects of the COVID-19 
+pandemic on women migrant workers from Delhi and the National Capital Region 
+(Arora and Majumder, 2021). However, there is scope for further research mobilising 
+intersectionality theory to build a granular understanding of why and how certain bodies, with certain intersecting identities, are affected by and respond to precarious work, 
+and where best to target interventions to prevent and attenuate the negative effects of 
+precarious work.
+Overall, the under-representation of certain occupations and social groups, including 
+those for whom two or more axes of difference intersect to produce disadvantage, and the 
+lack of comparative studies, constitute significant gaps in the literature. These gaps should 
+be addressed through future research, not least because the under-representation of certain 
+occupations and groups in the literature contributes to their further marginalisation. 
+
+[[page 13]]
+Doshi et al. 227
+We also need to learn more about the conditions and experiences of those who, as a result 
+of precarisation of the world of work, have been left without access to paid work.
+Having charted out how precarious work is defined and conceptualised in the literature, and which geographical contexts, occupations and social groups are (under)represented in empirical studies, below we present an integrated framework bringing together 
+antecedents, outcomes and responses to precarious work found in the literature.
+Integrated framework of antecedents, outcomes and 
+responses to precarious work
+Antecedents of precarious work
+In the literature, antecedents of precarious work are understood to vary between contexts 
+(Cooke and Jiang, 2017), as they reflect historically, socioeconomically, technologically 
+and politically grounded complexities that are context-specific. At the same time, some 
+antecedents recur across contexts but interact with the local conditions and produce context-specific outcomes. For example, the direction that the development of capitalism 
+has taken in the past few decades, and especially the wave of liberalisation, privatisation 
+and deregulation since the late 1970s brought about lower state intervention in the labour 
+market policies (Hardt and Negri, 2000, 2005; Kalleberg, 2009, 2011; Lorey, 2015; 
+Standing, 2011) in countries of the Global North. In those countries, it has resulted in 
+polarisation of the labour market into what Kalleberg (2011) refers to as ‘good jobs’ and 
+‘bad jobs’. The development of capitalism has also contributed to precarisation of the 
+world of work in countries of the Global South, such as India, where it has led to heightened informalisation of already precarious employment (Bhattacharya and Kesar, 2020; 
+Hammer and Ness, 2021). The continued spread of neoliberalism, with its ideological 
+emphasis on individualism and entrepreneurialism – which, as Lorey (2015) argues, 
+mobilises precarisation as a deliberate strategy of control – is seen to deepen flexibilisation of work globally (Gialis et al., 2015; Lin et al., 2023; Thomas et al., 2019). Even in 
+the Global South, where traditionally labour markets were less regulated than in the 
+Global North, the neoliberalisation of labour and reconfigurations of welfare have been 
+noted to act as drivers of deepening precarisation of work (Lin et al., 2023).
+In the literature, globalisation, manifesting in inter- and intra-national migration and 
+dynamically changing global supply chains and financial flows, and linked to technological advancements, is considered another driver of precarious work worldwide 
+(Harriss-White, 2010; Standing, 2011). Intensified migration flows between (especially, 
+Global North–Global South migration) and within (rural–urban migration) countries are 
+seen to drive precarisation of work both in the Global North (Hari et al., 2024; Kerti 
+et al., 2024) and the Global South (e.g. Arora and Majumder, 2021; Choi, 2018). For 
+migrants, precarious work is often the only option, and migrants’ lives have been 
+described as ‘hyper-precarious’ (Lewis et al., 2015).
+The ways in which globalisation of production and finance contributes to precarisation of work are considered to be country- and sector-specific. For example, with refer -
+ence to the Global South, especially India and China, globalisation is seen to have created 
+conditions in which these countries have become low-cost technology hubs, with cheap 
+
+[[page 14]]
+228 Human Relations 79(2)
+yet educated, technically skilled youth working under precarious conditions (Lüthje, 
+2019; Sanyal, 2007). For instance, Lüthje’s (2019) research highlights how globalisation 
+of mass production has caused precarisation of working conditions in semi-rural industrial areas in China. Technological advancements drive precarisation of work worldwide, 
+also through the rise of the platform economy and the use of AI (Shin et al., 2023), both 
+of which contribute to automation of work and a reduced requirement for human labour.
+In addition, as a consequence of the globalisation of financial flows, the Great 
+Recession of 2007–2009 further contributed to precarisation of the world of work (Hale 
+et al., 2021; Lüthje, 2019). An example of this is Hale et al.’s (2021) analysis of nationallevel survey data in the United States. This analysis shows the effects of precarisation 
+processes in the aftermath of the Great Recession, especially on workers above 50 years 
+of age, from lower socioeconomic backgrounds, and from Black and Latinx ethnic 
+origin.
+The combination of neoliberal deregulation, globalisation and technological developments is widely acknowledged as key contributors to the deterioration of protection of 
+workers’ interests across contexts (Fisher, 2008; Hammer and Karmakar, 2021). 
+However, the COVID-19 pandemic is seen to have provided an additional catalyst to 
+precarisation of work. The pandemic has particularly negatively affected women and 
+members of other minoritised groups. It hindered physical work, wiped out certain forms 
+of work and pushed more work to an online/digital mode (Mitri and Sartor, 2022; Ugarte 
+Villalobos and Gul, 2024).
+The literature also recognises structural inequalities as an antecedent of precarious 
+work, particularly for members of social groups that, historically, have been disadvantaged (Lorey, 2015; Varman et al., 2021). These structural inequalities include those 
+associated with sex, race, socioeconomic background and caste. They are present globally, even if they operate differently in different locations. Moreover, structural inequalities operate in an intersectional manner, as illustrated through Ugarte Villalobos and 
+Gul’s (2024) study with Venezuelan mothers in New York City. This study shows how 
+the participants’ migration status intersected with gender and race to produce their position as precarious workers within the US labour market. In addition, in postcolonial 
+contexts, structural inequalities are interwoven with the historical legacy of the colonial 
+era and with historically sedimented unequal social relations (Bhila and Chiwenga, 2022; 
+Chan et al., 2019; Soundararajan et al., 2023).
+In particular, paternalism prevalent and widely accepted in the Global South has sustained precarious work for centuries both in the informal and formal sectors. In a pater -
+nalistic culture, the employer acts as or is assumed to be a ‘father-like’ provider to whom 
+one must remain obedient despite hardships. Within paternalistic relations, women, 
+younger men, members of ethnically minoritised groups, as well as those from the lower 
+social class or caste backgrounds, are subjugated (Rawat and Lyndon, 2016). Durrheim 
+et al.’s (2014) study of domestic labour relations in post-apartheid South Africa discusses 
+the importance of paternalistic values, beliefs and practices in (re)constituting daily 
+racialised relations between ‘maids’ and ‘madams’. Focusing on the formal sector in 
+India, Sanchez (2012) – drawing on his ethnographic research in Tata Motors and Telcon 
+in Jamshedpur – contends that (Bengali) managers continue to exercise paternalistic 
+power over (Bihari) employees under conditions of increasing precarisation of working 
+
+[[page 15]]
+Doshi et al. 229
+conditions in the companies. Here, paternalistic relations both underlie and maintain 
+precarious work as an unquestioned, normalised arrangement.
+Finally, political factors (including state policies, country-level political regimes, 
+geopolitical tensions and wars) are discussed in the literature as an antecedent of precarious work. Research points to the links between countries’ political regimes and policies 
+and precarious work in geographical contexts, such as Cambodia (Salmivaara, 2021), 
+Hungary (Primecz and Pelyhe, 2023), India (Shahid, 2021), Japan and South Korea 
+(Cooke and Jiang, 2017), Bangladesh, Saudi Arabia and Vietnam (Lin et al., 2023). For 
+example, based on her ethnographic research in the garment industry in Cambodia, 
+Salmivaara (2021) argues that government’s policies promoting informalisation of working arrangements are aimed to prevent social and political mobilisation that might 
+threaten the government’s power.
+Outcomes of precarious work
+We synthesise the outcomes of precarious work at an individual and organisational level. 
+Regarding the former, the literature predominantly focuses on the negative outcomes of 
+precarious work. These include detrimental effects on mental health such as anxiety, 
+depression, increased stress levels and other negative impacts on psychological wellbeing (Hult et al., 2025; Inanc, 2018; Zanoni and Miszczyński, 2024). For instance, research 
+on precarious work in academia points to anxiety, depression, stress, burnout and a sense 
+of marginalisation, powerlessness and mistrust among academics (Docka-Filipek and 
+Stone, 2021; Ratle et al., 2020). An example of this is Ratle et al.’s (2020) study addressing the situation of early career Critical Management Studies academics in business 
+schools. Based on qualitative research across 15 countries, the authors draw attention to 
+the ‘terrorising’ pressures of cooptation, emotional burdens and isolation that early career 
+CMS academics find themselves under. In other sectors, research has shown internalisation of risk among workers resulting in self-exploitative tendencies, hyperconsciousness 
+and self-monitoring and an overall sense of frustration (Durbin and Tomlinson, 2014; 
+Edan et al., 2021; Vieira, 2023).
+The literature also discusses poor physical health outcomes such as chronic fatigue, 
+pain, bodily injury or even death (Lewis et al., 2015; Sambajee and Scholarios, 2023). 
+For example, Sambajee and Scholarios (2023), following a study with Bangladeshi 
+migrant workers in the Mauritian construction industry, argue that these workers are 
+prone to suffering from mental and physical health issues, exacerbated by the barriers 
+they face to accessing healthcare and receiving support when they are unable to work due 
+to ill health.
+In addition, research highlights obstacles to or even a lack of career advancement as 
+an outcome of precarious work for individuals (Mackenzie and McKinlay, 2021; Turgo, 
+2021). For example, Morris et al.’s (2023) study of the ‘mosaic careers’ of freelancers in 
+the British television production sector shows how precarious working arrangements 
+result in hindered access and ability to sustain social network membership and, as a consequence, to career development, especially for those who are new to the sector.
+The literature also addresses the negative outcomes of precarious work at the level of 
+the organisation. Here, emphasis is placed on effects on organisational cultures and 
+
+[[page 16]]
+230 Human Relations 79(2)
+performance through aggravating existing disparities and vulnerabilities, increasing 
+social inequalities, perpetuating gender and racial disparities, deterioration of employment conditions and a high turnover among the employees (Plester et al., 2021; 
+Steinþórsdóttir et al., 2018; Turgo, 2021).
+A small proportion of the research discusses the outcomes of precarity in ambivalent 
+terms (Valenzuela et al., 2024; Wang and Seifert, 2022). For example, Anderson (2013) 
+and Shirmohammadi et al. (2023) highlight the complexities of resource loss and gain for 
+manual immigrant workers in precarious employment. Conversely, Tirapani and Willmott 
+(2023) acknowledge the exploitative conditions in the gig economy alongside perceived 
+benefits of flexibility and autonomy. At an organisational level, precarious work has also 
+been discussed as having both positive and negative effects (e.g. Wiengarten et al., 2021).
+A small minority of the reviewed publications also refer to the outcomes of precarious 
+work for individuals in positive terms. For instance, Moisander et al. (2018) offer insights 
+into research participants’ views that working under the conditions of being ‘dependent 
+self-employed’ strengthens their autonomy, self-determination, flexibility and selfworth. Furthermore, Steedman and Brydges (2023) point to the positive outcomes of 
+‘hustling’ in the creative industries. They emphasise flexibility and highlight how it 
+allows people to pursue their passions, work independently and determine their schedules, in a way that makes balancing employment and other social roles, such as parenthood, easier.
+Precarious work is also framed in positive terms where it is seen as an alternative to 
+the lack of other work and income-generating opportunities, as in the case of informal 
+entrepreneurship of youth in rural Ghana (Afreh et al., 2019), or perhaps as a stage in the 
+individual’s working life that is viewed as necessary for the accomplishment of upward 
+mobility, as with call centre workers in India (Amrute, 2017). There are also mentions of 
+positive organisational outcomes of precarious work in the literature, including lowering 
+costs and improved risk management (Fisher and Connelly, 2016; Trif et al., 2023). 
+Overall, the literature presents the outcomes of precarious work as predominantly negative, but with a significant minority of studies addressing them in ambivalent or even 
+positive terms.
+Responses to precarious work
+As regards to responses to precarious work, studies mainly offer insights into how individuals cope with precarious work, and, to a lesser extent, how they resist or, very rarely, 
+embrace it. Research addresses the strategies and practices of coping by developing resilience and adaptation, including caring for each other and making precarious work bear -
+able despite its exploitative nature (Alacovska, 2018; Alacovska and Bissonnette, 2021; 
+Arora and Majumder, 2021). For instance, Petriglieri et al. (2019: 124) argue that gig 
+workers create ‘holding environments’ that can help them transform it ‘into a tolerable 
+and even generative predicament’. Likewise, Endrissat et al.’s (2015) study shows how 
+workers in a North American organic supermarket cope with the low salaries, vulnerability and a lack of flexibility by focusing on a sense of overall happiness and heightened 
+creativity.
+
+[[page 17]]
+Doshi et al. 231
+A range of studies focus on how those affected by precarious work try to resist it 
+through acts of explicit resistance or confrontation. Forms of resistance can be collective, 
+for example, through trade union actions and mobilising the collective commons (Trif 
+et al., 2023) or individual, such as absenteeism, leaving the job, work avoidance, lowering the quality of work and even petty theft (Cooke et al., 2022; Norbäck, 2021; Noronha 
+et al., 2020). Research conducted in Global North contexts discusses forms of resistance, 
+such as trade union membership and activities (McCann et al., 2020), non-confidence 
+votes for leadership, refusal (Docka-Filipek and Stone, 2021) and even transnational 
+mobility involving leaving a precarious job in one country in favour of a more stable one 
+elsewhere (Ivancheva et al., 2019).
+There are also examples of studies addressing resistance to precarious work in the 
+Global South. For instance, Hammer (2010) sheds light on an emerging model of unionism in India, involving new forms of grassroots community links grounded in the living 
+areas of workers. Agarwala (2013) discusses how informal workers in India – in particular, women working in the construction and cigarette industries – organise collectively to 
+demand citizen rights provision such as housing, healthcare and education. With refer -
+ence to the African context, Lindell’s (2013) edited collection offers examples of the 
+ways in which precarious workers in Africa organise in an effort to acquire the necessary 
+power to secure worker rights.
+The literature also recognises the complexities and risks inherent in resisting precarious 
+work, such as the risk of punishment (Docka-Filipek and Stone, 2021) or not being offered 
+further work (O’Keefe and Courtois, 2019). Soundararajan et al. (2023) argue that members of privileged groups are in a better position to resist precarity compared to individuals 
+belonging to marginalised and disadvantaged groups. The literature also shows that state 
+policies can undermine opportunities to resist precarious work (Salmivaara, 2021).
+There is little evidence in the literature of the effectiveness of resistance to precarious 
+work in terms of bringing about social transformation. Some authors explicitly discuss the 
+ineffectiveness of resistance. For instance, Keogh and Abraham’s (2024) study discusses 
+Australian entrepreneurs’ (unsuccessful) attempts at resisting. Similarly, Agarwala and 
+Chun (2019) – while stressing the value of women’s leadership and struggle against precarious work for empowering women workers – admit that their struggles do not result in 
+social transformation and sometimes even further reinforce gendered division of labour.
+Only in four of the reviewed articles is precarious work presented as embraced by the 
+workers. This is the case in contexts where it is the only form of work available (Afreh 
+et al., 2019). For example, in the creative industries, where precarious working arrangements are seen, at least by some, to provide a desired autonomy and flexibility (Alacovska 
+and Bissonnette, 2021; Steedman and Brydges, 2023), and in a network-based sales business (Moisander et al., 2018).
+Overall, research suggests that individuals tend to adapt to and find ways of coping 
+with, rather than resisting, precarious work. In rare instances, they even embrace it.
+Discussion
+Below, we discuss the key contributions of our review to the MOS literature. First, we 
+explain the discrepancy between the theoretical argument about the existence of 
+
+[[page 18]]
+232 Human Relations 79(2)
+emancipatory political potential of precarity and the lack of fieldwork evidence that it is 
+coming to fruition. Second, we outline a pathway for future research. Finally, we put 
+forward policy recommendations for addressing the prevalence and impacts of precarious work.
+Explaining the unfulfilled promise of the political potential of precarity
+It is, as we suggested earlier in the paper, possible that the bias in the literature towards 
+concepts and theorisations developed by Western thinkers, educated and based in the 
+Global North, shapes the view that emancipatory social transformation driven by precarious workers is possible and universally desired by the workers. Such view is underpinned by strong beliefs in individual agency and the value of human life, democracy, 
+equality and justice. However, in many contexts – such as those historically character -
+ised by strong social hierarchies – they are unlikely to be held either by many of the 
+precarious workers or those in positions of power in local labour markets. As we discuss 
+below, it is important for future research to proceed from a decolonial perspective. It 
+needs to develop context-specific understandings of the experiences and impacts of 
+precarious work from the perspective of those affected by it (Goumegou and Thies, 
+2024), without à priori universalising assumptions about workers’ subjectivities and 
+their capacity and willingness to engage in emancipatory collective action.
+Studies that address how precarious work is experienced provide further insight into 
+the lack of evidence that the political potential of precarity is becoming fulfilled. The 
+literature paints a picture of millions of workers across the world for whom precarious 
+work brings anxiety, depression, burnout, frustration and a chronic sense of stress. This 
+is a result of constantly having to look for opportunities to earn money to provide for 
+themselves and their families, and working in highly unsatisfactory conditions that can 
+be humiliating experiences.
+We posit that when viewed this way, the experiences of precarious work that ‘multitudes’ (Hardt and Negri, 2000, 2005) of workers across the world share are unlikely to 
+serve as a unifying driver for collective action towards social transformation. Rather, for 
+these individuals, the embodied experience of precarious work is one of mental and 
+physical tiredness and exhaustion. It is exacerbated by a heightened risk of bodily injury 
+as a result of inadequate health and safety measures, and – in the absence of healthcare 
+and paid sick leave provision – a lack of opportunity to take time to rest, be looked after 
+and receive care and support in the case of illness. Faced with such harsh realities, these 
+workers’ mental and physical energies will necessarily be directed towards little more 
+than surviving: adapting to and coping with conditions vis-à-vis which they see themselves as powerless (e.g. Alacovska, 2018; Alacovska and Bissonnette, 2021; Arora and 
+Majumder, 2021).
+Furthermore, viewed from an intersectional perspective, there are entire groups of 
+precarious workers – for example, low caste women in domestic work in India – for 
+whom the intersecting unequal social relations are likely to constitute a symbolic constraint (Bourdieu, 1977) to their ability and willingness to engage in collective action 
+towards social transformation. These structurally marginalised workers are subject to 
+precarity as a mode of domination: for them, it operates as a generalised, permanent 
+
+[[page 19]]
+Doshi et al. 233
+condition (Bourdieu, 1988, 1997; Galič, 2025). As we recommend below, research into 
+the experiences of precarious work in different locations and sectors, and different social 
+groups, is needed to develop the granular insights necessary for explaining why the 
+shared experience of precarious work so rarely generates collective energy and affirmative political action.
+Future research directions
+Shifting the empirical focus of studies towards greater inclusion of members of cur -
+rently under-represented geographical regions, occupations and social groups.
+Our review has shown that research on precarious work does not comprehensively reflect 
+the social reality it aims to capture. Studies with a focus on the Global North dominate 
+empirical research and the coverage in terms of occupations and social groups is limited. 
+In order to develop a comprehensive and nuanced understanding of the manifestations, 
+impacts and responses to precarious work, it is necessary for future research to address 
+the under-represented geographical contexts, occupations and social groups. In particular, we call for studies of precarious work in the case of those workers in the Global 
+South who have been impacted the most by conditions, such as poverty, displacement 
+and systemic oppression. Furthermore, we call for research to focus on how the rise of 
+digital platforms and AI – and, more broadly, digital transformation – interact with local 
+conditions in different geographical regions, and what effects this has on the situation of 
+workers from occupations and social groups that are particularly vulnerable to precarious 
+employment. Beyond studies aiming at developing a richer understanding of the phenomenon of precarious work, we also call for practically-oriented empirical research, 
+showcasing which policies and interventions are effective – and which are not – for 
+reducing the negative impacts of precarious work on individuals, especially those from 
+currently under-researched geographical regions, occupations and social groups.
+Developing of a nuanced understanding of the experiences and outcomes of precarious work as an intersectional phenomenon.
+Our review has found that, even if extant research does recognise the subjective aspects 
+of precarious work, an understanding of precarious work drawing on insights from intersectionality theory (Crenshaw, 1989) remains under-developed. This constitutes a barrier 
+to developing granular knowledge, also in comparative terms, about the experiences and 
+outcomes of precarious work for individuals for whom different types of minoritised 
+identities – such as being a woman, a migrant and a member of a racialised minority 
+intersect. An intersectional perspective on precarious work is needed in order to generate 
+novel conceptual and empirical understandings of the links between the different objective and subjective aspects of precarious work, and their profound impacts on individuals’ physical and mental health and well-being. Adopting an intersectional perspective in 
+future research would also help us gain further insights into individuals’ responses to 
+precarious work, and the contextually embedded reasons underpinning these responses. 
+Paying closer research attention to precarious work in intersectional terms is also 
+
+[[page 20]]
+234 Human Relations 79(2)
+necessary for the development and implementation of effective, targeted policies aimed 
+at preventing and eradicating its negative impacts.
+Decolonising our thinking about precarious work.
+As part of our proposed pathway for future research on precarious work, we also call for 
+greater reflexivity in relation to the assumptions underlying the theories and concepts 
+drawn on in the literature. As discussed, extant studies are largely inspired by ideas 
+developed by Western thinkers, and derived from observations of precarisation in Global 
+North contexts. However, research on precarious work does not explicitly acknowledge 
+the contextual embeddedness and positionality of these thinkers, or of the researchers 
+conducting studies of precarious work – and their ideas, values and beliefs.
+Engagement in reflexivity about how we think about precarious work would help us 
+decolonise and ‘provincialise’ (Chakrabarty, 1992) the prevalent understanding of the 
+processes of precarisation and see it as applicable to Global North countries and Western 
+liberal subjectivities, rather than universal (Vij, 2019). It would also assist us in thinking 
+through the implications of the fact that the majority of workers globally never experienced non-precarious working conditions such as those associated with ‘industrial citizenship’ (Standing, 2011) in countries such as the United Kingdom. Decolonising our 
+thinking about precarious work would require researchers to become more closely 
+attuned to how individuals and members of different social groups relate to precarity, for 
+example, in contexts where precarious work is part of long-standing, unquestionable 
+paternalistic arrangements (Durrheim et al., 2014; Rawat and Lyndon, 2016). A research 
+agenda underpinned by a critical reflection on the assumptions behind extant theorisations would aim at theoretical and conceptual advancements reflecting a greater plurality 
+of values, norms and ways of thinking, especially those found in Global South contexts. 
+Hopefully, a decolonial approach to researching precarious work would help generate 
+context-specific approaches to addressing its detrimental consequences. Below, we put 
+forward a set of policy recommendations.
+Recommendations for policymakers
+Following from the review, we call for addressing the prevalence, rise and negative 
+impacts of precarious work in ways that are context-specific and appropriately cognisant 
+of and responsive to local conditions. As precarious work continues to be on the increase, 
+worker-supportive employment legislation and social protection mechanisms for those 
+adversely affected by it, and sensitive to the situation of those they are intended to support, are urgently needed.
+We see the primary role of national governments in creating the legal structures and 
+mechanisms through which all members of society can build sustainable livelihoods and 
+benefit from living wage and, overall, ‘decent work’ (United Nations, 2025) conditions. 
+One national-level mechanism aimed at attenuating the consequences of precarious work 
+is the universal basic income (Banerjee et al., 2019; Standing, 2017). Another is a reorientation towards the wellbeing economy, whereby social enterprises and workerowned businesses, community wealth building and living wages are prioritised over the 
+
+[[page 21]]
+Doshi et al. 235
+shareholder model of business (Fioramonti et al., 2022). Furthermore, due to the evermore significant role of digital platforms and AI as drivers of precarisation, we call for 
+regulation to prevent and eradicate their negative impacts on workers. We also recommend the development of national-level policies targeted at groups whose members suffer as a result of intersectional inequalities, such as women from low-status or/and 
+migrant backgrounds, and in particular those who work in the informal economy.
+On a supra-national level, the continued role of the United Nations, and especially the 
+International Labor Organization, is essential in preventing and minimising the social 
+costs of precarious work. In addition, we call for both national- and supra-national industry associations to introduce codes of conduct that promote employment protections and 
+non-precarious, sustainable working arrangements within member organisations. For 
+trade union organisers, we recommend a focus on localised, grassroot action directed at 
+building solidarity and context-specific forms of support for precarious workers.
+Conclusion
+In this interdisciplinary review, we have provided an integrated framework of the antecedents, outcomes and responses to precarious work. We have critically addressed the 
+discrepancy between the view that precarious work carries within its political potential 
+for positive social transformation, and the lack of empirical evidence that would suggest 
+that this potential is coming to fruition. We call for future research to focus on the current 
+gaps we have identified in the literature, in order to build a context-sensitive, intersectionally informed, decolonial understanding of precarious work and its consequences. 
+For policymakers, we recommend context-specific, targeted policies and regulations 
+aimed at preventing and eradicating the negative impacts of precarious work.
+Acknowledgements
+We sincerely thank the editorial team (Profs. Mina Beigi, Juliette Koning, Ajnesh Prasad and 
+Yasin Rofcanin) and the reviewers for their thoughtful and constructive guidance in strengthening 
+our manuscript.
+Funding
+The authors received no financial support for the research, authorship and/or publication of this 
+article.
+AI usage declaration
+The authors acknowledge that they have followed Human Relations’ AI policy. No AI was used 
+for preparing the manuscript.
+ORCID iDs
+Vijayta Doshi https://orcid.org/0000-0002-9435-3098
+Paulina Segarra https://orcid.org/0000-0003-1710-4458
+Martyna Śliwa https://orcid.org/0000-0003-4547-160X
+
+[[page 22]]
+236 Human Relations 79(2)
+Supplemental material
+Supplemental material for this article is available online.

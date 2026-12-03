@@ -1,0 +1,562 @@
+[[page 1]]
+Full Length Article
+Re-focusing talent management: Frontline and essential work as 
+the contemporary challenge☆
+Heike Schinnenburg *, Nicole B¨ohmer
+University of Appl. Sciences, Caprivistr. 30a, 49076 Osnabrueck, Germany
+ARTICLE INFO
+Keywords:
+Talent management
+Digitalization
+Artificial intelligence
+People analytics
+Frontline work
+Essential work
+Inclusive talent management
+Migration
+Resource based-view
+ABSTRACT
+Talent Management (TM) research has predominantly focused on graduated knowledge workers 
+and high potentials who are identified and nurtured as future talent for key positions. In the 
+global context, societal phenomena and megatrends challenge main paradigms of exclusive approaches in TM, especially which target groups are scarce and require special consideration of 
+HRM practitioners. Taking a phenomenon-based approach, this paper discusses the relevance of 
+demographic shifts, educational policies, migration, and the rapid development of AI, indicating 
+different labor markets for the future. We explore Frontline and Essential Workers (FEWs) as a 
+potential source of talent and organizational capabilities in diverse national contexts, exemplified 
+in the German economy. Key implications for the future of TM are identified and a more future- 
+orientated, inclusive framework suggested, inviting further development and scholarly 
+discussions.
+1. Introduction
+Since McKinsey’s declaration of a “War for talent” and “recruiting battles” for “superior talent” who should be identified and 
+courted as “future senior executives” (Chambers et al., 1998), Talent Management (TM) has gained widespread acceptance as a key 
+strategy for achieving competitive advantage through attracting and retaining top talent. This focus has been largely driven by 
+consultancies and by the priorities and challenges highlighted by multinational corporation executives (Minbaeva & Collings, 2013). 
+One of the arguments for the ‘star’ approach was the scarcity of top talent, often referred to as ‘A-players’, arising from demographic 
+trends and the expectation that this challenge will intensify. According to the Resource Based-View (RBV) and the concept of workforce 
+differentiation, individual talent was thought to play a significant role in a company’s success (Dries & Kaˇse, 2023; Lepak & Snell, 
+2002). Major contributions to TM research have emphasized the need to manage different employee groups in a tailored manner 
+according to their strategic importance to the organization. This perspective holds that knowledge workers represent unique, superior 
+value to a company, thus warranting special attention and investment (Cappelli & Keller, 2014; Lepak & Snell, 2002).
+The challenges arising from the Covid-19 pandemic and the post-pandemic era have reshaped key Human Resource Management 
+(HRM) priorities and topics. Due to digitalization and experiences with virtual tools, remote and hybrid work, digital leadership in 
+virtual teams, and gig work of highly skilled talent have gained prominence in TM discussions (Vaiman et al., 2021), and have often 
+promoted as modern approaches to work. However, this discourse largely centers on office-based and managerial roles within 
+☆ This article is part of a Special issue entitled: ‘HRIC2023’ published in Human Resource Management Review.
+* Corresponding author.
+E-mail address: H.Schinnenburg@hs-osnabrueck.de (H. Schinnenburg). 
+Contents lists available at ScienceDirect
+Human Resource Management Review
+journal homepage: www.elsevier.com/locate/hrmr
+https://doi.org/10.1016/j.hrmr.2025.101090
+Received 21 June 2024; Received in revised form 18 March 2025; Accepted 25 March 2025 
+Human Resource Management Review 35 (2025) 101090 
+Available online 31 March 2025 
+1053-4822/© 2025 The Authors. Published by Elsevier Inc. This is an open access article under the CC BY license 
+( http://creativecommons.org/licenses/by/4.0/ ). 
+
+[[page 2]]
+privileged groups.
+In contrast to this trend, many organizations in labor-intensive sectors are facing significant risks in their core operations, 
+particularly in nursing, cleaning, and other service industries (Bergfeld et al., 2022). The Covid-19 crisis has underscored the 
+importance of frontline and essential workers (FEWs) as the backbone of many organizations and societies (Blau et al., 2021). FEWs 
+work directly with customers and/or perform tasks that do not allow for remote work. Although most of these roles may not require 
+extensive formal education, they demand experience and a high level of responsibility, as seen in care, transportation, or maintenance 
+roles and most of these jobs can hardly be replaced by automation or AI tools.
+The shortage of non-graduated FEWs has become increasingly critical in many Western industrialized countries, posing a threat to 
+business models and economic growth. This is partly due to FEWs feeling undervalued, with working conditions that are socially and 
+emotionally demanding and often require shift work (Cajander & Reiman, 2024). They fall short compared to remote or office-based 
+jobs. A decade of significant staff shortages in health services (Turner, 2018) and hospitality (Cajander & Reiman, 2024; Magrizos 
+et al., 2023) in many Western industrialized countries has already sparked scholarly discussions on TM challenges in FEW, particularly 
+in these industries.
+For example in Germany, as one Western coordinated market economy facing demographic challenges, almost all professions 
+experiencing significant shortages fall within FEW (Federal Employment Agency, 2024), and labor migration is discussed as one solution. The importance of essential work gained public attention during the COVID-19 pandemic, with applause for nurses who faced 
+high infection risks, particularly in the early stages of the pandemic. Essential work was broadly defined in the context of policy during 
+the pandemic and included workers who ensured the maintenance of critical infrastructure (Blau et al., 2021). Despite some ambiguity 
+which jobs fall under this category, Blau et al. (2021) found that about 70 % of all workers in the US are considered essential. According 
+to their definition, frontline workers are a subset of essential workers who must perform their tasks in person, such as healthcare 
+providers, police officers, and maintenance workers. These workers often endure rude behavior (Porath, 2022). The media attention 
+for working from home and its´perception as a special privilege of office work has led to higher expectations from employees regarding 
+their working conditions (de Ruiter & Schalk, 2023) and for FEWs to even more see themselves as disadvantaged and not being treated 
+equal. Research confirms the perception of growing inequality in the labor markets of many countries, raising questions of more 
+inclusive policies (Giupponi & Machin, 2024), ethics of organizational TM (Swailes, 2013), as well as organizational justice and 
+employer obligations (Linde, 2015).
+We argue that FEWs play a crucial role in ensuring the quality of many organizational services and products, yet they have been 
+largely overlooked in mainstream TM academic research to date (Livingstone, 2023). According to the RBV, companies can build up 
+sustainable competitive advantage through complex social systems, synergies and routines that are difficult to imitate, a concept also 
+known as causal ambiguity (Bowmann & Hird, 2014). Recognizing that valuable capabilities and resources of a company often 
+encompass organizational processes and information flows between employees at different levels (Barney et al., 2001), the emphasis of 
+TM on a small segment of employees may not be justified.
+Several scholars have criticized this top talent focus and called for a more cooperative, inclusive approach to TM (Beechler & 
+Woodward, 2009, p. 283; Pfeffer, 2001), acknowledging the contributions of ´B players´in TM policies and practices (Malik & Singh, 
+2014). More inclusive approaches of TM may lead to economic and social benefits alike. Considering how important career progression 
+in the workplace is for the lives of employees, e.g. for financial security, but also for self-efficacy and a sense of belonging, inclusive 
+approaches gain even more importance. Our article takes up this discussion by highlighting a group of employees who were once 
+readily available and traditionally taken for granted, which seemed to justify a transactional, productivity-based HR configuration 
+(Lepak & Snell, 2002) in a company-centered, economic perspective.
+This paper contributes to the scholarly discussion in the following way: 
+(1) We examine the mainstream TM discourse, taking a critical approach by highlighting significant doubts about the traditional 
+direction of TM, that have been articulated but received little scholarly attention. These doubts primarily relate to the role of 
+frontline and essential workers (FEWs), a group that includes a high proportion of migrants. Research on global work rarely 
+addresses this group (McNulty & Brewster, 2019).
+(2) We explore major trends and phenomena that impact HRM and TM in western countries for the future, focusing on Germany as 
+one case. We conclude that context-specific and company-specific TM programs are on the rise for employees who fall outside 
+the typical exclusive target groups often emphasized in TM research.
+(3) We develop key research implications and suggest a more inclusive, future-orientated framework for TM to guide future 
+research in this area.
+The following provides an overview of the TM discourse and examines the role of FEWs within this research. Our research 
+methodology for this section involved Google Scholar searches conducted between February and March 2024, using key words as 
+“Talent Management & War for Talent”, Talent Management & inclusive approaches”, “Frontline Work*”, “Frontline Worker and 
+Talent Management”, Frontline Worker & Migrants”.
+In part 3 we adopt a phenomenon-based approach (Doh, 2017; Lazarova et al., 2023) and discuss relevant societal phenomena and 
+megatrends, and their impact on current and future TM strategies. This part reassesses contemporary HRM challenges driven by 
+significant phenomena such as demographics, education policies, migration, and Artificial Intelligence (AI) with a special focus on 
+Germany as one Western industrialized labor market. Two TM programs for FEWs were chosen as best practices to show how HR 
+practitioners solve the problem of labor market shortages in Germany through company-specific, inclusive approaches. Both have been 
+running for several years, are regularly evaluated and continuously adapted to organizational requirements and have set a standard in 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+2 
+
+[[page 3]]
+their respective industries that is not simple to imitate due to its complexity and path dependency. The cases are based on interviews 
+with HR experts and observations in on-site visits, that were analyzed by the authors. Next, we develop a future-orientated inclusive 
+TM framework with deriving research implications.
+2. TM concepts and target groups
+Since McKinsey’s proclamation of a “war for Talent” focused on senior management positions (Chambers et al., 1998), discussions 
+about Talent Management (TM) have generally adopted the assumption of scarcity for top talent, centering on the acquisition, 
+development, and retention of “stars”, “A-Players”, and “high potentials”— individuals expected to contribute significantly to a 
+company’s success and who are not easily attracted (Beechler & Woodward, 2009). One of the most cited definitions for TM comes 
+from Collings and Mellahi, who define
+“strategic talent management as activities and processes that involve the systematic identification of key positions which differentially 
+contribute to the organization’s sustainable competitive advantage, the development of a talent pool of high potential and high performing 
+incumbents to fill these roles, and the development of a differentiated human resource architecture to facilitate filling these positions with 
+competent incumbents and to ensure their continued commitment to the organization” (Collings & Mellahi, 2009, p. 304).
+Interestingly, in the following sentence, the authors mention that key positions can also be found at lower levels and may change 
+over time. However, this observation seemed to be an aside, as the definition itself emphasizes an exclusive approach, which has 
+largely been understood as the distinction between traditional HRM and strategic TM (Collings & Mellahi, 2009). There is no doubt 
+that top managers and highly qualified experts significantly influence the success of a company and that people have different levels of 
+ability and motivation (Lepak & Snell, 2002). However, most of the research contributions have implicitly or explicitly focused on 
+exclusive TM approaches and took over the assumption that strategic TM is mainly about talent for (future) top management positions. 
+Further, Gallardo-Gallardo et al. (2020) criticize that most TM research contributions address challenges faced by large MNCs and 
+neglect internal and external context factors.
+A development in academic TM studies has been the shift from focusing on “A-Players” to emphasizing “A-Positions” - roles that 
+have a strategic impact on the organization and demonstrate a recognizable performance variability among job holders. Huselid et al. 
+(2005) suggest that critical roles can include frontline sales managers or biochemists. Other studies also identify strategic jobs that are 
+key to organizational success, require years of training and experience, and are in short supply in the labor market (Boudreau & 
+Ramstad, 2007; Cappelli & Keller, 2014). This transition from focusing on individual talent to the relevance of specific roles has 
+broadened the perspective: Organizations must identify which positions are strategically important currently and in future, without 
+limiting this to top managers (Cappelli & Keller, 2014).
+Nevertheless, the most influential research in workforce differentiation emphasizes knowledge workers as the most valuable 
+human capital, recommending special attention through commitment-based HR practices for these employees compared to others 
+(Lepak & Snell, 2002). This strategic differentiation seems convincing, given that knowledge work typically requires greater investment in training and experience. Moreover, contributions from knowledge workers are more visible to top management and scholars 
+alike. This could be due to the “similar-to-me” effect, which suggests that people have a preference for those who belong to their own 
+social category (Byrne, 1997; Leonhard, 1976). Ambitious knowledge workers with academic backgrounds who aspire to traditional 
+hierarchical careers are physically and mentally closer to top management. Their belonging to the same social group also makes them 
+appear attractive to highly qualified researchers.
+As a result, the focus on exclusive TM can be seen as a logical outcome of these dynamics. It is not surprising, then, that the majority 
+of contributions in this field adopt this approach (Gallardo-Gallardo et al., 2015).
+Several researchers have highlighted the negative aspects of an exclusive approach to TM. These include the overemphasis on 
+individual achievements while ignoring the broader team or organizational context, problems of self-fulfilling prophecies (Pfeffer & 
+Sutton, 2006), the impact on teamwork (Beechler & Woodward, 2009), concerns for ethical issues (Swailes, 2013), and doubts about 
+gender equality (Schinnenburg & B¨ohmer, 2021). Despite the considerable doubts Beechler & Woodward noted that it “became new 
+orthodoxy of American management” (Beechler & Woodward, 2009, p. 274). They point out that systems, context, personal relationships, and team dynamics are crucial to organizational performance and have often been overlooked (Beechler & Woodward, 
+2009). This oversight can lead to a narrow view of success that fails to recognize the complex interplay of various factors contributing 
+to high performance within an organization. Some researchers have critically examined whether the dominant research direction in 
+TM that stems from an Anglo-Saxon background is primarily influenced by cultural beliefs and mental models that prioritize individual 
+competition (Pfeffer & Sutton, 2006), raising the question about the broader applicability of TM practices.
+Organizational TM operates in a dynamic macro-level context, referred to as Macro TM, influenced by governments and institutions 
+and resulting in different national level talent activities(King & Vaiman, 2019). Historical developments as well as cultural, economic, 
+educational and political characteristics lead to different frameworks. These shape the institutional context, such as industrial relations, labor laws and employee expectations, limiting convergent approaches for HRM (Al Ariss & Sidani, 2016). One example is 
+South Africa with its transition from Colonialism and Apartheid to today’s approaches of codetermination and cooperation (Linde, 
+2015). A South African special cultural psychological concept, called Ubuntu, illustrates the relevance context and culture: It emphasizes belonging to a group, social context and a kind of communitarian ethic (Tauetsile, 2021). Another example is Germany with 
+its dismissals protection, the unique structure of industrial relations including collective bargaining and works councils, and the highly 
+regulated vocational educational system (VET) (Addison et al., 2017). Both examples show the importance of context, e.g. the legal and 
+institutional framework, and cultural aspects for HRM practices and TM. They also confirm the doubts of Kwon and Jang (2022), who 
+criticized dysfunctional aspects of mainstream TM and addressed challenges of organizational justice, ethics, destructive internal 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+3 
+
+[[page 4]]
+competition, and hurdles for more workplace diversity. In their literature review they identified only a few critical studies that 
+examined TM’s limitations. They conclude that the prevailing “war for talent” metaphor, along with a simplified assumption that 
+attracting and nurturing top talent automatically leads to sustainable competitive advantage, hinders the field’s further development. 
+Applying a paradox perspective on TM, Tahmasebi and Nijs (2024) explore several dilemmas, e.g. the tensions between the small 
+group of ´chosen` high potentials and the majority of employees who feel neglected and marginalized.
+The critical contributions mostly called for an inclusive TM, which Dries and Kaˇse (2023) define as “a strength-based approach […] 
+on a basis of egalitarian rather than their perceived relative amount of talent as compared to others” (p. 706). Consequently, inclusive TM 
+focuses on equal access to career opportunities (Dries & Kaˇse, 2023). Swailes and Downs (2014) conclude that inclusive TM can be 
+interpretated in two ways: 1. It can mean that every employee has the opportunity to be part of a TM program, although this approach 
+still led to a form of exclusive TM. 2. It can mean that everybody has talent in a certain way. They define: “Fully inclusive talent 
+management is the recognition that all employees have talent together with the ongoing evaluation and deployment of employees in positions that 
+give the best fit and opportunity for employees to use those talents” (Swailes & Downs, 2014).
+While inclusive approaches aim to broaden the focus and emphasize equal access to career opportunities, they also often 
+concentrate on managerial work and employees with academic degrees (Dries & Kaˇse, 2023). A longer-term focus on FEWs as an 
+important group for research is mostly seen in the hospitality and healthcare sectors. Almost all articles that concentrate on this group 
+have been published in industry-specific journals, e.g. in the Worldwide hospitality and Tourism Themes, e.g. for the role of line 
+managers in the Scottish hospitality industry (Bratton & Watson, 2018), Hospitality Management, International Journal of Contemporary Management, and The Service Industries Journal (Engen & Magnusson, 2015), indicating a limited scope of interest across the 
+broader academic landscape. For Healthcare most articles can be found on nurses, often in special regions and focusing on the impact 
+of TM on satisfaction and retention, e.g. in the Journal of Nursing Management (Fisher et al., 2022), Nursing Times, or International 
+Nursing Review (Gül et al., 2023), which shows the scarcity of staff. In high-ranking journals frontline work was seldom addressed as 
+relevant for TM. Exceptions for certain groups are, e.g., blue collar workers in industry 4.0 transformation processes in France, for 
+which the traditional white collar systems have to be adapted (Yalenios & d’Armagnac, 2023). Additionally, studies have highlighted 
+challenges in managing, retaining, and attracting talent in the restaurant industry in Finland (Cajander & Reiman, 2024), as well as 
+role conflicts and stress among frontline bankers in Denmark (Andersen & Raalskov, 2019).
+Branham (2005) demonstrates that the complexity of the business and its workforce significantly impacts TM strategies. Using a 
+UPS distribution center in the USA as an example, he shows that FEW that load and unload packages in part-time jobs are the backbone 
+of the company. Full-time positions in the distribution center are rare, and employees often consider these jobs as temporary or 
+transitional. In such a dynamic setting, tailored onboarding, engagement, and retention practices are required to reduce turnover on 
+the one hand and improve customer service on the other hand. (Branham, 2005). In this case, the employees neither possess unique 
+skills nor can be classified as knowledge workers. However, contrary to the expectations of the workforce differentiation approach, 
+which might suggest a more productivity-based, transactional employment mode, the successful Talent Management (TM) practices 
+here are aligned with a commitment-based HR configuration (Lepak & Snell, 2002). Further, Guthridge et al. (2008) criticized the 
+neglection of “B-Players” and demand to value the contributions of talent on all levels: “Unsung segments – frontline staff, technical 
+specialists, even the indirect workforce, such as people who work for suppliers, contractors, and joint-venture partners – are often as 
+critical to overall success as A Players”, they conclude (Guthridge et al., 2008, pp. 55–56). Using the example of UK retailers, they also 
+illustrate that various target groups – such as young students, middle-aged women, and even pensioners - are important for filling a 
+variety of jobs, and each require tailored HR approaches and special attention. The authors argue that HR departments need a deeper 
+understanding of the business to effectively address the needs of front line employees, rather than concentrating primarily on top 
+management (Guthridge et al., 2008).
+In Global Talent Management (GTM) a similar phenomenon is observed: the focus in this field tends to be on the challenges faced by 
+highly qualified and well-paid expatriates, who are sent to host countries with generous relocation packages. These expatriates receive 
+extensive support and resources to ensure a smooth transition, reflecting a GTM approach that prioritizes top talent and knowledge 
+workers (Bonache et al., 2021; McNulty & Selmer, 2017). Contributions focus on individual and corporate return on investment in 
+global mobility of high skilled mobile professionals (McNulty & de Cieri, 2016), organizational support and service for the expatriate 
+(Douiyssi & Aldred, 2016) and for the trailing spouse (McNulty, 2012), self-initiated expatriates (McNulty, 2013), and motivation and 
+experiences of male and female expatriates (Vance & McNulty, 2014), to name a few of the contributions and widely discussed topics in 
+GTM.
+It is striking that most studies in GTM concentrate on assignments from Western countries, typically those headquartered in the 
+USA, directed toward developed or emerging markets (Brookfield Global Relocation Services, 2014). This priority may unconsciously 
+align with a Western-centric view that predominantly envisions white Westerners relocating temporarily to less affluent countries 
+(McNulty & Brewster, 2019). In a recent study Lazarova et al. (2023) discuss not only the impact of the Covid pandemic for employees´
+preferences to work from home due to more experiences with virtual tools, but also indicate the challenges of migration and refugees. 
+They acknowledge that many migrants work in FEW, and that in HRM research, little is known whether and how organizations develop 
+HR practices to address these challenges (Lazarova et al., 2023). McNulty and Brewster (2019) have developed a classification of the 
+heterogenous group of migrants. We agree with their conclusion that GTM researchers rarely focus on low-status migrants, with most 
+literature on this group emerging from the field of sociology (McNulty & Brewster, 2019). However, migration has become an 
+increasing global phenomenon, and many frontline jobs have to be filled with diverse groups of employees - often including a high 
+proportion of migrants.
+All research findings above reveal that the narrow focus on knowledge workers and top management restricts the development of 
+TM. This limitation stems from the complexity of organizational services and processes, which require a diverse range of employees 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+4 
+
+[[page 5]]
+across various roles. Despite the clear implications of these studies, these insights have seldom been integrated into mainstream TM 
+discussions, which tend to prioritize elite talent and high-ranking positions. TM could benefit from broadening the perspective to 
+integrate key megatrends into research. Therefore, in the following we adopt a phenomenon-based approach (Doh, 2017; Lazarova 
+et al., 2023) to indicate relevant societal phenomena. In view of the high relevance of the institutional, cultural and economic 
+background for TM, we refer in particular to Germany, which belongs to the Western world, but has a specific framework and 
+institutional context that influences Macro TM, as will be explained below.
+3. Important megatrends for the future of labor markets and TM
+3.1. Demographics
+Demographics is one important megatrend that has drastically changed global labor markets. In many western countries, the 
+shrinking numbers of available talent caused by the double effect of the baby boomer generation beginning to retire and low birth rates 
+since the turn of the millennium poses significant challenges for HRM, despite the predictability of these demographic shifts (Schuler 
+et al., 2011b). Taking the case of Germany, the working population is projected to decrease by around 10 % by 2050 compared to 2020, 
+even when accounting steady immigration. This decline suggests that companies will face a significant shift in workforce demographics, leading to an increase in the average age of employees. Given that the current average age in German companies is around 
+44 years, a substantial rise in age is expected over the next few decades (Federal Institute for Demographics Research, Germany, 2021). 
+The main strategies discussed in the public are (1) prolonging the period of working beyond the retirement age, (2) the inclusion of 
+more women, who often work part-time and could serve as an additional potential, and (3) the winning and integration of qualified 
+immigrants in the workforce (Eissel, 2021). Particularly small and mediums sized crafts enterprises, which are among the key job 
+engines in the German labor market, are experiencing increasing difficulties in filling vacancies and educating apprentices. This 
+problem is particularly acute in frontline jobs, where vacancies and time-to-hire are rising dramatically, signaling a significant 
+challenge for these businesses and the broader labor market (Federal Employment Agency, 2024) as well as for organizational TM.
+3.2. Education policy and societal value changes
+Beyond demographic shifts, German education policies over the past two decades have increasingly focused on academic education. According to OECD reports decades ago, tertiary education attainment in Germany was evaluated as low in international 
+comparisons, leading to concerns that this trend could restrict economic expansion and limit earning opportunities for workers without 
+a college degree (Carey, 2008). Anticipating the impact of technological and digital advancements, research about the future of jobs 
+was often used to justify the expansion of tax-funded study places and promoting academic education over the traditional German dual 
+vocational and educational training system (VET system).
+However, experts credit Germany’s lower youth unemployment rates compared to the European average (Destatis, 2024) not only 
+to a strong economy but also to the country’s robust VET system. This training system features country-wide standardized occupations 
+and consists of two key learning environments: (1) the company that funds the apprenticeship and provides structured practical instruction across various departments, and (2) the vocational school that offers theoretical education. This combination of on-the-job 
+training and formal education creates a comprehensive pathway for young people to gain the skills and knowledge necessary for 
+qualified professions, helping to secure the next generation of skilled workers also in FEW roles for companies (Deissinger, 2015). 
+Many leadership positions are filled by former apprentices after they have gained several years of experience and additional 
+development.
+The politically driven educational shift and the lure of higher-paying academic jobs have led to a rise in aspirations for obtaining a 
+higher education entrance qualification. As a result, apprenticeships are increasingly viewed as less attractive and less valuable, 
+influencing occupational choices and contributing to growing difficulties in finding young applicants for these programs (Zenner- 
+H¨offkes et al., 2021). Apprentices in the dual VET system often see it as a stepping stone rather than a long-term career path, with many 
+leaving their companies after completing their apprenticeship to pursue tertiary education. This trend has weakened a crucial 
+component of the traditional talent pipeline in German companies, contributing to its fragility. This educational shift, combined with 
+smaller cohorts due to declining birth rates compared to the baby boomer generation, and a decade of economic prosperity, has 
+significantly transformed the German labor market, showing the relevance of Macro TM for HRM. The resulting “powershift” means 
+companies compete for talent, particularly in frontline professions.
+High expectations among the younger generation – both graduates and non-graduates – include desires for greater individual 
+flexibility, such as working from home or a four-day-workweek. These demands contribute to the growing scarcity of FEW, creating 
+additional tensions with employers and older employees who often have different work ethics and expectations. The increased 
+competition for talent is reflected in prolonged time-to-hire, especially in skilled trades and industrial occupations. For example, it 
+takes an average of 291 days to find floor layers, 288 days for employees in building material production, and around 247 days to fill 
+positions for sanitary and plumbing technicians (Federal Employment Agency, 2024). To tackle these challenges and to be able to 
+fulfill customer orders safely, HR practitioners have actively developed TM strategies for FEW.
+Best practice examples
+Two examples of internationally operating market leaders in Germany show that both are affected by the above-mentioned changes 
+in Makro TM, although they are active in different fields. They developed elaborate, company-specific training programs for FEWs, 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+5 
+
+[[page 6]]
+which show the relevance of this group for organizational success and the need to build up competencies for the companies´core 
+operations: 
+(1) The multinational company Coppenrath & Wiese produces frozen bakery products with approximately 3.000 employees and is 
+the market leader in Germany with a turnover of 520 million euros. Despite automation in a modern production environment, 
+there is a growing need for personnel, coupled with a shortage in the labor market. This primarily affects so-called “cornerstone 
+jobs,” i.e., frontline employees in production, who need company-specific knowledge and experience to consistently produce 
+cake batter at a high-quality level. Since the labor market cannot provide the necessary skilled workers and there is no suitable 
+apprenticeship in the VET system available, the human resources department has designed an internal qualification program for 
+blue collar employees and has successfully implemented it for several years. The most important components of the program 
+include:
+(1) Training in theoretical basics by internal experts,
+(2) Practical guidance by experienced practitioners who act as mentors in various departments during the participants’ progression, 
+and
+(3) Prior selection and training of mentors to enable them to pass on their often implicitly acquired long-standing expertise.
+A large portion of the participants have no formal education; many have a migration background and challenging life circumstances. The positions filled through the qualification process are crucial for the company’s success and must be filled with staff 
+working conscientiously and competently (personal information from the HR development manager at Coppenrath & Wiese).
+Similar examples can be found across a wide range of industries and companies. They highlight the complexity of operational 
+processes and the evolving nature of the German labor market. The roles that have to be filled are neither typical specialist nor (top) 
+management positions in the traditional sense, which means they receive little attention in literature on TM. 
+(2) The Rosen Group is a leading worldwide supplier of cutting-edge technology solutions. The company, with approximately 
+4000 employees and serving more than 120 countries, provides risk assessments and reports for oil and gas pipelines to ensure 
+safe and efficient operation. For this data-driven business, the company needs data evaluators. These employees are the 
+bottleneck of the company because they monitor “mountains of data” collected from magnetic, geometric, ultrasound systems 
+to identify any anomalies that could indicate damage. The job requires software skills, analytical skills for a correct understanding of the data, and the ability to work a full shift in front of a computer screen. Therefore, the company is looking for 
+employees with “eagle eyes” as well as a high degree of concentration, conscientiousness, and attitude of responsibility because 
+mistakes may have drastic consequences for the environment (Rosen Group, 2024). Winning and integration of talent for this 
+field is challenging because there is not only one specific university degree or apprenticeship that qualifies candidates for this 
+position. To ensure sustainable competitive advantage in this field, the company invested heavily in HRM systems and practices 
+to build up international recruiting and a specific onboarding process which includes a four-months training program for new 
+employees from diverse educational and international backgrounds and additional eight months of learning before candidates 
+are able to work independently. The data evaluation team comprises around 200 employees, mostly migrants from 38 nations, 
+with a wide variety of previous knowledge and qualifications. Some have a technical qualification and a university degree but 
+there are also some employees with a different educational background.
+Both companies address challenges of scarcity in today’s labor market in Germany which they expect to rise in the near future with 
+the retirement of the Baby Boomer Generation (Eissel, 2021; Schuler et al., 2011a). The training programs aim to build competencies 
+for job profiles that are crucial for the company’s success but generally receive little attention from the public or researchers. The target 
+group is highly diverse and includes many migrants, often requiring additional support to address individual or cultural challenges. 
+Experienced in-house experts who carry out the activities themselves (Coppenrath & Wiese) or have done so in the past (Rosen) act as 
+trainers and share their experiences. The primary goal is to fill positions in the core business for the long term, without focusing on high 
+potentials or management trainees for future leadership positions. These programs are designed with a more inclusive mindset, 
+avoiding elitist tendencies, and not reserving special recognition or membership in exclusive pools for participants. Both approaches 
+promote a culture of equal opportunity, where employees are valued for their competencies and potential contributions to the 
+company, regardless of their background or career trajectory.
+3.3. Digital transformation
+The impact of digitalization, including AI, on labor markets and workplaces has been discussed for decades. AI as a complex and 
+rapidly evolving field with little empirical HRM insights to date is characterized by ambiguities, particularly when it comes to changes 
+in job design (B¨ohmer & Schinnenburg, 2023). Research into automation, robotics, digitization, and digitalization indicates that many 
+routine tasks in manufacturing have been automated, contributing to a decline in traditional production jobs and a corresponding shift 
+toward service occupations in the US (Frey & Osborne, 2017). For service occupations, the authors assumed that especially “low-skill 
+workers will reallocate to tasks [ …] requiring creative and social intelligence” (Frey & Osborne, 2017, p. 269), reflecting a significant 
+shift in the types of skills in demand. However, the effects of digitalization and AI aren’t confined to blue-collar roles. More recent 
+developments and tools, especially in generative AI, are beginning to affect white-collar employees in the services and lower management roles (Brynjolfsson et al., 2023; Frey & Osborne, 2023). One of the promising fields is HR analytics, which may significantly 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+6 
+
+[[page 7]]
+change the future job design of typical roles in HRM, even so the field is in an early stage of development (Fernandez & Gallardo- 
+Gallardo, 2021). Current projects of MNCs are e.g. implementing advanced HR analytics tools that promise to 
+• predict with Big Data insights how job roles and skills in an organization evolve and which skills for which role tend to be more 
+important for the future using scenarios including the strategy of the company, therefore
+• identifying organizational and individual skill gaps,
+• helping to build critical skills with the integration of tutorials and other learning opportunities, and
+• by providing employees on their devices with their individual skills profile, including suggestions for further development through 
+integrated trainings and information about suitable projects and job vacancies in the organization (HRForecast, 2024).
+This example shows that the fast development impacts core tasks of HRM and TM: The tools enable a high level of transparency for 
+the individual employee and highlight development opportunities - without the need for a talent manager to be actively involved in the 
+creation of a program. Instead, HR managers job roles will be augmented by the interaction with different systems, leading to changed 
+competence requirements, which have to be explored yet (B¨ohmer & Schinnenburg, 2023). However, it seems logical that talent 
+managers will need more AI and HR-Analytics skills in the future.
+Other tools also replace or augment job roles in HRM and other fields. One example is the AI video platform Synthesia, which 
+enables the rapid production of onboarding videos and virtual training courses, allowing users to select avatars, language and even 
+accents without requiring technical expertise (Synthesia, 2024). These platforms are designed with a high level of user-friendliness, 
+making it easy for HR teams to create professional training content quickly. The rapid development of generative AI tools is 
+driving a new form of augmentation that combines human capabilities with AI technology, leading to enhanced performance and the 
+creation of new job roles and job designs, but also replacing tasks (B¨ohmer & Schinnenburg, 2023).
+TM is affected by this development in two ways: It changes the HRM tasks and roles but at the same time requires to anticipate the 
+fast adaption of AI tools in job roles of other departments. Fast AI adaptation is likely in virtual office settings, such as mass customer 
+service (Frey & Osborne, 2023) with most productivity gains anticipated in fields like customer service, marketing and sales, software 
+engineering and R&D, therefore impacting knowledge work much more than others (Chui et al., 2023). Moreover, Bamberger et al. 
+(2023) predict that AI-enabled customer service will mature quickly, leading to fully customer-centric AI assistants with decreasing 
+human oversight over time, which may limit employees to handling premium services - augmented with AI support. Generative AI can 
+streamline various analytical tasks, support knowledge work requiring thoroughness and accuracy, and expedite coding software, 
+potentially impacting high-profile roles in industries like finance, law, and consulting (SHRM & The burning glass institute, 2024). 
+Interestingly, blue-collar workers may be less likely to be replaced by generative AI compared to earlier stages of automation.
+These examples illustrate the significant impact of generative AI for office workers and their evolving roles, with the potential to 
+boost productivity while simultaneously reducing staff needs (B¨ohmer & Schinnenburg, 2023; Felten et al., 2021). Conversely, the 
+anticipated rising demand for premium goods and services could lead to increased demand for FEWs.
+This aligns with the World Economic Forum’s expectation (World Economic Forum, 2023) of a structural labor market churn, 
+characterized by a mix of emerging job and declining jobs. As digitalization advances, with generative AI becoming widely implemented, it brings changes that were previously unprecedented. Key positions that once held high value may be augmented by AI, 
+resulting in reduced staffing needs for roles that were traditionally at the core of exclusive TM. Conversely, the demand for FEWs might 
+increase, both in quantity and quality, indicating a shift in focus toward relevant future skills. This could include a greater emphasis on 
+self-efficacy skills, adaptability, and other competencies required to meet the evolving demands of premium goods and services.
+3.4. Migration
+Immigration policies to attract highly skilled migrants are widely discussed as a solution to address the shrinking workforce (Eissel, 
+2021). For example, estimates for Germany indicate a need for 400.000 migrants per year (Gerber & Winters, 2023). The country has a 
+long tradition of integrating migrants and refugees into the labor market. In the 1960s, active recruitment from Southern Europe and 
+Turkey helped the German economy while reducing unemployment and increasing remittances to the workers´countries of origin. 
+Although the original goal was to attract temporary workers, known as “Gastarbeiter,” who would later return to their home countries, 
+many of these workers stayed in Germany and brought their families. In the 1990s, migration to German was driven by ethnic German 
+migrants from Eastern European countries and refugees from Yugoslavia. This was followed by increased migration and labor mobility 
+due to the European Union’s policy of free movement for workers and its Eastern enlargement (Samper & Kreyenfeld, 2021). The 
+refugee crisis in 2015 led to the highest number of migrants in Germany compared to other EU states (United Nations, 2020), challenging the country’s infrastructure, raising questions about integration, and fueling the rise of nationalism (Fasani et al., 2020). Since 
+2022, the influx of around 1.14 Mio Ukrainian refugees into Germany (Statista Research Department, 2024) has caused further 
+shortages of housing, child care and educational support in schools. Despite Germany’s long history of integrating migrants, the 
+successful integration of refugees into the labor market and the overall society has been challenging.
+The current situation has significant implications for companies´TM in Germany, with two key phenomena emerging:
+Whereas the VET system could serve as ideal pathway to integration into skilled professions and the German society and employers 
+in Germany could benefit from young migrants as apprentices – especially for frontline and essential professions – the barriers are high 
+(Bergseng et al., 2019). In most migrants’ countries of origin, vocational education lacks prestige, leading to limited interest in 
+pursuing this pathway. Additionally, there’s often an underestimation of the requirements for vocational training in Germany, 
+including proficiency in the German language and a basic level of school education. These factors contribute to high dropout rates 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+7 
+
+[[page 8]]
+among apprentices with migration backgrounds, posing challenges for companies seeking to cultivate a skilled workforce through VET 
+(Bergseng et al., 2019). The organizational talent pipeline faces several challenges when integrating apprentices with diverse backgrounds. Migrant apprentices often struggle with language and skill requirements, creating a significant hurdle for completing the 
+three-year vocational training period, despite high educational aspiration. The HR manager of a medium-sized family business in steel 
+construction stated: “We have to act as social workers to increase the probability of apprenticeship success” (personal statement to the 
+authors). This sentiment reflects the additional support and resources needed to ensure apprentices can meet the program’s demands 
+and successfully transition into skilled roles.
+We agree with Lazarova et al. (2023) that different barriers faced by migrants present a significant challenge for TM in organization, largely because traditional practices assumed a more homogenous workforce. The case of Germany illustrates that migrants can 
+be a valuable resource that has yet to be fully recognized by TM research (McNulty & Brewster, 2019). Migrants often occupy FEW 
+roles, both high and low skilled, and face specific challenges such as occupational downgrading (Lazarova et al., 2023). Moreover, 
+migrants in low-skilled positions encounter additional hurdles, as research indicates that access to training and development opportunities remains limited (Heisig et al., 2024), presenting a double barrier for those without formal educational qualifications. Given 
+the critical role migrants play in many industries, research on integrating migrants into the organizational workforces and TM remains 
+underdeveloped.
+4. Re-focus of TM: integration of FE workers
+It can be concluded that there are opportunities for TM to integrate these different megatrends and areas of research, recognizing 
+the broader societal changes, educational politics, the impact of generative AI, and migration. The institutional context – such as the 
+VET system in Germany – is an additional crucial framework that shapes the Makro TM in which organizations operate. FEW is gaining 
+importance, as the interplay of the forementioned aspects leads to a shortage of these employee groups that have often been overlooked 
+in TM research. The case of Germany exemplifies the transformation, highlighting the need for scholarly attention. Similar challenges 
+regarding the scarcity of FEWs and migration are also being discussed in other countries, such as Switzerland (Steck, 2024) and the UK 
+(Ridgway, 2019). However, the different institutional framework, including the education system, e.g. the high proportion of vocational training in Switzerland, create different conditions for organizational TM (World Economic Forum, 2017).
+Organizations function as complex systems within their cultural and institutional context, requiring consistent and reliable performance at every level. Many organizations rely heavily on FEW and need to gain talent for leadership positions in lower and middle 
+management from within their rank. TM research could benefit from a deeper understanding of the specific context and business model 
+of an organization to gain insights into the complexity of the company’s performance and the needs of its employees (Branham, 2005). 
+Today’s diversity among FEWs, driven in part by migration and demographic changes, presents both challenges and opportunities for 
+TM. The varied backgrounds and experiences of these workers can complicate onboarding, leadership, and retention management. Yet, 
+this diversity also offers an opportunity to identify and nurture hidden talent, as heterogenous teams may bring a broader range of 
+skills and perspectives (Lazarova et al., 2023).
+5. Research and practice implications
+The phenomena indicated above illustrate the theory-practice gap. This gap results not only from an overemphasis on the small 
+group of top talent in TM research, but also from the discussed megatrends and societal challenges that are not sufficiently accompanied by Makro TM. Therefore, HRM practitioners have to develop context- and company-specific TM solutions – often for FEWs - to 
+ensure the functioning of the core tasks in the organization. We highlight three key implications as research opportunities to tackle 
+these underdeveloped topics and to narrow the gap between HR practice and research priorities: 
+(1) Real world phenomena and megatrends are an important framework for a future-oriented and inclusive TM research. 
+TM can benefit from integrating critical phenomena and megatrends, focusing on real-world challenges facing societies 
+and organizational HRM, thereby enhancing the relevance of research (Doh, 2017) and acknowledging the significance of 
+context (Beechler & Woodward, 2009). Social changes, e.g. demographics and technological innovations, including AI, have 
+changed skills requirements and key positions and call for more inclusive approaches. HR practitioners already respond to these 
+challenges - as in the two examples above described - by developing company-specific programs for target groups that have been 
+largely neglected in the scholarly discussion. Further, the examples show, that even in Germany – with high institutional 
+support from a largely tax-funded educational system – separate training programs for FEWs are necessary. A stronger focus on 
+applied and qualitative research, e.g. using case study research methods and focusing on TM challenges in countries with less 
+institutional support, may help to bridge the gap between scholars and practice.
+(2) FEWs gain importance for organizational success and TM research. 
+Organizational complexity and the underestimated relevance of FEWs require a shift in the TM mindset: Instead of mostly 
+emphasizing the contributions of high potentials and knowledge workers as well as concentrating on talent pipelines into top 
+management positions, TM can address current challenges in a future-orientated way. The cases of Coppenrath & Wiese and 
+Rosen exemplify this differentiated focus on traditionally overlooked strategic positions in the HR architecture, aligned with 
+business strategy. Both cases demonstrate that organizational complexity demands skilled employees with specific company 
+knowledge at all levels, and that labor market scarcity can drive a rethinking of traditional TM strategies. They also challenge 
+the focus on unique skills and the conventional classification of strategic value in the human capital approach (Lepak & Snell, 
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+8 
+
+[[page 9]]
+2002). While knowledge work is important, it may not be the sole determinant of organizational success for current and future 
+labor markets. Instead, a holistic view on talent in the company is advocated, as argued by Ulrich. This perspective requires 
+competence, commitment, and contribution without restricting these competencies and traits to management positions and 
+high potentials (Ulrich, 2006). If the structural shift in the labor market requires higher qualitative and quantitative FEW needs, 
+HRM has to develop FEWs in future skill sets which are often business- or even company-specific. These challenges call for a 
+context-specific and inclusive understanding of TM. Creating customized training and developing approaches for different 
+groups can build up the necessary competencies and foster loyalty to the employer. This approach aligns with the RBV concept 
+of core competencies that are difficult for competitors to replicate, contributing to sustainable business success. 
+Researchers can gain valuable insights and relevant business competencies by engaging with current issues in HR, thus 
+improving the impact of TM research on overcoming societal and organizational challenges. Organizational learning approaches, emphasizing collaborative and system-wide learning, may offer promising research avenues, providing an alternative 
+to individual performance-based systems. These approaches encourage a broader perspective on talent development, aligning 
+with the need for adaptability and resilience in a rapidly changing labor market.
+(3) A future-orientated TM research has to consider the fast development of generative AI. 
+The rapid advancement of generative AI and the scarcity of empirical research in HRM and people analytics indicate a need 
+for a fresh focus. It’s essential to understand the impact of new AI-based systems and tools on HRM practices, including how 
+these technologies influence job design and workforce skill development (B¨ohmer & Schinnenburg, 2023). Current research 
+predicts that white-collar and office jobs are particularly susceptible to changes brought on by generative AI, which could 
+diminish their significance, while FEW will require more attention for many business models. We contend that research collaborations with (a) HR analytics companies that develop tools in this field and (b) organizations that integrate these tools are 
+crucial to build the skills that are urgently needed for practitioners and scholars alike. Again, case study research designs or 
+monitoring use cases of AI in HRM can be fruitful research methods. The evolving domain of AI-Analytics for TM is poised to 
+gain prominence as data-driven HR practices become more integral to workforce management.
+6. Framework for a future-oriented inclusive TM
+Building up on the aforementioned theoretical principles of the RBV for sustainable competitive advantage in complex social 
+systems (Bowmann & Hird, 2014), the ideas of workforce differentiation (Lepak & Snell, 2002), and taking into account the practical 
+implications of the discussed megatrends with their impact on HRM, we propose a framework for a future-oriented inclusive TM.
+The results above indicate that workforce differentiation in TM should focus less on strategic value because (1) value & key 
+Fig. 1. Future-orientated inclusive TM Framework. 
+Source: authors own creation
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+9 
+
+[[page 10]]
+positions may rapidly change due to AI and other megatrends und (2) this approach automatically leads to the exclusion and 
+devaluation of most employees. In line with the critical voices concerning the dominant exclusive approaches (Pfeffer, 2001; Swailes & 
+Downs, 2014), scarcity of so far neglected groups of employees and the meaning of perceived organizational fairness for retention (van 
+der Vaart et al., 2015), a future-oriented inclusive TM should focus more on scarcity of skills on all hierarchical levels and predicted 
+ambiguity of changes for sustainable competitive advantage. Considering the higher diversity of employees and different needs for skill 
+development, TM policies and practices need more differentiation concerning individual and organizational learning. Consequently, 
+Figs. 1 indicates four relevant employee groups along the range of (a) scarcity and ambiguity of predicted skills and (b) job profile 
+changes.
+For employee groups with skills that are well-known and scarce at the labor market, e.g., FEWs for many organizations, with low 
+predicted changes in their job profiles in the future (nurses, floor layers and truck drivers may be typical examples here), tailormade 
+and company-specific programs help to qualify employees, as illustrated in the examples above (Quadrant 1). However, for an inclusive TM group-based training must always consider the different prior knowledge of the participants, e.g. due to migration 
+background, various educational experiences and language skills, so that individualized components are important for a successful 
+qualification.
+If the required skills are in short supply on the labor market, but the forecasts assume that there will be significant – unclear - 
+changes in job profiles in the future (Quadrant 2), traditional programs are too rigid. In this case the strategic goals of the organization 
+may serve as guidelines for TM approaches which encourage organizational and experimental learning. Many office and creative jobs, 
+which can be done remotely, will be affected by generative AI tools (Frey & Osborne, 2023) und may fall into this category. Up to now, 
+it is unclear whether the augmentation of AI and human work leads to enrichment or impoverishment of job profiles (B¨ohmer & 
+Schinnenburg, 2023), leading to uncertainty and exploration in ongoing projects of digitalization.
+Low scarcity of skills and employees on the one hand and the prediction that skill requirements won’t change much (Quadrant 3), 
+doesn’t call for TM action. In this case, an inclusive mindset and organizational fairness focuses on good working conditions and 
+inclusive leadership (Veli Korkmaz et al., 2022), which may be covered by HRM in general. However, this situation may change 
+significantly with the retirement of many baby boomers in western industrialized countries, so that this field may be declining in some 
+contexts and – at the same time – comprise a significant proportion of employees in others, e.g. with high rates of unemployment. In 
+both cases an increasing demand in other business units can offer options for committed top performers, if they are identified and 
+developed accordingly.
+The need for even more individualized TM occurs in Quadrant 4. If the skills of staff in a department are easily available on the labor 
+market but job profiles are predicted to change extensively or are even no longer needed, e.g. due to AI tools, an inclusive mindset is 
+about encouraging workers early to develop further. This approach helps workers to stay employable and take on more promising roles 
+in the future. It not only gives proof of trustworthiness as employer but also is expected in several country contexts, e.g., Germany, with 
+a strong labor law.
+This framework can help to reduce the theory-practice-gap, opens up new research avenues, and gives practitioners orientation in a 
+rapidly changing environment. Therefore, for practice the framework implies that HR – based for the company-context – can identify 
+the relevant quadrants and develop context-sensitive TM concepts that foster competitive advantages in challenging labor markets.
+7. Limitations
+This research has several limitations. Whereas the wide range of literature in the field of TM showed the clear dominance of 
+exclusive TM, the usage of Google scholar might have affected the results. By using a phenomenon-based approach for the analysis of 
+relevant megatrends which impact organizational TM, we focused on Germany as a Western industrialized country that is particularly 
+affected by demographic challenges. Other contexts would set different priorities when discussing important megatrends for organizations and society. However, the aim of the study is to demonstrate the relevance of previously neglected employee groups in TM 
+research, whose increasing scarcity threatens business models. The suggestion of a future-orientated inclusive TM is intended to 
+broaden the perspective and to consider context-specific TM to a greater extent.
+8. Conclusion
+This article indicates that FEWs have gained importance but have mostly been overlooked in TM research. Instead of primarily 
+focusing on high potentials who are on a trajectory toward leadership positions, the increasing complexity of business processes and 
+new labor market scarcities suggest a need for a more holistic and inclusive approach to TM. Company-specific processes and programs 
+that enable organizational learning may be more valuable and difficult to imitate according to the RBV (Barney et al., 2001). 
+Workforce differentiation can be useful in addressing the varied needs of different employee groups, but it has often led to an overemphasis on a selected few on their way to the top, marginalizing and demotivating others, especially those at lower hierarchical 
+levels. During the baby boomer era, the abundance of these workers made a productivity-based, transactional employment mode seem 
+justifiable (Lepak & Snell, 2002). However, many labor markets are facing scarcities today, and societal dynamics are evolving. A 
+critical implication is that societal changes, along with megatrends and the rapid development of Artificial Intelligence (AI), underscore the need for a closer relationship between TM research and practitioners. The proposed framework for a more future-oriented, 
+context-specific and inclusive TM addresses important challenges of HR practitioners. It also includes the perspective of predicted 
+changes in skill requirements, not only for the target groups of TM in organizations, but also for TM managers, who should develop 
+relevant HR analytics skills.
+H. Schinnenburg and N. B¨ohmer Human Resource Management Review 35 (2025) 101090 
+10 
+
+[[page 11]]
+A promising route for future research could be to explore the different quadrants in the suggested framework of TM and compare 
+TM practices in different contexts. Case study research, especially in non-Western countries and contexts, would be a way to take on 
+real-world challenges, provide practical insights, and to increase the relevance of TM research for practice, and to help bridging the 
+theory-practice-gap.
+Declaration of competing interest
+None.

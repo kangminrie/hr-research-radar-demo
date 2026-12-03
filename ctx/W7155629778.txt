@@ -1,0 +1,930 @@
+[[page 1]]
+https://doi.org/10.1177/01708406261447714
+Organization Studies
+2026, Vol. 47(10) 1579 –1604
+© The Author(s) 2026
+Article reuse guidelines: 
+sagepub.com/journals-permissions
+DOI: 10.1177/01708406261447714
+www.egos.org
+On Caring Against: A feminist 
+political and spatial account 
+of how care builds and sustains 
+resistance
+Nela Smolović Jones1 , Owain Smolović Jones2 , 
+and Caroline Clarke1
+Abstract
+Although an ethics of care is increasingly recognized as offering an alternative set of values and 
+practices to organizations significantly shaped by neoliberal and patriarchal norms, its proponents 
+have yet to contend with how care can help overcome the hostile contexts within which it usually 
+operates. This study explored the political role of care in catalyzing and sustaining resistance 
+to careless organizations. In doing so, it theorizes the concept of caring against, enriching 
+understanding of how care can be a means and an end, building and enhancing resistance to 
+achieve caring outcomes. We approach this challenge as a tangible and material one—practices 
+of care enacted by and between bodies that build and sustain resistance in work, home, social, 
+and transit spaces. Conceptually, we drew on feminist organization studies’ accounts of care 
+and space, further deepening insight into their embodied dimensions through the theory of Sara 
+Ahmed. Empirically, we built the concept of caring against through a qualitative study of hospitality 
+workers who unionized and organized for strike action, allowing insight into mobilizations with 
+and for care in an industry where patriarchal norms are dominant and abuse of women workers 
+commonplace. We posit the caring against concept as comprising four practices that deploy care 
+to engender and, subsequently, sustain resistance: shaping carelessness, absorbing care, interstitial 
+politicizing, and fortifying defiance. The study enables future theorization of care within organization 
+studies as an active political force that does not merely survive carelessness but holds the capacity 
+for mobilizing organizational alternatives that may challenge it.
+Keywords
+critical discourse analysis, ethics of care, feminism, gender/diversity, hospitality, power, space
+1The Open University, Milton Keynes, United Kingdom
+2Durham University, Durham, United Kingdom
+Corresponding Author:
+Nela Smolović Jones, The Open University, Milton Keynes, MK7 6AA, United Kingdom. 
+Email: nela.smolovic-jones@open.ac.uk
+1447714OSS0010.1177/01708406261447714Organization StudiesSmolović Jones et al.
+research-article2026
+Article
+
+[[page 2]]
+1580 Organization Studies 47(10)
+Introduction
+Our world is scarred by a lack of care for others, driving wealth inequalities, worsening working 
+conditions, and eroding welfare provision (Chatzidakis et al., 2020; Stovell et al., 2024). In 
+response, scholars of organization studies have embraced an expansive ethics of care to address the 
+complex needs of life (Fotaki, 2023; Fotaki et al., 2020). Crucially, research has shown that 
+employees still provide care in adverse contexts (e.g., ones marked by low pay, insecure contracts, 
+abusive customers, and instrumental working cultures), ameliorating if not overcoming them 
+(Alacovska & Bissonnette, 2021; Antoni et al., 2020; Huber & Knights, 2023; Johansson & 
+Wickström, 2023; Reeves & Bristow, 2024; Wickström et al., 2025). However, despite detailing 
+the values, practices, and compensatory role of care, existing research has not examined how care 
+can be mobilized to support substantive resistance to hostile conditions. The ends of care appear 
+well defined, whereas its deployment as a means to those ends remains underexplored. 
+This study contributes by theorizing about caring practices that provide workers with the 
+strength to resist oppressive workplaces. We adopted a materialist focus on care (e.g., Wickström 
+et al., 2025), exploring how care is informed, and limited by, tangible working conditions. 
+Materiality shapes what is possible, setting limits for how bodies, objects, and spaces coalesce to 
+inhibit or enhance care (Gherardi & Rodeschini, 2016). Our materialist approach foregrounds the 
+spatial (Riach & Wilson, 2014; Shortt, 2015; Tyler & Cohen, 2010) to show how embodied work 
+experiences are embedded within, and produced through, wider material configurations. Attending 
+to space “draws the various materialities . . . together” (O. Smolović Jones et al., 2025, p. 828), 
+allowing analysis to move outward from the intimate positionality of bodies (Ahmed, 2006, 2014) 
+to the geographic relations that organize and constrain them. This view sees space as contingent, 
+whereby “human embodiment, appropriation and contestation . . . challenge the intentions and 
+designs built into architectures and workspaces” (Ratner, 2020, p. 1513). Rather than treating space 
+as fixed, locked in through multisited geometry (e.g., big finance determining norms in hospitality), our approach conceives it as open ended (Chatzidakis & Shaw, 2018; Ratner, 2020, p. 1513), 
+where embodied interventions may disrupt and remake material configurations of space. In this 
+regard, care holds potential for animating space, and its underlying relations, differently.
+This conceptual positioning prompts two overlapping research questions: “How does care 
+emerge through spatial struggles within careless contexts?” and “How does care catalyze and sustain resistance among workers?” We approach care as essential for life to sustain itself and flourish 
+(Hales & Tyler, 2022; Held, 2006; Tronto, 1993, 2013)—“There is no life without care” (Segal, 
+2023, p. 1). We adopt Fisher and Tronto’s (1990, p. 40) expansive definition of care as an “activity 
+that includes everything that we do to maintain, continue, and repair our ‘world’ so that we can live 
+in it as well as possible,” which distinguishes care as both practice and value. Furthermore, Fotaki 
+et al. (2020, p. 4) provided a definition of care as a “relational practice that aims at addressing 
+concerns for another person’s needs,” emphasizing how care concerns being responsive to a tangible other. Throughout we refer to care that helps to resist carelessness, defined not as the “mere 
+absence of care” but as “organized”—the “production of insensitivity to, and marginalization of, 
+others’ needs” (Wenzel, 2025, p. 676). Such “organized carelessness” (Wenzel, 2025, p. 675) is 
+informed by socioeconomic norms of “profit maximization” (Wenzel, 2025, p. 678) and patriarchy. 
+By resistance, we mean “a politically purposive project of insubordination to management that is 
+designed to endure, despite uncongenial organizational contexts of neoliberal transformation” 
+(Sanson & Courpasson, 2022, p. 1697). This view of resistance emphasizes opposition that is 
+intentional, targeted, and capable of persisting through time.
+Empirically, we explored workers’ experiences in the U.K. hospitality industry, drawing on 
+qualitative data predominantly from women employed by three chain businesses: a pub, a fast-food 
+
+[[page 3]]
+Smolović Jones et al. 1581
+eatery, and a restaurant. Hospitality spaces offer a suitable context because they are marked by 
+carelessness, dominated by patriarchal norms (Morgan & Pritchard, 2019) and neoliberal logics, 
+whereby “care is devalued, invisibilised” (Holmes & Newman, 2026, p. 7). Our workers defied this 
+orientation, caring for one another, unionizing, and taking industrial action.
+Drawing on empirical data and feminist organizational research (Ahuja & Weatherall, 2025; 
+Antoni et al., 2023; Fotaki et al., 2020; Hales & Tyler, 2022; Johansson & Wickström, 2023; 
+Riach & Wilson, 2014; Shortt, 2015; Tyler & Cohen, 2010; Wasserman & Frenkel, 2015), our 
+study makes the spaces of care and carelessness tangible, exploring how bodies in everyday 
+spaces enact care to build and sustain resistance against the careless. To enrich our reading of 
+care, we engaged with the scholarship of Sara Ahmed, important in developing a geographic 
+understanding of the feminized and minoritized body in space (Ahmed, 2006, 2014). We foreground her notion of orientation (Ahmed, 2006, emphasis added), enabling analysis of how the 
+body is implicated in space, incentivized to respond, and move in certain ways depending on its 
+relation to power. Ahmed’s orientation helped us understand how some bodies are privileged in 
+space, whereas others are “impressed” upon (Ahmed, 2006, p. 9). Ahmed’s theorizing shows how 
+intimate bodily experiences coproduce broader gendered and spatial relations. From this basis, we 
+engage with Ahmed’s notion of care (2010, 2017, 2023, 2025), which concerns how bodies hold 
+open possibilities for novel spatial emergence. 
+Our main contribution is to introduce a collection of practices we term caring against—care 
+that enhances and sustains capacities to resist careless workplaces, those characterized by “insensitivity” and “marginalization” (Wenzel, 2025, p. 676). We theorize four spatial practices of caring 
+against that move workers from subservience to resistance. First, shaping carelessness constrains 
+spatial possibilities, prompting limited forms of self-care, which are retrospectively drawn on as 
+inspiration for more politicized care. Second, absorbing care shows how workers dyadically adopt 
+allocations of care delegated by the state and employers, developing resilience in the process. 
+Third, interstitial politicizing reorientates spaces to foster collective caring relations and prepare 
+for dissent. Fourth, fortifying defiance sustains resistance with collective and open care.
+Within our overarching contribution, we identify three secondary contributions. First, our 
+study advances care scholarship by conceptualizing caring against as political, that which 
+“disrupt[s] foundational assumptions about meaning and status” (Smolović Jones et al., 2021, 
+p. 1751). Caring against, distinctively, can only be understood from within and in opposition to 
+oppressive power configurations at work. Second, we show, through a spatial approach, the 
+tangible practices involved in using care to attain care. To date, the literature has offered insights 
+into how care may offer a different set of values (e.g., Fotaki, 2023) than those valorized by 
+neoliberalism, but such alternatives can seem abstract when not connected to the struggles 
+involved in attaining caring outcomes. For example, the literature acknowledges that possibilities for care have been restricted and economically devalued by treating care as a private issue 
+for individuals and families (Stovell et al., 2024) rather than as a matter for public provision, 
+deliberation, and contest. Tronto (1993, p. x) therefore identified the “boundaries” between 
+public and private spheres as targets to be contested yet treated boundaries as “metaphor,” 
+implying a need to dispute them intellectually and morally. Although undoubtedly important, 
+something is lost through the metaphorical and abstract—sight of the actual material spaces, 
+boundaries, and relations that produce and reproduce how care is practiced and subdued. Third, 
+we enrich understanding of the interplay between care and resistance, arguing that while care 
+can catalyze and sustain resistance, its ethical “promiscuity” (Chatzidakis et al., 2020, p. 33) 
+ultimately exceeds resistance through its defiance of instrumentalization—animating spaces 
+with possibilities for more egalitarian relations.
+
+[[page 4]]
+1582 Organization Studies 47(10)
+A Political Account of Care
+We now review the literature situating an ethics of care as a political practice and accomplishment. 
+Feminist scholars have seen it as a practice and value that places one’s relationship with the “needs 
+of the particular other” (Antoni et al., 2023, p. 645; Branicki, 2020) as the primary consideration. 
+Values and practice merge as the other’s needs supplant more universal and disembodied rules of 
+morality (Held, 2006; Tronto, 1993), for example, when a restaurant worker feeds a struggling colleague despite organizational rules to maximize profit prohibiting it. Thus, an ethics of care can 
+only “emerge” through practice (Johansson & Wickström, 2023, p. 320; Kateb et al., 2025).
+For Fisher and Tronto (1990), the relationship between values and practice could be identified 
+through phases of care that begin in the personal and transition to the relational and reciprocal 
+(Johansson & Wickström, 2023). Tronto (2013) later added a democratic phase—“caring with”—
+where the political emerges as people deliberate and negotiate their collective caring needs, cultivating democratic values of “plurality, communication, trust, . . . respect, . . . [and] solidarity” (p. 
+35). Although this theorizing enables sight of the political destination of care, it does not elaborate 
+on the political process of arriving there, particularly salient within careless contexts.
+Organization studies research has helped to situate the political problem and project of care. In 
+contemporary workplaces, hyper-individual neoliberalism demands a “rejection of vulnerability . . 
+. shedding collective responsibility for the marginalized and denying any obligation to provide 
+elementary care to various ‘others’” (Fotaki, 2023, p. 10; see also Antoni et al., 2020; Hultin et al., 
+2022). Such positioning complements Wenzel’s (2025) conceptualization of carelessness as an 
+organized accomplishment. In opposition to neoliberalism, the larger political project is cultivating 
+a responsive and democratic form of care across all spheres, enabling a “flourishing of life” 
+(Chatzidakis et al., 2020, p. 5) through its “special emphasis . . . on . . . justice, equality and freedom” (Johansson & Wickström, 2023, p. 321).
+Furthermore, scholarship within organization studies has clarified the political contestations that 
+inform how care is allocated (Antoni et al., 2020; Au & Stephens, 2023; Heath et al., 2025), which 
+is critical due to the finite nature of organizational resources. The distribution of caring responsibilities—within societies and organizations—is therefore a political matter concerning who provides 
+care and when (Kateb et al., 2025) as well as how care is materially valued (Chatzidakis et al., 2020; 
+Segal, 2023). These decisions are underpinned by hierarchies of worth that normalize caring work 
+as poorly paid, largely conducted by women and minoritized groups (Reeves & Bristow, 2024), 
+perpetuating “domination and oppression” (Fotaki, 2023, p. 5; Wasserman & Frenkel, 2015). 
+Socioeconomic norms of carelessness are sustained through everyday organizational practices—for 
+example, delegating responsibility for mental health to employees in times of collective crises 
+(Heath et al., 2025)—but are rendered less visible through care allocation decisions being made 
+within the private sphere (Craddock, 2017; Segal, 2023; Stovell et al., 2024). 
+A political view also surfaces how workers proactively reallocate caring responsibilities in contexts of carelessness. By employing a variety of microstrategies, workers can “trick the clock” of 
+tightly scheduled organizations to carve out time for care (Antoni et al., 2023, p. 652). Reeves and 
+Bristow (2024, p. 825) termed these forms of mutual support “peer-care,” illustrating how restaurant workers responded to ethnic and racial hostility from customers in the absence of employer 
+intervention. Similarly, Johansson and Wickström (2023) explored how feelings of difference 
+regarding organizational norms can engender peer-care relations between those who diverge, 
+building solidarity. However, peer-care focuses on symptoms while leaving wider organizational 
+and societal carelessness undisturbed, a topic we revisit in our “Findings” and “Discussion.”
+Despite a growing recognition of how workers enact care within careless contexts, the adoption 
+of a political lens in studying care within organizations remains underdeveloped (Fotaki, 2023; 
+
+[[page 5]]
+Smolović Jones et al. 1583
+Reeves & Bristow, 2024). To enrich knowledge of how care may enhance resistance, more emphasis on material struggle is necessary. The study of a communal sauna in Finland by Wickström 
+et al. (2025) showed how material configurations foster and are shaped by care (see also Fotaki & 
+Harding, 2017; Gherardi & Rodeschini, 2016). However, the context of that study was an alternative organization within a broader capitalist landscape, meaning that it did not engage with the 
+dynamics of political struggle with and for care within careless spaces essential for securing livelihoods. Harding and Ford (2025) used a conceptual apparatus to show how the ability to care is a 
+matter of gaining a “power-to-care.” Such a contest is a collective and material accomplishment of 
+the feminine voice being heard through “the power of the mass” (Harding & Ford, 2025, p. 21), 
+which in our study may be equated to a collective body of workers.
+In summary, care is a useful notion for distilling other-orientated values and practices, particularly within careless settings. Research in organization studies has begun interpreting care in political terms, especially regarding allocation, yet has not brought a materialist focus to bear on how 
+care can be practiced within careless contexts to catalyze resistance.
+Spatial Perspectives on Care and Carelessness
+To inject a materialist emphasis on how care may catalyze and sustain resistance, we turn to notions 
+of space. We begin in feminist organization studies, showing how space is deployed as a means of 
+gendered control and how it is capable of being reconfigured and subverted in practice. From here, 
+we extend into Sara Ahmed’s geography-informed work, providing an account of how bodies may 
+reconfigure careless spaces.
+Organization studies increasingly have examined how “individual labour is experienced within 
+the spatial matrices of particular organizational contexts” (Riach & Wilson, 2014, p. 330). While 
+organizations can design space to limit worker agency, those spaces remain open to possibilities 
+shaped by situated dynamics (Chaudhry & Priola, 2025; Munro & Jordan, 2013), including workers reconfiguring them to foster dignity and resistance. Shortt (2015, p. 334) showed how workers 
+informally appropriate “liminal” spaces—lifts, stairwells, and toilets—transforming them into 
+“transitory dwellings” through everyday practices. Similarly, Zhang et al. (2008, p. 891) explored 
+how workers “occupy, dwell within, and struggle” against “hyper-organizational” spaces.
+Although studies have shown how space can be contested, they have paid less attention to its 
+gendered dynamics. Tyler and Cohen (2010, p. 179) revealed how “women’s perpetual Otherness” 
+plays out in organizational space, whereas Wasserman and Frenkel (2015) noted how design creates hierarchical, male-orientated spaces (see also Hirst & Schwabenland, 2018; Nash, 2018; 
+Weller et al., 2021). Gendering of space occurs via an ongoing “interplay between spatial control 
+and tentative resistance” (Tyler & Cohen, 2010, p. 187; see also Ahuja & Weatherall, 2025). Even 
+when “power and gender-class identities [are] forced on employees,” workers can expose and 
+resist space’s “non-neutrality” (Wasserman & Frenkel, 2015, p. 1502), the gendered body becoming a “site of complex power relations” (Bartos, 2019, p. 265), linking intimate experience with 
+spatial relations (Chatzidakis & Shaw, 2018). To deepen insight into how bodies, spaces, and care 
+intersect, we drew on the work of Sara Ahmed, who viewed the body as porous with space, shaping 
+how environments become care-full for some and careless for others. 
+Assisting us in interpreting and politicizing embodied experiences of care and carelessness is 
+Ahmed’s (2006, 2014) notion of orientation. Orientation is a tangible experience, one that helps us 
+“find our way in a world that acquires new shapes, depending on which way we turn” (Ahmed, 
+2006, p. 1). To be orientated is for the body to be “turned toward certain objects, those that help us 
+find our way” (Ahmed, 2006, p. 1). These are “orientation devices” (Ahmed, 2006, p. 4)—objects, 
+technologies, or bodies—that help us navigate caring and careless spaces. However, space is 
+
+[[page 6]]
+1584 Organization Studies 47(10)
+designed and experienced in ways that privilege some bodies over others: Certain bodies learn to 
+be “comfortable” in a particular space (Ahmed, 2014, p. 148). A privileged body “extends into 
+space” (Ahmen, 2014, p. 148), with the space made to reflect its preferences and needs. Such bodily spatial dynamics may not be readily apparent because orientation is often taken for granted, not 
+necessarily noticed unless withdrawn.
+Ease of orientation often relies on the unease of others, whose bodies are made subservient or 
+unwelcome. As Ahmed (2006, p. 9) argued, spaces “impress” themselves on bodies, leaving traces 
+that “reshap[e] the body[’s] surface,” with political implications. Less privileged bodies face disorientation “when extension fails” (Ahmed, 2006, p. 11) or must navigate terrains marked by careless objects, becoming habituated to such orientation. In Ahmed’s (2006, p. 66) terms, spatial 
+domination involves “straightening devices” that “keep things in line” and “hold things in place,” 
+eventually “naturaliz[ing] the normative” (Riach & Wilson, 2014, p. 334). 
+Ahmed’s theorizing also explored how bodies can defy spatial norms by being “out of place” 
+(Ahmed, 2006, p. 10), disorienting those accustomed to spaces being extensions of their bodies. 
+Bodies out of place may become “space invaders” (Puwar, 2005: passim), having a “queering” 
+effect on a space’s previously “straight lines” (Ahmed, 2006, p. 72). There are thus traces of an 
+emancipatory spatial project in evidence, whereby bodies entering and moving differently in 
+spaces where they are not the somatic norm can make the “world itself . . . appear on a slant, which 
+disorients the picture” (Ahmed, 2006, p. 66; Smolović Jones et al., 2025). As a result of such spatial uncertainty, “other objects” and relations “come into view” (Ahmed, 2006, p. 107) with more 
+emancipatory potential.
+Ahmed’s view of care is compatible with these embodied-spatial insights, involving a commitment to generating and maintaining contingent emergence. As bodies are “impressed” on (Ahmed, 
+2006, p. 9) to follow “straight lines” (Ahmed, 2006, p. 72) that narrow possibilities, care emerges as 
+enabling bodies to reorient despite such forces. Care concerns “opening up possibilities for being in 
+other ways, of being perhaps” (Ahmed, 2006, p. 223). This care is mobilized by “letting oneself go, 
+giving oneself over to something that is not one’s own” (Ahmed, 2010, p. 186) “so [that] others can 
+survive” (Ahmed, 2010, p. 304) to create a “support system,” allowing someone to “come up” and 
+be “held up” differently (Ahmed, 2017, p. 260). Core to this commitment to contingency is the 
+importance of preserving the “things that break off, the broken things,” which come to us with specific histories that must be responded to with “love and . . . care” (Ahmed, 2017, p. 266). Because 
+relations are interdependent, caring for the broken means also caring for a shared “future . . . embodied in the fragility of an object whose persistence matters” (Ahmed, 2010, p. 186).
+In summary, Sara Ahmed views care as a feminist and political practice rather than a private act. 
+Care disrupts institutional indifference by refusing to ignore harm, exposing the power structures that 
+determine who is deemed worthy of care while asserting collective responsibility for what is fragile 
+and broken. Ahmed’s theorizing makes care complementary to resistance, holding the potential to 
+disrupt systems that normalize carelessness, creating space for repair and alternative ways of coexisting. However, despite a rich account of care, distributed over several of her works, Ahmed has yet to 
+provide a thorough treatment of care spatially, a task we pursue through our findings.
+Research Design
+Hospitality in Context
+Despite its importance in facilitating sociality and enjoyment, hospitality remains one of the most 
+careless domains of work, typified by low pay, insecurity, and a “‘throwaway culture,’ where 
+employers treat workers as expendable and replaceable” (Zampoukos, 2021, p. 1730). In the 
+
+[[page 7]]
+Smolović Jones et al. 1585
+United Kingdom, hospitality is the “fourth largest” employer (Morgan & Pritchard, 2019, p. 38) 
+despite widespread use of part-time, zero-hours, and temporary contracts. Recently, “employers 
+have aggressively implemented a form of workplace fissuring, [in the form of] franchising,” resulting in a “growth in employment insecurity and a decline in wages and benefits” (Franco, 2017, p. 
+518), exacerbating an already “unsatisfactory context of domination” (Held, 2006, p. 30). One 
+effect has been the production of a new underclass of employees within a time–space context 
+where “work and leisure are everywhere and nowhere” (De Vaujany et al., 2021, p. 682). 
+The effects on hospitality workers are deleterious and unevenly experienced, with “gender disparities created by labour market discrimination . . . and patriarchy” (Calinaud et al., 2021, p. 680; 
+Derya Özdemir Kaya & Fotaki, 2023; Ren, 2021). The U.K. hospitality workforce predominantly 
+consists of women (Calinaud et al., 2021), although around 70% of decision-making roles are held 
+by men, with a gender pay gap of 11.4% (Colaianni et al., 2020, p. 32). The gendering of hospitality 
+work (Ren, 2021) is rooted in “conservative ideas of femininity” (Zampoukos, 2021, p. 1732), 
+where women are expected to perform work conforming to gendered stereotypes. Relatedly, women 
+often develop feminized skills of coping with and defusing violent situations (Riach & Wilson, 
+2014; Zampoukos, 2021). Given the range and frequency of these conditions and the industry’s 
+insecurity and vulnerability, we argue that workers (especially women and gender minorities) experience U.K. hospitality as a careless industry par excellence. This makes it an ideal site for gaining 
+a deeper appreciation of how care emerges to forge workers’ capacity to resist. 
+Research Setting
+This study focused on three groups of employees working for prominent hospitality businesses 
+(pseudonymized). QuickFood is a global fast-food chain operating a franchise and directly run 
+model, where tasks are regimented and technology is heavily used. After workers unionized and 
+took action, the company provided a pay raise. The second organization, Trad-Pub, is notable for 
+offering the ambience of a traditional British pub. After workers went on strike, the employer 
+announced pay concessions. The final organization, Smiles, is a restaurant chain. Smiles announced 
+that card tips would be taken from mostly female waiting staff and redistributed to other workers. 
+The workers took industrial action, winning concessions.
+Data Sampling and Collection
+In the first instance, we became friendly with Smiles’ workers through attending a picket line. We 
+had intended only to offer solidarity. However, the workers wanted their experiences shared with a 
+wider audience, which prompted this research project. We were subsequently connected with TradPub and QuickFood workers through snowball sampling, once trust had been established (Clarke 
+et al., 2024). Early conversations revealed significant commonalities: low pay, erosion of terms and 
+conditions, and gendered exploitation, with women experiencing notable ill-treatment from male 
+colleagues, managers, and customers. Workers across all three organizations often shared platforms 
+at public events, highlighting similarities in experiences. Behind the scenes, they shared insights 
+into strategy and tactics. The participants (see Table 1) therefore constituted a purposive sample 
+suitable for exploring the gendered politics of care from women’s perspectives in hospitality.
+Interviews were semi-structured, focusing on shift patterns; tasks performed; relationships with 
+colleagues, managers, and customers; pay; living conditions; and union organizing. Interviews 
+were primarily conducted in person, close to workplaces, to preserve anonymity and be flexible 
+around workers’ shifts. However, five interviews were conducted online due to shift changes. 
+Workers were interviewed individually, but in one instance, two women were interviewed together 
+
+[[page 8]]
+1586 Organization Studies 47(10)
+because they wanted to make collective sense of their experiences. The relationship between 
+researchers and participants was that of a feminist research collaboration, with both parties inter -
+ested in changing conditions of contemporary gendered work (Smolović Jones, 2024). Hence, the 
+authors attended public events to support the workers and visited all three businesses as customers, 
+taking notes, while the workers provided accounts in filmed interviews for a distance-learning 
+module the authors were teaching.
+Data Analysis
+Interviews were recorded and transcribed, varying between 45 and 105 minutes in length. 
+Considering our mutual philosophical orientation toward contemporary gendered work (Smolović 
+Jones, 2024), we employed feminist critical discourse analysis (FCDA) to analyze the data. This 
+approach aims to identify power relations embedded in social phenomena (Lazar, 2017) and 
+uncover “unequal social arrangements” manifest in economic and gendered exploitation and “sustained through language” (Lazar, 2005, p. 1), legitimizing and institutionalizing certain power 
+configurations by rendering them natural. FDCA therefore acknowledges the existence of macrostructures—interpreted as normalized and contested via continuous micro-adherence and resistances—limiting the agency of social actors. Data coding thus was approached using power relations 
+as an initial, broad “sensitizing concept” (Kreiner, 2016, p. 353), assuming that such relations were 
+widely distributed between employment and society yet also manifest through specific intensities 
+in the everyday. 
+As a first analytic step, transcripts and notes were read collectively in a shared location, with 
+provisional codes surfaced and assigned by all three authors—for example, “waste,” “abuse,” 
+“comforting,” “home,” and “street.” Short meetings were held between each batch of five inter -
+views read to (a) make sense of the codes created by each author, (b) consolidate those codes (e.g., 
+similar codes such as “violence,” “shouting,” and “yelling” were recoded into a common category 
+“abuse”), and (c) distil emerging practices. During interviewing and initial coding, we identified 
+care and space as important in the narratives of participants and began drawing in conceptual clues 
+from the ethics-of-care literature (an area familiar to all authors). To better understand specific 
+extracts, we drew contextual information directly from the person who conducted the interview 
+(e.g., whether an extract was an example of “caring with” and so on). Through this collaborative 
+process, we noted an abundance of carelessness and care, which occurred in specific locations and 
+affected spatial configurations, for which the ethics-of-care literature does not account. Hence, we 
+repositioned “care” and “space” as having supererogatory value, animating and shaping our data 
+Table 1. Participant Details.
+Organization Gender Age range, y Type of work No. of workers
+Smiles Female 20–45 Food servers 10
+ Female 22 Union organizer 1
+ Male 24 Bar staff 1
+QuickFood Female 20–45 Food servers 9
+ Male 32 Union organizer 1
+Trad-Pub Female 20–45 Bar staff 10
+ Male 18–35 Kitchen staff 6
+ Male 19 Bar staff 1
+ Male 22 Union organizer 1
+
+[[page 9]]
+Smolović Jones et al. 1587
+interpretation. Resembling Kreiner (2016, p. 350), in our reading, we thus “overtly invite[d] theory 
+into the coding from the very beginning” as a means of enriching the spatial dimensions of analysis—drawing on spatial feminist writing to discern embodied orientations (Ahmed, 2006, 2014) in 
+relation to care and carelessness.
+Care dynamics were articulated in embodied and spatial ways by participants, evoking configurations in workplaces and beyond, highlighting the need to explore subjective experience in relation to wider “authority structures” (Holmes, 2005, p. 33). Men and women were differently 
+orientated to power depending on their workplace spaces—women in more customer-facing 
+spaces, men in the backroom spaces of kitchens. We also noted how women tended to accept caring 
+tasks informally, outside the remit of job descriptions and beyond the workplace/space. Furthermore, 
+our interview data showed how women reflected on their relations with colleagues and customers 
+in more depth than men. Such insights led us to consider how the gendering of women in hospitality shapes, and is shaped by, care/careless practices that reinforce/challenge patriarchal power configurations through the body and spatially. From this basis, we established the four practices of 
+caring against, noting the significance of spatial relations in facilitating their emergence.
+A second analytic stage involved refining these practices. Drawing on FCDA, we studied the 
+argumentation structures of participants (Smolović Jones, 2024; Smolović Jones et al., 2021; 
+Wodak, 2015) and their spatial orientation. This step was important for unpacking where and what 
+participants regarded as significant. Next, we paid attention to the argumentation resources participants drew on, such as spatial imagery (e.g., “pokey storeroom,” “hidden archway,” “squeezed 
+passage,” etc.) and the strategies employed to build and sustain their arguments (e.g., repetition and 
+omissions), illuminating how participants related their experiences to gendered socioeconomic 
+dynamics (Smolović Jones, 2023). Focusing on argumentation, we became more sensitized to the 
+spatial shades enacted through care against dominant power configurations, which enhanced or 
+suppressed workers’ capacity to challenge the status quo. By working iteratively between argumentation and the literature, we refined our understanding of spatial practices and their dimensions. For instance, we initially observed that workers were both spatially isolated and publicly 
+exposed to violence. However, through deeper analysis, we viewed these seemingly distinct practices as co-constitutive, forming a more integrated category we termed shaping carelessness.
+Having surfaced and problematized these spatial practices, we undertook a third and more finegrained FCDA analysis. We analyzed grammatical patterns and “communicative aspects of talk” 
+(Taylor, 2013, p. 45), exploring in more depth how embodied and spatial practices were constructed through speech. We focused on analyzing speech units (i.e., verbs, nouns, pronouns, adjectives, adverbs, prepositions, conjunctions, and interjections; Harding, 2008; Smolović Jones, 2023) 
+and how these related to one another to denote spatial practices in relation to care/carelessness. 
+Particularly of interest was the transitivity of verbs and prepositions, that is, how they related to the 
+object(s) in a sentence (such as the orienting objects within space) (Wodak et al., 2011). Such a 
+focus illuminated workers’ sense of agency and how they felt they were treated at work as well as 
+their perceived power to challenge management (e.g., whether they spoke of themselves as agents 
+of action or objects on which action was enacted). Pronouns were important for surfacing how 
+workers related to self and one another in generating care (Harding, 2008). Noun and adjective 
+choices were important for gaining insight into the texture and color of participants’ evocations of 
+caring/careless spaces.
+Findings
+We explore four spatial practices that illustrate how care animates space to catalyze resistance, 
+constituting caring against. First, shaping carelessness is a practice constituted between employers 
+
+[[page 10]]
+1588 Organization Studies 47(10)
+and customers, positioning workers as undeserving of care, constraining the possible—where the 
+response from workers is a limited form of self-care. Second, absorbing care shows how workers 
+accept responsibility for dyadic care, delegated by the state and employer—a stance that is somewhat acquiescent. Yet, this acceptance simultaneously undermines the positioning of workers as 
+isolated, neoliberal subjects and helps develop resilience. Third, interstitial politicizing reorients 
+space to foster collective caring relations and prepare for resistance. Fourth, fortifying defiance 
+strengthens dissent through collective and open care. The relationships between the four practices 
+constitutive of caring against are represented in Figure 1.
+Spatial Practice 1: Shaping Carelessness
+Because care is a relational value and practice that holds open possibilities for generative emer -
+gence (Ahmed, 2010, 2017), carelessness can be engendered by closing possibilities for novel 
+spatial connections. Such embodied and spatial dynamics are distilled in Table 2.
+Workers described coping with carelessness, prior to unionization, as isolated individuals. Such 
+isolation was communicated spatially through descriptions of locations where they would express 
+distress alone, enacting a form of limited self-care: “crying in back spaces, like stairwells, storage 
+rooms” (Ray, Trad-Pub) and “arriving home . . . wanting to cry” (Emma, Trad-Pub). Triggered by 
+a manager or customer abusing them, workers “[ran] off the shopfloor crying” (Sian, QuickFood). 
+Workers thus “extend” their bodies (Ahmed, 2014, p. 148) into concealed spaces as a form of invisibility to hide emotion (Ahuja & Weatherall, 2025), orienting them as isolated entities seeking 
+refuge in transitory dwellings.
+Restricting spatial movement was a key means of reducing the potential of care’s emergence. 
+For example, when Smiles reduced servers’ income, many could not afford to take their families 
+out or had to “come into work because they get a discount” (Bridgit, Smiles). Cutting or 
+Figure 1. Caring against in practice.
+Table 2. Shaping Carelessness Practice.
+Shaping carelessness closes possibilities for building care in space. Where care emerges, it is restricted to 
+individuals caring for the self, when spatially hemmed in by carelessness. Nevertheless, such experiences 
+are later drawn on by workers as a pattern of carelessness they will care against.
+Dimensions
+Isolating—restricting spatial movement in the 
+workplace or everyday life, cutting workers 
+off from caring and political and social ties.
+Imprinting—concerted hypermasculine dominance 
+that imprints on workspaces and bodies, shaping 
+them as patriarchal. Workers’ bodies are rendered 
+disposable and in the service of others.
+
+[[page 11]]
+Smolović Jones et al. 1589
+eliminating shifts of resistant workers was a familiar tactic, a “straightening device” in Ahmed’s 
+(2006, p. 66) terms. As strike days approached in all three organizations, management used “classic isolating workers [techniques]. Like, what issues are you having? We can solve them” (Emma, 
+Trad-Pub). Such controlling tactics were tangible at Smiles because managers offered a voucher 
+and a free meal and drinks at the end of their shifts if workers crossed the picket line. Workers 
+recognized isolating tactics masked as care (Chatzidakis & Littler, 2022), because managers were 
+also “pulling people aside saying, ‘Are you in the union?’ Intimidating us. Head office managers 
+in our store for a month” (Alice, QuickFood). Such coercive attention involved scouring lists and 
+petitions for individuals to target, telling people alone in offices that “it was illegal to go on strike 
+. . . [and] they’d be arrested . . . [and] lose their jobs” (Sally, QuickFood).
+Imprinting relied on hypermasculine collusion between male customers and managers, asserting patriarchal domination through embodied, spatial experience, weighing on the body (Ahmed, 
+2006) to restrict caring potential:
+Girls behind the counter would get harassed by men . . . asking when they were finishing their shifts, 
+saying they would wait for them, and we had people followed to bus stops. You’re on edge, looking 
+around. A general acceptance from management around it. (Kayleigh, Quick-Food)
+The counter provides a boundary that shields and isolates workers, who are questioned about their 
+planned movements. Such treatment imprints on bodies, which learn to be nervous (“on edge”) as 
+they enact some care for self. Imprinting requires the collusion of managers, as the noun “acceptance” denotes.
+The embodied effect of repeated spatial imprinting rendered workers feeling unworthy of care, 
+affirming and internalizing a wider societal normalizing discourse that hospitality work is punishment for failure: “In school we were told that if you don’t pass your exams, you’ll work at 
+QuickFood. . . . You deserve to be treated badly” (Sally, QuickFood). Workers are spatially positioned as societal waste:
+A guy ordering a Chicken Mayo burger comes back to the counter saying there’s too much mayo. So, we 
+were like, “Okay, we’ll remake it for you.” And he was going and going at us. . . . “Look how much mayo is 
+in it, look how disgusting it is. Would you eat it, would you eat it?” In the end, I was like, “Yeah, I’d eat it.” 
+This guy threw it in my face, started threatening to ruin the place, shaking cabinets. . . . The worst thing is we 
+weren’t allowed to turn away customers. The guy got a refund . . . more than he spent. (Debbie, QuickFood)
+Debbie is spatially isolated, her body imprinted as disposable through violence, which intensifies 
+as she asserts some care for self. A relation of spatial equivalence is established between the worker 
+and waste object (the burger, described as “disgusting”), (dis)orienting (Ahmed, 2006) the worker 
+through a “throw,” denoted by the phrase “in my face.” The hypermasculine, prolonged demonstration of violence, indicated through progressive verbs—“threatening” and “shaking”—becomes 
+imprinted on the space (including the worker’s body), which the manager affirms through male 
+collusion, issuing financial reward. The worker’s body is locked into a careless space through a 
+concerted orientation of objects: a burger in movement, a violent body, and cash.
+The gendered nature of shaping carelessness becomes apparent through parallels with experiences of domestic violence, with bodies becoming expectant of the careless impressing on bodies:
+We’re abused daily, things thrown at us, shouted at by managers, customers. It’s one of the most draining 
+jobs because you go to work and you know someone’s going to be horrible to you. You expect it. (Sian, 
+QuickFood)
+
+[[page 12]]
+1590 Organization Studies 47(10)
+Dread of violence is emphasized through the transitivity of the verb drain acting on the bodies of 
+workers and workspace, evoking images of energy being sapped. Continuous violence has 
+imprinted on flesh in predictable ways, highlighted by the phrases “you know” and “you expect.”
+Nevertheless, the status of “waste” within carelessness becomes more pronounced through 
+intersectional experiences of space:
+One of the girls has special needs, and she was put on night shift all the time. Every Friday night a group 
+of boys bullied her, throwing stuff and calling her names. And one night she . . . cracked. One of them 
+threw an open sauce at her, . . . and she shouted at them to fuck off. The manager took her into the office, 
+[and] made her get paper and write her resignation. This girl, she’s the loveliest person, was terrified of 
+him, crying. She didn’t understand. . . . The manager was screaming at her and telling her to write “You’ve 
+got to write it down, write this down, you’ve got to write this!” (Sarah, QuickFood)
+Sarah’s language heightens the abusive experience. The victim is oriented spatially as a passive 
+object of violence, denoted by a repetitive preposition “at” (i.e., “throwing at her” and “screaming 
+at her”). Masculine collusion is again apparent through spatial ritual, the adjective “every” signaling frequency. Such collusion is amplified as Sarah exercises some self-care (standing up to her 
+tormentors), the manager punishing her for stepping outside her allocated spatial positioning, 
+through four straightening devices in space (i.e., enclosed office, his body, pen, and paper). Through 
+such devices, the manager exercises power to show how “gender-class identities can be forced on 
+employees” (Wasserman & Frenkel, 2015, p. 1502), whereby the powerlessness of the experience 
+is heightened through repetitious use of the imperative verb “write,” shocking the body into compliance. However, despite intensive and repeated positioning of women workers’ bodies as undeserving of care, the very articulation of such experiences as problematic signals a potential for care 
+to emerge against the careless. As such, shaping carelessness provided a resource of experience 
+that was drawn on.
+Spatial Practice 2: Absorbing Care
+In the gendered organization, various actors indirectly allocate care to workers by abdicating 
+responsibility. Such allocation is co-constitutive of wider economic and patriarchal dynamics, 
+experienced in embodied ways within workspaces. Caring responsibilities impress (Ahmed, 2006) 
+onto workers’ bodies, which react to the needs they confront (Table 3), accepting the care allocated. 
+Although not explicitly attached to wider political projects, workers develop resilience and begin 
+to generate caring capacities within the careless context, tending to what is “broken” (Ahmed, 
+2017)—later advanced into more political and collective caring.
+Through societal delegating, workers absorb the caring duties of a pared-back welfare state. 
+Presented with the broken bodies of customers with serious substance, physical, and/or mental 
+health problems, they are invited to accept this care allocation:
+I’ve had to call ambulances because customers injected heroin and . . . passed out. . . . When you apply for 
+a bar job, you don’t expect to have to be breaking up fights, putting people in ambulances, dealing with a 
+lot of vulnerable . . . people. A lot of [these] people come into Trad-Pub [as] part of their daily routine. 
+(Kath, Trad-Pub)
+Hospitality space becomes hospital space: workers shifting between roles of drinks servers, paramedics, and social workers help to reassemble what is broken through dyadic care. That this work 
+is normalized is underlined by the noun “routine.” In the absence of wider societal support, customers learn to view the pub as a space where care is administered:
+
+[[page 13]]
+Smolović Jones et al. 1591
+They become reliant on us. I have regulars coming in, straight up to the bar, wanting me to serve them 
+because we’ll pick up the conversation where we left off. It’s a bit sad . . . care in the community. (Jen, 
+Trad-Pub)
+Evident is the spatial configuration imprinting on the bodies of care giver and care receiver, creating relationality. The worker is an orientation device in the spatial routine of customers—conversations threaded as quasi-psychotherapeutic events, phrasal verbs denoting continuity (i.e., “picked 
+up” and “left off”). Such an interpretive-emotional caring orientation between customer and worker 
+is underlined by the phrase “care in the community,” used to denote a U.K. approach to mental 
+healthcare—a deflection of state responsibility. Workers feel compelled through their bodies to 
+accept care allocation, accentuated by the pub’s spatial boundaries, where there is no one else on 
+hand because “you don’t want them to die. . . . It’s a lot of pressure” (Keri, Trad-Pub). The choice 
+of verbs (i.e., “to die” and “to harm”) emphasizes the pressure on the bodies of carer workers to 
+protect—a barrier between customers and life-threatening ill-health.
+The second dimension of care absorption is familial delegating, whereby workers’ bodies are 
+positioned through a patriarchal production of space, which nevertheless engenders embodied 
+resilience, later oriented to political caring activity. Such experiences were synthesized in the following passage:
+Kath: Before starting here, vomit at home—gross! But here you’re cleaning up vomit at least three 
+times a shift, guys throwing up on themselves, the bar, or toilets.
+Rhian: I got a poo out of a pint glass. . . . A bloke shat in a glass and left it. . . . That’s the whole attitude. 
+I’ve had that before. I’ve cleaned up glasses where people have vomited back into them and 
+left. . . . Everybody sees Trad-Pub as a weird national treasure, but for all the wrong reasons.
+Kath: Staff care, but it’s that whole attitude people have. Even when families come in to eat, they’ll 
+pour salt and sauce all over the tables. It’s very similar to QuickFood. . . .
+Rhian: Yeah, families leave dirty nappies and stuff.
+Two features of patriarchal family spaces are condensed. The first is asserting power spatially: 
+Workers absorb caring duties from men who leave traces of their bodies, an embodied allocation 
+of care. Spatial contrast between home and work is drawn by Kath: Cleaning vomit at home is 
+exceptional (the adjective “gross”) yet routine at work (“three times a shift”). The poo in a glass 
+story becomes emblematic of male contempt toward people made into carers. Gendered domination is traced via the dispersed placement of objects in space (bodily waste), denoted by prepositions—“on,” “over,” and “in”—eliciting care work, orienting a woman’s place within space. Such 
+incidents impress on workers’ bodies (e.g., Kath can “still smell” the waste). The second feature is 
+Table 3. Absorbing Care Practice.
+Absorbing care is depoliticized, dyadic responsiveness within carelessness as workers accept caring allocated 
+by others. Workers respond to the hardships suffered by colleagues and customers, signaling emerging 
+potential for collective orientations that counter individualized, neoliberal positioning.
+Dimensions
+Societal delegating—workers 
+absorbing caring responsibilities 
+for vulnerable customers 
+unable to find it elsewhere, 
+reorienting hospitality space as 
+hospital space.
+Familial delegating—workers, 
+positioned by customers as 
+subservient, allocating caring 
+for the overburdened and/or 
+privileged.
+Employment delegating—workers 
+supporting each other to meet 
+basic needs in the face of 
+diminished income, obscuring 
+carelessness.
+
+[[page 14]]
+1592 Organization Studies 47(10)
+the phenomenon of the overworked family extending into the spaces and bodies of workers 
+(Ahmed, 2014). Easing the burden on families by eating out, workers are allocated not only to serving food but also to clearing detritus. The verb “pour” evokes liberation from care—families spread 
+waste for others to clean, caring pressures in one space (the home) eased through reallocation and 
+absorption. Yet, workers also develop resilience through such relational experiences of care, which 
+become routinized at work.
+The final dimension is employment delegating. As working conditions were eroded, employers 
+deflected their caring responsibilities onto workers, who provided dyadic peer care (Reeves & 
+Bristow, 2024) in the form of emotional and physical nourishment:
+If you can’t laugh off an abusive customer . . . going back to your crew, saying, “What a dickhead he is,” 
+you won’t get through it . . . work past your shift to make sure everyone can cope. (Alice, QuickFood)
+Jason fed me in the kitchen because I wasn’t eating. It does get extreme when you’re at the bottom of your 
+overdraft, can’t withdraw money. It’s really stressful . . . mentally. (Tina, Smiles)
+There is a duality in the absorption of care by peers. As Alice and Tina indicate, peer care mitigates 
+the imprint of carelessness, yet this absorption by employees is compensating for its lack within the 
+organization. The verb “cope” from Alice suggests that such strategies are a temporary orientation 
+within a careless space, allowing them to continue their duties. While not directly politicized, these 
+instances of peer care indicate nascent potential by signaling a relational and collective orientation: 
+By imbuing space with care, by extension, if not intention, they are against their positioning as 
+individualized neoliberal subjects.
+Spatial Practice 3: Interstitial Politicizing
+The practice of interstitial politicizing moves workers more explicitly toward resistance, evading 
+careless spaces while reorienting in-between spaces as political through care. Orientation devices 
+(Ahmed, 2006) are inserted into interstitial space, which, coming into contact with responsive bodies, help workers transit from the personal provision of care to collective care with political intent. 
+Such care opens possibilities for workers to reconfigure space and their position within it (Ahmed, 
+2017). Table 4 summarizes dimensions of interstitial politicizing, starting within the relational, 
+moving outward toward the public and collective.
+Transiting care politicizes spaces workers navigate between home and work, an orientation that 
+makes these pragmatic spaces of care-full organizing. Interstitial spaces are infused with care 
+through the movement and interaction of bodies as they impress on one another. Against 
+Table 4. Interstitial Politicizing Practice.
+Interstitial politicizing generates care between work, home, and union spaces, preparing workers for 
+resistance. Caring is collectivized and more explicitly directed against exploitive workplace relations that 
+fragment workers and erode structural support.
+Dimensions
+Transiting care—opportunistic 
+reorienting of public spaces 
+into ones of support, charting 
+the political possibilities latent 
+within embodied experiences.
+Mobilizing care—reorienting 
+spaces through technology, 
+stitching dispersed and diverse 
+spaces into politicized care.
+Adjoining care—moving politicized 
+care close to the workplace, 
+bolstering agency through 
+amplified engagement, 
+reorienting the spatial dynamics.
+
+[[page 15]]
+Smolović Jones et al. 1593
+workspaces infused with carelessness, the opening of such spaces as alive to the possibilities of 
+care is necessary because opportunities elsewhere are closed. Tara (Smiles) recounted:
+I left to catch a train, and there was a girl crying on the street because she couldn’t afford her kids’ 
+Christmas presents, shaking quietly. I took her to one side, in a doorway where they couldn’t see. I had to 
+give a quarter of what I had to help them pay for Christmas. There’s people at the top getting massive 
+bonuses, and we’ve got staff crying outside because they can’t afford Christmas. About 10 minutes later, 
+another worker came outside, burst into tears because she couldn’t pay her rent. I was like . . . this is 
+appalling.
+Spatially, Tara transitions interstitially between public and private as she enacts care. She is confronted by the embodied act of a colleague out of place—crying publicly. Tara’s orientation, the 
+regular “straight lines” (Ahmed, 2006) she follows between work and train, is pushed off kilter. 
+The upset body resists forced reorientation, evident in the contrast between the verb (“shaking”) 
+and adverb (“quietly”), suggesting suppression of the need for care. Tara’s response is a spatial 
+reorientation, rendering herself invisible by moving to a doorway and finding security in the interstitial. Donating her own pay helps straighten the lines—reorienting the worker toward a “normal” 
+Christmas. However, this encounter is marked by a political orientation: Tara transitions from private to public, politicizing interstitial space as she connects damage inflicted with people dominating hospitality spaces from on high (the preposition “at the top”). This orientation channels Tara’s 
+anger when she is confronted with another colleague, compounding the emotional charge of interstitial space, underscored by the adjective “appalling,” denoting horror.
+Interstitial politicizing involved reorienting spaces into ones of care through the object of the 
+mobile phone, mobilizing care. This small, portable technology was liberating, allowing workers 
+to connect across space, opening potential for the contingent (Ahmed, 2010, 2017) by reorienting 
+home and workspaces as caring. During an interview with Leigh (Smiles), her phone continuously 
+lit up, vibrating on the table in her living room between cups of tea, books, and union papers. “My 
+phone is like a helpline,” she said, laughing:
+The phone is part of me. It drives my mum and partner insane. I have my phone on me at work. In bed. In 
+the bathroom, kitchen. When I’m out it’s constantly on me. . . . I could reply to a message right now whilst 
+talking. I do it so often, I know where all the keys are.
+The phone is incorporated into Leigh’s body, impressing onto it (she “knows where all the keys 
+are”), traveling with her through home and workspaces, an orientation device (Ahmed, 2006) that 
+politicizes space as she organizes and responds to colleagues. The political nature of interactions 
+blurs the homeliness of Leigh’s space. Her phone’s omnipresence makes it an active participant in 
+the home-research-organizing space. However, such interstitial politicizing has its price—reorienting a private space means absenting other “objects,” denoted by nouns (i.e., “partner” and 
+“mother”). This tension highlights the embodied nature of care and its finite supply (Tronto, 1993, 
+2013) but also the invisible labor of hospitality (Riach & Wilson, 2014). Such dynamics echoed in 
+workspaces made politically interstitial. Tina (Trad-Pub), for example, described how she made the 
+toilet into an office: “literally popping in and saying, ‘Right, can you get me the policy on drugs 
+and alcohol?’”
+Moving closer to open defiance, interstitial politicizing involved acts spatially performed in 
+proximity to the workplace through adjoining care. These acts provided a final bridge to enable 
+resistance, bolstering possibilities for care to emerge. Workers drew on a mix of improvised and 
+planned orientation devices:
+
+[[page 16]]
+1594 Organization Studies 47(10)
+We had a night-time walkout on our strike, with one woman on shift walking out by herself. She was 
+working for hours beforehand. Management knew she was going to do that and were not making it easy. 
+There was a pub across the road, and we were all hanging out, messaging her, keeping her spirits up, 
+because she was nervous they’d try to do something. She would have cig breaks, coming out to talk to us, 
+and she was still properly up for it . . . and then she walked out on strike. We had 50 supporters there on 
+the street, cheering her on. (Sarah, QuickFood)
+The lonely and careless space of work is challenged by a collective, adjoining spatial presence in a 
+pub. The worker is isolated by managers asserting a dominant orientation, denoted by the negative 
+progressive verb “not making” and the qualifier “easy.” An interstitial space emerges between workplace and pub, enhanced through orientation devices “cigarette” and “mobile phone,” with union colleagues and workers meeting in the middle. Through this orientation of interstitial space, the street and 
+pub become politicized as co-constitutive of collective caring, evoked through the embodied presence 
+of a crowd of supporters, highlighted by the verb “cheering.” Through such interstitial politicizing, 
+workers transit one another from carelessness to a more specific and direct “defying” orientation.
+Spatial Practice 4: Fortifying Defiance
+Fortifying defiance moves beyond interstitial to public space, working with care to secure collective resistance. This practice is a culmination of caring against, which has progressed from private 
+(absorbing care) to liminal (interstitial politicizing) and now to public defiance. Although previous 
+practices developed capacities to resist through the caring repurposing of space, this practice 
+involves the sedimentation of resistance through care, preventing foreclosure of the possible 
+(Ahmed, 2010, 2017), as summarized in Table 5.
+Drawing in was a means for workers to provide coherence through care within resistance that 
+had become disoriented (Ahmed, 2006). Having been told suddenly that they were losing tip 
+income, Smiles workers described how familiar objects and spaces of the organization had become 
+unfamiliar through this withdrawal of care; for example, “fun” spaces staff had decorated for customers were reframed as “a waste of time” (Leigh, Smiles). Care can reorientate space when workers are disoriented:
+We were in the kitchen. I was handed this bit of paper about tips. . . . We only had 2 days’ notice. . . . We’d 
+be losing so much. . . . I looked up and they were all looking back at me like, “Oh my God, what can we 
+do about this?” So I Googled [advisory organization], which put me in contact with [the union]. . . . I was 
+on my phone furiously Googling. I created a WhatsApp group and added people from restaurants, and I 
+had one of the waiters from [the area] looking through the staff app. I just made a Losses Sheet . . . so [that] 
+they could work [losses] out easily with all the formulas. (Kate, Smiles)
+Table 5. Fortifying Defiance Practice.
+Fortifying defiance works with care in public spaces to safeguard collective resistance. Care is posited 
+against attempts from employers to destabilize resistance in motion.
+Dimensions
+Drawing in—care providing 
+coherence within the 
+disorienting spaces of 
+carelessness, fortifying 
+resistance through the insertion 
+of new orientation devices.
+Flipping orientation—packing 
+hostile spaces with caring 
+bodies, sharing the risk 
+of making public demands 
+while subverting the power 
+dynamics.
+Inclusive repurposing—
+enhancing spaces of 
+public activism through 
+a welcoming ethos and 
+kindness, unsettling 
+traditional spatial dynamics.
+
+[[page 17]]
+Smolović Jones et al. 1595
+Disorientation is introduced through the object of the paper, signaled by Kate’s struggle to find 
+suitable words. Fear and uncertainty permeate the space, evoked through a “look” that conveys a 
+question—“What can we do?” However, Kate’s body is introduced as a caring orientation device, 
+denoted through repetitions of the phrasal verbs “looked up” and “looking back” across space. 
+Kate provides coherence amid panic, allowing space for contingency through drawing in new orientation devices to replace the old, intensively (the adverb “furiously”) introducing new objects—
+“sheet” and “union”—building collective action. Mobilized bodies and objects surpass the 
+immediate locality of the kitchen, connecting with others in digital space and other places (“restaurants”), augmenting caring relations to strengthen defiance.
+An important means of workers defying carelessness was through lending their bodies to bolster 
+the caring needs of colleagues. We refer to this care as a flipping orientation because it refuses the 
+isolation of workers, instead entailing tight-knit peer care to protect workers from isolation and 
+harm. Instead, managers are isolated and outnumbered, albeit receiving care they often do not 
+reciprocate. One way of flipping orientation with care is the march-on-the-boss tactic. Unionized 
+workers identify an example of carelessness, then
+pull together a petition. We’ll bring at least 10 workers together for training. They then go to the manager’s 
+office with the petition [and] say what they want changed in a quiet, respectful but determined way. It’s the 
+first time that managers have ever come across collective power, and they don’t know how to deal with it. 
+In that moment you’ve got a boss on the back foot, liable to act erratically. And workers trained, ready to 
+deal with the possibilities. That gives workers [a] realisation of their collective power, and they come out 
+buzzing. (Graham, organizer)
+People are nervous because it feels different. They may have experienced being in that office, the stress of 
+it, alone. So you say, “It’s okay, we’re all going to be there; this is for all of us.” (Tara, Smiles)
+Such open defiance, even when delivered with care and preparation, can be intimidating for individual workers. Care is therefore focused on spreading risk in space through the deployment of 
+multiple bodies, undermining previous spatial imprints (“the stress of it”). On the surface, it may 
+appear that such a tactic lacks care, making managers vulnerable. Although it is clear from 
+Graham’s account that the tactic disorients through bodies acting out of place (Puwar, 2005), as 
+denoted by the idiom “on the back foot” and the adverb “erratically,” there is also a significant 
+degree of care. Workers are “quiet, respectful” with managers, inviting them to embrace the contingency of the moment, which contrasts with experiences of abuse within such spaces. The outcome of infusing care is fortifying, bodies collectively “buzzing,” a verb connoting elation.
+Inclusive repurposing makes public spaces of defiance more vibrant and durable through care. 
+Workers explained that picket lines and strikes were new to them, associated mostly with traditional industry and public-sector employment, and concerned that their pickets would be alienating 
+for colleagues and customers if they were antagonistic:
+We make pickets fun, wear face paint and chant and sing and have an upbeat and inclusive attitude, not 
+confrontational, which is what you need because young people aren’t going to join a movement that is 
+scary. It should be a movement built on hope. (Hazel, Smiles)
+Care is introduced within public resistance, making it inclusive and pleasurable, enabling emerging 
+connections. Contrasting with the exclusionary spatial dynamics introduced by abusive customers 
+and managers, the noun “picket” is animated by Hazel through verbs—“wear paint,” “chant,” and 
+“sing.” Her argument is constructed against those who would adopt a sterner tone—“confrontation” 
+is unwelcome.
+
+[[page 18]]
+1596 Organization Studies 47(10)
+Whereas drawing in involves bringing order to disorientation behind the scenes, inclusive 
+repurposing uses care to strengthen defiance in sight of the employer. The following excerpt is 
+taken from the first author’s notes:
+We drove south, the sky swelling menacingly with each mile. When we parked, we could barely see 
+through the hail, riveting the ground. We stepped out, following the sound of chanting, hail piercing 
+clothes. We trotted past a manager, who was breaking into a laugh, filming the picket line outside the 
+restaurant. Before we could process the scene, we sank into the picket. Colour. Chants accompanied by the 
+drumming of hail. Every worker drenched, yet chanting in harmony. Briony walking the line, megaphone 
+in hand, leading chanting and singing, looking directly at the manager. Lisa checking in with everyone, 
+reassuring quietly, offering waterproofs, umbrellas, placards as protection. “No shame in leaving,” she 
+said. But no one did. (First author, notes)
+Emerging prominently in this excerpt are obstacles converging in space to bear on the defiant bodies of workers—torrential rain, hail, wind, low pay, tiredness, managers, camera, union officials. 
+This novel occurrence, hospitality workers striking, was being watched by management but also a 
+union that was taking risks in deploying resources within the hospitality industry, with its insecure 
+employment and low membership density. How workers responded to setbacks was important. As 
+the manager amplifies his presence through a camera, counting on the bad weather to disperse the 
+picket line (the verb “laugh”), the line swells, and power relations within the public space reoriented toward strikers. Defiance is evoked through the image of workers absorbing hail (through the 
+verb “drumming”). Behind this defiance is the continuous mutual care of workers, denoted by a 
+series of progressive verbs (i.e., “checking in,” “reassuring,” and “offering”), tending to bodies 
+strained to the breaking point. In such ways, collective caring maintains and enhances resistance in 
+challenging spaces. The outcome was articulated by Kath (QuickFood), who said that striking 
+“made us feel powerful in a way that we’ve never felt before.”
+Discussion
+In this section we expand on our contribution of introducing the caring against concept, a framework for better understanding how care can be politicized as a means of catalyzing and sustaining 
+resistance. In more detail, we discuss (a) the distinctive value of an against orientation for under -
+standing how care may emerge in political ways, (b) the strengths of moving beyond metaphor and 
+into tangible analysis of care through a spatial approach, and (c) the implications for the relationship of care to resistance.
+Political Emergence of Care
+The first point of discussion concerns the importance of adopting an against formulation to understand how care emerges politically rather than stalling within individualized peer-care practices 
+(Reeves & Bristow, 2024). Tronto (2013) presented caring with as the pinnacle of her phases of 
+care but omitted details concerning the process of reaching democratic deliberation. Chatzidakis 
+et al. (2020) and Segal (2023) critiqued neoliberal carelessness while establishing the appeal of a 
+care-full world. Yet, their focus was on reimagining care as an alternative to neoliberalism rather 
+than the work underpinning organizing for care. Our study complements care scholarship by providing insight into the political process of attaining caring outcomes within careless contexts 
+through caring forms of organizing.
+Our against focus aligns with, but goes beyond, current organization studies scholarship, which 
+has tended to focus either on the iniquities of care allocation (Antoni et al., 2020; Au & Stephens, 
+
+[[page 19]]
+Smolović Jones et al. 1597
+2023; McGivern et al., 2018) or peer care that is nascently political but does not radically challenge 
+underlying carelessness (Reeves & Bristow, 2024; Wickström et al., 2025). Approaching the emergence of care as always against the careless, our study has outlined a political process of care that 
+moves people to the point of resistance.
+The culmination of this process, open defiance with care, does not appear ready formed but can 
+be viewed as part of an interconnected pathway of practices. It is difficult to identify the value of 
+care without experiencing its lack. Hence, whereas careless spaces impress (Ahmed, 2006) on the 
+bodies of workers (shaping carelessness), creating significant hardship, they also provide an orientation that helps identify what they oppose. The immanent and visceral call to care evident in the 
+absorbing care practice can be interpreted as reenforcing carelessness by ameliorating its caring 
+deficiencies, but it also may reorient workers to the needs of others, incepting collective capacity 
+while also developing resilience. However, such recognition is largely retrospective, with workers 
+only able to individualize the political potential of their prior experiences through the patient, flexible, and creative work of interstitial individualization, without which they could have been stuck 
+in a reenforcing cycle of individualized peer care and carelessness. This practice is therefore crucial in moving from a position of relative passivity to one of agentic, politically charged care. 
+Fortifying defiance intercedes with care to remind workers of their mutual interdependence and 
+strength when they confront the intimidating spatial experiences of resisting.
+When taken together, these interconnected caring against practices can act as a heuristic for 
+future research, enabling a sense of care’s political potential and the degree to which it is being 
+fulfilled or missed. As such, we may observe that studies to date have largely aligned with shaping 
+carelessness or absorbing care (e.g., Antoni et al., 2020; Heath et al., 2025; Reeves & Bristow, 
+2024). Although these studies have enriched understanding of the depth and prevalence of carelessness and the extent of invisible labor invested in compensating for it, more research is needed 
+within contexts where care has helped to generate radical challenge and sustain resistance. Such 
+research would bring diverse and intersectional insight—across industries, supply chains, and 
+geographies.
+Making Care Within Resistance Tangible
+The second point concerns the utility of a spatial view for moving beyond metaphorical treatment 
+of the material in relation to boundaries and distance. Tronto (1993) adopted boundaries as metaphorically denoting divisions between spheres of knowledge, of what remains suitable for private 
+consideration versus public deliberation. Likewise, metaphorizing is also evident in organizational 
+studies of care; for example, Craddock (2017, p. 80) referred to “traditional boundaries between 
+the masculine public and feminine private spheres.” Using a spatial view, we argue, brings analysis 
+closer to care’s relationship with struggle. Our study enriches understanding of tangible, spatial 
+boundaries of carelessness against which workers organize; for example, walls and doors can 
+delimit areas (Shortt, 2015), exposing isolated workers to abuse, without support structures. Our 
+research also contributes to a growing body of literature demonstrating how (gendered and classbased) inequalities can be exacerbated through spatial relations (Hancock & Spicer, 2011). Most 
+important, these studies also conclude that space can be simultaneously constraining and empowering; its fluidity affords multiple possibilities for reclaiming and reconfiguring its usage (Ahuja & 
+Weatherall, 2025; Nash, 2018; Wasserman & Frenkel, 2015), even when careless practices are 
+ubiquitous (Riach & Wilson, 2014).
+Ahmed’s (2006, 2014) theorizing helped us understand the embodied challenges and possibilities of defying these tangible boundaries with care, recognizing the body as a “site of complex 
+power relations” (Bartos, 2019, p. 265). Ahmed (2006) showed how bodies out of place (see also 
+
+[[page 20]]
+1598 Organization Studies 47(10)
+Puwar, 2005) have the capacity to redraw spatial boundaries, reconstituting what kinds of bodies 
+are permitted to do certain things in space. Yet, as bodies are impressed on (Ahmed, 2006) with 
+spatial memory of hardship, they also must overcome their own embodied boundaries—fear playing out on their skin and instinctive responses to the dangers posed by certain spatial configurations—imprinted and embodied marks left by shaping carelessness.
+At the heart of Ahmed’s (2010, 2017) approach to care is the notion that the world can be made 
+contingent, that boundaries can shift. We showed how such care manifests spatially, a task not yet 
+pursued in a sustained way by Ahmed, thus adding empirical and material insight. Although absorbing care is politically ambiguous, it can be read as tangibly crossing boundaries between workers and 
+between workers and customers. The nascency of politicized caring against is identified in the enactment of interdependency, which troubles the individualized boundaries created by social and employment norms. At the core of interstitial politicizing is reorienting (Ahmed, 2006) within a boundary, 
+making that spatial location a zone of possibility through embodied care—a line becomes a space. 
+Interstitial practice also performs contingency by stitching together disparate spaces (Chatzidakis & 
+Shaw, 2018), making way for the contingent by placing spaces together in novel ways—domestic 
+overlaps with work, which overlaps with activism—assembling bodies and resources to enable care 
+to flourish. Within fortifying defiance practice, traditional and antagonistic boundaries of trade union 
+organizing are problematized, with workers using care to draw in more bodies.
+Concerning distance, its metaphorical use helps us visualize a cold masculinity that is antithetical 
+to care; for example, Antoni et al. (2020, p. 463) referred to a “professional distance” from care, 
+whereas Winchester et al. (2024, p. 5) explored ways of overcoming such “distance” through an 
+“emotional pull.” Academic study can make discursive regimes of domination (e.g., patriarchy, neoliberalism, and ableism) seem distant from everyday experience (Weller et al., 2021). Our spatial 
+view shows how distance is tangibly condensed to enhance or undermine possibilities for care, 
+acknowledging the co-constitution of what appear as distant social relations of power in the embodied and immanently spatial (Tyler & Cohen, 2010). Thinking spatially with Ahmed shows how carelessness is made proximate to bodies in space, “impressing” (Ahmed, 2006, p. 9) subjectivities and 
+submissiveness onto them. Space “unfolds in the folds of the body” (Ahmed, 2006, p. 9), its abuses 
+seeping into the body, teaching it to be subservient, closing possibilities for contingency to emerge.
+More positively, our study has shown how distance can be closed in ways that introduce and 
+enhance a caring against orientation. In interstitial spaces, being responsive to the needs of another 
+escapes the abstraction of theory (Held, 2006; Tronto, 1993, 2013), bringing the voices and words 
+of organizers into workspaces through mobile communication while also bringing bodies closer to 
+workplaces, bolstering solidarity through physical, “adjoining” presence. Such care allows novel 
+spatial connections to materialize. When workers fortify defiance, they make spaces previously 
+experienced as care-less open to contingency by reducing the distance between themselves, using 
+their bodies in proximity to offer protection. Contingency that allows for care must be made available through the positioning of bodies in space.
+Substantiating the Care–Resistance Relationship
+The third point of discussion regards the relationship of care to resistance. In sketching practices of 
+caring against, we enrich understanding of how care can bring workers to resistance and fortify it 
+once underway. In practice, distinctions between care and resistance blur, but maintaining them as 
+provisionally distinct helps us to identify the potential political utility of care, an aspect that remains 
+opaque in the literature (e.g., Tronto, 2013). One approach would be to collapse differentiation, 
+claiming that in a patriarchal and neoliberal world, to care is to resist, a position taken by Gilligan 
+(2023). However, this risks oversimplification, missing nuance in the interdependencies of care 
+
+[[page 21]]
+Smolović Jones et al. 1599
+and resistance, and potential opportunities for richer political theorizing and practice. It also misses 
+how care exceeds resistance as an embodied call (first manifesting through absorbing care in our 
+study). Indeed, it is care’s “promiscuity” (Chatzidakis et al., 2020, p. 33) that prevents it from being 
+instrumentalized, instead animating spaces with ethical commitment.
+Care provides an ethical and embodied orientation to resistance in three related ways. First, care 
+helps keep resistance open to spatial and relational contingency through its commitment to embodied responsiveness, enhancing resistance’s adaptive capacity, centering it on emerging needs—
+holding open the potential for space to be remade to meet the needs of care (e.g., homes and toilets 
+as care hubs). Second, in demonstrating interdependency in immediate, embodied, and spatial 
+terms, care helps situate the politically and morally unsatisfactory nature of carelessness. Third, 
+care strengthens resistance when spatial configurations of power work to undermine it—in our 
+study, an ensemble of powerful managers, abusive customers, fearful colleagues, and enclosed 
+geographies. Care may work between bodies and within topographies (Ratner, 2020) to hold resistance together under strain. We referred to such practice as fortifying—moving between bodies in 
+space, demonstrating solidarity and interdependence through practical forms of care.
+It also could be posited that resistance provides a political direction to care, although these 
+dynamics were outside the scope of this study. Although our research foregrounded care against 
+carelessness, there is an important difference between responding against hardship through care 
+and resisting per se: caring against generates and fortifies the capacity to resist, whereas resisting 
+involves an enactment of refusal that may incorporate care but cannot be entirely defined by it.
+Conclusion
+This study theorized caring against, exploring how care can be mobilized politically to build and 
+fortify workers’ capacities to resist exploitive conditions. Adopting a spatial view rooted in Sara 
+Ahmed’s work and developed through a growing body of organizational studies allowed us to 
+move outward from the materiality of the body, showing how bodies may reorient their relation to 
+space through care. Such caring, we showed, was creative and adaptive, working against carelessness as it became more collective and public, reconfiguring spatial relations.
+Viewing caring against as interdependent spatial practices allowed us to draw a line from the 
+impressed-on body to spaces of care-infused revolt, enabling sight of a caring trajectory within 
+carelessness. Together, practices of caring against enrich understanding of care’s political potential, sensitive to its material manifestations and contestations. This emphasis is important for 
+organization studies scholarship interested in progressing caring outcomes through caring practice. 
+We accept that there is a danger in placing too much emphasis on care within the political, of 
+engendering naivety among those resisting a more cynical opponent. More research that places 
+politically charged theory in conversation with an ethics of care is needed. In conversation with 
+theories of radical democracy, caring against could extend the notion of democratic contestation at 
+work by revealing care as a practice that disrupts settled hierarchies and reopens the terrain of what 
+counts as a political claim within organizations. Similarly, work informed by political aspects of 
+Judith Butler’s theory of performativity (e.g., ethics and a politics of vulnerability) could examine 
+how caring against may unsettle organizational norms related to productivity, autonomy, and who 
+is deemed worthy of care. However, we advocate for more materialist studies of care, which may 
+emerge from a rich and growing array of materialisms (e.g., Wickström et al., 2025), for such studies hold the possibility of placing theory in conversation with lived, tangible experiences. In a 
+world where care and resistance are increasingly suppressed through legislation, norms, and practices, we must learn to better generate and sustain capacities to make the world otherwise. Our 
+study illuminates an important empirical context, but engaging with care-full political practice in 
+
+[[page 22]]
+1600 Organization Studies 47(10)
+other industries will help to enrich an understanding of care’s potential, informing scholarship, 
+organizing, and policy.
+Although contexts of political care may vary, given the wider rebalancing of power and resources 
+away from labor and toward capital, where austerity renders care both vital and less accessible, 
+learning from hospitality may prove fruitful, in research and practice, for other contexts, such as 
+public services, platformed and precarious labor, and civic infrastructures. We wager that an ethics 
+of care does not currently feature prominently—or explicitly—within the training, organizing, or 
+policy repertoire of trade unions or other organizations with an ostensive commitment to social 
+justice operating in a combative environment. Ideally, of course, organizations and states would 
+render care with an oppositional intent redundant, but in the meantime, perhaps we should take our 
+cue from a group of resourceful, communicative, and mostly women workers who show how a 
+stance of being against can be animated through spatially creative and responsive care.
+Acknowledgments
+We are grateful to Senior Editor Nancy Harding and the anonymous reviewers for their attentive reading and 
+constructive guidance.
+ORCID iDs
+Nela Smolović Jones https://orcid.org/0000-0003-2215-6586
+Owain Smolović Jones https://orcid.org/0000-0003-3120-4180
+Caroline Clarke https://orcid.org/0000-0001-5737-2946
+Funding
+The authors received no financial support for the research, authorship, and/or publication of this article.
+Declaration of Conflicting Interests
+The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.

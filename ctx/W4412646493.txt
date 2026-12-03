@@ -1,0 +1,1388 @@
+[[page 1]]
+Human Resource Management, 2025; 64:1651–1668
+https://doi.org/10.1002/hrm.70008
+1651
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+The Evolving Future of Work: Implications for 
+Newcomer Adaptability and Connectivity During 
+Organizational Socialization
+Talya N. Bauer1 | Berrin Erdogan1,2 | Allison M. Ellis3 | Donald M. Truxillo4,5 | Grant M. Brady6 | 
+Julie M. McCarthy7
+1Portland State University, Portland, Oregon, USA | 2University of Exeter, Exeter, UK | 3Cal Poly State University, San Luis Obispo, California, 
+USA | 4University of Limerick, Limerick, Ireland | 5University of Trento, Trento, Italy | 6California State University, East Bay, Hayward, California, 
+USA | 7University of Toronto, Toronto, Ontario, Canada
+Correspondence: Talya N. Bauer (talyabauer@pdx.edu)
+Received: 17 March 2025 | Revised: 3 July 2025 | Accepted: 14 July 2025
+Funding: The authors received no specific funding for this work.
+Keywords: adaptability | aging | connection | future of work | newcomer adjustment | onboarding | organizational socialization | remote work | stress | 
+technology
+ABSTRACT
+Organizational socialization and the practice of onboarding new hires are central human resources functions. However, tradi -
+tional socialization theory and practice were built on assumptions that are increasingly misaligned with today's work context. We 
+identified four current, emerging, and future work trends that characterize the evolving landscape surrounding organizational 
+socialization: technological advancement, the expansion of remote work arrangements, rising societal loneliness and mental 
+health challenges, and aging workforce demographics. Collectively, these trends have contributed to dramatic shifts in the con -
+text and performance of work, as well as the expectations that employees and organizations hold for one another. Accordingly, 
+we argue that these shifts require a renewed examination of the organizational socialization process that reflects contemporary 
+realities such as the move away from stable, physically co- located, psychologically anchored work toward boundaryless, tech- 
+mediated, and transient work arrangements. Our review presents a future- forward look at organizational socialization through 
+the lens of these societal and workplace shifts. We identify newcomer adaptability and connection as emergent critical factors 
+for the future of onboarding. Through this lens, we offer practical implications for human resource practice and invite future 
+research that advances our understanding of organizational socialization in today's context.
+1 | Introduction
+Newcomer onboarding, which refers to the structured practice 
+of assisting new employees to integrate into the organization, is a 
+foundational human resources function. Accordingly, research 
+on organizational socialization, the individual psychological adjustment process that newcomers progress through during their 
+onboarding experience, has taught us a great deal to date. We 
+know that effective organizational onboarding and subsequent 
+newcomer adjustment are related to more positive job attitudes 
+like job satisfaction and organizational commitment, better job 
+performance, and lower intentions to leave the organization 
+(Ashforth et al. 2007; Bauer et al.  2007, 2025). However, significant societal shifts in work have transpired over the past de -
+cade that have influenced the way work is done, where it is done, 
+with whom, and for how long. These shifts have influenced and 
+expanded the ways in which people think about work and the 
+expectations they and their organizations have of one another. 
+This is an open access article under the terms of the Creative Commons Attribution-NonCommercial License, which permits use, distribution and reproduction in any 
+medium, provided the original work is properly cited and is not used for commercial purposes.
+© 2025 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 2]]
+1652
+ Human Resource Management, 2025
+Accordingly, the traditional structures, relationships, and psy -
+chological contracts that once guided newcomer socialization 
+have shifted.
+These societal and workplace shifts have made the practice 
+of organizational onboarding more important than ever, and 
+at the same time, have dramatically changed it. For example, 
+the advent of new technologies has enabled the use of artificial 
+intelligence (AI) and virtual reality (VR) in training new em -
+ployees. Virtual mentors can coach new hires from anywhere in 
+the world, and digital onboarding is commonplace. At the same 
+time, the expanded processing power of technology, sustained 
+talent shortages in key areas due to the aging workforce, the 
+global pandemic and subsequent implications for remote work, 
+and new demands for a future- ready workforce have led to sig -
+nificant changes in workplace practices and worker experiences 
+(see McRae et  al.  2025; World Economic Forum  2025). These 
+changes have impacted employee turnover and mobility, mak -
+ing sourcing, securing, and onboarding talent competitive dif -
+ferentiators for today's organizations.
+While there are many changes that relate to the future of 
+work, in this paper, we identify four key emerging trends that 
+we see as shaping the future of work and that are particularly 
+relevant for organizational socialization. These trends, which 
+include technological advancement, remote work expansion, 
+loneliness and mental health challenges, and aging workforce 
+demographics, share a common thread as they serve to frag -
+ment the traditional structures, relationships, and psycholog -
+ical contracts that once guided newcomer adjustment. The 
+confluence of these trends presents new challenges for new -
+comers and organizations, such as how to ensure social con -
+nections are established and nurtured amidst the isolation of 
+remote work, or whether structured onboarding practices re -
+main the gold standard in light of new technologies that afford 
+customization for new recruits. For each area, we discuss how 
+organizational onboarding has changed around these trends, 
+review existing socialization research, point to emerging ten -
+sions between traditional socialization perspectives and the 
+realities of today's contextual shifts, and propose practical recommendations for organizations adapting to these changes. 
+We conclude our review with future research questions de -
+signed to advance our understanding of socialization in to -
+day's context.
+Throughout our review, newcomer adaptability and connec -
+tion emerged as critical issues that are central to the success of 
+onboarding in organizations. We argue that today's workplace 
+environments naturally pull toward disconnection, mobility, 
+and individualization. Successful adaptation requires orga -
+nizations to proactively engineer connection and community 
+while creating newcomer- centered experiences that enable 
+adaptation in rapidly evolving conditions. Thus, we suggest 
+a shift in onboarding practice toward the cultivation of a 
+broader sense of purpose, community, and adaptability that 
+readies individual newcomers for an increasingly uncertain 
+and shifting world. Therefore, a key contribution of this re -
+view is to summarize what we know, highlight implications 
+for practice and theory, and encourage a reorientation of the 
+organizational socialization scholarship and practice toward 
+adaptability and connection to better reflect contemporary 
+realities. We begin with an overview of the new employee so -
+cialization process.
+2 | Overview of the New Employee Socialization 
+Process
+New employees (newcomers) “learn the ropes” as they seek 
+to make sense of their new roles and organizational reality. 
+Although organizations spend significant resources recruiting 
+and selecting new employees, once “on board,” the successful 
+adjustment of newcomers to their new environment is not guaranteed (Klein and Polin  2012; Klein et al.  2015). According to 
+one estimate, over one- third of new hires leave their organiza -
+tions within the first year, due in part to negative early expe -
+riences within the organization (Matuson  2021). These early 
+experiences have also been identified as critical to newcomer 
+performance and attitudes toward the organization. The orga -
+nizational socialization literature seeks to understand the pro -
+cess through which newcomers learn the skills and acquire 
+the information needed to adapt to their roles and successfully 
+transition from organizational “outsiders” to “insiders”. This 
+process impacts long- term outcomes through earlier experi -
+ences of social acceptance, task mastery, and role clarity (Bauer 
+et al. 2007, 2025). Bauer (2010) termed these early experiences 
+the C's of Onboarding, including connection for feelings of social 
+acceptance, confidence for feelings of task mastery/self- efficacy, 
+and feelings of clarity for role clarity. These early experiences 
+are referred to as proximal adjustment indicators and shape employees' immediate adaptation as well as later distal outcomes 
+such as newcomer well- being and positive job attitudes, as well 
+as stronger performance and reduced turnover.
+Connection, or social acceptance by organizational insiders, 
+reflects the extent to which employees form interpersonal rela -
+tionships and integrate into the social fabric of the organization. 
+Social belonging is crucial for employee well- being and reduces 
+feelings of isolation (Ashforth et al.  2007). Alternatively, lone -
+liness has detrimental outcomes for newcomers and existing 
+employees alike (McCarthy et al.  2025). Research suggests that 
+socialization tactics that emphasize relationship building, such 
+as mentorship programs and team- based onboarding, improve 
+job attitudes and retention (Ellis et  al.  2015). Employees with 
+strong workplace connections are more likely to be engaged and 
+committed to the organization (Allen  2006). Research shows 
+that newcomers who feel accepted by peers are more satisfied, 
+less likely to turn over, and experience greater well- being (Bauer 
+et al. 2025).
+Confidence or task mastery (also referred to as self- efficacy) in 
+performing new roles and navigating the workplace environ -
+ment is an important part of the socialization process (Saks 
+and Gruman 2018). Task mastery reflects a sense of confidence 
+that one has the ability to be successful in the new role (Bauer 
+et al. 2007; Bauer et al.  2025). As new hires gain experience 
+and receive constructive feedback, their confidence in task execution and problem- solving abilities improves (Kammeyer- 
+Mueller et al.  2013). High levels of confidence correlate with 
+greater job engagement and a lower likelihood of withdrawal 
+behaviors (Cooper- Thomas and Burke  2012). Previous meta- 
+analyses underscore the importance of building newcomer 
+
+[[page 3]]
+1653
+Human Resource Management, 2025
+task mastery as part of the newcomer socialization pro -
+cess, including its relationship to task performance (Bauer 
+et al. 2025).
+Clarity, as in role clarity during socialization, is essential as it 
+ensures new employees' understanding of their job respon -
+sibilities, expectations, and performance standards (Bauer 
+et al. 2007). Clear role definitions reduce uncertainty and anxi -
+ety, enabling newcomers to adapt more quickly to their work environment (Kammeyer- Mueller et al.  2013). Research indicates 
+that structured onboarding programs, job previews, and super -
+visor support enhance role clarity, leading to greater job satisfaction and organizational commitment (Saks and Gruman  2018). 
+Employees who have a clear understanding of their roles are 
+more confident, perform better, and are less likely to experience 
+frustration or early turnover (Ashforth et al. 2007).
+Meta- analytic evidence suggests that successful socialization 
+has positive long- term effects on employee attitudes and behav -
+iors (Bauer et al. 2025). Employees who experience high levels of 
+adjustment, as indicated by their feelings of social acceptance, 
+task mastery, and role clarity, are more likely to report positive 
+job attitudes such as job satisfaction. Enhanced socialization also 
+impacts job performance, as employees who are well adjusted are 
+rated as performing better by their supervisors. Furthermore, 
+effective onboarding and integration reduce early turnover, as 
+employees are more committed to the organization and less 
+likely to seek alternative employment. All of these relationships 
+are supported meta- analytically (e.g., Bauer et al. 2025).
+Embedded in these theoretical perspectives of organizational 
+socialization are assumptions related to long- term employ -
+ment, in- person onboarding, linear adjustment, and stable roles. 
+Despite significant research supporting these fundamental relationships, the recent changes in the broader work and societal 
+context have disrupted the way that onboarding occurs in orga -
+nizations today. For many newcomers, today's work experience 
+is fragmented, tech- mediated, or transient. How the fundamental organizational socialization process, as we understand it, 
+has been altered or augmented as a function of these contextual 
+changes remains an open question for future research. In the 
+following sections, we review four workplace trends in turn and 
+point to ways they may challenge our current understanding of 
+the socialization process. Following, we highlight practical im -
+plications for human resources practitioners and provide sug -
+gestions for future research. Figure  1 summarizes the topics 
+addressed in this paper.
+3 | Future of Work Trend #1: Rapid Technological 
+Advancement
+Approaches to new employee socialization and onboard -
+ing have undergone vast changes in recent years, with ad -
+vancements in technology playing a pivotal role. Calls in 
+the literature (Bauer et  al.  2007) have highlighted the need 
+to investigate how technology influences the organizational 
+socialization process. Since that time, “e- socialization” or the 
+process of facilitating newcomer adjustment through the use 
+of information and communication technologies (Gruman 
+and Saks  2018, 111) has evolved in practice from the use of 
+email and webpages to more recent applications of mobile 
+technology, gamification, enterprise social media (ESM), vir -
+tual reality (VR), and artificial intelligence (AI). Especially 
+following the COVID- 19 pandemic, there has been an “un -
+precedented rise (among organizations) in digital onboarding” 
+FIGURE 1 | Future of work trends and newcomer socialization over time.
+
+[[page 4]]
+1654
+ Human Resource Management, 2025
+(Sani et al. 2023). This shift from physical to digital onboard -
+ing environments has prompted a more recent look into how 
+core socialization processes are enhanced, attenuated, or otherwise altered by technology, especially as it relates to new -
+comer adaptability and connection.
+Gruman and Saks  ( 2018) noted the “paucity of theory and re -
+search” related to digital human resource practices, stating “we 
+know very little about how ICTs [information communication 
+technologies] affect human resources practices in general and 
+socialization in particular” (p. 112). While studies examining 
+the influence of technology on socialization in the manage -
+ment literature are scarce, those conducted in adjacent fields 
+such as communications, information systems, and machine 
+learning suggest that technology may benefit socialization 
+through greater efficiency and customization (Pichaimani and 
+Ratnala 2022). This work points to the potentially drastic ways 
+in which technology can, and has, changed how newcomers 
+acquire information about their organizations, jobs, and co -
+workers, and how they interact with and assimilate into existing 
+organizational norms, cultures, and systems. Still, some remain 
+skeptical about the possible negative effects on the socialization 
+process, such as harms to social connection, as a result of digi -
+tizing and outsourcing onboarding activities to technology (e.g., 
+Gruman and Saks 2018).
+3.1 | Technology Advancement and Newcomer 
+Adjustment Research
+A key activity for newcomers is to integrate within the social 
+fabric of the organization. Future of work trends present indi -
+vidualization demands, disconnection, and increased mobility 
+that can challenge newcomer social integration. However, an 
+emerging literature examining newcomers' use of enterprise 
+social media (ESMs) indicates potentially positive effects on 
+newcomer sense of belonging and social acceptance. ESMs are 
+often internal social networking platforms, similar to public 
+social networking sites like Facebook, that afford newcomers 
+the opportunity to connect with others within the organization. 
+Leidner et al. (2018) conducted a case study within the information technology sector and found that newcomers who utilized 
+the newly implemented ESM reported a sense of social support 
+and increased comfort around superiors. Huang  ( 2019) found 
+that social media “provides content and action opportunities 
+for organizational newcomers to initiate, develop, and maintain 
+their relationships with coworkers,” and noted that technology- 
+enabled latent connections can be formed with more employees 
+across the organization.
+Despite these promising findings, Leidner et al. ( 2018) showed 
+that different newcomers may use ESMs to varied degrees and 
+purposes (e.g., more or less frequently, for work- related versus 
+nonwork purposes). They cautioned that to the extent that they 
+marginalize newcomers who use the technology differently or 
+less frequently, they may cause exclusion rather than inclusion. 
+In terms of digital onboarding more broadly, Sani et al. ( 2023) 
+interviewed newcomers during the pandemic and found that 
+social connection was more difficult due to limited interac -
+tions with coworkers and supervisors. Gruman and Saks (2018) 
+warned that while certain technologies may enable making 
+initial connections, relationship building may suffer given the 
+computer- mediated nature of the onboarding experience, which 
+could hinder social integration of newcomers.
+Despite the importance of task mastery to the adjustment pro -
+cess, research examining the role of technology has rarely in -
+cluded measures of task mastery, which is surprising given how 
+integral it is to many jobs today. One exception is a case study by 
+Pichaimani and Ratnala ( 2022) in which artificial intelligence 
+(AI) was examined in the onboarding of new healthcare em -
+ployees. As part of the training process, AI was used to simulate 
+patient scenarios, which resulted in improvements in prepared -
+ness of new staff members and subsequent enhanced patient 
+care and safety. The authors reflected that the quality- of- care 
+metrics improved “due to increased confidence and competence 
+of newly onboarded employees” (p. 469). They argued that AI 
+enables a move away from fixed “one- size- fits- all” approaches to 
+socialization and toward more dynamic, tailored, and adaptable 
+approaches.
+Other promising areas include the use of virtual reality (VR) that 
+augments newcomer training in the socialization context. For 
+instance, Lund et  al.  ( 2023) described a pilot study conducted 
+with a small Norwegian manufacturing company in which VR 
+was used in pre- onboarding to train new temporary workers on 
+assembly tasks. Newcomers reported feeling better prepared 
+for their work. Other studies have examined task mastery in 
+the context of using the technology itself. For example, Ziden 
+and Joo  ( 2020) presented a conceptual framework in which 
+newcomer self- efficacy mediates the relationships between 
+perceived ease of use, human resources support, and attitudes 
+toward using digital onboarding and its perceived usefulness. 
+Thus, there is some evidence that technology applications may 
+help newcomers build confidence in their ability to succeed in 
+their new role, although more work is needed in this space.
+Research also suggests that onboarding practices that reduce 
+uncertainty and provide information should be associated with 
+greater role clarity. Thus, technological applications that influ -
+ence access to and availability of information have the potential 
+to aid in the adjustment process. Ballas et al. ( 2024) proposed 
+that when employers actively encourage the development of 
+technological skills in their training programs, employees will 
+experience fewer psychological contract breaches as the train -
+ing programs better align with the emerging digital workplace 
+demands. Leidner et  al.  ( 2018) found that newcomers' utiliza -
+tion of the company's ESM was associated with information 
+gathering and sharing. Similarly, Guo et  al.  ( 2021) found that 
+the use of WeChat, a pervasive social media platform in China, 
+for organizationally related communications resulted in greater 
+organizational learning for newcomers. Ritz et al. ( 2023) noted 
+the potential for machine- generated suggestions about relevant 
+and helpful training based on newcomer profiles and chatbots 
+to address newcomer questions, both of which could aid in role 
+clarity.
+Despite these previous findings, other studies have found null 
+or contradictory results regarding the use of technology on role 
+clarity. For example, associations with role clarity were null in 
+a study by Gonzalez et  al.  ( 2013) examining an ESM imple -
+mentation. Previous findings examining digital onboarding 
+
+[[page 5]]
+1655
+Human Resource Management, 2025
+during the COVID- 19 pandemic found that a lack of interac -
+tion with coworkers and supervisors resulted in a lack of role 
+clarity despite access to relevant onboarding information and 
+training (Sani et  al.  2023). Similarly, in their study of email 
+messages among virtual workers, Ahuja and Galvin  ( 2003) 
+found that newcomers used email to acquire task- based information about their new work environment but did not seek out 
+information about group values and expectations. These findings echo concerns raised by Gruman and Saks (2018) that key 
+information about roles and expectations that is transmitted 
+through informal and often spontaneous social interactions 
+with colleagues may be lost in digital settings, cautioning that 
+hybrid approaches in which technology augments rather than 
+replaces existing in- person socialization tactics and practices 
+may be best.
+Although research examining technology in this context is 
+nascent, early findings have associated technology use during 
+onboarding with outcomes such as organizational commit -
+ment, job satisfaction, psychological contracts, and overall onboarding efficiency. For example, Gonzalez et al. (2013) found 
+that the use of ESM among information technology newcom -
+ers was associated with affective commitment to the organi -
+zation. Pichaimani and Ratnala ( 2022) found that AI used to 
+curate and recommend relevant training content based on 
+employees' job function led to a reduction in onboarding time, 
+increased knowledge retention, and higher employee satisfaction. However, to the extent digital onboarding reduces so -
+cial connectedness and opportunities for social interactions, 
+“…employees who feel isolated may find work meaningless, 
+which in turn leads to underperformance, job dissatisfaction, 
+poor engagement, and demotivation” (Sani et  al.  2023, 647). 
+Relatedly, Ballas et al. (2024) proposed that the use of algorithmic management will develop more transactional psychological contracts than traditional socialization practices. Further, 
+Sani et al. (2023) found that isolation could lead to perceptions 
+of mistrust or lack of transparency in the broader organization 
+threatening the development of positive employee–employer 
+relationships. Thus, while research is still relatively scarce as 
+it relates to technology and newcomer socialization, what is 
+clear is that technology has and will continue to alter onboarding experiences for newcomers.
+3.2 | Challenges to Existing Socialization Theory 
+and Practice
+Traditional socialization theory and practice largely assume face- 
+to- face interactions, in- person cues, and situated or informal 
+learning (e.g., observations, informal feedback, in- person, real- 
+time mentoring). Technological advancements such as digital 
+tools, AI- mediated or asynchronous interactions do not conform 
+to these previously held assumptions and require rethinking our 
+understanding of fundamental socialization processes in tech- 
+mediated contexts. It requires consideration of novel constructs 
+in our models, rethinking relationships between existing con -
+structs, and weighing potential costs to social connection for the 
+sake of standardization and efficiency. For instance, what are 
+the digital cues or signals that might influence informal learn -
+ing and understanding of organizational norms and culture that 
+are not apparent in current socialization models? What novel 
+newcomer individual differences may be relevant given the shift 
+from physical to digital? New constructs that better account for 
+digitally mediated socialization processes, like how newcom -
+ers make sense of their new environment in a virtual context, 
+may need to be developed. What is apparent is that success for 
+newcomers now hinges on their ability to adapt quickly to dig -
+ital environments and build relationships in mediated spaces. 
+Theories must evolve such that technology is considered not just 
+as a channel but as an active agent in the socialization process, 
+shaping how newcomers learn, make sense of their new role and 
+organization, and develop relationships.
+4 | Future of Work Trend #2: Increasingly 
+Common Remote Work
+One major advancement afforded by technology has been the 
+possibility of remote work. Although socialization research has 
+advanced in the past several decades (Allen et  al.  2021), this 
+work has generally occurred within traditional, face- to- face settings. Ahuja and Galvin (2003) pointed out over 20 years ago that 
+the context of work was changing, and indeed the prevalence of 
+remote work and geographically dispersed teams operating in 
+virtual settings has grown exponentially since then.
+The U.S. Bureau of Labor Statistics (2025) reported that 22.8% of 
+U.S. employees worked remotely at least some of the time. While 
+remote work has risen due to globalization within companies 
+and teams, it became especially popular during the COVID- 19 
+pandemic, resulting in irreversible changes in some organiza -
+tions, with hybrid and fully remote arrangements becoming 
+common. Remote work is an important development in work design, and the existing research based on remoteness supports the 
+benefits of this work arrangement for organizations (Gajendran 
+et al. 2024). However, remote work presents a disruption to tra -
+ditional onboarding practices. Although increased flexibility 
+and autonomy are clear benefits, limitations on spontaneous social connections and informal social learning may present challenges to newcomer socialization.
+4.1 | Remote Work and Newcomer Adjustment 
+Research
+The existing socialization literature emphasizes socialization in 
+face- to- face interactions, with established organizational insid -
+ers (i.e., veteran employees) serving as a key support pathway 
+in tandem with newcomer proactivity for newcomer adjust -
+ment. As such, onboarding employees remotely may be a slower 
+process to adjust over an extended period. As a case in point, 
+Liu et  al.  ( 2024)'s meta- analysis supported the superiority of 
+in- person socialization interventions as opposed to those that 
+relied on videos. A likely reason for this is interference of re -
+mote technology with relationship development. Developing 
+meaningful connections with others is expected to be easier 
+when newcomers are interacting with other newcomers and 
+veteran employees face- to- face. Supporting this, Wesson and 
+Gogus (2005) compared in- person and computer- based orientation programs. They found that while more information- based 
+aspects of knowledge transmission (e.g., the organization's 
+history) were not affected, newcomers demonstrated weaker 
+
+[[page 6]]
+1656
+ Human Resource Management, 2025
+understanding of the social dynamics and felt lower levels of belonging 2 months later following a computer- based orientation. 
+However, this research was conducted long before remote work 
+became so pervasive.
+The time it takes for newcomers to achieve a sense of belong -
+ing is an important predictor of newcomers' eventual success 
+in the organization (Saks and Gruman  2021), and there is 
+some evidence that remoteness serves as a hurdle in social -
+ization because it takes longer to become successfully socially 
+embedded. For example, Myers et  al.  ( 2024) interviewed 21 
+newcomers during the COVID- 19 pandemic and showed that 
+while the task mastery and role clarity of newcomers were 
+the adjustment indicators that were least affected by the re -
+mote context, a sense of belongingness was harder to achieve. 
+Similarly, Woo et  al.  ( 2023) conducted a qualitative study 
+during the COVID- 19 pandemic and showed that relational 
+uncertainty was high, and newcomers especially struggled 
+to make connections over remote technology. Remote inter -
+actions deprived newcomers of spontaneous interactions and 
+conversations, and video meetings did not offer rich opportu -
+nities to connect on an interpersonal level, especially when 
+cameras were off.
+These findings point to the importance of taking concrete 
+steps to facilitate relationship development and help newcomers achieve a sense of belonging. Remote work is here to stay 
+in many industries, and understanding how to help newcom -
+ers develop relationships while working remotely remains 
+an important theoretical and practical question. Qualitative 
+studies offer some initial evidence that structuring interper -
+sonal interactions and ensuring that newcomers have access 
+to opportunities to interact with and receive support from 
+organizational insiders may be an even more important in -
+fluence in a remote socialization context. For example, Woo 
+et  al.  (2023)'s qualitative work revealed that organized vir -
+tual small talk (such as virtual coffee hours) was a helpful 
+method for facilitating connection during COVID- 19. Scott 
+et al. (2022) proposed that methods such as assigning a buddy 
+or a mentor, scheduling ongoing one- on- one meetings, or es -
+tablishing virtual open- door policies could be helpful. Chue 
+et al. (2024) reported qualitative study results of interns being 
+socialized during the COVID- 19 pandemic and suggested that 
+lunch meetings over Zoom, having a schedule where there 
+were ongoing meetings regularly, and creating structured 
+opportunities for relationship development were potentially 
+helpful. Cho et  al.  ( 2024) also supported the role played by 
+virtual social interaction as a moderator of loneliness among 
+remote workers.
+Finally, Jämsen and Sivunen's  ( 2024) qualitative work during 
+COVID- 19 is informative in highlighting the complicated role 
+played by remoteness with respect to relationship development. 
+On the one hand, newcomers often felt excluded when they did 
+not receive an invitation to a meeting or were not added to an 
+email list. On the other hand, remoteness offered some advan -
+tages in getting to know colleagues, such as video calls including 
+everyone's name right next to their videos, or technology alert -
+ing newcomers whether someone was available and therefore 
+could be approached at a specific time. In other words, there is 
+increasing evidence that the relation between remoteness and 
+social acceptance may be contingent on the specific practices organizations embrace in onboarding.
+When newcomers are being onboarded remotely, opportu -
+nities to ask questions or observe veteran employees as they 
+are performing are few and far between (Woo et al. 2023). For 
+example, Bailey et al. (2024) noted that in an apprenticeship- 
+based profession such as accounting, a great deal of learning 
+occurs via observations and informal interactions. Stripped of 
+these opportunities, newcomers may have difficulty learning 
+key aspects of their jobs. In their surveys of veteran workers 
+in the Big 4 public accounting firms, they showed that new -
+comers were perceived to experience the greatest difficulty in 
+learning how to communicate with clients and receiving ef -
+fective mentoring. At the same time, veterans perceived new -
+comers as having less difficulty learning about billable hours 
+and technical skills. In other words, gaining a sense of mas -
+tery may be a slower process when done remotely than in person, but it ends up with the same eventual results. However, 
+this depends on the type of work, with the more complicated 
+or interpersonal components of jobs likely being hindered by 
+remote approaches.
+The novelty of remote work may be at least partially responsible for some of the difficulties observed in the field. As orga -
+nizations become more familiar with remoteness, they should 
+develop effective systems, technologies, and practices so that 
+remoteness does not serve as a barrier for newcomers with 
+respect to mastery of their jobs. Similarly, newcomers who 
+are experienced with remoteness may have different expe -
+riences and strategies as opposed to newcomers who are in 
+their first job following the completion of their education and 
+who therefore have not yet gained adequate introduction to 
+their occupation's norms or the confidence to be proactive. If 
+this is the case, we may see different reactions to remoteness 
+depending on newcomer and organizational experiences. In 
+a recent study, Karlsson et al. ( 2024) compared remote new -
+comers to those who were working in hybrid and in- person 
+arrangements and showed that over the period of 5 weeks, the 
+groups had no differences with respect to indicators of adjustment, but there was a marginally significant positive effect for 
+task mastery for remote workers. While 5 weeks may be too 
+short a period to observe differences, these findings suggest 
+that there may be organizational- , leader- , or newcomer- level 
+factors that can remove the barriers to learning and task mastery in remote contexts.
+While role clarity can theoretically suffer when employees are 
+working remotely because of fewer opportunities to observe 
+others or ask questions casually, there is also reason for opti -
+mism. Socialization is at least partially an uncertainty man -
+agement process, and managing uncertainty may necessitate 
+different tools and approaches in a remote setting. Specifically, 
+remote- supportive work structures and newcomer readiness 
+for remote work are likely to play a role. On the organization's 
+side, having systems in place so that employees can access or -
+ganizational processes and task- related information easily is 
+important. As an example, Bashir et al. ( 2025) showed that in 
+organizations using work- from- anywhere structures, employees 
+tended to engage in higher levels of knowledge hiding. However, 
+this relationship was contingent on knowledge infrastructure 
+
+[[page 7]]
+1657
+Human Resource Management, 2025
+capabilities. Specifically, if organizations use technologies that 
+offer broad and easily accessible role and task- related information, remoteness may not be a barrier to newcomers' ability to 
+achieve role clarity.
+4.2 | Challenges to Existing Socialization Theory 
+and Practice
+Most traditional socialization theories are rooted in physical 
+proximity. Remote work erodes the physical and temporal 
+scaffolding that these tactics rely on. During physical, onsite 
+onboarding processes, observation, interaction, and informal 
+learning are naturally occurring features that serve to drive 
+newcomer sensemaking and integration. Research to date in -
+dicates that a primary barrier to successful newcomer adjust -
+ment in remote contexts is the hindrance to social integration 
+and belonging. Because of the assumed physical proximity, 
+these theories do not deliberately outline the key factors and 
+mechanisms contributing to social integration and connec -
+tion, especially not in a dispersed context. Rather, we find 
+through empirical studies that certain onboarding tactics targeting social connection and integration have been successful. 
+Thus, socialization theory can be developed in a way that re -
+conceptualizes newcomer entry and participation in terms of 
+virtual presence and intentional relational design (Parker and 
+Knight  2024), rather than physical co- location. Drawing on 
+existing literature, such as information systems, relational job 
+design, and others, may be useful.
+5 | Future of Work Trend #3: Workplace 
+Loneliness and Mental Health Challenges
+While enhanced technological capability and remote work 
+arrangements offer potential flexibility and other benefits to 
+newcomers, they come at a time in society marked by increased 
+loneliness and social isolation (McCarthy et  al.  2025), pre -
+senting a challenge to onboarding practice. In 2023, the U.S. 
+Surgeon General issued a report documenting the epidemic of 
+loneliness in the U.S., citing increases in social isolation and 
+disconnection (Murthy 2023). Relatedly, in the post- COVID- 19 
+era, there has been greater recognition of the prevalence of 
+mental health concerns, with current data showing that 1 in 
+5 adults in the United States experience some form of mental 
+illness each year (National Alliance on Mental Illness  2025). 
+An APA report showed that 71% of survey respondents believed 
+that their employer was more concerned about employee men -
+tal health than they were in the past, and 81% said they would 
+consider how employers treat mental health when looking for 
+a new role (American Psychological Association (APA)  2023). 
+Thus, the expectations that newcomers have of their organiza -
+tions and their willingness to attend to issues related to mental 
+health and well- being have changed. At the same time, adapting 
+to a new organization has become even more complex, as new -
+comers must not only navigate workplace norms but also over -
+come barriers to connectivity and support—factors critical to 
+their well- being. Given these realities, organizations may need 
+to rethink traditional onboarding practices and address which 
+specific characteristics of onboarding most effectively mitigate 
+stress and promote connection and well- being.
+5.1 | Loneliness, Mental Health, and Newcomer 
+Adjustment Research
+As noted above, socialization strategies that enhance social ac -
+ceptance are vital to newcomer adjustment and well- being, with 
+coworker and leader relationships playing a particularly critical 
+role. With respect to coworkers, research consistently demon -
+strates that coworker connectivity reduces newcomer stress and 
+enhances psychosocial health. For example, Cooper- Thomas 
+et  al.  (2020) found that strong coworker bonds among new -
+comers were positively linked to psychosocial health. Similarly, 
+James (2022) reported that newcomers who actively engaged in 
+coworker relationships experienced lower levels of depression. 
+Further, Frögéli et  al.  ( 2022) conducted a longitudinal study 
+with new healthcare professionals and found that when coworkers actively expressed care and included newcomers in work -
+place interactions, stress and burnout levels decreased. Finally, 
+Bauer et  al.  (2021) found that the social resources newcomers 
+brought with them on day 1 of their socialization journey, such 
+as social support and the network available to them, influenced 
+the success of their adjustment.
+Conversely, the absence of social connectedness—or exposure 
+to negative interpersonal dynamics—can increase newcomer 
+anxiety and impair adjustment. For example, a qualitative 
+study found that a lack of social connectedness with new 
+colleagues heightened newcomers' anxiety (Sani et al.  2023). 
+Similarly, a longitudinal study by Nifadkar and Bauer ( 2016) 
+found that when new software engineers experienced co -
+worker conflict, their levels of social anxiety increased, which 
+subsequently impaired their performance. Further, Jalil 
+et al. (2022) reported that negative coworker gossip contrib -
+uted to heightened job anxiety through its effects on negative 
+rumination in a longitudinal study of newcomers. These findings suggest that the broader relational ecosystem—including 
+coworkers, friends, and family—plays a crucial role in shap -
+ing stress levels and well- being during the adjustment process 
+(Anzollitto and Cooper 2022).
+Leaders also play a critical role in reducing newcomer stress 
+and facilitating connection. For example, direct interpersonal 
+support from leaders has been shown to alleviate stress and 
+distress; Adrian et  al.  ( 2018) conducted a two- wave study 
+and found that leaders' efforts to facilitate social integra -
+tion were negatively associated with depression and anxiety 
+among new soldiers. Further, high- quality Leader- Member 
+Exchange (LMX) relationships have been linked to lower 
+psychological strain among newcomers (Zheng et  al.  2016), 
+while trust in leadership has been shown to reduce subse -
+quent levels of newcomer emotional exhaustion (Lapointe 
+and Vandenberghe 2018). Leadership styles that explicitly prioritize employee well- being, such as health- oriented leader -
+ship, can have measurable benefits. For example, Arnold and 
+Rigotti (2021) found that health- oriented leadership practices 
+significantly improved the mental health of new teachers in 
+Germany over a 10- week period. In contrast to more human- 
+centered approaches to management, Ballas et al. ( 2024) proposed that algorithmic management is likely to lead to more 
+transactional psychological contracts, with restrictive forms of 
+algorithmic management being particularly problematic, leading to negative affect and negative subsequent outcomes on 
+
+[[page 8]]
+1658
+ Human Resource Management, 2025
+psychological contracts. Such concerns highlight the need to 
+maintain the social aspects of leader–employee relationships.
+Mentoring also serves as a highly effective form of leader sup -
+port, providing newcomers with guidance and practical re -
+sources that facilitate adjustment. Cai et  al.  ( 2021) found that 
+mentoring enhanced newcomer well- being by shaping key so -
+cialization adjustment indicators among newcomers. Similarly, 
+Farnese et  al.  ( 2017) reported that formal mentoring among 
+Italian correctional officers was positively associated with 
+personal accomplishment and negatively associated with cyni -
+cism and strain. Earlier research found that mentoring helped 
+newcomers cope with stress and facilitated their overall social -
+ization (Allen et  al.  1999). These findings suggest that despite 
+increased social isolation and anxiety among workers today, 
+thoughtfully designed onboarding practices that leverage co -
+workers and leaders may help newcomers develop relationships 
+that buffer against negative experiences and enhance their con -
+nectivity and well- being.
+Task mastery is another key factor in reducing newcomer stress 
+and anxiety. Research consistently shows that higher task mas -
+tery is linked to lower stress, burnout, and anxiety during the 
+adjustment process. For instance, Frögéli et al. (2022) found that 
+newcomers with greater task mastery reported significantly 
+lower stress and burnout levels. Similarly, Alessandri et al. (2018) 
+found that military cadets with higher task mastery experienced 
+lower levels of burnout. Further, Hommey et  al.  ( 2020) found 
+that newcomer adjustment, comprising factors such as task mastery and cultural integration, was negatively related to anxiety 
+among new employees in the private banking sector, and Filosa 
+and Alessandri (2024) found that newcomer self- esteem demonstrated significant negative correlations with subsequent levels 
+of burnout. These findings suggest that fostering confidence in 
+one's abilities early in the onboarding process can be a protective 
+factor against workplace stress, a key factor in mental health.
+A clear understanding of job responsibilities and roles is another 
+key factor in enhancing newcomer well- being. Role conflict 
+and ambiguity are prominent indicators of effective socializa -
+tion (e.g., Bauer et  al.  2025; Saks et  al. 2007 ) and have been 
+found to have an influence on newcomer stress. For example, 
+Shupe (2005) found that role conflict and ambiguity during the 
+first 2 weeks of temp- to- permanent roles were significantly associated with psychological distress.
+Empirical evidence also suggests that increasing role clarity can 
+alleviate stress and facilitate adaptability. For example, a longi -
+tudinal study found that new nurses with greater role clarity re -
+ported lower stress levels (Frögéli et  al.  2022). Similarly, Bauer 
+and Truxillo (2000) found that role adjustment and tolerance for 
+ambiguity helped reduce stress outcomes among temporary- to- 
+permanent employees. Conversely, reducing role ambiguity facilitates smoother adjustment. Woodrow and Guest (2017) found that 
+greater newcomer socialization knowledge was negatively associated with stress in a two- wave study of hospital employees, sug -
+gesting that structured communication can alleviate uncertainty.
+Beyond role clarity, how newcomers perceive and anticipate job 
+stress affects their adaptability and overall adjustment. Newcomers 
+who underestimate job stressors face greater challenges in 
+adapting to their roles, underscoring the importance of setting realistic expectations. This idea aligns with research showing that 
+structured stress management interventions mitigate workplace 
+anxiety. For example, Rudman et  al.  ( 2024) found that a stress 
+management program significantly reduced stress levels among 
+newly hired nurses. These findings highlight that structured on -
+boarding and training programs can effectively decrease stress, 
+anxiety, and burnout among newcomers (Frögéli et al. 2023).
+5.2 | Challenges to Existing Socialization Theory 
+and Practice
+Early socialization models emphasized information transmis -
+sion, learning, and the reduction of uncertainty related to tasks 
+and organizational norms as primary drivers of newcomer ad -
+justment. In large part, our understanding of stress in the context 
+of socialization has also been linked to the reduction of uncer -
+tainty and viewed as an outcome of socialization experiences. 
+What is clear is that the role of social connection in newcomer 
+socialization processes has emerged as critical (Bauer et al. 2007, 
+2025). In their meta- analysis, Bauer et al. (2025) found strong relationships between social acceptance and numerous outcomes 
+and positioned it as a central feature of newcomer adjustment. 
+Given the backdrop of trends related to increasing social isolation, 
+mental health challenges, and the rise in remote and technolog -
+ically mediated onboarding, socialization theory must evolve to 
+incorporate a deeper understanding of the emotional dimension 
+of socialization, for example, incorporating concepts like psychological safety, belonging, and resilience. We need to understand 
+linkages between newcomer well- being and socialization suc -
+cess. Further, exploring how these psychological and emotional 
+experiences play out in the context of often physical isolation and 
+computer- mediated rather than human- to- human interactions 
+during onboarding is a needed development in this space.
+6 | Future of Work Trend #4: Age, Age Diversity, 
+and Aging Workforce Demographics
+A key characteristic of today's workforce is its increasing di -
+versity in terms of cultural and ethnic background, age, gen -
+der, and disability status. While the socialization literature has 
+begun to study the role of individual differences such as demo -
+graphic variables and personality, one particular demographic, 
+newcomer age, has not received the attention it deserves despite 
+trends showing that the workforce is aging and becoming more 
+age- diverse (Eurostat 2023; U.S. Department of Labor Statistics, 
+2021). Existing socialization research has tended to reflect a 
+rather homogenous group that is early- career and younger in 
+age; this is increasingly misaligned with today's typical new -
+comer. Thus, while this workplace trend may be somewhat less 
+salient compared to issues like technological advancement, 
+overlooking age differences reflects a significant deficit in the 
+socialization literature. Indeed, in the new world of work, people 
+will not stay in the same job across their careers but will fre -
+quently change jobs and careers (World Economic Forum 2025). 
+In short, people will be expected to go through new employee 
+socialization across their work lifespans, not just when they are 
+younger or recently graduated, and age differences in socializa -
+tion will grow increasingly important.
+
+[[page 9]]
+1659
+Human Resource Management, 2025
+In their updated meta- analysis and review of the socialization 
+literature, Bauer et  al.  ( 2025) found that most demographic 
+variables, including age, had minimal or small direct effects on 
+newcomer adjustment indicators. However, this is not surprising 
+given the restricted samples used in most socialization studies, 
+reflected in the age ranges Bauer et al. report across the social -
+ization literature. The average age in the reviewed studies was 
+young, at 28.42 years on average, with relatively little variability 
+(SD = 4.84), which is not surprising since newcomers are often 
+recent graduates. However, this restricted age distribution—
+focusing on people between 20 and 37—is insufficient to ad -
+equately study age differences. It ignores people in middle and 
+late career stages and instead focuses on ages well before the documented age- related inflection points in work motivation and 
+ability. Indeed, according to lifespan development theories (e.g., 
+Baltes and Baltes  1990; Carstensen et al.  1999), the most signif -
+icant age- related changes occur in the middle and later parts of 
+the work lifespan (e.g., the development of generativity motives; 
+Kanfer and Ackerman 2004; shortened occupational future time 
+perspective, OFTP, leading to shifts in work motivation from advancement to relationships; e.g., Rudolph et al. 2018).
+6.1 | Age and Newcomer Adjustment Research
+Although the socialization literature has generally ignored 
+middle- aged and older newcomers, these newcomers likely have 
+different socialization experiences from their younger counter -
+parts who have received most of the research attention. One of 
+the key findings of Bauer et al. (2025) is the critical role of social 
+acceptance in the socialization process. Of the proximal adjust -
+ment outcomes, social acceptance has the greatest knock- on 
+effects on the distal outcomes (e.g., turnover, well- being). 
+However, because many newcomer cohorts are younger, it may 
+be more difficult for older newcomers to quickly experience this 
+sense of connectedness.
+One finding in the socialization literature is that supervisors 
+play a key role in successful socialization. For example, Ellis 
+et  al.  (2017) found that leaders' perceptions of newcomers af -
+fect leaders' behavior toward and investment in newcomers. 
+Given the common stereotypes of older workers (e.g., resistant 
+to change, lower performance; Posthuma and Campion  2009), 
+most of which are untrue (Ng and Feldman  2012), leaders may 
+behave differently toward middle- aged and older newcomers, 
+affecting the quality of their socialization experience. This 
+could also be driven by the fact that these newcomers would 
+not fit leaders' stereotype of what a “newcomer” should be; this 
+is similar to established research that shows the effects of not 
+fitting the job- age stereotype (Cleveland and Landy  1983; Perry 
+et al. 1996). Similarly, older newcomers may experience less perceived fit, a proximal and important adjustment outcome that 
+until recently has received less frequent attention in the social -
+ization literature (Bauer et al. 2025).
+The research on age and feedback seeking and knowledge sharing suggests differences between younger and older newcomers 
+in the development of task mastery and role clarity. Finkelstein 
+et al. (2003) were one of the few studies to examine age effects in 
+newcomers, finding that younger newcomers tend to use more 
+“covert” approaches to feedback seeking than older newcomers, 
+leading to poorer socialization outcomes for younger people. 
+However, as noted by these authors, their samples were fairly 
+small and suffered from range restriction. More recent research 
+(albeit not among newcomers) has focused on differences in 
+how knowledge is shared among younger and older employees 
+(e.g., Burmeister et al. 2020; Pfrombeck et al. 2024). Burmeister 
+et al. found that knowledge receiving was more motivating for 
+younger workers, while knowledge sharing was more motivat -
+ing for older workers. Similarly, rather than focusing on how 
+knowledge is shared from older to younger people, Pfrombeck 
+et al. examined how knowledge is shared from younger to older 
+employees; they found that older workers were more likely to 
+seek information from younger people if they were focused on 
+learning, but that embarrassment over breaking age norms (i.e., 
+that an older person should know things) can stop this kind of 
+knowledge seeking by older employees. A key finding of this 
+study is that knowledge seeking was not related to embarrass -
+ment for older workers who had positive inter- generational affect. In other words, good relations and connections between 
+older and younger people can help.
+In addition, well- established differences in training between 
+older and younger people may suggest age differences in the 
+socialization process. A meta- analysis (Davenport et  al.  2022) 
+found small but significant age differences between younger 
+and older trainees, with older trainees performing slightly worse 
+(ρ = −0.14) and taking longer to learn (ρ = 0.19). There were also 
+small effects on self- efficacy (i.e., task mastery; ρ = −0.08). Given 
+that newcomer socialization involves training and is a learning 
+endeavor (that has been described as “learning the ropes”), age 
+is a variable deserving greater study in this literature, with a 
+focus on knowledge acquisition during socialization.
+6.2 | Challenges to Existing Socialization Theory 
+and Practice
+Existing socialization models often assume homogeneity in newcomer demographics, especially early- career, full- time workers. 
+An aging, multigenerational workforce introduces diverse prior 
+experiences, expectations, and motivations. This underlying as -
+sumption of a “one- size- fits- all” pathway to adjustment largely 
+ignores life or career stage, or intergenerational dynamics that 
+may be important. Theory surrounding the organizational so -
+cialization process would benefit from adopting a lifespan per -
+spective that considers differential needs based on life stage, 
+prior work experience, and the complexity of re- socialization 
+across one's career. Such a perspective might challenge previous 
+findings about the need for structured tactics, leaning toward 
+approaches that leverage previous experience and insight early 
+in the socialization process instead. Further, social dynamics 
+may be more complex than previously thought, requiring adap -
+tivity from both newcomers and the incumbent employees who 
+serve as important socialization agents.
+7 | Adaptability and Connection in the Future of 
+Organizational Socialization
+Across these four trends, it is apparent that adaptability and 
+connection are paramount for successful socialization. Pulakos 
+
+[[page 10]]
+1660
+ Human Resource Management, 2025
+et al. (2000) outlined eight dimensions of workplace adaptability 
+that, when applied to newcomers, demonstrate how a high degree 
+of adaptive performance could positively affect newcomer adjust -
+ment amidst the societal shifts and trends outlined above. These 
+dimensions include handling emergencies or crisis situations, 
+handling work stress, solving problems creatively, dealing with 
+uncertain and unpredictable work situations, learning work tasks, 
+technologies, and procedures, demonstrating cultural adaptability, 
+demonstrating interpersonal adaptability, and physically orienting 
+oneself to new environments. There are clues to the importance of 
+some of these forms of adaptive performance to organizational socialization through research on related concepts such as job craft -
+ing (Yang et al. 2023) and proactive newcomer behavior (Ashforth 
+et al. 2007; Zhao et al. 2023), but how these relate to changing work 
+dynamics remains unclear. Our review of recent trends revealed 
+that newcomers face the need to adapt to new technology and find 
+ways to achieve a sense of role clarity and mastery of work tasks 
+amidst remote work. They must also find ways to effectively adapt 
+to other employees of varying ages, cultural norms, and identities, 
+and effectively manage stress and social relationships. Thus, modern socialization theories must better capture not only newcomer 
+agency, agility, and the ability to tolerate and manage ambiguity, 
+but also how organizations can effectively structure onboarding 
+programs to facilitate adaptability, especially in fast changing or 
+poorly structured entry environments.
+Beyond adaptability, social connection has emerged as a cen -
+tral mechanism of organizational socialization in today's con -
+text. While relational features of the socialization process (e.g., 
+leader- member exchange, peer support) have been examined in 
+the context of socialization for some time, and social integration 
+has been a recognized indicator of proximal newcomer adjust -
+ment (Bauer et al.  2025), we suggest that the ability to develop 
+strong social ties within a new organization is a primary competency that needs to be developed by organizations. The changing 
+nature of work can cause social connections to break down. For 
+example, advances in technology and remote work may come 
+with digital training instead of human facilitators, remote on -
+boarding and mentorship, and lack of opportunities for spon -
+taneous relationship development that challenge the ability to 
+form meaningful connections. Rising mental health challenges, 
+including anxiety and depression, the complex social dynamics 
+inherent in an age- diverse workforce, and transient, short- term 
+work may further inhibit relationship development. In light of 
+these challenges, the ability to form connections is more critical 
+than ever, as it can enable newcomers to find belonging within 
+their new organization, facilitate resilience against stressful sit -
+uations, and have rapid access to information that enables them 
+to adapt to changing circumstances. Coupled with previous so -
+cialization research, these trends point to the need for socialization theory to evolve to capture social belonging and connection 
+as central, while onboarding practices must deliberately facil -
+itate such connection. The following sections outline impli -
+cations for practice and propose avenues for future research, 
+reflecting these emergent factors of adaptability and connection.
+8 | Implications for Practice
+8.1 | Technology Advancement
+The practical implications and recommendations for each fu -
+ture of work feature, including this one are summarized in 
+Table 1. Drawing on recent insights at the intersection of tech -
+nology and organizational socialization, three practical recom -
+mendations emerge for enhancing newcomer onboarding. First, 
+while technological tools can efficiently convey task- related information, they may be less effective in fostering deeper social 
+integration or cultural assimilation, which are both keys to ef -
+fective socialization. Therefore, organizations should consider 
+TABLE 1 | Summary of practical recommendations.
+Relevant future of work trend Recommendation
+Technology advancement • Technology should augment rather than replace existing onboarding practices
+• Strive for balance between structure and customization
+• Ensure newcomers feel seen and valued through authentic interactions and 
+opportunities for expression
+Remote work • Revise onboarding strategies (e.g., mentoring, communications) for remote 
+workers
+• Dedicate time for relationship building
+• Structure information for ease of access in digital environment
+Loneliness and mental health challenges • Integrate mental health resources (e.g., stress management training, EAP 
+information) into onboarding
+• Foster strong coworker and leader relationships
+• Design highly structured practices surrounding tasks and responsibilities to 
+ensure role clarity
+Age, age diversity, and aging workforce • Take a work lifespan approach to designing socialization interventions and 
+programs that address the needs of the specific organization and workers at 
+different life and career stages
+• Train supervisors to give attention to all newcomers and not make assumptions 
+about the needs of one specific group
+• Create inclusive strategies to promote a positive age diversity climate
+
+[[page 11]]
+1661
+Human Resource Management, 2025
+the feasibility of employing hybrid onboarding strategies that 
+combine digital platforms with meaningful person- to- person 
+interactions to support comprehensive adjustment. Second, al -
+though advancements in AI offer possibilities for highly tailored 
+onboarding experiences, research underscores the importance 
+of maintaining structured practices. For now, the optimal ap -
+proach lies in balancing standardized onboarding elements with 
+selectively customized technological applications to enhance 
+engagement and clarity. Third, to counteract the depersonaliz -
+ing effects of technology- mediated interactions, organizations 
+should take steps to ensure that newcomers feel recognized and 
+valued. This can be achieved by deploying technologies that 
+emphasize individuals' strengths and facilitate authentic social 
+connections within the organization and by considering the 
+roles that organizational insiders—even remote ones—can play 
+in helping newcomers adjust through support and information. 
+Collectively, these recommendations highlight the importance 
+of thoughtfully integrating technology into onboarding to pre -
+serve its human- centered purpose.
+8.2 | Remote Work
+In light of the increasing prevalence of remote work, organi -
+zations should continue to adapt their socialization practices 
+to effectively onboard and integrate their remote, hybrid, and 
+in- person employees. First, onboarding strategies should be 
+revised to include structured virtual mentorship where neces -
+sary, clear communication protocols (both synchronous and 
+asynchronous), and deliberate digital socialization efforts to 
+help remote newcomers assimilate into the organizational cul -
+ture. Second, because forming interpersonal relationships can 
+be particularly challenging in remote contexts, organizations 
+should proactively create opportunities for connection, such as 
+mentoring or buddy systems, virtual social events, or hybrid onboarding formats that include in- person elements when feasible. 
+Third, to address the loss of observational learning and informal 
+exchanges, role- relevant and organizational knowledge must be 
+structured for easy access and searchability. These adjustments 
+collectively highlight the need for intentional, well- designed 
+onboarding frameworks that compensate for the relational and 
+informational barriers potentially imposed by remote work.
+8.3 | Loneliness and Mental Health Challenges
+To support newcomer adjustment and promote well- being 
+during and after onboarding, organizations must adopt a holis -
+tic approach that addresses mental health, social integration, 
+task mastery, and role clarity. First, embedding mental health 
+resources into onboarding—such as stress management train -
+ing, access to Employee Assistance Programs (EAPs), and self- 
+assessment tools—can help normalize help- seeking behaviors 
+and provide personalized support for managing workplace 
+stress. Second, fostering strong relationships with coworkers 
+and leaders is critical to reducing stress and promoting be -
+longing. Structured onboarding practices such as team- based 
+introductions, peer buddy systems, and empathetic leadership 
+are essential, with leaders playing a central role in cultivating 
+psychological safety and offering regular feedback. Third, organizations should ensure that onboarding processes are highly 
+structured and provide clear role expectations. Detailed job previews, well- defined performance criteria, and milestone- based 
+training plans can enhance newcomer confidence and reduce 
+uncertainty. Collectively, these practices reinforce the impor -
+tance of clarity, connection, and care in facilitating successful 
+and healthy organizational entry.
+8.4 | Age, Age Diversity, and the Aging Workforce
+Effective newcomer socialization should explicitly account for 
+age diversity by adopting inclusive and lifespan- oriented ap -
+proaches. First, organizations should consider designing on -
+boarding programs that reflect the varied needs of employees 
+across the work lifespan (Beier et  al.  2022; Kooij et  al.  2011), 
+rather than defaulting to “youth- centric” models. Conducting 
+targeted needs assessments can help tailor interventions to spe -
+cific newcomer profiles. Second, research has established that 
+managers play a critical role. Accordingly, managers should be 
+trained to avoid age- based assumptions, ensuring equitable at -
+tention and support for all newcomers regardless of age. Third, 
+inclusive strategies should explicitly accommodate age- related 
+differences in learning, career stages, and adjustment processes 
+to foster engagement across demographic groups. Cultivating a 
+positive age diversity climate, supported by inclusive HR prac -
+tices (e.g., Boehm et al.  2014), can encourage feedback- seeking 
+behavior and facilitate intergenerational knowledge sharing. 
+Together, these practices contribute to a more equitable and 
+effective socialization process that leverages age diversity as a 
+strength within the organization.
+9 | Summary of Future Research Directions
+Although the field of organizational socialization is a mature 
+one, our review has demonstrated that many of the fundamen -
+tal assumptions upon which this literature was built have been 
+challenged in today's work context, and we are only beginning 
+to understand the impact of these shifts on the socialization 
+experience. We encourage future research that embraces the 
+changing nature of today's work context, questions prevailing 
+assumptions, and develops our understanding of how newcomers and organizations can better adapt and connect amidst an 
+environment that is more individualized, disconnected, and 
+mobile. In order to do this, we need to know more about many 
+different aspects of the socialization environment and pro -
+cess. Doing so will be invaluable for moving the practice and 
+research on organizational socialization forward for organi -
+zations and newcomers alike. Table  2 presents key areas and 
+associated questions for organizational socialization research. 
+We summarize these future research directions in the follow -
+ing pages as they relate to technology advancement, remote 
+work, newcomer well- being, as well as age, age diversity, and 
+the aging workforce.
+9.1 | Technology Advancement
+We see the need for future research at the intersection of 
+technology and organizational socialization to pursue sev -
+eral key questions to advance theoretical understanding and 
+
+[[page 12]]
+1662
+ Human Resource Management, 2025
+TABLE 2 | Future research directions for future of work topics reviewed and organizational socialization.
+Focus on future research Key points to consider and address in future research Future research questions
+Technology and socialization
+Examine how interactions with 
+technology during onboarding shape 
+early perceptions of support and fit
+Uncertainty reduction and newcomer sensemaking are 
+key theoretical frameworks that have guided much of the 
+socialization research. Through this lens, it is important to 
+understand how interactions with technology in both the 
+recruitment and onboarding phases influence newcomers' 
+beliefs about their organization and their perceived fit within it.
+• How do newcomers interpret digital touchpoints in terms 
+of support and inclusion, as well as expectations and values 
+alignment?
+• How do newcomers make sense of their new environment in a 
+virtual context?
+• What are the digital cues or signals that might influence 
+information learning and understanding of organizational 
+culture?
+Investigate how social adjustment is 
+facilitated or hindered by technology
+Social adjustment is central to newcomer socialization. Previous 
+work has indicated there may be benefits and drawback of 
+different technologies with regard to assisting followers in 
+making meaningful connections within their new organization 
+and developing a sense of social acceptance. Understanding 
+which technologies can better support social integration and the 
+mechanisms through which they function would be helpful.
+• How do newcomers build relationships differently in a tech- 
+mediated environment?
+• How can onboarding programs facilitate relationship 
+development?
+• What mechanisms underlie the social benefits or drawbacks of 
+technologically mediated interactions during onboarding?
+Reexamine best- practice socialization 
+tactics in a technology- centric 
+onboarding context
+Van Maanen and Schein's organizational tactics framework 
+has driven research and practice in socialization. 
+Reexamining assumptions related to socialization tactics 
+could include examining whether the individualization 
+and customization afforded by new technologies alleviate 
+the need for structured or group- based tactics.
+• What socialization tactics, whether established or new, facilitate 
+adaptive performance among newcomers?
+• When and under what conditions might individualized tactics 
+afforded by technology outweigh the benefits of structured 
+formalized tactics?
+Remote work and socialization
+Examine relationship dynamics and the 
+role of key socialization agents in remote 
+onboarding
+Remoteness presents particular challenges for social integration 
+and connection. A fruitful avenue for future research is to 
+examine relationship dynamics including effects on initial 
+impression formation, relationship building behaviors, and 
+the role of socialization agents like managers and coworkers.
+• What leader or coworker behaviors best foster relationship- 
+building during remote or hybrid onboarding?
+• What factors influence early leader or coworker impressions of 
+newcomers in remote versus in- person situations?
+• How might these early impressions relate to subsequent insider 
+support (e.g., information provision, assignment of tasks)?
+(Continues)
+
+[[page 13]]
+1663
+Human Resource Management, 2025
+Focus on future research Key points to consider and address in future research Future research questions
+Identify socialization practices affecting 
+newcomer adjustment in a remote 
+context
+Research has captured organizational practices adopted 
+during socialization by focusing on organizational tactics. 
+The move toward remoteness may necessitate a revision 
+of this framework. Remote onboarding may utilize 
+different organizational strategies that go beyond whether 
+employees go through structured experiences as a cohort. 
+We recommend developing a framework that captures key 
+aspects of organizational tactics utilized in a remote setting.
+• What are the defining features of effective socialization practices 
+in remote contexts?
+• How do remote onboarding strategies differ from traditional 
+cohort- based models?
+• How do information overload, screen fatigue, and limited social 
+cues affect the design of onboarding programs in a remote 
+context?
+Examine individual characteristics 
+predicting newcomer adjustment in a 
+remote context
+Adjustment in a remote context may benefit from 
+characteristics that may be different from adjustment in 
+an in- person context. For example, individual remoteness 
+preferences, past experience with remoteness, and utilizing 
+a mindful relating approach are among characteristics 
+that could be included into the nomological network 
+of newcomer adjustment in a remote context.
+• Which personal traits or experiences, such as remoteness 
+preferences, prior remote work exposure, or mindful 
+communication styles, enhance adaptation in virtual 
+onboarding?
+• How do these factors interact with organizational context to 
+shape newcomer outcomes?
+Loneliness, mental health, and socialization
+Ground research in stress theories Incorporate theories such as Conservation of Resources, 
+Transactional Theory of Stress, and Theory of 
+Workplace Anxiety to better understand how stress 
+shapes newcomer adjustment. Apply Social Exchange 
+Theory and the JDR Model to better understand how 
+different forms of support influence well- being.
+• How do different forms of organizational support buffer the 
+effects of stress during onboarding?
+• Which stressors uniquely affect newcomer well- being and 
+adjustment outcomes?
+Explore early detection of mental health 
+risks, stigma, and help- seeking during 
+onboarding
+Entry to an organization is a period of impression management 
+and relationship formation. We know very little about 
+how mental health needs are disclosed or concealed in 
+general, and especially during this time period. At the same 
+time, organizational insiders and systems surrounding 
+onboarding may be ill- equipped to recognize and respond 
+to mental health or well- being challenges of newcomers.
+• What onboarding data or behaviors could serve as indicators of 
+mental health risk (e.g., withdrawal, disengagement)?
+• How do new employees perceive and navigate mental health 
+disclosure or help- seeking during onboarding?
+(Continues)
+TABLE 2 | (Continued)
+
+[[page 14]]
+1664
+ Human Resource Management, 2025
+Focus on future research Key points to consider and address in future research Future research questions
+Explore interactions among social 
+acceptance, task mastery, and role clarity
+Explore how social acceptance, task mastery, and role clarity 
+interact over time. For example, future research could 
+investigate how leader support and role conflict moderate 
+the effects of task mastery on stress levels. Studies should 
+also explore how early social acceptance influences later role 
+clarity and whether a lack of peer support creates lasting 
+stress and uncertainty. Longitudinal and intervention- based 
+research are essential to capture these complex dynamics 
+and identifying when and how these factors interact.
+• How does early social inclusion (or exclusion) shape later 
+perceptions of competence and role understanding?
+• Do leader support and coworker dynamics moderate the stress- 
+mastery relationship?
+Examine stress and coping mechanisms 
+in onboarding
+Investigate how newcomers appraise stress—whether as 
+a challenge that enhances motivation or a hindrance that 
+impairs performance. Further, examining how supportive 
+coworker relationships and high- quality leader exchanges 
+buffer stress and facilitate adjustment would provide valuable 
+insights into resilience- building strategies. Additionally, 
+research that explores how structured feedback, mentoring, 
+and tailored onboarding programs buffer against common 
+onboarding stressors like uncertainty, lack of control, 
+and performance anxiety is likely to prove invaluable.
+• How do newcomers appraise and respond to stress as either a 
+challenge or hindrance?
+• Which onboarding interventions buffer common onboarding 
+stressors, and enhance resilience and adaptive coping?
+Age and socialization
+Use age- diverse samples Examine more age- diverse samples, including people 
+of mid- and late- career. Consider the established age 
+differences in job satisfaction, performance, and turnover.
+• How do socialization experiences differ across the career 
+lifespan?
+• Do older newcomers derive satisfaction and meaning from 
+different onboarding elements than younger peers?
+Consider different socialization 
+trajectories by age
+Examine socialization trajectories for younger and older 
+newcomers, accounting for previous job experiences and the role 
+of successful aging indicators (e.g., motivation, performance).
+• Do older newcomers experience faster or slower adjustment? How 
+is the rate of adjustment shaped by previous career experiences?
+• What aspects of the socialization process are most salient for 
+different age groups?
+Identify age- related mechanisms of 
+socialization
+Identify which underlying mechanisms may explain 
+age differences in socialization, such as recent research 
+that has found age differences in feedback seeking.
+• What psychological or relational factors explain why age 
+moderates engagement in socialization activities?
+• Are there differences in the relative importance of connection 
+during onboarding for younger versus older workers?
+Examine age- related differences 
+in socialization in remote and 
+technologically- mediated contexts
+The confluence of trends like technological advancement 
+and remote work coincide with an aging workforce. 
+What are the challenges and opportunities related to 
+technology, changing work arrangements, and age 
+differences that are relevant to onboarding programs?
+• Are their age differences in the effectiveness of technologically- 
+mediated or virtual onboarding?
+• What challenges do older newcomers face in remote contexts?
+• Which types of social support or organizational tactics are most 
+effective for newcomers at different life and career stages?
+TABLE 2 | (Continued)
+
+[[page 15]]
+1665
+Human Resource Management, 2025
+practical relevance. First, researchers should examine how 
+technological interactions during recruitment and onboarding 
+shape early perceptions of organizational support and person- 
+organization fit. Such studies may capture newcomer expec -
+tations related to technology integration or how newcomers 
+make sense of virtual environments. Second, research should 
+investigate the role of technology in shaping social adjustment. 
+For example, examining the potential social costs of outsourcing onboarding to technology or the ways in which newcom -
+ers build relationships differently in tech- mediated contexts. 
+Finally, reexamining assumptions related to socialization tactics could include examining whether the individualization 
+and customization afforded by new technologies alleviate the 
+need for structured or group- based tactics. These lines of in -
+quiry offer a promising agenda for expanding our understanding of how technology reshapes foundational socialization 
+processes.
+9.2 | Remote Work
+Future research on remote work and socialization should ad -
+dress several underexplored areas to refine theory and inform 
+evolving organizational practices. First, connection continues to 
+be a differentiating factor in successful socialization. Research 
+incorporating remote work should examine relationship dynamics in remote contexts, including how the absence of physical 
+co- location alters initial impression formation, relationship- 
+building behavior, and the role of socialization agents like 
+managers and coworkers. Second, existing frameworks of orga -
+nizational socialization tactics may require revision to account 
+for the distinct dynamics of remote onboarding. Relatedly, ex -
+amining how cognitive and emotional load inherent in remote 
+contexts influences adjustment and the implications for on -
+boarding practices would be useful. Third, future studies should 
+examine individual- level predictors of successful adjustment in 
+remote environments. Most onboarding remains “one- size fits- 
+all” and virtual contexts may amplify mismatches between in -
+dividual newcomer characteristics and socialization practices. 
+Addressing these questions will be critical for building a robust 
+understanding of socialization in increasingly digital and dis -
+tributed workplaces.
+9.3 | Loneliness and Mental Health Challenges
+Future research on newcomer well- being and organizational 
+socialization should build on foundational theories and employ 
+more nuanced methodologies to unpack the complex inter -
+play of psychological, emotional, and organizational dynamics 
+during newcomer adjustment. First, scholars should continue 
+to anchor investigations in established stress theories such as 
+Conservation of Resources, Transactional Theory of Stress, and 
+the Job Demands–Resources (JDR) model. Second, researchers 
+are encouraged to examine mechanisms for early detection of 
+mental health challenges, as well as stigma and help- seeking 
+behavior among newcomers. Third, research should explore dynamic interactions among social connection (vs. isolation), task 
+mastery, and role clarity. Finally, understanding coping mecha -
+nisms during onboarding and the interventions that can buffer 
+against common onboarding stressors is critical. Such inquiry 
+is vital for developing a more holistic and temporally sensitive 
+understanding of how stress and support interact to shape the 
+newcomer experience.
+9.4 | Age, Age Diversity, and the Aging Workforce
+Future research on age and organizational socialization should 
+account for the demographic shifts inherent in today's workforce 
+by expanding the scope of inquiry to capture age- related variation 
+in newcomer experiences and outcomes. First, there is a pressing 
+need to use age- diverse samples that include mid- and late- career 
+individuals, allowing researchers to examine how established age 
+differences in job satisfaction, performance, and turnover influ -
+ence socialization. Second, scholars should investigate how socialization trajectories vary by age, taking into account factors such as 
+prior work experience, industry background, and indicators of successful aging. Third, future studies should identify mechanisms 
+underlying age differences in socialization, such as feedback- 
+seeking behaviors, learning orientation, or motivational shifts. 
+Exploring how older workers adapt to digital or technology- driven 
+forms of onboarding or remote socialization experiences will be 
+important to better support the aging workforce in today's society. 
+Addressing these questions will contribute to a more inclusive and 
+developmentally attuned understanding of the interplay between 
+age and organizational entry.
+10 | Conclusion
+The world of work has changed and will continue to evolve at a 
+rapid pace. In this paper, we explored how four key workplace 
+and societal trends have increased the importance of organiza -
+tional socialization and affected the ways in which organiza -
+tions approach onboarding. We explored the influence of rapid 
+technological advancement, the rise of remote work, loneliness 
+and mental health challenges, and shifting age demographics 
+within the labor force. These trends represent major shifts in 
+employee expectations and organizational practices. They also 
+point to a new normal in the world of work, which is character -
+ized by continuous disruption, change, and the need for adaptation. They require scholars and organizations alike to reassess 
+fundamental assumptions about the best ways to integrate new 
+employees, and present opportunities and challenges to effec -
+tively socializing new talent into organizations today. A central 
+theme throughout our review was the importance of employee 
+adaptation and connection. We encourage future research and 
+practice that embraces these shifts and focuses on equipping 
+newcomers with purpose, connection, and the ability to adapt to 
+changing circumstances.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+Data sharing is not applicable to this article as no new data were created 
+or analyzed in this study.
+
+[[page 16]]
+1666
+ Human Resource Management, 2025

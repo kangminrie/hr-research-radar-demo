@@ -1,0 +1,988 @@
+[[page 1]]
+ 1 
+ 
+ 
+Knowing Enough to Be Dangerous: 
+The Problem of “Artificial Certainty” For Expert Authority When Using AI for Decision Making and 
+Planning 
+Paul Leonardi, UC Santa Barbara 
+Virginia Leavell, Cambridge Judge Business School 
+ 
+Abstract 
+This study examines how process experts who use advanced AI technologies that generate highly detailed 
+and realistic representations can create what we term “artificial certainty,” which we define as the illusion that 
+complex future outcomes are definitively knowable, even though they are inherently uncertain. Through a 
+comparative study of two urban planning organizations using the same AI simulation tool, we show how this 
+artificial certainty emerges from the ways process experts create and deploy AI-generated representations. The 
+findings reveal three interconnected representational practices that shape how laypeople perceive the certainty of a 
+representation: controlling the level of detail, shaping stakeholder engagement, and constructing the model’s 
+meaning. We find that when process experts emphasize enhancement—amplifying technological capabilities 
+within these practices—stakeholders mistake representations for reality, undermining expert authority. Conversely, 
+when process experts engage in modulation—tempering how AI outputs are presented and integrated into 
+decision-making—they preserve the authority necessary to keep uncertainty alive. These findings reconceptualize 
+process expertise as a distinct form of interpretive work that helps maintain useful levels of uncertainty in the face 
+of growing pressures toward artificial certainty. Based on these insights, we develop a critical distinction between 
+representations of the future versus representations for the future, offering new ways to theorize decision-making 
+under uncertainty as organizations increasingly deploy sophisticated AI systems. 
+ 
+Keywords: artificial intelligence, expertise, decision-making, uncertainty, representational work, artificial certainty, 
+urban planning 
+
+[[page 2]]
+ 2 
+Knowing Enough to Be Dangerous: 
+The Problem of “Artificial Certainty” For Expert Authority When Using AI for Decision Making and 
+Planning 
+We live in a world of escalating uncertainty and increasing desires for certainty. In an attempt to deal with 
+these twin problems, organizations increasingly deploy sophisticated technologies that generate detailed visual, 
+textual, and numerical representations of complex phenomena (Boland et al. 2007, Dodgson et al. 2007, Leonardi 
+2012, Beunza 2019, Østerlie and Monteiro 2020). For decades, these technologies have steadily increased in 
+fidelity and precision. Each technological advancement has made representations more certain-looking, with higher 
+resolution, greater detail, and more specific numerical and textual outputs that suggest predictive precision. The 
+result is that laypeople increasingly perceive these representations as direct windows onto reality rather than as 
+constructed models requiring interpretation, creating a growing gap between the apparent certainty of 
+representations and the inherent uncertainty of what they represent (Turkle 2009, Bailey et al. 2012, Jasanoff 2021, 
+Leonardi and Leavell 2024). 
+AI-powered technologies have dramatically accelerated this trend. They increasingly place representations 
+of complex and uncertain future dynamics within the grasp of organizational decision makers (van den Broek et al. 
+2021, Waardenburg et al. 2022, Weiser and von Krogh 2023, Anthony et al. 2023). Although the models that 
+underlie these representations are stochastic and based on unknown variables and relationships, advances in 
+machine learning, data processing capacity, and computer graphics can make even uncertain futures appear 
+deceptively stable. Through the study of urban planners working with AI-powered simulations, reported in this 
+article we identified a novel phenomenon we term “artificial certainty”—the production of representations that 
+appear authoritative, concrete, and unambiguous despite depicting inherently uncertain futures. We then turned to 
+prior scholarship to situate this concept, finding resonance in work showing how AI systems can generate 
+representations at unprecedented scale and speed, remove visible markers of uncertainty, and make fine-grained 
+predictions about complex systems where even small variations would yield wildly different outcomes (Vallor 
+2024, Reyes et al. 2025). This literature helps clarify why the phenomenon we observed matters, but it does not 
+
+[[page 3]]
+ 3 
+name or theorize it. Our analysis, therefore, contributes the concept of artificial certainty to describe how AI 
+outputs come to be perceived and presented not as approximations, but as definitive descriptions of future states. 
+This artificial certainty creates dangerous illusions of expertise for laypeople who can believe they fully 
+comprehend complex phenomena simply because they have access to authoritative-looking representations. The 
+traditional safeguard against such illusions has been the mediating role of process experts—professionals whose 
+authority rests in their interpretive capacities (Treem and Barley 2016) Like other forms of interpretive and 
+translational work, process expertise requires judging what to foreground, how to qualify uncertainty, and how to 
+make complex processes intelligible to diverse audiences (Barley et al., 2018). What distinguishes process experts, 
+however, is the way they embed this interpretive work in the crafting of representations themselves, strategically 
+calibrating levels of certainty so that depictions are concrete enough to enable action yet provisional enough to 
+guard against overconfidence (Barley et al. 2020, Faulconbridge et al. 2023, Heimstädt et al. 2023). In this sense, 
+process expertise is not separate from but a particular manifestation of interpretive expertise, oriented around 
+representing the boundary between the knowable and the unknowable (Monteiro 2025). AI-generated 
+representations now challenge this role by threatening to bypass such interpretive calibration, presenting 
+information with uniform confidence regardless of underlying uncertainty. When laypeople encounter these 
+artificially certain outputs, they may mistakenly conclude that expert guidance is no longer necessary, precisely 
+when such mediation is most essential for understanding limitations and avoiding misapplication of these powerful 
+but inherently incomplete models. 
+Building on this foundation, we draw from our findings of a comparative ethnographic study of two urban 
+planning organizations. Our analysis of how planners used these the same AI-powered simulation technology in 
+different ways revealed the dynamics that led us to develop the concept of artificial certainty. We found that when 
+process experts fully embraced these technologies and presented their representations of the future directly to 
+stakeholders, they undermined their own authority, making the future appear so certain that laypeople no longer 
+perceive a need for expert guidance. Conversely, when process experts were more strategic in how they deployed 
+these tools—selectively using their representations to preserve appropriate levels of uncertainty—they maintained 
+their essential role in helping laypeople make informed decisions. Our findings reframe discussions of AI and 
+
+[[page 4]]
+ 4 
+expertise by showing that the critical question is not whether AI will replace experts or whether it will augment 
+their work, but how experts can develop effective representational strategies that maintain their authority as 
+mediators between what is knowable and unknowable in an age of artificial certainty. 
+Theoretical Background 
+Process Expertise and the Management of Uncertainty through Representations 
+At the heart of expert work lies a core challenge: transforming complex knowledge into simplified claims 
+that enable laypeople to make decisions. As Abbott (1988) explained, expert authority hinges on the ability to talk 
+about what is knowable in concrete terms: “Too much abstraction spells weakness and renders a profession unable 
+to defend its jurisdiction from interlopers” (pp. 102–103). In this sense, expertise is maintained not just by 
+generating knowledge, but by interpreting phenomena in ways that render them knowable (Knorr-Cetina 1999, 
+Eyal 2013, Huising 2014). One way in which experts help laypeople know what is knowable or unknowable is 
+through the production of representations. Whether in the form of models, simulations, graphs, reports, or 
+dashboards, representations help convert complex knowledge into forms laypeople can engage with (Stark and 
+Paravel 2008, Vertesi 2012). Yet the goal is not merely simplification. Experts must calibrate the level of certainty 
+their representations convey. As Dourish and Bly (1992) demonstrated, this means modulating complexity without 
+oversimplifying—preserving just enough uncertainty to reflect what is truly known while still enabling decisions. 
+Representations that appear too certain may mislead; those that appear too uncertain may paralyze. 
+This challenge becomes especially acute for process experts—professionals whose authority lies in their 
+ability to bridge domains, communicate across boundaries, and facilitate decision-making among those without 
+specialized expertise (Barley et al. 2020). Unlike domain experts, who operate within the bounds of a specific 
+discipline, process experts must make complex knowledge actionable for more diverse and often skeptical 
+audiences (Barley et al. 2018). Process experts typically help to translate expert knowledge into ideas that 
+laypeople can understand (Jasanoff 1992, Treem and Barley 2016). Jasanoff (2014: 1723) emphasizes that process 
+experts are needed to produce “serviceable truths”—claims that retain scientific credibility while being usable in 
+contexts where laypeople do not have domain expertise. In this sense, process expertise can be seen as a form of 
+interpretive work: it involves selecting, sequencing, qualifying, and presenting information so that others can act 
+
+[[page 5]]
+ 5 
+under uncertainty. What distinguishes process expertise, however, is the way interpretation is embedded in the 
+processes and artifacts of organizing—managing interactions, assembling representations, and structuring decisions 
+in ways that enable action while guarding against overconfidence (Treem and Barley 2016, Woo and Leonardi 
+2018, Molinengo et al. 2021, Cruz 2024, Monteiro 2025). 
+A vivid example of process expertise can be found in the work of transport nurses who facilitate decisions 
+about transferring critically ill children from referring hospitals to specialized pediatric facilities (Barley et al. 
+2020). These nurses are not pediatric specialists, and they do not make definitive diagnoses. They are not 
+responsible for deciding if a sick patient should be transferred, but for coordinating the process by which such 
+decisions can be made. Their expertise lies in assembling and conveying the right information so that distant 
+physicians can make sound decisions about whether to accept a patient transfer. To do so, transport nurses gather a 
+wide range of physiological data, observations, and contextual cues, and then format that information into a 
+succinct numerical representation of the patient’s condition. In doing so, they calibrate how much uncertainty to 
+communicate. Too much certainty might lead to premature acceptance of a transfer; too little might delay lifesaving care. Their representational work must construct a picture that is technically accurate, institutionally 
+credible, and attuned to the practical stakes of clinical decision-making. This example underscores how process 
+expertise is interpretive at its core but is distinct in being materially enacted through processes and artifacts that 
+configure what counts as actionable knowledge. 
+Process expertise is enacted and reinforced through ongoing interaction. Process experts demonstrate their 
+expertise by performing it, deciding how to present representations, when to introduce uncertainty, and how to 
+maintain their relevance and authority in the decision-making process (Treem and Barley 2016, Pakarinen and 
+Huising 2023). As Jasanoff (1992) notes in her study of the EPA, process experts justified their claims by 
+referencing the robustness of the procedures by which knowledge was produced, rather than by asserting the truthvalue of the knowledge itself. When they faced political scrutiny from the lay decision makers who relied on them 
+to provide concrete knowledge to deal with uncertainty, they emphasized the rigor of their methods as a proxy for 
+the certainty of their conclusions. Seen this way, process experts’ interpretive authority does not simply mirror 
+
+[[page 6]]
+ 6 
+other interpretive or translational roles; it is a specific kind of expertise rooted in the capacity to manage how 
+uncertainty is represented, circulated, and acted upon across settings (Ashcraft et al. 2009, Treem and Barley 2016). 
+The work of process experts has been documented in many contexts, although under various names. 
+Beunza and Stark (2012) show how financial analysts construct representations that invite action without 
+overstating certainty. Pollock and Williams (2016) observe the same careful calibration in IT analysts’ industry 
+reports, where visualizations are crafted not just to inform but to influence. In his study of weather scientists, Barley 
+(2015, pg. 1615) calls this sort of work undertaken by process experts “anticipatory performativity.” He showed 
+how weather scientists modified their representations of weather patterns when presenting to lay decision makers to 
+communicate concretely without suggesting certainty in their predictions. To do so, they shaped their modeling 
+practices in anticipation of representational requirements, managing the movement from abstract to concrete in 
+ways that preserved uncertainty, sustained authority, and supported informed action. These findings about the 
+careful work undertaken by process experts to produce and present representations in ways that enable action while 
+avoiding claims of certainty echoes Vertesi’s (2012) work on how NASA scientists carefully craft image 
+representations to balance scientific accuracy with the certainty necessary for laypeople to make mission-related 
+decisions, and Kellogg et al.’s (2006) findings about how experts develop strategies to represent knowledge across 
+occupational boundaries. But this work of using representations to make the abstract concrete without projecting 
+certainty is becoming increasingly difficult as technological advances change the nature of representations. 
+Sophisticated Representations and Artificial Certainty 
+Advanced technologies have been creating increasingly concrete representations of abstract phenomena 
+for decades, intensifying the tension between representation and reality. An early study by Henderson (1998) 
+showed how engineering drawings helped make abstract designs concrete enough for collaboration, while Bechky 
+(2003) demonstrated how physical prototypes translated abstract concepts across occupational boundaries. These 
+tangible representations made abstract ideas accessible but still preserved visible traces of their constructed nature. 
+As Bechky (2003: 323) noted, concrete representations of abstract product ideas “allowed people to ground their 
+divergent perspectives in a shared artifact, even while interpreting it differently”. 
+
+[[page 7]]
+ 7 
+The commercial adoption of simulation technologies marked a shift in this trajectory (Dodgson et al. 2007, 
+Leonardi 2012, Østerlie and Monteiro 2020). In her series of essays on changes simulation technology in education 
+and industry Turkle (2009) observed that, “Despite offering the possibility of multiple iterations, in simulation, it 
+often turns out, that the first idea wants to be the last…[I]n practice, the fine-resolution of screen drawing is more 
+likely to persuade people to accept is as a fait accompli” (p. 57). Turkle documented that, over the course of her 
+study, many students at MIT came to view simulations as presenting uncontested views of the “real world” as the 
+representations took on increasing complexity and sophistication. Although professors warned their students that 
+the representations produced by simulation technologies masked uncertainty, many students were undeterred: 
+“When students claimed to be ‘seeing it actually happen’ on a screen, their teachers were upset by how a 
+representation had taken on unjustified authority” (p. 29). Bailey et al. (2012) similarly showed how the increasing 
+verisimilitude of iconic representations produced by advanced simulation technologies can lead people to operate 
+within representations rather than with them—suspending awareness of the gap between representation and referent 
+and mistaking the model for reality itself. As they write, “Operating within a representation means that the 
+worker’s connection to the referent is suspended. The presumption is that what we learn from simulating is 
+equivalent to what we would have learned had we experimented with the physical object or person being 
+simulated” (p. 1489). 
+Recent advances in AI have accelerated this trend, creating the possibility of what we call “artificial 
+certainty”—representations that appear authoritative, concrete, and unambiguous despite representing phenomena 
+that remain inherently uncertain. AI-powered tools now generate representations with unprecedented levels of 
+detail, coherence, and apparent certainty while simultaneously black-boxing the processes that produce them 
+(Burrell 2016, Anthony 2021, Lebovitz et al. 2022). This creates an epistemic dilemma: highly polished outputs 
+appear, now more than ever, to speak for themselves, masking the interpretive work experts must do to 
+contextualize and qualify their use. Consider how AI-based urban planning simulation technology – the technology 
+studied in this paper – might lead to artificial certainty. These systems process historical data about traffic patterns, 
+property values, population growth, and environmental impacts to produce detailed, photorealistic visualizations of 
+future urban landscapes. A representation produced by an AI-powered simulation might depict a proposed 
+
+[[page 8]]
+ 8 
+neighborhood development with specific buildings, trees, pedestrian flows, and traffic patterns rendered in high 
+resolution, complete with precise metrics on projected carbon emissions, economic activity, and quality-of-life 
+indicators. The visual fidelity and numerical precision of these representations create a powerful impression that 
+these specific features of the future are knowable and predictable, despite the countless unknowable variables and 
+contingencies involved in urban development. 
+Similarly, generative AI systems, including Large Language Models (LLMs) and tools that produce 
+images, video, and audio, can create artificial certainty through their linguistic, visual, and embodied 
+representations of knowledge domains. When prompted about specialized fields from medicine to law to 
+engineering, LLMs generate fluent and seemingly authoritative text that conveys knowledge with confidence and 
+completeness. Image and video generators do something similar through visually coherent depictions that appear 
+realistic and precise, even when the underlying data or assumptions are uncertain or fabricated. Across modalities, 
+these systems synthesize patterns from vast datasets to reproduce the linguistic structures, visual cues, and 
+reasoning styles that characterize expert discourse. Yet the fluency of these outputs often masks significant 
+limitations in underlying understanding. Generative models can confidently present outdated information, make 
+logical errors, or conflate distinct concepts while maintaining the rhetorical structure and confident tone of expert 
+knowledge. The absence of acknowledging limitations that characterize expert discourse creates an illusory 
+confidence in what we can know and how definitely we can know it 
+It has become clear that experts must contend with the apparent certainty provided by advanced 
+technologies. In both finance and medicine, recent studies show how experts must work to claw back the illusion of 
+certainty produced by AI systems. Anthony (2021) finds that knowledge workers in finance often rely on 
+algorithmic tools they do not fully understand. But rather than blindly accepting the representations they produce, 
+some engage in what she calls “validating practices”—strategies such as triangulation, peer review, and plausibility 
+checks. These practices are essential for maintaining credibility, especially when junior workers are unable to 
+contextualize results. Similarly, Lebovitz et al. (2022) show that radiologists confronting AI-generated diagnostic 
+suggestions do not treat them as definitive. Instead, they develop “interrogation practices”—interactive techniques 
+like adjusting overlays and revisiting flagged regions—to integrate the AI’s outputs into decision-making while 
+
+[[page 9]]
+ 9 
+preserving uncertainty (pp. 126). In both domains, experts recognize that AI-generated representations can present 
+an illusion of certainty, and their interpretive work is precisely about recovering what remains uncertain—a process 
+critical to sustaining expert authority and ensuring sound judgment. 
+But when experts are not vigilant at recapturing the uncertainty obscured by advanced technological 
+representations, the consequences are profound. Leonardi (2011) showed how simulations using machine learning 
+transformed abstract product concepts into concrete-looking prototypes that stakeholders across departments began 
+to perceive as real. In the absence of process experts, the outputs themselves came to dominate discussion and 
+decision-making. As Leonardi observed, “the more tangible a representation became, the more stakeholders 
+became convinced not only of their own interpretation, but of the wrongness of others’ views” (p. 351). This 
+“innovation blindness” led stakeholders to argue over specific features of product representations as though they 
+were already built, rather than acknowledging their provisional nature. 
+Artificial certainty challenges process expert authority in important ways. When laypeople encounter AIgenerated representations that appear comprehensive and concrete, they may conclude that they no longer need 
+expert interpretation (Allen and Choudhury 2022). That is because the representation seems to speak for itself, 
+making the expert’s role in calibrating certainty and uncertainty invisible. The problem is not that AI-generated 
+representations are necessarily wrong or misleading. Rather, they often mask their own limitations and 
+assumptions. When laypeople view these compelling representations, it would come as little surprise if they treated 
+them as certain outcomes, rather than hypothetical scenarios. In other words, it is becoming much easier to do what 
+Bailey et al. (2012: 1489) caution against: taking “a model of the phenomenon to be an adequate facsimile of the 
+phenomenon itself.” 
+Process experts thus face a fundamental dilemma when using advanced representational technologies. If 
+they embrace tools that produce artificially certain representations, they risk undermining the very uncertainty that 
+justifies their interpretive role. If they resist such tools, they may appear technologically backward or incapable of 
+utilizing advanced capabilities. We examine how process experts navigate this tension through a comparative study 
+of two planning organizations in the Western United States using the same AI-powered simulation technology to 
+help laypeople make decisions about the future of their region. By comparing how process experts in each 
+
+[[page 10]]
+ 10 
+organization managed representations produced by the same technology, we explore the changing nature of 
+expertise in an age of increasingly sophisticated representational technologies. This comparison addresses our 
+central question: How do process experts maintain authority and manage uncertainty when AI-generated 
+representations create an artificial certainty that threatens to bypass their interpretive work? We find that process 
+expertise in the context of AI-powered systems is enacted through distinct representational strategies. Specifically, 
+we show that process experts deploy strategies of enhancement—amplifying or sharpening particular features of 
+AI outputs—and modulation—tempering or qualifying what those outputs appear to claim. These strategies shape 
+how representations are built, interpreted and acted upon, and explain how artificial certainty arises and creates 
+challenges for experts’ authority. 
+Methods 
+Background, Research Sites, and Technology 
+Since the passage of the 1962 Federal-Aid Highway Act, every U.S. urban area with a population over 
+50,000 has been required to establish a Metropolitan Planning Organization (MPO). MPOs coordinate regional 
+transportation and long-range planning for various goals, such as meeting state-mandated greenhouse gas reduction 
+targets. Metropolitan Planning Organizations (MPOs) are responsible for creating comprehensive regional plans 
+that guide transportation and land use decisions across multiple municipalities. Central to these organizations are 
+planners who serve as process experts within the regional governance ecosystem. These professionals, who 
+typically hold advanced planning degrees, possess expertise beyond traditional domain knowledge. Their role is to 
+integrate views of various domain experts and laypeople who live and work in the community (typically referred to 
+as “stakeholders”) to produce long-term regional plans. Planners don’t make the plan; as process experts, they 
+facilitate planning by determining which domain experts to engage, what information to gather, and how to deploy 
+information. Their expertise enables coordination among technical experts, officials, advocacy groups, developers, 
+and residents in ways domain experts alone cannot achieve. Planners orchestrate a process that leads to the decision 
+on a final plan, ensuring that technical expertise is properly contextualized within the social, political, and 
+economic realities of the region. 
+
+[[page 11]]
+ 11 
+We selected two sites, which we call Ocean and Mountain, based on recommendations of prior 
+comparative ethnographic studies to choose organizations with illustrative similarities and differences as they 
+navigate similar processes with similar technologies and timelines (Barley 1986, Robey and Sahay 1996). When 
+our study began, both were developing new 20-year regional plans to establish policies shaping regional 
+development. Both needed to forecast how policy decisions on zoning and transportation would impact outcomes 
+like job growth and pollution. The similar planning goals and development stages enabled comparison of parallel 
+processes, and both regions had similar stakeholders concerned about common issues (urban sprawl, emissions, 
+housing, transportation, and jobs). While stakeholders at both sites included a range of actors—elected officials, 
+community advocates, institutional partners, and others—we treat them as “lay participants” in relation to the core 
+planning team of process experts and modelers. Regardless of their broader institutional roles, these actors were not 
+experts in the planning process and thus relied on planners to structure their participation, access technical tools, 
+and interpret model outputs. What unified them analytically was not their power outside the process, but their 
+position as laypeople within it—making their interactions with AI-generated representations a crucial site for 
+examining how authority and certainty were negotiated. 
+To support their planning processes, both regions adopted an AI-powered simulation technology called 
+UrbanSim, designed to predict the effects of policy choices 20 years into the future. UrbanSim integrated various 
+constituent models, each grouped by common themes and trained independently through machine learning. These 
+included models for household location choice, job and household transitions, real estate development, land prices, 
+travel demand, and macroeconomic factors. UrbanSim leveraged neural networks to identify effective predictors 
+for subsequent data segments. Parameters were estimated using millions of data points on travel patterns, zoning 
+ordinances, geographical information, and real estate transactions from municipalities worldwide, along with 
+policy assumptions (e.g., public transportation should be near high-density housing) and specific exogenous events 
+(e.g., an influx of businesses into an area) that planners could incorporate into the system. 
+Before the adoption of UrbanSim, urban planning relied on two largely separate modeling arenas: traffic 
+models and land use models. Each operated with limited data, often built in Excel spreadsheets that could only 
+handle a narrow range of variables. Traffic models projected vehicle flows on major arterials, while land use 
+
+[[page 12]]
+ 12 
+models estimated growth in broad zones of a city, but neither contained the granularity to show how individual 
+parcels might change, nor did they integrate with one another. Because they could not ingest data about real estate 
+transactions, job mobility, or demographic shifts, their forecasts were necessarily high-level, fragmented, and static. 
+Predictions were presented as numerical tables or simple charts, representing possible futures at the scale of 
+neighborhoods or districts rather than the parcel-by-parcel detail planners and stakeholders often desired. 
+UrbanSim marked a sharp break from these earlier approaches. By drawing on machine learning, integrating 
+multiple types of urban data, and generating outputs at the parcel level, UrbanSim offered dynamic, interactive 
+visualizations that connected traffic, land use, and economic data into a single system. This integration allowed 
+planners not only to predict potential futures in far greater detail but also to present stakeholders with immersive 
+visual scenarios, fundamentally changing the representational landscape of urban planning. 
+Data Collection 
+We conducted 110 interviews ranging from 45 minutes to three hours with urban planners and modelers at 
+the two MPOs, as well as members of various stakeholder groups, including elected officials, communication 
+officers, university affiliates, construction firms, environmental experts and advocates, community and social 
+equity advocates, and developers of the UrbanSim technology. We interviewed all planners and modelers at both 
+MPOs at least once, and several multiple times. Table 1 provides details on the range of interviews conducted 
+across the two sites, and Table 2 lists the various stakeholder groups included in our study. Our semi-structured 
+interview protocol (Kvale 1996) for planners and modelers included questions aimed at understanding (1) their role 
+in orchestrating the planning process, (2) the processes they followed to construct representations, (3) how they 
+interacted with UrbanSim, (4) how they oriented themselves to UrbanSim when interacting with domain experts 
+and lay participants, and (5) the behaviors and activities they observed in response to their forecasts and use of 
+UrbanSim. The protocol for stakeholder groups followed a similar structure but also explored (6) how they gained 
+access to and influenced the planning process. Finally, our interviews with UrbanSim developers focused on (7) 
+understanding the design logic behind UrbanSim and the challenges of using the models in real-world planning. 
+All interviews were recorded and transcribed verbatim. 
+INSERT TABLES 1 AND 2 ABOUT HERE 
+
+[[page 13]]
+ 13 
+In addition to interviews, we conducted over 72 hours of observation, which included observing planners 
+and modelers at work, meetings among employees and consultants within the MPOs, and public meetings between 
+MPO members and various stakeholder groups. Internal meetings provided insights into the negotiations between 
+planners and modelers as they constructed predictions. While we took fieldnotes on all aspects of these interactions, 
+we specifically focused on how participants presented, justified, and explained their forecasts and how they used 
+UrbanSim to do so. External meetings offered ideal settings to observe interactions between stakeholders and 
+planners around UrbanSim outputs. We paid close attention to the questions raised about the models, concerns 
+regarding the forecasts, and how the models were being used for argumentation. Finally, we reviewed over 1,200 
+pages of documents and reports related to planning processes and decisions provided by the MPOs for each longterm plan. These documents were valuable for understanding how issues emerged, were addressed, and resolved 
+during the planning process. They also highlighted the role UrbanSim played in developing predictions and 
+informing subsequent policies. All documents were publicly available, and most were recommended and discussed 
+by participants during interviews, providing a useful set of corresponding data to complement our other findings. 
+Data Analysis 
+Our analytical approach evolved through four distinct phases, following established grounded theory 
+methods (Glaser and Strauss 1967, Corbin and Strauss 1990). We moved iteratively between data collection, 
+analysis, and theoretical development, with each phase building upon previous insights while remaining open to 
+new discoveries that prompted re-examination of earlier interpretations. In our initial phase, we focused on 
+understanding how participants across different roles and cities conceptualized the planning process. Open coding 
+of interview transcripts, field notes, and documents yielded over 110 first-order codes capturing how planners, 
+domain experts, and stakeholders described their activities and experiences with UrbanSim. The concept of 
+artificial certainty emerged through a specific sequence of analytical moves. During our initial open coding, we 
+repeatedly encountered what seemed like contradictory data: Ocean participants frequently employed language 
+suggesting inevitability and certainty (“This is what will happen,” “The model shows us the future”), while 
+Mountain participants consistently used conditional and provisional language (“This suggests a possibility,” “The 
+model helps us explore options”). Initially, we coded these as “model is real” and “model as possible.” 
+
+[[page 14]]
+ 14 
+Additionally, we identified distinct patterns in how planners structured interactions with lay stakeholders at each 
+site—Ocean encouraged direct engagement with technical model details, while Mountain deliberately mediated 
+stakeholders’ access to the model. 
+Our second phase employed selective coding to identify patterns in how planners and stakeholders 
+discussed UrbanSim’s representations. We began grouping these linguistic patterns with other observations about 
+stakeholder behavior—Ocean participants becoming emotionally distressed when viewing projections, demanding 
+direct model access, and bypassing planners' expertise. We created a category we initially called "model realism 
+effects" to capture how stakeholders were relating to representations as if they were actual future realities rather 
+than projections. Through writing and discussing memos together, this analysis yielded categories distinguishing 
+between “model as authority” versus “model as tool” discourse, “definitive” versus “provisional” language, and 
+“technical” versus “conceptual” framings. We made tables to compare and analyze how participants characterized 
+the model’s purpose, capabilities, limitations, and relationship to planning expertise. This revealed that Ocean 
+participants generally presented UrbanSim as a predictive technology providing authoritative insights into future 
+states, while Mountain participants consistently portrayed it as an exploratory tool offering provisional scenarios 
+requiring expert interpretation. These discursive differences reflected divergent approaches to managing the tension 
+between abstraction and concreteness explored in our theoretical framework. Ocean experts minimized their 
+interpretive role (“The model predicts that...”), while Mountain experts emphasized their mediating function (“Our 
+analysis of the model suggests...”). 
+The third phase employed axial coding and engagement with the literatures on expertise, authority, and 
+uncertainty to examine the relationships between the planners, lay people, and the model and also to understand 
+how different planning practices shaped each other. In this phase, we focused particularly on interactions between 
+planners and stakeholders, coding for activity sequences that revealed connections between planning choices and 
+subsequent developments. Through comparison of site-specific diagrams that we developed, we identified three 
+domains of practice present at both sites but manifesting differently: managing controlling the level of detail in the 
+model, shaping stakeholder engagement with the model, and constructing the model’s meaning. We focused for 
+some time iterating between our data and the literature on expertise as it related to abstraction and concreteness, 
+
+[[page 15]]
+ 15 
+trying to understand the differing approach to the identified practices, and this analysis led to our conceptualization 
+of “enhancement” versus “modulation” approaches to representational technology. The enhancement approach 
+(Ocean) involved amplifying the technology’s capabilities by maximizing detail, visibility, and authority—using 
+technology to transform abstract planning principles into increasingly concrete, specific representations that 
+appeared to speak for themselves. The modulation approach (Mountain) involved calibrating the technology’s 
+impact by limiting detail, maintaining abstraction, and positioning technology as subordinate to expert judgment. 
+Our final phase employed theoretical coding to integrate emerging categories into a coherent explanatory 
+framework focused on the concept of “artificial certainty” and its relationship to expert authority. This concept 
+emerged directly from our observation that Ocean’s highly detailed, precise representations created an illusion of 
+predictive authority that undermined planner expertise. Our data suggested that AI technologies could produce 
+representations so concrete they appeared to eliminate the need for expert interpretation altogether. The certainty 
+that stakeholders who saw representations built with these AI tools was “artificial” because accurately predicting 
+conditions two decades into the future with such specificity is inherently impossible. Ocean’s planners 
+acknowledged they had not previously confronted such high lay certainty in the model, suggesting this new 
+phenomenon was related to their approach to using the novel AI technologies for the first time. Our analysis of 
+authority dynamics revealed that challenges to expert authority at Ocean frequently involved stakeholders citing the 
+model as an independent authority bypassing planners’ interpretive role, while at Mountain, stakeholders 
+consistently positioned planners as necessary interpreters of model outputs. In that moment of comparison, we 
+grasped that Mountain had intuitively solved the theoretical puzzle—they preserved just enough uncertainty to 
+maintain their interpretive authority, while Ocean had fallen into the very trap Abbott had warned against, but 
+amplified by AI's unprecedented capacity to generate artificially certain representations. 
+Our analytical procedures enabled us to link representational practices to expert authority outcomes. By 
+tracing speech acts that positioned various actors as knowledge authorities, we documented how different 
+approaches to representational technology altered the perceived relationship between expert knowledge and lay 
+understanding. This process allowed us to abstract from empirical observations to theoretical constructs while 
+maintaining strong grounding in our comparative data. Rather than applying predetermined theoretical 
+
+[[page 16]]
+ 16 
+frameworks, the model emerged organically through recursive cycles of coding, comparison, and conceptual 
+refinement, ultimately illuminating the processual dynamics whereby expert authority was either preserved or 
+undermined through distinct configurations of the same fundamental planning practices. 
+Findings 
+Our analysis revealed that planners at the two MPOs facilitated regional planning decisions and UrbanSim 
+implementation in markedly different ways. Both organizations engaged in similar recursive practices but with 
+distinct approaches. Ocean planners adopted an “enhancement” approach—amplifying UrbanSim’s AI capabilities 
+and treating them as high-confidence predictors for detailed future scenarios. This led them to maximize model 
+detail, lay involvement, and technological prominence, gradually establishing model outputs as definitive despite 
+inherent uncertainties. Mountain planners instead followed a “modulation” approach—limiting the model’s scope 
+and visibility, using UrbanSim as one exploratory tool among many to support rather than replace professional 
+judgment, resulting in a more restrained deployment that preserved uncertainty. 
+As Figure 1 illustrates, these contrasting approaches played out through three recursively connected 
+practices. Controlling the Level of Detail: The level of detail and complexity in the model influenced how process 
+experts could talk about the future and whether lay stakeholders wanted to become involved in technical 
+discussions. Shaping Stakeholder Engagement: How deeply stakeholders engaged with and emotionally connected 
+to the models affected how much public input planners received and the quantity of data feeding back into their 
+models. Constructing the Model’s Meaning: Seeing UrbanSim’s outputs as a model of the future rather than a 
+model for the future influenced how UrbanSim was positioned and discussed in planning conversations, subtly 
+repositioning expertise in the process. 
+INSERT FIGURE 1 ABOUT HERE 
+Panel A illustrates Ocean’s enhancement approach, where detailed representations increased stakeholder 
+involvement, generated more data inputs, and fostered confident discussions, creating a cycle of escalating 
+technological prominence and granularity. Panel B depicts Mountain’s modulation approach, where abstract 
+representations limited stakeholder immersion, constrained data inputs, and maintained the model as a background 
+tool, preserving planners’ expert authority. UrbanSim’s AI capabilities amplified these contrasts. Unlike traditional 
+
+[[page 17]]
+ 17 
+planning tools requiring significant expert mediation, its algorithms autonomously processed vast datasets and 
+produce detailed, visually compelling representations with minimal human intervention. Table 3 provides 
+additional supporting evidence for specific activities along each arrow in both organizations. 
+INSERT TABLE 3 ABOUT HERE 
+The success of regional planning processes depended on stakeholders recognizing planners' expert 
+authority to orchestrate complex decision-making involving multiple jurisdictions and competing interests. At both 
+sites, planners began with established reputations for professional competence and trustworthiness. As one senior 
+Ocean planner noted, the MPO "is seen as a trusted [organization] and planners' expertise are recognized by 
+member agencies and the public... we've built up a good reputation over many years, many decades." Ocean's 
+director similarly emphasized planners' role as neutral facilitators, describing them as "peacemakers within the 
+agency" who are "well respected across all folks and staffs." Stakeholders also respected their authority. As one 
+land developer told us, “The folks at the MPO know what they’re doing. I respect them. They know how to do the 
+forecasting well and create useful future scenarios.” Mountain planners enjoyed comparable standing and were 
+acutely aware of protecting their reputation, as one planner explained: "We are responsible for everything that goes 
+out the door and we don't want to do anything rushed and have it on our face because we are respected in the 
+community and it's important to keep it that way." A member of an environmental defense organization shared 
+similar sentiments to the planners: “[Mountain’s] planners are real good at what they do. They have the right 
+expertise to get the community involved to develop long range plans.” At both Ocean and Mountain, planners felt 
+confident in their authority over the planning process, and stakeholders gave authority to the planners through 
+deferrals to their expertise. Such authority enabled planners to structure participation, determine which information 
+to gather, and guide stakeholders through complex trade-offs between competing regional priorities. 
+Controlling the Level of Detail 
+Shaping the Scope of Model Content. At Ocean, planners hired modelers skilled in UrbanSim’s source 
+code as full-time staff to maximize their ability to provide input in the model building process. Planners explicitly 
+stated their desire to do this, as one Ocean planner explained: “We wanted modelers there [on site] so we could 
+always be giving them inputs and refining scenarios.” This physical proximity facilitated a level of interaction that 
+
+[[page 18]]
+ 18 
+would have been impossible in a more distant relationship. Planners and modelers regularly visited each other’s 
+offices to ask questions, request model changes, and explore areas of interest with an immediacy and frequency 
+that fostered increasingly detailed representations. 
+Planners’ frequent inputs helped to produce models with high levels of micro-detail. The AI-powered 
+nature of UrbanSim made this level of detail possible in ways traditional planning tools could not. Its machine 
+learning algorithms could identify patterns across numerous variables simultaneously and generate predictions 
+even when data was incomplete, creating an appearance of comprehensive knowledge that earlier technologies 
+couldn’t match. As Maude, an Ocean planner explained, 
+What’s new about UrbanSim is that goes to the parcel level. And that’s a level of resolution that is 
+fantastic to test all kinds of policies! We were discussing yesterday, ‘Can we add $24 tax per parcel? Can 
+we include it in a special district tax for the corridors?’ So, we can test different tools and different policies 
+and see what’s the impact and the result. 
+ 
+This new computational power enabled increasingly complex scenarios with an impressive visual polish. 
+When planners requested specific features, such as a public transportation stop at a particular location, modelers 
+would develop comprehensive simulations of the surrounding neighborhood. A single request would trigger the 
+addition of multiple layers of parameters—traffic patterns, population density, zoning regulations—all integrated 
+into the simulation. If planners later decided to relocate these features, modelers would repeat this process for the 
+new location, resulting in models containing detailed representations of multiple scenarios. 
+The frequent inputs sometimes led to models becoming more complex even when modelers attempted to 
+demonstrate that simpler approaches would be more effective. Julian, another Ocean modeler, described an 
+incident where his attempt to prove the redundancy of additional parameters backfired, resulting in even greater 
+model complexity: 
+So what I did was I really added so much detail to these new parameters that captured those assumptions 
+in order to show that any change or improvement in the model that these new parameters made would 
+only be marginal. I did it and I was basically right. So then I was going to remove these new parameters, 
+because they didn’t add much, and my boss was like, ‘We should just keep them because now if anyone 
+asks about those assumptions we can say we’ve modeled them.’ So that means the model is now more 
+detailed when I wanted it to be less detailed. 
+ 
+
+[[page 19]]
+ 19 
+This exchange illustrates how planners’ control over the model content created a ratcheting effect toward everincreasing detail and complexity. Even when modelers provided evidence that additional parameters added little 
+analytical value, planners favored maximizing inputs and expanding the model’s representational. 
+At Mountain, we observed a different approach to model building, characterized by practices that 
+minimized input and produced more abstract representations. Rather than bringing modeling expertise in-house, 
+Mountain contracted with UrbanSim’s consultancy, creating both organizational and physical distance between 
+planners and modelers. This arrangement created a clear division of labor. Mountain’s staff modelers would 
+compile the basic land use and transportation data, along with high-level visions for the region’s future, then 
+provide these to the consultants. The consultants would then independently develop the models with minimal input 
+from Mountain planners. 
+The contractual relationship constrained the level of input planners provided during model development. 
+Unlike at Ocean, Mountain planners did not regularly request model modifications or attempt to engineer specific 
+outcomes. This practice resulted in models lacking the level of granularity seen at Ocean. Jane, a Mountain planner, 
+highlighted the contrast between working with in-house modelers and the UrbanSim consultants, emphasizing how 
+the arrangement affected the evolution of their models: 
+When we work with our modelers here in-house on different scenarios there is always a lot of back and 
+forth. We stop by their desks and make suggestions or throw out ideas and they incorporate that into the 
+model. It’s not like that when we work with the UrbanSim modelers. We are very specific about what we 
+want in our project guidelines and they build the model to those specs. It’s just a different experience 
+because the models don’t grow like they normally do when we do everything here. 
+ 
+This contracted arrangement also limited what the modelers were able to produce for the Mountain planners. Miles, 
+a modeler at UrbanSim’s consultancy, described how the limited input prevented the exploration of what he saw as 
+other potentially valuable modeling approaches: 
+Lots of times we make suggestions for other things they could add to the model... but a lot of times they 
+just say no. Sometimes we let them know that we’d recommend some change and they think about it but 
+by the time they come back and want to do it the model has changed so much it doesn’t make sense. So I 
+just think a lot of times there are missed opportunities for modeling something really interesting. 
+ 
+Defining What Counts as a “Good” Model. At Ocean, planners established a clear value system in 
+which “good” models were defined by their comprehensiveness, responsiveness, and level of detail. The focus 
+wasn’t simply on having more parameters but on how those parameters symbolized professional thoroughness and 
+
+[[page 20]]
+ 20 
+legitimacy. Planners retained parameters not because they improved analytical accuracy but because they allowed 
+planners to say, as we heard often, “we’ve modeled them.” The ability to claim comprehensive coverage became 
+more important than the actual analytical contribution of those parameters. 
+Ocean planners exercised control over the symbolic meaning of models by commissioning multiple 
+hypothetical scenarios, even when these scenarios seemed unlikely to materialize. As one planner noted, they 
+worked with modelers to “create all these different theoretical alternatives,” with the emphasis on quantity and 
+variety of scenarios rather than their probability. This practice positioned planners as competent visionaries who 
+could imagine and simulate countless possibilities, reinforcing their expert authority through the symbolic 
+completeness of their modeling work. As a communication officer at Ocean explained, 
+The great potential of UrbanSim for planning is that it lets us see how different scenarios would affect 
+specific communities. It’s a very powerful technology, but you need the diversity of scenarios for it to 
+really be useful for us. 
+ 
+The enhancement of symbolic value was evident in how Ocean planners presented models to the public. Planners 
+would highlight the number of variables considered, the granularity of data inputs, and the sophistication of 
+computational techniques. These features were emphasized not just for their technical contribution but for what 
+they symbolized: scientific rigor and comprehensive coverage. Even when modelers expressed concerns about 
+“fudging the model,” as one modeler noted, planners prioritized results that stakeholders “seemed to like,” 
+indicating that symbolic acceptability sometimes outweighed technical accuracy. 
+By contrast, Mountain planners created a different symbolic understanding of what constituted a “good” 
+model. Mountain planners established a value system in which models were judged by their utility and restraint 
+rather than their comprehensive coverage. Good models at Mountain were understood as those that were 
+parsimonious and usable, containing enough detail to support meaningful conversations without becoming so 
+complex they created misleading impressions of certainty. As one Mountain planner observed, 
+As a regional planner, I’m thinking about big-picture policy. So we have to work on that level with the 
+modelling, too. Sure, we talk about specific performance measures and measurable outcomes and all that, 
+but balancing detail and the big picture is important. 
+ 
+Mountain planners emphasized the principled nature of their modeling choices. Rather than responding to 
+every stakeholder request for additional parameters, they maintained a clearly delineated scope that made the 
+
+[[page 21]]
+ 21 
+model better and more useful in their eyes. This practice positioned them as disciplined professionals who 
+understood the core purpose of modeling work rather than technicians who simply added features upon request. 
+Abdul, a Mountain modeler managing part of the UrbanSim contract, gave his perspective: 
+With modeling, it is not all about technical details. If you give them too many details, no policy makers are 
+going to want it. They will skim it and trash it. They have many things to read and do! I learned when I 
+was working directly with city commissioners and county commissioners and city counsellors. I give them 
+what they want. 
+ 
+The modulation of symbolic value was evident in how Mountain planners presented their work to stakeholders. 
+Rather than emphasizing comprehensive coverage or technical sophistication, they highlighted the focused purpose 
+and principled construction of their models. 
+The contrasting enhancement and modulation approaches to controlling the level of detail in the model 
+reveal how planning practices shaped both model features and stakeholder immersion. At Ocean, planners created 
+models that appeared definitive and comprehensive, positioning them as authoritative representations of future 
+realities. As shown in Figure 1, this high granularity influenced stakeholder engagement—detailed representations 
+created entry points for interest and intervention, pulling stakeholders deeper into technical discussions (Arrow 1a). 
+Mountain’s modulation approach created models that remained provisional and exploratory, positioning them as 
+tools for considering possibilities rather than predicting outcomes. By constraining model detail through minimized 
+input, Mountain planners influenced stakeholder involvement in the modeling process. The simplified 
+representations limited stakeholder immersion in technical details, channeling focus toward broader policy 
+questions instead (Arrow 1b). 
+Shaping Stakeholder Engagement 
+Deciding Who Gets to Shape the Representation. At Ocean, planners maximized lay participation in 
+the planning process, creating an environment where stakeholders became increasingly immersed in the model’s 
+representations. Though some committees were legally required to include public representatives, Ocean went 
+beyond these requirements, ensuring stakeholder representation on nearly all committees. This inclusive approach 
+brought diverse perspectives and priorities into the planning process, which in turn expanded the scope of issues the 
+models needed to address. One planner described how representatives on his expenditure plan advisory committee 
+introduced specific political concerns that required attention to various micro-level details in the model. As he put 
+
+[[page 22]]
+ 22 
+it, “people start asking questions, like ‘How does this impact my neighborhood?’” and that meant “drilling down 
+into the model inputs and outputs.” In his view, “the model itself becomes a place where the politics get played 
+out,” increasing stakeholder investment in both the planning process and the resulting representations. 
+The growing engagement of laypeople created momentum for even deeper immersion in the modeling 
+process. As community members became more familiar with UrbanSim, they began requesting direct access to the 
+models themselves. These requests often focused on ensuring that specific interests—sometimes considered 
+peripheral by planners—were adequately represented in the model’s output. Manuel, who led a community 
+organization advocating for equity considerations in Ocean’s plan, described how his group identified potential 
+disadvantages for minority populations that hadn’t been initially considered: 
+We saw that part of the plan was to change the housing density, moving high density housing further away 
+from the major public transportation. Members of the black and brown populations live in the region live, 
+primarily, in this high-density housing. They also take public transportation. So, by moving the highdensity housing zones away from public transportation you’re effectively making it more difficult for 
+them to get to work. We thought the plan, the way it was being proposed, would disenfranchise members 
+of this population. [Planners] didn’t think they needed to consider this issue, but we pushed them. 
+ 
+Rather than dismissing these concerns, Ocean planners embraced them, even when they extended beyond the 
+original planning objectives. Drake, Ocean’s lead planner, described their response to the equity concerns: 
+The objective we were planning for was a reduction in greenhouse gas emissions. We didn’t think we 
+needed to bring the equity consideration into it. But we are open to the community. So they wanted to get 
+access to the model to inspect it and recommend changes. We worked hard to make it easy for them to get 
+the model and understand it. 
+ 
+This approach transformed stakeholders from passive recipients of modeling outputs to active co-creators of 
+representational content. With limited resources to investigate the suggestion themselves, Ocean planners provided 
+Manuel’s organization direct access to the model. Lacking technical expertise, the community group hired an 
+academic consultant who developed new parameters to better represent their equity concerns. Ocean planners then 
+incorporated these parameters into their model. As Drake noted: “Now the model had another whole new set of 
+parameters to play with on those variables. We were happy to have them. It adds to the complexity of the model 
+and gives us more scenarios to play with.” 
+The access granted to lay stakeholders at Ocean wasn’t merely symbolic—it represented a shift in who 
+was authorized to contribute knowledge to the modeling process. By allowing community groups to propose, 
+
+[[page 23]]
+ 23 
+develop, and implement new parameters, Ocean planners effectively positioned laypeople as legitimate knowledge 
+producers whose insights were valuable enough to be encoded in the model’s structure. This practice created an 
+environment where the boundary between expert and lay knowledge became increasingly permeable, with 
+community members actively shaping the epistemological foundations of the planning representations. 
+By contrast, at Mountain the modulation approach led to activities that minimized lay participation in the 
+model development process, resulting in more detached relationships between lay participants and the models. 
+Despite having similar requirements for public involvement, Mountain planners chose to limit community 
+engagement to the minimum, creating boundaries around the modeling process that kept it primarily internal to the 
+MPO. To do this, Mountain planners maintained a clear division between the initial visioning phase—when broad 
+ideas were solicited—and the technical modeling phase, which remained internal to the MPO. Only after 
+developing the model would planners bring outputs to the community for discussion. This approach limited 
+stakeholder involvement, and therefore immersion in the modeling process. As Rachel, a Mountain planner, noted, 
+“because we don’t constantly have groups asking for this and that our models can be more focused and we don’t 
+end up modeling quite as many scenarios in different ways as you might do somewhere else.” This structured 
+separation created a different epistemic relationship between stakeholders and representations. While Ocean’s 
+approach positioned stakeholders as co-producers of knowledge, Mountain’s practice established planners as the 
+primary knowledge authorities who would translate lay input into technical parameters. Community members 
+could contribute ideas during the visioning phase, but these inputs were filtered through planners’ professional 
+judgment before being incorporated into models. 
+The consequences of this approach were evident in the limited engagement and emotional investment we 
+observed from lay participants. Mountain’s stakeholders maintained a distinctly more detached relationship with 
+the models and their representations. Rachel, a Mountain planner described their approach to modulating emotion 
+investment in this way: "We want to maintain that reputation of having rigor behind what we put out, rather than 
+emotion” Rachel’s approach was mirrored by her colleagues. Sharon, a community engagement officer at 
+Mountain, characterized her relationship to the modeling process: “I’m here to build relationships. Sure, we get the 
+preliminary reports, and I don’t know everything they do in the background but I’m sure they’re doing all the 
+
+[[page 24]]
+ 24 
+modeling they need.” For Sharon, like many Mountain stakeholders, modeling was understood as an important but 
+technical process handled by experts in the background, not something requiring her direct involvement or 
+emotional investment. This perception reflects how Mountain’s structured separation effectively limited epistemic 
+access, positioning stakeholders as receivers of model outputs rather than shapers of model content. 
+Determining Who Gets to “See Themselves” in the Model. At Ocean, the enhancement practices that 
+deepened lay participation created an important shift in how stakeholders related to the models and their 
+representational output. As stakeholders became more involved in constructing the model’s parameters, they 
+became deeply immersed in its representations. The practice of incorporating community-driven parameters—like 
+those related to equity concerns—didn’t just change the technical content of the models; it transformed how 
+stakeholders emotionally connected with its visualizations and narratives. 
+This deepening immersion led stakeholders to develop strong personal identification with the model’s 
+representations. Fran, a community member at Ocean, described her response after seeing a representation shaped 
+by her input: “Those changes are amazing. You can just see them happening. I feel like I’m right there. I can’t wait 
+for those improvements. The city is going to be so much better.” Fran’s comment reveals how the model became 
+more than a technical tool—it became a window into a future she could emotionally inhabit. 
+This personal identification was even more evident in how some stakeholders came to view the model’s 
+representations as extensions of their lived experience. Bridgette, housing campaigner, described how the model’s 
+representations had become indistinguishable from her work on similar issues in the physical world: 
+Last planning cycle we had no ability to work with the planners on modeling—they didn’t want to unpack 
+all of that for us. So now we’re working really closely on the modeling side, and we sit there and talk 
+about which transit routes we should improve. We’re representing the impact of all of that. Like, in a 
+model where you’re cutting bus service and raising fares, that means people can’t afford transit. I think it’s 
+a bad policy and I think it’s morally problematic to do that. 
+ 
+Bridgette’s testimony reveals how increased involvement in the modeling process led her to see changes in the 
+model’s representations as morally equivalent to actual policy decisions. Her immersion allowed her to emotionally 
+inhabit the potential consequences of planning decisions, evoking genuine ethical responses as she imagined their 
+impact on people’s lives. Bridgette wasn’t just evaluating the technical merits of a model scenario but making 
+moral judgments about its implications as if they were already affecting real communities. 
+
+[[page 25]]
+ 25 
+At Mountain, planners’ modulation approach limited lay participation and created a different relationship 
+between stakeholders and model representations. By maintaining a clear separation between visioning and 
+modeling, Mountain planners created representations that stakeholders viewed as more abstract and conceptual 
+rather than personally immersive. Without direct involvement in parameter development or model construction, 
+Mountain’s stakeholders maintained a clearer psychological distance from the model’s outputs. Unlike at Ocean, 
+where stakeholders became emotionally immersed in model representations to the point where the boundary 
+between representation and reality blurred, Mountain stakeholders maintained a separation between the models and 
+the real-world outcomes they represented. Enabling this separation required restraint by planners because 
+UrbanSim’s algorithms were designed to produce outputs that presented even highly speculative scenarios with the 
+same visual polish and apparent precision as more reliable predictions. 
+This conceptual distance was evident in how stakeholders described their relationship to the models and 
+their outputs. Rather than expressing the kind of emotional immersion seen at Ocean, Mountain’s stakeholders 
+tended to view the representations more analytically. As one participant quipped, “One of the things we were trying 
+to do here is scenario plan. Not that you can’t do it without a model, but it certainly helps... [UrbanSim] really has 
+helped.” This created a planning environment where models remained technical tools in the hands of the experts 
+that people saw as useful for exploring possibilities rather than emotionally charged visions of inevitable futures. 
+As Anders, a Mountain planner explained, 
+The thing is that none of what we’re saying is what has to happen, only what we’re showing here are the 
+possible outcomes from the first planning approach and the possible outcomes from a second approach. 
+The model gives some visions about how the region could potentially grow, but frankly [the cities] don’t 
+do anything if they don’t want to. And if it turns out the second approach leads to better outcomes, we can 
+talk about what policies can help steer us in that direction. 
+ 
+Anders’ comments demonstrate how by limiting the development of personal identification with model 
+representations, Mountain’s modulation approach preserved a critical distance that enabled detached evaluation. 
+ The contrasting approaches to shaping stakeholder engagement reveal how these practices shaped 
+stakeholder participation and the relationship between participants and models. At Ocean, planners fostered deep 
+stakeholder immersion that positioned laypeople as legitimate co-creators of knowledge. This immersive 
+relationship led stakeholders to develop personal identification with the model’s representations, generating more 
+
+[[page 26]]
+ 26 
+involvement and ultimately producing more data inputs (Arrow 2a). Ocean planners also discussed the model with 
+confidence and authority (Arrow 3a in Figure 1), further reinforcing this participatory dynamic. Mountain’s 
+approach maintained clearer boundaries between expert and lay knowledge. This more detached relationship 
+limited stakeholder immersion in technical details, resulting in less involvement and fewer demands for additional 
+data inputs (Arrow 2b). Mountain planners also discussed the model with greater caution and conceptual distance 
+(Arrow 3b), reinforcing the separation between technical expertise and lay participation. These engagement 
+patterns ultimately shaped not only who participated in planning processes, but also how the epistemological status 
+of the model’s representations was understood by all participants. 
+Constructing the Model’s Meaning 
+Talking About What the Model “Knows.” At Ocean, planners foregrounded UrbanSim in ways that 
+elevated the technology’s prominence. Through frequent, detailed discussions with modelers, Ocean planners 
+developed a strong understanding of UrbanSim’s capabilities, which they then positioned as a centerpiece of their 
+public engagement strategy. Ocean planners consistently employed language that conveyed confidence when 
+presenting UrbanSim’s representations of the future. For example, during a public meeting, one planner introduced 
+the technology with language that framed its predictions as both cutting edge and definitive: 
+UrbanSim uses relatively straightforward yet sophisticated models to forecast future changes. Much of the 
+forecast is driven by what’s on the ground now and what policies are in place. The 2040 forecast 
+summarizes these changes into an overall pattern that tells us on the whole what 2040 will look like. 
+ 
+The planner’s language demonstrates how Ocean planners presented technology in the most favorable light. By 
+emphasizing UrbanSim’s predictive capabilities, planners could also present themselves as on top of the latest 
+technologies and resources available for regional planning. 
+The confidence planners expressed in the model shaped how lay stakeholders perceived the its 
+representations. When they questioned the model’s accuracy, planners would redirect the conversation to 
+emphasize the model’s internal consistency and computational reliability. The result was that stakeholders like 
+Jackie, from an environmental advocacy group, came to view the model as comprehensive: 
+It’s so easy to interact with the model. It has everything in it. It’s very complete. You’re dealing directly 
+with the region and you’re experiencing it and you can see how it’s going to change. It’s frightening. I can 
+feel the way the quality of life gets degraded when I watch the model run. 
+ 
+
+[[page 27]]
+ 27 
+Jackie’s rhetoric positioned the AI system as a definitive forecasting tool, as if the model contained the truth about 
+what their decisions now would mean for the future. 
+Mountain planners backgrounded UrbanSim in ways that downplayed the technology’s role. With limited 
+exposure to the technology themselves, Mountain planners developed practices that emphasized the provisional 
+nature of the model’s predictions. As Caroline, Mountain’s lead planner, explicitly acknowledged: 
+So, the model itself was really described just as a tool... We kind of downplayed it. You know, we didn’t 
+really talk about the specifics of what was going on in terms of the model. We just talked about 
+attractiveness...decreasing attractiveness, pulling different policy levers to help emulate some of the ideas 
+that were coming out of the group. 
+ 
+Caroline’s statement reveals a deliberate practice of describing the model as “just a tool” and “downplaying” its 
+specifics. Instead of highlighting UrbanSim’s capabilities, Mountain planners shifted focus to the concepts and 
+policy levers that the model represented. The language choices at Mountain constructed a different epistemological 
+status for the technology. By consistently referring to the model as a tool, planners positioned it as an instrument 
+that supported planning work rather than a predictive authority that determined outcomes. 
+Mountain planners consistently used language that modulated confidence when presenting model outputs. 
+By emphasizing the provisional nature of the predictions, they influenced how stakeholders interpreted the results. 
+This approach led community members to maintain critical distance from the models, as one city council member’s 
+comments reveal: 
+What [the planners] said makes sense. It seems like they’ve done a competent job. But I can’t really get 
+drawn into it. [The representations] are just too abstract… you just have to wonder if these changes would 
+really happen like that. 
+ 
+The city councilor’s comments show how Mountain planners actively performed their expertise not through 
+technical sophistication but through demonstrating their ability to translate between complex models and 
+stakeholder concerns. They seem competent and on top of the planning process. By emphasizing the provisional 
+nature of UrbanSim’s outputs, Mountain’s planners positioned themselves as essential interpreters whose judgment 
+remained a necessary element in the planning process. 
+Choosing Between Immersive Visualization vs. Abstract Graphics. Ocean planners further reinforced 
+stakeholder engagement by leveraging the level of detail in the models with UrbanSim’s 3D visualization 
+capabilities. The AI foundation of UrbanSim was crucial to this immersive effect. Unlike traditional visualization 
+
+[[page 28]]
+ 28 
+tools that simply displayed data, UrbanSim’s algorithms could generate detailed predictions about how multiple 
+urban systems would interact over time—traffic patterns responding to population changes, property values shifting 
+with infrastructure development, and environmental impacts evolving with policy decisions. This synthesis created 
+visualizations that appeared to reveal the actual unfolding of regional futures rather than merely illustrating 
+hypothetical scenarios. The possibility of such emphasis on visual detail during model building shifted how the 
+models functioned in planning discussions. 
+Rather than abstract representations of possible scenarios, Ocean’s visualizations appeared to offer 
+definitive answers to hyper-local planning questions. When a community member asked about the impact of a new 
+bus route on a neighborhood, planners could show not just projected ridership numbers but visually detailed 
+simulations of how the street would look with the new transit infrastructure. This visual specificity transformed 
+abstract planning concepts into seemingly concrete realities—representations that felt finished rather than 
+provisional. Ocean planners frequently used UrbanSim’s 3D visualizations to illustrate changes in the region over 
+time. With a few clicks, planners could display a highly detailed representation of the region, down to specific 
+buildings. As the model ran, the animation showed the focal building and its surroundings changing in size and 
+shape over time in response to new zoning regulations and traffic patterns. A still from one visualization is 
+reproduced in Figure 2(A). The visualization immersed viewers in the action. During meetings, it was common to 
+hear comments like, “I know that street” or “That’s my neighborhood” as people watched the animation. The 
+richness of UrbanSim’s visuals captivated audiences. 
+INSERT FIGURE 2 ABOUT HERE 
+These 3D visualizations altered the relationship between stakeholders and the model’s representations. 
+Rather than abstract projections, the visualizations created immersive experiences that simulated presence in the 
+projected future environments. For lay participants, the model no longer appeared to produce a representation of a 
+possible future that might occur (if the right policy changes were made and the model’s assumptions were 
+accurate). Instead, it started to seem as though it was a direct window into the future. When, for example, 
+stakeholders saw high-density developments in familiar neighborhoods through these immersive visualizations, 
+many reacted with strong opposition. At one public meeting where a model of a wealthier county’s future growth 
+
+[[page 29]]
+ 29 
+was being presented, participants characterized the “high-density, low-income plan” as “explosive.” One Ocean 
+planner described how emotional reactions could escalate to disruptive levels: 
+We had a public workshop with such high levels of aggression to the point that we had to call security to 
+escort officials out of the room. There is [the issue of] the temperature of the room when somebody is 
+yelling and screaming or trying to physically attack other folks then it gets tricky to have a conversation. 
+ 
+By contrast, Mountain planners reinforced interpretive distance by avoiding utilizing UrbanSim’s 3D 
+visualization capabilities. Instead of immersive visualizations, they directed consultants to produce abstract 
+representations through charts, graphs, and tables. A modeler from UrbanSim explained: 
+We talked about doing some 3D animations so the stakeholders could see the model in action. But the 
+problem was that the models we built for them [Mountain] just didn’t have that rich sense of visual detail. 
+I mean, the models were really good and they had everything in them that you’d need to generate the 
+predictions you wanted, but they just didn’t have the level of detail that would make the model look real 
+and look attractive, that you could, like, pick out your house. 
+ 
+This practice of backgrounding the technology by avoiding its most compelling visual features further modulated 
+the relationship between stakeholders and representations. Mountain’s modelers and planners primarily worked 
+with spreadsheets, charts, and graphs. As such, they viewed abstract forms of the output through charts, graphs, and 
+tables, such as the graph in Figure 2(B). Without immersive visualizations, community members did not easily 
+connect so emotionally with the projected futures. As one participant described at a planning meeting: “When you 
+see so many different graphs, you don’t really know how they all go together, and I don’t really feel like I see 
+what’s going to happen.” This comment highlights how Mountain’s backgrounding practices preserved the 
+distinction between model and reality, preventing the kind of immersive experience that led Ocean’s audience 
+members to perceive UrbanSim’s projections as certain. 
+Positioning Technology as Actor vs. Instrument. At Ocean, the practice of foregrounding UrbanSim 
+extended beyond rhetoric and visualization to encompass the symbolic positioning of the technology within the 
+planning process. The ‘black box’ nature of UrbanSim’s algorithms made this symbolic positioning particularly 
+powerful. Because the technology’s inner workings remained opaque to most stakeholders, the way planners 
+described and contextualized it shaped how its outputs were interpreted—as either oracle-like predictions or as 
+provisional tools for thinking. Mountain planners worked to make visible their interpretive work—triangulating 
+model outputs against other sources of knowledge, highlighting underlying assumptions, and explicitly addressing 
+
+[[page 30]]
+ 30 
+limitations. These practices preserved their authority as process experts precisely when UrbanSim’s algorithmic 
+sophistication might have undermined it. Consequently, Ocean planners consistently placed the model at the center 
+of planning discussions, presentations, and decisions, effectively casting it as the protagonist of the planning 
+narrative. Ocean’s lead planner explains how the MPO went so far as to invite UrbanSim’s creator, Paul Waddell, 
+to planning meetings on multiple occasions: 
+UrbanSim is really great. One of the substantial contributions is that Paul can be here and explain clearly 
+what this is about. So, he has come to the ABAG board and explain UrbanSim in ways that a person who’s 
+not in this complex modeling world can understand. And folks were fascinated by that. 
+ 
+By foregrounding technology as an actor, Ocean planners created an environment where stakeholders increasingly 
+focused on the model rather than on the planners’ expertise or the broader planning context. This centrality of the 
+technology in planning discussions influenced how stakeholders perceived their own role in the process. This 
+technological centrality created a feedback dynamic wherein placing the AI system at the center of planning 
+discussions prompted stakeholders to react more strongly and become more involved in the planning process. As 
+community members saw the technology being treated as the primary arbiter of planning decisions, they were 
+motivated to understand and influence the model directly. As a housing campaigner explained, 
+So we had this scenario that distributed housing growth more equitably, was less exclusionary from the 
+land use perspective, and put a lot more money into transit operations and a free bus pass for youth... They 
+studied [it] and we beat them across the board, in their own modeling. 
+ 
+The campaigner’s comments illustrate how the model became more than a passive tool—it took on an active role 
+in adjudicating between competing visions of the future. The stakeholder treated the model not just as a calculator 
+but as a referee whose outputs carried persuasive authority. This shift reveals how the model operated as an actor in 
+the planning process, shaping what counted as credible, actionable, or politically viable. 
+By contrast, at Mountain, planners deliberately kept UrbanSim in the background of planning 
+conversations. This meant that neither elected officials nor community groups gained direct exposure to it, resulting 
+in widespread unfamiliarity with UrbanSim. This knowledge gap became evident during a departmental meeting 
+when a Mountain planner casually mentioned UrbanSim: 
+Leo: “Yeah. So, UrbanSim...that must be a program that the MPO has.” 
+Victoria: “Yeah, that’s what I was going to say. I didn’t really understand the last part of that, what 
+was the name of the program?” 
+Leo: “Sim? UrbanSim? It’s a simulation program, right?” 
+
+[[page 31]]
+ 31 
+Victoria: “I haven’t heard of it. Do you know it?” 
+Leo: “ No, I don’t.” 
+ 
+This exchange demonstrates how effectively Mountain had backgrounded the technology—even transportation 
+professionals remained unaware of the modeling tool driving the planning process. By keeping UrbanSim out of 
+the spotlight, Mountain planners prevented it from becoming the central focus of planning discussions, maintaining 
+it as a background instrument rather than a foreground actor. 
+The contrasting approaches to constructing the model’s meaning reveal how planning practices shaped 
+technological representations’ epistemological status and their influence on stakeholder engagement and model 
+granularity. At Ocean, foregrounding the model through confident rhetoric, immersive visualizations, and central 
+symbolic positioning placed technology at the forefront, prompting more emotional reactions and involvement in 
+the planning process (Arrow 4a in Figure 1). This heightened engagement enabled new data inputs as stakeholders 
+sought representation of their interests (Arrow 5a) - exemplified when community groups hired consultants to 
+develop equity parameters later incorporated by Ocean planners. This approach provided process experts with 
+detailed representations to reference in discussions (Arrow 6a), grounding technical conversations in specific 
+model elements rather than abstractions. Mountain’s approach—using provisional language, abstract visualizations, 
+and positioning the model as an analytical tool—kept technology in the background, reducing emotional reactions 
+and direct layperson involvement (Arrow 4b). This limited engagement constrained new data inputs (Arrow 5b), 
+allowing Mountain planners to maintain focused models without constant addition requests. The resulting abstract 
+representations left process experts without detailed specifics that would draw them into irrelevant discussions 
+(Arrow 6b), maintaining focus on broader planning principles rather than specific model parameters. These 
+different knowledge representation approaches ultimately shaped how certainty was constructed and affected 
+expert authority. 
+Managing Artificial Certainty and Expert Authority 
+The three recursive representational practices at Ocean and Mountain created different relationships to 
+certainty in the planning process. These different approaches led to contrasting orientations toward the model: at 
+Ocean, the enhancement approach produced a representation “of the future”—a model seen as directly capturing an 
+
+[[page 32]]
+ 32 
+inevitable reality; at Mountain, the modulation approach created a representation “for the future”—a tool to aid 
+planning rather than predict outcomes. 
+At Ocean, artificial certainty emerged from the confluence of predictive language, immersive 
+visualizations, and technological foregrounding. The language of forecasting and prediction, coupled with 
+immersive 3D visualizations that allowed stakeholders to “see themselves” in projected futures, created a 
+psychological relationship to the model that transcended its actual technical capabilities. The emotional 
+engagement fostered by these practices transformed what were technically conditional scenarios contingent on 
+multiple assumptions into apparently inevitable futures that demanded immediate response. 
+This orientation toward the model as a definitive representation “of the future” is clearly expressed by 
+Bernard, a climate activist from Ocean’s region: “With UrbanSim, we’re trying to make the model as real as 
+possible and then say: Here’s what we know, and if we go that way, this is what will happen. [It’s about] trying to 
+get as accurate as possible. That’s the goal.” His words reveal how Ocean’s enhancement approach positioned the 
+model as directly capturing reality rather than exploring possibilities. 
+The consequences of this “of the future” orientation become apparent in a participant named Mildred’s comments 
+during a public meeting. Pointing at the model animation on screen, she exclaimed: 
+This is our home. Look at it. It’s destroyed. There is so much traffic. It’s so built up. It’s lost its character. I 
+can’t live in this. We don’t want to live in this. Look at us [gesturing around to the other audience members 
+in the room], we’re so mad this has happened. 
+Mildred’s language is revealing—she spoke not of what might happen but of what “has happened,” revealing how 
+completely the representation was treated as reality. The enhancement practices at Ocean created a level of 
+certainty so artificial that stakeholders responded to model projections as if they were already manifested. 
+The contrasting approaches to certainty at Ocean and Mountain were particularly evident in the language 
+used to discuss model predictions. Stakeholders at each site frequently commented on the outcomes presented by 
+representations during late-stage departmental and public meetings. We identified two types of statements in our 
+data. Absolute statements positioned the outcomes displayed by the model as inevitable, containing no doubt that 
+the outcome predicted by the model would come to pass. Provisional statements showcased an orientation toward 
+the model’s outcomes as possible but not certain, often containing qualifying words, conditional phrases, and 
+
+[[page 33]]
+ 33 
+hedges. Table 4 presents representative statements made by members of stakeholder groups in both regions about 
+five common areas of concern related to the model’s predictions: Traffic, housing, the economy, and the 
+environment. Comparing the types of statements and their frequency across sites reveals a clear pattern. 
+INSERT TABLE 4 ABOUT HERE 
+Stakeholders who saw the representations produced by Ocean did not talk about the outcomes as 
+possibilities; they talked about them as certainties. At Mountain, on the other hand, the model’s predictions 
+remained in the realm of possibilities for stakeholders but were in no way considered certain. 
+At Mountain, uncertainty was maintained through provisional language, abstract visualizations, and technological 
+backgrounding. By consistently positioning the model as a tool rather than a predictive authority, Mountain 
+planners emphasized the conditional nature of its outputs. The abstract visualizations maintained critical distance 
+between stakeholders and representations, preventing the kind of emotional immersion that led Ocean’s 
+stakeholders to perceive model outputs as inevitable futures. 
+This orientation toward the model as a representation “for the future”—a tool to aid planning rather than a 
+crystal ball—is evident in Troy’s response to Mountain’s model: 
+This is kind of an interesting set of possibilities. I wonder what the likelihood of this happening would 
+really be. I me

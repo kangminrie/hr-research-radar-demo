@@ -1,0 +1,1603 @@
+[[page 1]]
+Journal of Organizational Behavior, 2026; 47:208–236
+https://doi.org/10.1002/job.2896
+208
+Journal of Organizational Behavior
+REVIEW ARTICLE OPEN ACCESS
+A Meta- Analysis of Antecedents and Outcomes of Flexible 
+Working Arrangements
+Niamh Harrop | Lixin Jiang | Nickola Overall
+University of Auckland, Auckland, New Zealand
+Correspondence: Niamh Harrop (niamh.harrop@auckland.ac.nz)
+Received: 6 January 2025 | Revised: 29 April 2025 | Accepted: 16 May 2025
+Keywords: flexible working arrangements | flexplace | flextime | meta- analysis | work flexibility
+ABSTRACT
+Flexible working arrangements (FWAs) are increasingly available and used across diverse settings, particularly following the 
+COVID- 19 pandemic. Yet, knowledge of the antecedents and outcomes of FWAs is incomplete and inconclusive. It remains 
+unclear what factors facilitate the perceived availability and use of FWAs, and under what conditions FWAs are most bene -
+ficial, including (1) whether flexibility in work schedule (flextime), work location (flexplace) or both (flextime + place) is most 
+beneficial, and (2) whether employees must use FWAs to reap their benefits. To address these gaps, we conduct a comprehensive 
+meta- analysis to examine theoretically derived antecedents and outcomes of FWAs. We also examine whether different types 
+of FWAs—flextime versus flexplace versus flextime + place, and FWA availability versus FWA use—moderate the relationships 
+between FWAs and outcomes. Meta- analytic results based on 113 studies with 88 618 participants identify a host of important 
+antecedences of FWAs, such as managerial status, self- efficacy, and task interdependency. Consistent with social exchange theory, Conservation of Resources theory and boundary theory, FWAs were significantly associated with beneficial outcomes, such 
+as greater job satisfaction, organisational commitment, job autonomy, life satisfaction, better work- family interface and family 
+satisfaction. Significant moderation indicate that more beneficial employee outcomes were associated with (1) having both flex -
+time and flexplace compared to flextime or flexplace alone, (2) flextime compared to flexplace and (3) the availability compared 
+to use of FWAs. These results provide a comprehensive, systematic understanding of the personal, work- related, and familial 
+antecedents and outcomes associated with different types of FWAs.
+1 | Introduction
+Flexible working arrangements (FWAs) are ‘employer provided 
+benefits that permit employees some level of control over when 
+and where they work outside of the standard workday’ (Lambert 
+et al. 2008, 107; emphasis added). FWAs are multidimensional 
+and include flexibility in terms of where to work, when to work, 
+and a combination of both. We refer to flexibility in where to 
+work as flexplace, but other terms include remote work, telecommuting, telework and spatial flexibility (Allen et al.  2013). We 
+refer to flexibility in when to work as flextime , but other terms 
+include scheduling flexibility and temporal flexibility (Allen 
+et al. 2013). Significant public and scholarly attention to FWAs 
+was ignited by COVID- 19 pandemic lockdowns transforming 
+what was once a relatively niche trend into a common practice 
+across countries and industries. This attention is guided by as -
+sumptions that FWAs are beneficial for employees, which are 
+supported by meta- analyses focused on limited outcomes of 
+FWAs (e.g., Martin and MacDonnell  2012). Yet, understanding 
+of FWAs is limited in three ways that are addressed by the cur -
+rent meta- analysis.
+First, there is limited understanding of antecedents that enable 
+and/or deter the availability and/or use of FWAs. Despite sev -
+eral meta- analyses focused on limited outcomes of FWAs (e.g., 
+Martin and MacDonnell 2012), only one prior meta- analysis (Jia 
+This is an open access article under the terms of the Creative Commons Attribution- NonCommercial- NoDerivs License, which permits use and distribution in any 
+medium, provided the original work is properly cited, the use is non- commercial and no modifications or adaptations are made.
+© 2025 The Author(s). Journal of Organizational Behavior published by John Wiley & Sons Ltd.
+
+[[page 2]]
+Journal of Organizational Behavior, 2026 209
+et  al. 2024) has examined a small set of antecedents of FWAs 
+by focusing on six job resources (e.g., perceived organisational 
+support) and three job demands (e.g., work hours). However, in 
+addition to job demands and resources, primary studies have 
+identified a range of individual differences (e.g., self- efficacy; 
+Adamovic et  al.  2022) and familial factors (e.g., family work -
+load; Lambert et al. 2008) that predict FWAs. Thus, the first goal 
+of this meta- analysis is to provide a comprehensive assessment 
+of the antecedents of FWAs, which will inform the development 
+of interventions and strategies to increase the benefits of FWAs.
+Second, current research falls short of identifying whether flex -
+time, flexplace, or a combination of the two yields the most positive outcomes for employees. Flextime has received much less 
+attention than flexplace. Yet, flexplace may have fewer benefits 
+than flextime because the conflation of home and work space 
+may more overtly blur boundaries between work and home 
+(Allen and Shockley  2009), resulting in prolonged workdays 
+and increased demands for extensive availability (Heijstra and 
+Rafnsdottir  2010). Three prior meta- analyses have examined 
+both flexplace and flextime, but they focused on different, lim -
+ited outcomes (work- to- family conflict and family- to- work conflict vs. organisational attachment vs. somatic symptoms) and 
+provided inconsistent conclusions (Allen et  al.  2013; Onken- 
+Menke et al. 2018; Shifrin and Michel  2022). Moreover, none of 
+these meta- analyses considered whether having both flextime 
+and flexplace may provide added benefits. Accordingly, the 
+second goal of this meta- analysis is to provide a comprehensive 
+comparison of the outcomes associated with flexplace, flextime, 
+and the combination of flextime and flexplace (hereafter ‘flex -
+time+place’; see Figure  1), which will advance understanding 
+of whether flexibility in both work schedule and location best 
+enhances employee outcomes.
+Third, not everyone who perceives FWAs to be available by their 
+employer (FWAs availability) use FWAs (FWAs use), but it re -
+mains unknown whether employees have to use FWAs avail -
+able to them to experience benefits. Some studies assess whether 
+employees have access to FWAs, other studies assess employ -
+ees' utilisation of FWAs, and many primary studies treat per -
+ceived availability and actual use of FWAs as interchangeable 
+(Kossek et al.  2023). Measurement inconsistencies in FWA use 
+and availability risk misleading conclusions if availability ver -
+sus use produce differential effects across different outcomes. 
+For example, applying social exchange theory, which empha -
+sises perceived benefits (Cropanzano and Mitchell  2005), em -
+ployees' perceived availability rather than use of FWAs may 
+be more strongly related to job satisfaction. However, applying 
+boundary theory (Ashforth et al. 2000), the actual use of FWAs 
+is necessary for employees to better manage their family life. 
+Prior meta- analytic examinations of distinct, limited outcomes 
+generated mixed conclusions: Flexplace use was more nega -
+tively associated with work- to- family conflict than availability 
+(Allen et al. 2013), whereas FWAs availability was more strongly 
+FIGURE 1 | Conceptual model. Note: The hypothesised direction of the relationships between FWAs and the antecedent and consequent variables 
+are indicated in brackets: (+) = positive relationship; (−) = negative relationship; (?) = unspecified.
+
+[[page 3]]
+210 Journal of Organizational Behavior, 2026
+associated with perceived autonomy, organisational commit -
+ment (Onken- Menke et  al.  2018) and physical health (Shifrin 
+and Michel 2022) than use. Thus, the third goal of this study is 
+to provide a systematic comparison of the differential outcomes 
+associated with FWAs availability and use.
+To address these important goals, we conduct a comprehensive 
+meta- analysis on FWAs that includes the largest number of pri -
+mary studies to date (N = 113). Figure 1 summarises our theoretically integrative framework that organises the comprehensive 
+set of antecedents and outcomes that we examined. First, we 
+adopt the Job Demands- Resources theory (JD- R; Bakker and 
+Demerouti  2017) to examine a broad range of antecedents of 
+overall FWAs (incorporating the availability and use of all types 
+of FWAs). Second, we use social exchange (Cropanzano and 
+Mitchell 2005), Conservation of Resources (COR; Hobfoll 2001), 
+and boundary theories (Ashforth et al. 2000) to guide our examinations of the associations between overall FWAs and a host 
+of theoretically derived outcomes that have not been examined 
+cohesively in prior meta- analyses. Finally, we examine how different dimensions of FWAs (i.e., flexplace vs. flextime vs. flex -
+time + place; FWAs availability vs. FWAs use) may differentially 
+relate to these outcomes (and antecedents in exploratory analy -
+ses) to uniquely inform best practice regarding the availability 
+and use of FWAs.
+2 | Defining FWAs
+Despite slight differences, definitions and terminology converge 
+in specifying that FWAs involve employees working outside the 
+hours and locations typical of traditional working arrangements 
+(see Appendix SA). Allen et al. (2013) state that FWAs allow for 
+flexibility in terms of where (flexplace) and/or when (flextime) 
+work is completed. FWAs are often conceptualised and imple -
+mented as team- or organisation- wide policies that employees 
+can use at their discretion (Lambert et  al.  2008). FWAs also 
+may involve idiosyncratic deals (i- deals) or situations ‘where individual employees negotiate with an employer to adapt work 
+arrangements to better meet their personal needs’ (Hornung 
+et al. 2008, 655). Recently, FWAs have been described as New 
+Ways of Working (NWW) involving the same central facets with 
+the added element of the use of technology (Kotera and Correa 
+Vione 2020).
+Incorporating the various definitions in Appendix SA , we for -
+mulate a definition of FWAs to provide a precise frame for our 
+meta- analysis: conditions that afford employees autonomy to 
+complete their paid, allocated work hours outside of the temporal 
+and/or spatial boundaries of a traditional working arrangement . 
+This definition is broad enough to include diverse temporally 
+and spatially FWAs, formal contractually negotiated FWAs, 
+informal flexibility (e.g., i- deals), and both voluntary and non- 
+voluntary working arrangements. As in previous meta- analyses 
+(Allen et  al.  2013), we also exclude part- time work and re -
+duced hours.
+Notably, FWAs differ from technology- assisted supplemental 
+work (Kühner et al.  2023), which refers to work activities that 
+may occur at unconventional times and locations outside regu -
+lar working hours, facilitated by technological tools. While both 
+involve work conducted beyond the typical temporal and spa -
+tial boundaries of a traditional working arrangement, the core 
+distinction lies in whether they increase total working hours. 
+Supplemental work is always performed in addition to one's 
+regular working hours (Kühner et al.  2023). By contrast, FWAs 
+focus on when and where employees perform their regular work 
+hours, without necessarily increasing the total number of hours 
+worked. In the absence of FWAs, supplemental work often en -
+croaches on personal time, extending work into employees' 
+non- work hours and leaving limited time for sleep and leisure 
+(Ojala 2011).
+3 | Antecedents of Overall FWAs
+We start by examining antecedents of overall FWAs (incorporating the availability and use of all types of FWAs; see Figure  1), 
+which has been overlooked in the literature. Prior meta- analyses 
+have only examined outcomes of FWAs, with one exception (Jia 
+et al. 2024) limited to examining six job resources and three job 
+demands as predictors of FWAs use. Our comprehensive exam -
+ination includes a range of overlooked demographics, individual 
+factors, work- related, and family- related antecedents of overall 
+FWAs (see Appendix SB for definitions of each examined vari -
+able). Expanding a broader range of antecedents will advance 
+understanding of who might be most likely to perceive and use 
+FWAs as well as work- and family- related conditions that might 
+promote or deter FWAs.
+3.1 | Demographics and FWAs
+We examined age, gender, tenure, managerial status, work 
+hours, marital status, parental status, number of children and 
+care responsibilities as potential demographic antecedents of 
+F WAs. Age and gender show mixed results in prior studies. Some 
+studies suggest that younger employees may seek out and use 
+more FWAs due to a greater affinity for non- traditional means 
+of work (Rudolph and Baltes  2017). Other studies suggest that 
+older employees may be granted, and therefore adopt, FWAs to 
+remain in employment (Allen et al.  2021). Despite progress in 
+gender equality, women remain more likely than men to shoul -
+der domestic responsibilities, especially mothers who may use 
+FWAs to stay employed while managing parental responsi -
+bilities (White and Maniam  2020). Conversely, men are more 
+likely than women to use FWAs as a ‘performance- enhancing 
+measure’ to extend their working hours (Lott and Chung  2016; 
+Chung and Van der Lippe  2020). Together, we do not offer spe -
+cific predictions regarding the relationships of age and gender 
+with F WAs.
+Research Question 1. How are (a) age and (b) gender related to 
+overall FWAs?
+Other demographics have shown more consistent associations. 
+Employees with longer tenure and managerial status may be 
+more likely to have FWAs available and use FWAs because 
+they enjoy more resources and employers trust them more 
+(Golden  2001; Lambert et  al.  2008). Prior studies also suggest 
+that higher- wage employees tend to have greater access to 
+FWAs as high pay tends to relate to white- collar, high- position, 
+
+[[page 4]]
+Journal of Organizational Behavior, 2026 211
+and higher levels of work autonomy (Magnusson  2021). Thus, 
+employee wages may positively relate to FWA availability and 
+use. Employees who have long work hours may be more likely 
+to negotiate FWAs to enable completion of work tasks more 
+easily and accessibly (Golden 2001). Finally, employees who are 
+married, have children (and larger number of children ) or care 
+for dependents may be more likely to seek out and use FWAs to 
+better fulfil their familial roles as a spouse, parent, or caretaker 
+(Golden 2009; Zuba and Schneider 2013).
+Hypothesis 1. (a) Organisational tenure, (b) being a man -
+ager, (c) employee wages, (d) higher work hours, (e) being married, 
+(f) being a parent, (g) number of children and (h) having care re -
+sponsibilities will be positively related to overall FWAs.
+3.2 | Individual Factors: Personal Resources 
+and Demands
+To understand the links between individual, work, and family- 
+related factors and FWAs, we use JD- R theory (Bakker and 
+Demerouti 2017), which defines job resources as ‘anything per -
+ceived by the individual to help attain [their] goals’ (Halbesleben 
+et al. 2014, 1338) that are afforded by one's employer. FWAs can 
+be understood as a job resource offered by the employer and 
+valued by employees. JD- R theory specifies that personal re -
+sources, including positive traits like self- efficacy and optimism 
+(Xanthopoulou et al.  2007), can facilitate the attainment of job 
+resources (e.g., FWAs), while personal demands can prevent the 
+attainment of job resources (Bakker and Demerouti 2017). Thus, 
+personal resources and demands may relate to the perceived 
+availability and use of FWAs.
+Personal resources like self- efficacy and positive affectivity 
+(Bakker and Demerouti  2017; Jiang et al.  2021), which empha -
+sise positive experiences (Naragon- Gainey and Watson  2021), 
+may enhance individuals' motivation and optimism to seek 
+and negotiate use of job resources, such as FWAs. Conversely, 
+negative affectivity is a personal demand (Jiang et al.  2021) that 
+makes negativity more salient (Parkes 1990). Employees high in 
+negative affectivity may be more cynical and avoid using FWAs 
+because they fear career penalties, such as flexibility stigma 
+(Chung  2020). Finally, people tend to desire and be motivated 
+to obtain and maintain job resources (Hobfoll  2001), and prior 
+research (e.g., Koivisto and Rice 2016; Nijp et al. 2015) indicates 
+that employees who desire FWAs and/or hold positive attitudes 
+towards FWAs are more likely to report high levels of FWAs 
+availability and use.
+Hypothesis 2. (a) Self- efficacy, (b) positive affectivity, (c) de -
+sire for FWAs, and (d) positive attitude towards FWAs will be positively related, and (e) negative affectivity will be negatively related, 
+to overall FWAs.
+3.3 | Work- Related Factors: Job Resources 
+and Demands
+Organisational, supervisor and co- worker support also may fa -
+cilitate or deter the acquisition of job resources (e.g., FWAs; 
+Bakker and Demerouti 2017). Low organisational support, such 
+as environmental cues that signal FWAs will be detrimental 
+to career development (Lambert et  al.  2008), may prompt em -
+ployees to perceive low availability of FWAs and/or prevent 
+the use of FWAs. Indeed, flexible workers can be perceived as 
+less ‘committed’ to organisations, which may harm their career 
+prospects (Kossek et  al.  2023). By contrast, perceiving more 
+organisational support likely will positively relate to FWAs 
+(Dikkers et al. 2007). Similarly, more support from supervisors 
+is positively linked to FWA use (Kwon et al. 2021), whereas less 
+supportive managers may threaten flexible workers' chances 
+for career advancement (Allen 2001), or ‘desert’ them through a 
+lack of communication and care (Harris  2003), pressuring em -
+ployees to continue traditional working arrangements (Kossek 
+et al. 2023). Finally, employees with supportive coworkers tend 
+to view FWAs more favourably (Yap and Tng  1990). Thus, employees with greater organisational, supervisor and co- worker 
+support are more likely to perceive FWAs to be available and use 
+FWAs. Similarly, if FWAs are seen as an acceptable, ‘normal’ 
+policy that is available and frequently used (i.e., F WA normativ -
+ity), employees are more likely to perceive FWAs to be available 
+and conform to this social norm by using FWAs.
+Seeking and using FWAs also may stem from individual needs. 
+FWAs can be viewed as a way to improve personal productivity 
+by crafting one's ideal working environment and minimising 
+distractions that may be present in the centralised working environment (Shockley and Allen  2012). Thus, employees with high 
+workload may be more motivated to perceive FWAs to be avail -
+able or use them to address their workload. Similarly, FWAs can 
+improve quality of work life for commuters by allowing them 
+to work from more convenient locations and enabling them to 
+travel during less congested times (Allen et al. 2013). So, employees with commuting demands may be more motivated to seek 
+out and use FWAs.
+By contrast, highly interdependent jobs often require real- time 
+communication and coordination (Kiggundu  1981). Employees 
+with high task interdependence depend on and coordinate with 
+one another to effectively complete their work and so are less 
+likely to perceive FWAs to be available or use FWAs, which may 
+create physical or temporal separation between employees. Job 
+insecurity also can act as a barrier to utilising job resources such 
+as FWAs (Bakker and Demerouti  2017), and so employees who 
+are worried about job loss (i.e., job insecurity) are likely to per -
+ceive FWAs as less available or use FWAs less to preserve their 
+job and avoid negative career repercussions (Boswell et al. 2014).
+Hypothesis 3. (a) Organisational support, (b) supervisor support, (c) co- worker support, (d) FWAs normativity, (e) workload 
+and (f) commuting demands will be positively, and (g) task in -
+terdependence and (h) job insecurity will be negatively, related to 
+overall FWAs.
+3.4 | Familial Factors: Family Resources 
+and Demands
+We consider family workload and partner support as predictors 
+of FWAs. High family workload while working without flexibility can lead to distress (Adams et al. 1996), and thus, employees 
+with significant family workloads may negotiate the availability 
+
+[[page 5]]
+212 Journal of Organizational Behavior, 2026
+and use of FWAs to better meet both work and family responsi -
+bilities (Kim et al. 2019). Moreover, employees may be more confident in obtaining and utilising FWAs if a spouse or domestic 
+partner expresses support and/or encourages FWAs (Friedman 
+and Greenhaus 2000).
+Hypothesis 4. (a) Family workload and (b) partner support 
+will be positively related to overall FWAs.
+4 | Outcomes of Overall FWAs
+Compared to antecedents, the outcomes of FWAs have been 
+studied extensively. Advancing the literature, we use three the -
+ories to identify and explain why FWAs should be associated 
+with a greater range of outcomes than have been included in 
+prior meta- analyses. Specifically, we use social exchange theory 
+(Cropanzano and Mitchell  2005) to consider why FWAs may 
+relate to work- related outcomes, including job- related attitudes, 
+motivations, and behaviours. We use COR theory (Hobfoll 2001) 
+to explain the relationships between FWAs and well- being indicators, including job autonomy, well- being and strain. We 
+use boundary theory (Ashforth et al. 2000) to examine whether 
+FWAs may help employees effectively manage their family 
+needs. In doing so, we uniquely provide an integrative concep -
+tual framework to comprehensively synthesise the FWAs literature (see Figure 1).
+4.1 | Social Exchange Theory: Job Attitudes, 
+Motivations and Behavioural Outcomes
+Social exchange theory specifies the norm of reciprocity in the 
+exchange of resources (Cropanzano and Mitchell  2005), where 
+provision of benefits from one party motivates the other to re -
+ciprocate. Social exchange can apply to employee's perceived 
+relationship with their employer. Employees assess how their 
+employer has treated them through workplace policies and 
+practices, which influences their attitudes, motivations and 
+behaviours. FWAs not only provide instrumental benefits via 
+family supportive benefits, but they also may signal that the or -
+ganisation cares for employees' home lives, thereby positively 
+contributing to the social exchange relationship. When being 
+offered or using FWAs, employees may reciprocate this posi -
+tive treatment by developing feelings of obligation and positive 
+regard towards the employer (Ryan and Kossek  2008). Thus, 
+FWA availability and use are expected to have positive relations 
+with job satisfaction, as well as overall , affective, normative and 
+continuance organisational commitment, but a negative relation 
+with turnover intentions.
+The norm of reciprocity also may mean that FWAs are re -
+lated to greater employee autonomous motivation and work 
+engagement. Thus, consistent with previous research (Groen 
+et  al.  2018), we expect positive relationships of FWAs avail -
+ability and use with autonomous motivation and work en -
+gagement. Availability and use of FWAs also may strengthen 
+employee's intrinsic desire to contribute to a positive social 
+exchange relationship with the employer, thereby increasing 
+their motivation and effort to work for the organisation. Thus, 
+FWA availability and use may be associated with higher task 
+performance and organisational citizenship behaviours (OCBs; 
+Tavares et  al.  2016) but lower counterproductive work be -
+haviours (CWBs; Beauregard 2014).
+Hypothesis 5. Overall FWAs will be positively related to (a) 
+job satisfaction, (b) organisational commitment, (c) affective commitment, (d) continuance commitment, (e) normative commit -
+ment, (f) autonomous motivation, (g) work engagement, (h) task 
+performance, (i) organisational citizenship behaviours, but negatively related to (j) turnover intentions and (k) counterproductive 
+work behaviours.
+4.2 | COR Theory: Job Autonomy and Well- Being 
+Related Outcomes
+According to COR theory, people are motivated to expand re -
+sources and pursue situations that may lead to further resource 
+gain, and obtaining resources can enhance well- being and resist 
+strain outcomes (Hobfoll 2001). FWAs are likely to help gain and 
+protect a range of resources and be psychologically beneficial 
+for employees. Specifically, perceiving FWAs to be available implies that employees have greater autonomy as to where, when 
+and how they allocate their resources, such as time, effort and 
+energy, to complete their tasks (Allen et al.  2013). Additionally, 
+due to the temporal and spatial distance between employees and 
+supervisors enabled by FWAs, flexible workers may receive less 
+direct supervision and thus have greater discretion when work -
+ing. Thus, FWAs are expected to be associated with greater job 
+autonomy, as supported by teleworking employees reporting 
+higher job autonomy than traditional workers (Gajendran and 
+Harrison 2007).
+Moreover, employees who accumulate, conserve and control 
+their resources, such as time and energy, experience better well- 
+being outcomes (Grawitch et al. 2010; Hobfoll 2001). FWAs provide employees with greater capacity to fit their work around 
+their personal responsibilities and preferences, which should 
+link to further resource accumulation. Thus, the availability and 
+use of FWAs may mitigate the needs of having to meet personal 
+demands under the strict confines of traditional work environ -
+ments, correlating with higher employee well- being (i.e., psychological well- being, physical well- being, general well- being and life 
+satisfaction), and lower employee strain (i.e., burnout , job strain 
+and general strain).
+Hypothesis 6. Overall FWAs will be positively related 
+to (a) job autonomy, (b) psychological well- being, (c) physical 
+well- being, (d) general well- being and (e) life satisfaction, but 
+negatively related to (f) burnout, (g) job strain and (h) general 
+strain.
+4.3 | Boundary Theory: Work- Family Interface 
+and Family- Related Outcomes
+FWAs are proposed to enable, and are often implemented for 
+the purpose of allowing, employees to more easily manage 
+both work and family responsibilities. Boundary theory posits 
+that day- to- day roles are separated by boundaries, which may 
+be ‘physical, temporal, emotional, cognitive, and/or relational’ 
+
+[[page 6]]
+Journal of Organizational Behavior, 2026 213
+(Ashforth et  al.  2000). These roles may vary in the degree of 
+boundary segregation, with completely segmented roles hav -
+ing high contrast and no cross- role overlap, and completely in -
+tegrated roles having low contrast and high cross- role overlap 
+(Ashforth et al.  2000). Although greater permeability between 
+roles can lead to role blurring, less formal structure, and more 
+interruptions between domains, it also may allow for smoother 
+transition between roles and greater flexibility in meeting re -
+sponsibilities in both domains (Ashforth et  al.  2000). Because 
+FWAs can increase boundary flexibility and enable employees 
+to ease the costs of transitioning between family and work do -
+mains, scholars suggest that FWAs will alleviate work- to- family 
+conflict (e.g., Allen et al. 2013).
+Temporal and spatial flexibility can enable employees to meet 
+preferences for work- family boundary integration and better 
+manage domestic responsibilities by adjusting their schedule or 
+working from home to manage the family alongside work (Allen 
+et  al.  2013). Thus, availability and use of FWAs should relate 
+to lower work- to- family conflict. FWAs may also relate to less 
+family- to- work conflict resulting from schedule and workplace 
+rigidity; for example, FWAs may enable employees to adjust 
+work schedules to pick up their children or work from home to 
+tend to sick family members (Allen et al.  2013). FWAs should 
+also positively correlate with work–life balance, as the resources 
+afforded by FWAs can make it easier to adequately meet the role 
+responsibilities of both the work and family domains. FWAs 
+may further enhance employees' work- to- family enrichment. 
+Greenhaus and Powell (2006) outline that work resources, such 
+as FWAs, can be instrumental in enhancing performance in 
+family roles. Because FWAs enable employees to devote more 
+time and energy to their families and participate more fully in 
+family life, FWAs may enhance their performance in the family 
+domain, thereby increasing work- to- family enrichment.
+Because FWAs allow employees to seamlessly address the re -
+sponsibilities of both work and family domains, they also may 
+improve employees' family outcomes. Perceptions of marital 
+and familial satisfaction are often derived from the fulfilment 
+of role- relevant behaviours, such as providing support (Li and 
+Fung 2011), and meeting important family demands (De Gieter 
+et al. 2022). Because employees with more boundary flexibility 
+can more easily devote time and resources towards these de -
+mands, FWAs may therefore promote marital satisfaction and 
+familial satisfaction. Furthermore, less rigidity between the do -
+mains enabled by FWAs may reduce role strain caused by com -
+peting inter- boundary demands (Ashforth et al.  2000), relating 
+to lower levels of family- related stress.
+Hypothesis 7. Overall FWAs will be positively correlated with 
+(a) work–life balance, (b) work- to- family enrichment, (c) marital 
+satisfaction and (d) family satisfaction, but negatively related 
+to (e) work- to- family conflict, (f) family- to- work conflict and (g) 
+family- related stress.
+5 | The Moderating Roles of Different Dimensions 
+of FWAs
+Most of the existing meta- analyses of FWAs have narrowly 
+focused on either flexplace (Gajendran and Harrison  2007, 
+including 46 studies; Nieminen et  al.  2008, including 32 stud -
+ies; Nicklin et  al.  2009 including 22 studies; Martin and 
+MacDonnell  2012, including 22 studies) or flextime (Baltes 
+et  al.  1999, including 39 studies), missing the opportunity to 
+compare the differential effects of flexplace and flextime. Only 
+three meta- analyses have compared the effects of different types 
+of FWAs, and these have examined a limited number of out -
+comes (work- to- family conflict and family- to- work conflict in 
+Allen et al. 2013, including 58 studies; perceived autonomy and 
+organisational attachment in Onken- Menke et al. 2018, including 68 studies; physical health, absenteeism, somatic symptoms 
+and exercise in Shifrin and Michel  2022, including 33 studies). 
+Including 113 studies, we provide the first detailed comparison 
+of different types of FWAs, including (1) flexplace, flextime and 
+flextime + place, as well as (2) FWAs availability and use. The 
+results will provide needed information about the most benefi -
+cial types of FWA and thus best practice.
+5.1 | Flextime, Flexplace and Flextime + Place
+Flextime and flexplace are not interchangeable and do not 
+always coincide; an employee may be flexible in where they 
+choose to work but must follow a strict time schedule, or they 
+may have autonomy over when they work, but are bound to a 
+worksite for the duration of their work. These different types 
+of flexibility may differentially impact outcomes (Thompson 
+et al. 2015). Flexplace alone may be a less effective resource 
+for improving employee outcomes compared to flextime alone. 
+For example, if family demands present themselves during 
+work hours (e.g., an employee's child needing to go to the doctor), the exclusively spatially flexible employee would not be 
+able to attend to these demands. Flexplace also may involve 
+a greater risk of conflict and interference between work and 
+home, due to the lack of physical and psychological bound -
+aries between domains creating high levels of strain. For 
+example, Allen et  al.  ( 2013) found that flextime had greater 
+beneficial effects on work- to- family and family- to- work conflict than flexplace.
+On the other hand, although flextime alone may provide in -
+creased freedom to address personal incidents and commitments, 
+employees may miss out on benefits afforded by flexplace, such 
+as the mitigation of stress associated with commuting demands 
+(Golden 2006), and the ability to work in more optimal environments that eliminate distractions (Shockley and Allen  2012). 
+By contrast, combining flextime and flexplace may operate as 
+a ‘resource caravan’ (Hobfoll 1989) where employees can use 
+resources in combination to more effectively and smoothly complete tasks in both the work and family domains. Accordingly, 
+having flextime + place should have a synergistic effect and produce the most beneficial outcomes. Indeed, previous research 
+has found that flextime + place was associated with the greatest 
+job satisfaction and work- family balance (Dilmaghani 2021).
+Hypothesis 8. FWAs type will moderate the relationships 
+between FWAs and all outcomes, such that flextime + place will 
+have stronger relationships with beneficial outcomes than flex -
+time alone (H8a) and flexplace alone (H8b), and flextime alone 
+will have stronger relationships with beneficial outcomes than fl -
+explace alone (H8c).
+
+[[page 7]]
+214 Journal of Organizational Behavior, 2026
+5.2 | FWAs Availability Versus Use
+Another key distinction is the availability versus use of FWAs. 1 
+FWAs availability refers to the employee's awareness that they 
+can adopt flexibility benefits should they choose to use them. We 
+define perceived availability of FWAs as an employee's subjec -
+tive assessment of the presence of FWAs policies, the adequacy 
+of these policies to meet their needs, and the accessibility of 
+these policies should they wish to adopt them (example item: ‘if I 
+wanted to, I could leave work early/work from home’). Perceived 
+availability differs from objective availability, which refers to the 
+actual presence of FWA policies within an organisation. The objective presence of FWA policies does not guarantee that employees will perceive them as readily accessible because workplace 
+barriers, such as an unaccepting climate, may reduce employee's 
+perceptions that FWAs are available (Kossek et al. 2023).
+By contrast, FWAs use represents active utilisation of flexibility 
+benefits (e.g., ‘I frequently work from home/use a flexible schedule’; Allen et al.  2013). Thus, FWAs availability and FWAs use 
+are conceptually distinct, but not independent; while employees 
+who use FWAs have them available, not all employees with ac -
+cess to FWAs will use them. Thus, FWAs availability and use 
+may differentially relate to different outcomes. Some argue that 
+availability is sufficient for positive outcomes (e.g., Chen and 
+Fulmer 2018), while others claim that these arrangements must 
+be used to receive benefits (e.g., Allen et al.  2013). We theorise 
+that the strength of potential benefits depends on the outcomes 
+assessed.
+For job attitudes, work motivation, and performance- related 
+outcomes derived from social exchange theory, perceived 
+availability of FWAs may have more strongly positive correla -
+tions with positively valenced outcomes, and stronger negative 
+correlations with negatively valenced outcomes, compared to 
+FWAs use. Social exchange theory is rooted in perceptions of 
+the benefits and costs of an exchange relationship, including the 
+judgement of whether a beneficial contribution has been made 
+by others (Cropanzano and Mitchell 2005), rather than whether 
+those potential benefits are utilised. Because FWAs are often 
+viewed as a desirable job resource and a symbol of care for em -
+ployees' personal life, FWAs availability may be sufficient for 
+employees to feel valued and appreciated, even if they do not use 
+them. As a result, employees may experience more satisfaction 
+and commitment towards the organisation and be motivated to 
+reciprocate with more positive behaviours. Providing some supporting evidence, FWA availability has been more strongly and 
+positively associated with job satisfaction and organisational 
+commitment than FWAs use (Chen and Fulmer 2018).
+Hypothesis 9. Based on social exchange theory, FWAs availability will have stronger relationships than FWAs use with higher 
+(a) job satisfaction, (b) organisational commitment, (c) affective 
+commitment, (d) continuance commitment, (e) normative commitment, (f) lower turnover intentions, higher (g) autonomous 
+motivation, (h) work engagement, (i) task performance, (j) organisational citizenship behaviours and (k) less counterproductive 
+work behaviours.
+By contrast, we expect FWAs use to have stronger correla -
+tions than FWAs availability with well- being related outcomes 
+derived from COR theory, and family- related outcomes derived 
+from boundary theory. It is the active utilisation of FWAs that allows employees to allocate their resources more efficiently, and 
+thus improve employee well- being and family- related outcomes. 
+As argued by Allen et al. (2013), although FWAs availability may 
+provide employees with resources through increased psychological control, FWA use provides greater control by enabling em -
+ployees to actively manage their family lives and personal needs. 
+Using FWAs to tangibly allocate resources to needs across work 
+and family domains should allow for greater resource conservation, and help reduce resource overspending arising from con -
+flicting demands, commuting stress and existing strain.
+Hypothesis 10. FWAs use will have stronger relationships 
+than FWAs availability with higher (a) job autonomy, (b) psycho -
+logical well- being, (c) physical well- being, (d) general well- being, 
+(e) life satisfaction, lower (f) burnout, (g) job strain, (h) general 
+strain, higher (i) work–life balance, (j) work- to- family enrich -
+ment, (k) marital satisfaction, (l) familial satisfaction and lower 
+(m) work- to- family conflict, (n) family- to- work conflict and (o) 
+family- related stress.
+Finally, we acknowledge that FWAs may be implemented and 
+experienced differently across occupations, industries and countries. Although flexplace arrangements are often unfeasible for 
+front- line, on- site workers, such as those in retail, manufacturing 
+and construction, research has shown that these employees can 
+benefit from flextime (Keeney 2012; Swanberg et al. 2011; Wang 
+et al. 2019). Indeed, since the pandemic, practices such as self- 
+scheduling and shift- trading have become increasingly common 
+among front- line workers (Kossek and Kelliher  2023). Thus, 
+employees in different industries and occupations may benefit 
+more from certain types of FWAs than others. Furthermore, 
+employees' experiences with FWAs may vary across countries 
+due to economic, political, and social structures that influence 
+the legitimacy of FWAs, as well as cultural differences in work 
+and family dynamics (e.g., individualism vs. collectivism; Lai 
+et al. 2022). However, we were unable to meta- analyse the moderating roles of employee occupation, industry or country due 
+to the limited number of available effect sizes, and we acknowledge this as a limitation.
+6 | Method
+6.1 | Literature Search and Inclusion Criteria
+An extensive literature search for empirical articles, disserta -
+tions, conference papers, book chapters and reports on FWAs 
+was conducted on August 5, 2022. We searched the following 
+databases: PsycINFO, ERIC, ProQuest, Sociological Abstracts, 
+EconLit, PAIS International, Academic Search Premier and 
+Business Premier, using either keywords or subjects (ERIC). 
+To make our search as comprehensive as possible, we included 
+a number of adjacent and similar search terms derived from 
+previous reviews and meta- analyses on FWAs and their pro -
+liferations in the literature (e.g., Allen et al. 2013). The following keywords were included: telecommuting (and iterations, 
+e.g., telecommute), remote work (and iterations, e.g., remote 
+working), telework (and iterations, e.g., teleworking), distrib -
+uted work, mobile work (and iterations, e.g., mobile working), 
+
+[[page 8]]
+Journal of Organizational Behavior, 2026 215
+work at/from home, flex- place/flexplace, virtual work, flex -
+ible work schedule, flextime (e.g., flexitime, flex- time, flex 
+time), flexible scheduling, new way(s) of working flexibility, 
+schedule flexibility, compressed work week (e.g., workweeks, 
+work week, 3/36, 3/38, 4/40), alternative work schedule, flex -
+ible work (and iterations, e.g., flexible working) and flexible 
+work schedule.
+We conducted a two- step screening process to assess the eli -
+gibility of each article; first, a title and abstract screening, and 
+second, a full- text screening. Our abstract screening excluded 
+studies that (a) were not written in English, (b) neither mea -
+sured nor examined the level of access to or the frequency of 
+FWA usage, (c) did not evaluate the relationship between FWAs 
+and employee- related variables, (d) used a non- working population and (e) were experimental. During full- text screening, 
+we excluded studies that did not report: (f) a sample size and 
+(g) a Pearson correlation between FWAs and another variable 
+of interest at the individual employee level (correlations using 
+Spearman's rho were excluded for ease of comparison; Hauke 
+and Kossowski  2011). Our primary aims concerned anteced -
+ents and outcomes of FWAs. Thus, studies that used FWAs as 
+a contextual factor, but did not measure FWAs, were excluded. 
+For example, studies that used a sample of flexible workers 
+during the COVID- 19 pandemic but did not measure actual 
+FWA availability or use (e.g., Awada et  al.  2021) were not in -
+cluded. To be consistent with the definition of FWAs being en -
+acted during self- or other- designated ‘working hours’, papers 
+solely measuring FWAs used during off- work hours were not 
+included. Further, studies focusing on part- time work and re -
+duced work hours were excluded. Finally, because effect sizes 
+based on Hunter and Schmidt's (2004) meta- analytic method are 
+weighted by sample size and studies with very high sample sizes 
+may bias results, following previous meta- analyses (e.g., Jiang 
+and Lavaysse  2018), studies with a sample size of over 10 000 
+were excluded (e.g., Albrecht et al. 2020).
+To ensure that the assumption of statistical independence be -
+tween correlations was not violated (Schmidt and Hunter 2014), 
+we only kept one study if others appeared to use the same sam -
+ple in their analysis (Wood  2008). When two or more studies 
+used the same sample, published articles were given priority 
+over dissertations and conference papers. Studies with larger 
+(vs. smaller) sample sizes, older (vs. newer) publication dates and 
+a larger (vs. smaller) number of correlations reported were also 
+given priority. Finally, if the sample size was given as a range, 
+the mean of the given values was taken as the sample size.
+The initial literature search yielded 20 283 articles after removing 
+duplicates. After title and abstract screening conducted by the 
+first author and several research assistants, 445 articles were determined to be eligible and relevant to our hypotheses. Appendix 
+SC shows the flow chart detailing the search and screening 
+process. After full- text screening, 101 papers, with 113 unique 
+samples ( N = 88 618), were included in the final data analysis. 
+Appendix SD provides the references of all papers. Publication 
+years ranged from 1983–2022. Most studies were published in 
+Psychology journals (36.3%) and Management journals (29.1%). 
+The aggregated sample was 46.94% male, with an average age 
+of 40.33 and average organisational tenure of 9.3 years. The 
+United States was the most frequently observed country among 
+our samples (43.4%). Most studies sampled a variety of indus -
+tries and sectors (54.9%). Among studies that focused on a sin -
+gle industry, the most represented sectors were Information and 
+Communication (12.4%), Financial and Insurance Activities 
+(9.9%) and Public Administration and Defence (5.4%).
+6.2 | Coding Procedures
+The first author and a research assistant both coded the infor -
+mation needed from each study independently and met weekly 
+to identify and correct any discrepancies. If the two coders could 
+not reach an agreement, the second author (who has extensive 
+experience in conducting meta- analyses) was consulted and 
+made the final evaluation on the relevance and accuracy of the 
+coding information, which served as a reference for future cod -
+ing. The information coded included the sample size, the type of 
+FWA measure used based on the measurement scale (i.e., flex -
+time, flexplace, flextime + place, availability or use), the internal 
+consistency (i.e., α) of the FWA measure, the linear correlations 
+between the FWA measure and the variables of interest and the 
+internal consistencies of the variables of interest (i.e., α).
+6.3 | Meta- Analytic Procedures
+Meta- analyses were conducted when there was a minimum of 
+three correlations between FWAs and the variable of interest. 
+We analysed the data using the random- effect meta- analytic 
+method by Hunter and Schmidt (2004). This method produced 
+a sample size- weighted average correlation between FWAs and 
+each variable of interest, the percentage of total variance ex -
+plained by sampling error, and a 95% confidence interval cen -
+tred around the average correlation. Corrected correlations and 
+standard deviations were also calculated with 95% confidence 
+intervals and 80% credibility intervals, which were used to ex -
+amine the variability of corrected correlations between studies 
+that is not due to bias. If the corrected 95% confidence interval 
+did not contain 0 within its parameters, we considered this a 
+significant relationship that was generalisable across studies 
+(Hunter and Schmidt 2004). Cochran's Q, its p value and I2 (the 
+percentage of total variance not explained by sampling error) 
+were calculated to assess the heterogeneity of each effect size 
+(Deeks et al. 2024).
+Reliabilities for both FWAs and variables of interest were im -
+portant when calculating meta- analytic effect sizes (Hunter and 
+Schmidt 2004). If the reliability for a variable was not given, the 
+median reliability of the variable as calculated through the rest 
+of the studies in the sample was substituted. Median reliabili -
+ties were chosen over mean reliabilities because median reli -
+ability are less sensitive to systematic sampling error (Aguinis 
+et  al.  2013). Finally, following common practice in meta- 
+analyses (e.g., Jiang and Lavaysse  2018), 1.00 was used for di -
+chotomous or categorical measures, index/formative measures, 
+and measures of objective indicators, such as hours spent using 
+FWAs a week.
+When studies had multiple FWA variables, composite theory 
+was applied by calculating composite reliabilities as well as 
+composite correlations between FWAs and their correlates. To 
+
+[[page 9]]
+216 Journal of Organizational Behavior, 2026
+ensure that each sample was represented only once, composite 
+theory also was applied if authors had multiple variables related 
+to the same variable or had multiple facets relating to a broader 
+construct. The composite correlations and reliabilities used in 
+analysis were calculated using Ghiselli et  al.'s  ( 1981, 163–164) 
+composite formulas. If these composite formulas could not be 
+used due to insufficient information, the mean correlations 
+and median reliabilities were used. In the case of longitudinal 
+studies, mean correlations were calculated before creating the 
+composite correlations. Composite correlations were generated 
+for samples that contained multiple FWA variables that related 
+to the same category of a given moderator (e.g., both flextime 
+availability and flextime use are flextime).
+We used weighted least squares regression and an SPSS macro 
+add- on by Wilson (2005) to determine whether effect sizes sig -
+nificantly differed across FWAs types and FWA utilisation where 
+feasible. Specifically, Wilson's macro was used when there were 
+20 or more independent samples for the categorical moderator 
+with three categories (flextime, flexplace and flextime + place) 
+and when there were 10 or more independent samples for two 
+categories (flextime vs. flexplace, flextime vs. flextime + place, 
+flexplace vs. flextime + place; availability vs. time). When these 
+conditions were not met, Aguinis et al.'s (2007) method was used 
+to compare effect sizes between the moderators, two groups at 
+a time.
+7 | Results
+We first report the meta- analytic results for the relations be -
+tween antecedents and overall FWAs (i.e., incorporating the 
+availability and use of all types of FWAs; Research Question 1 
+and Hypotheses 1–4), and between overall FWAs and outcomes 
+(Hypotheses  4–7). Then, we analyse whether FWAs type and 
+utilisation moderated the relations between FWAs and out -
+comes (Hypotheses 8–10) and, in exploratory analyses, the relations between antecedents and FWAs. The overall findings are 
+summarised in Table 7.
+7.1 | Relationships Between Antecedents 
+and Overall FWAs
+Table  1 reports the meta- analytic correlations between an -
+tecedents and overall FWAs. Three out of 11 examined de -
+mographic antecedents were significantly related to overall. 
+FWAs (RQ and Hypothesis  1). Employees in managerial po -
+sitions (ρ = 0.08), with high wages ( ρ = 0.12) and with more 
+children ( ρ = 0.04) were more likely to report higher FWAs. 
+Four out of five examined individual antecedents were re -
+lated to FWAs (Hypothesis  2). Self- efficacy ( ρ = 0.13), positive affectivity ( ρ = 0.07) and desire for ( ρ = 0.31) and positive 
+attitudes ( ρ = 0.22) towards FWAs were positively related to 
+FWAs. Additionally, three of eight work- related antecedents 
+were related to FWAs (Hypothesis  3). Perceived organisa -
+tional support ( ρ = 0.29), supervisor support ( ρ = 0.31), and 
+the normativity of FWAs ( ρ = 0.28) were positively related to 
+FWAs. Finally, regarding Hypothesis  4, surprisingly, family 
+workload negatively related to FWAs ( ρ = −0.06). Other an -
+tecedents were not significantly related to FWAs.
+7.2 | Relationships Between Overall FWAs 
+and Outcomes
+Table 2 reports the meta- analytic correlations between overall 
+FWAs and outcomes. We found support for five of eight out -
+comes relevant to social exchange theory (Hypothesis 5). Higher 
+FWAs were positively correlated with job satisfaction ( ρ = 0.18), 
+overall organisational commitment (ρ = 0.21), affective commitment ( ρ = 0.15), and work engagement ( ρ = 0.14), but negatively 
+correlated with turnover intention ( ρ = −0.09). Not enough ef -
+fect sizes were available to assess the association between FWAs 
+and normative commitment.
+We found support for six of eight outcomes relevant to COR theory (Hypothesis 6). Higher overall FWAs were positively related 
+to job autonomy ( ρ = 0.43), physical well- being ( ρ = 0.12), general well- being ( ρ = 0.28) and life satisfaction ( ρ = 0.09). Higher 
+overall FWAs were negatively related to burnout (ρ = −0.10) and 
+general strain (ρ = −0.19).
+We found support for five out of seven outcomes relevant to 
+boundary theory (Hypothesis  7). Higher overall FWAs were 
+positively related with work–life balance ( ρ = 0.28) and work- 
+to- family enrichment ( ρ = 0.26), marital satisfaction ( ρ = 0.04) 
+and family satisfaction (ρ = 0.08) and negatively correlated with 
+work- to- family conflict (ρ = −0.14).
+Most outcome effect sizes demonstrated significant hetero -
+geneity; Cochran's Q value was statistically significant at the 
+0.001 level across outcomes, with very few exceptions (i.e., 
+continuance commitment, autonomous motivation, general 
+wellbeing, life satisfaction and marital and family satisfaction). 
+Furthermore, I2 values for these effects ranged from 78.18 to 
+97.43, demonstrating considerable variance attributable to real 
+differences in the effect size, rather than sampling error (Deeks 
+et al. 2024). This heterogeneity suggests that there may be con -
+founding, unexplained moderating variables impacting the true 
+relationship of FWAs with the outcomes (Deeks et  al.  2024). 
+Subgroup analyses for the different dimensions of FWAs were 
+conducted to explore this variance.
+7.3 | The Moderating Effects of Flextime, 
+Flexplace and Flextime + Place
+The meta- analytic correlations between each FWA type (flex -
+time, flexplace and flextime + place) and the outcome variables 
+are presented in Table  3. Enough effect sizes were available to 
+examine the relationships between flextime and 15 outcomes, 
+of which flextime was significantly related to 10 outcomes in 
+the expected direction: higher flextime was positively related to 
+job satisfaction, organisational commitment, affective commit -
+ment, work engagement, job autonomy, work–life balance and 
+work- to family enrichment, but negatively related to burnout, 
+general strain, and work–family conflict. However, unexpect -
+edly, flextime was positively related to family- to- work conflict.
+Enough effect sizes were available to examine the relations be -
+tween flexplace and 11 outcomes. Flexplace was significantly re -
+lated to four outcomes. Higher flexplace positively related to job 
+satisfaction, job autonomy and work–life balance and negatively 
+
+[[page 10]]
+Journal of Organizational Behavior, 2026 217
+TABLE 1 | Meta- analytic estimates of the correlations between antecedent variables and overall FWAs.
+k N r
+SD 
+r ρ SDρ 95% CIρ 80% CVρ %Var Q I2
+RQ1: Age 43 35 710 0.02 0.08 0.02 0.09 [−0.004, 
+0.04]
+[−0.08, 0.12] 18.27 235.03*** 82.13
+RQ2: Gender 54 44 719 −0.02 0.07 −0.02 0.07 [−0.04, 
+0.001]
+[−0.10, 0.07] 24.73 218.37*** 75.73
+H1a: Tenure 17 11 462 0.002 0.09 0.003 0.09 [−0.05, 0.06] [−0.10, 0.11] 19.09 89.04*** 82.03
+H1b: 
+Managerial 
+status
+23 25 749 0.08 0.09 0.08 0.10 [0.04, 0.12] [−0.05, 0.20] 10.20 225.47*** 90.24
+H1c: Wages 7 7823 0.12 0.14 0.12 0.14 [0.02, 0.22] [−0.05, 0.29] 4.66 150.32*** 96.01
+H1d: Work 
+hours
+30 34 574 0.02 0.12 0.02 0.13 [−0.03, 0.07] [−0.14, 0.17] 5.91 507.81*** 94.29
+H1e: Marital 
+status
+27 26 854 0.02 0.06 0.02 0.07 [−0.01, 0.04] [−0.06, 0.09] 24.23 111.43*** 76.67
+H1f: Parental 
+status
+13 13 914 0.01 0.05 0.01 0.06 [−0.01, 0.04] [−0.05, 0.07] 38.02 34.19*** 64.90
+H1g: # of 
+children
+17 18 299 0.04 0.04 0.04 0.04 [0.02, 0.06] [0.01, 0.07] 61.68 27.56* 41.95
+H1h: Care 
+responsibilities
+7 5287 −0.05 0.08 −0.05 0.08 [−0.11, 
+0.003]
+[−0.15, 0.04] 22.62 30.95*** 80.61
+H2a: 
+Self- efficacy
+3 634 0.12 0.01 0.13 0.02 [0.12, 0.14] [0.13, 0.13] 100 0.05 0
+H2b: Positive 
+affectivity
+3 1043 0.06 0.04 0.06 0.05 [0.01, 0.12] [0.07, 0.07] 100 2.06 2.69
+H2c: Desire for 
+F WAs
+6 6793 0.27 0.16 0.31 0.19 [0.16, 0.45] [0.07, 0.54] 3.06 196.13*** 97.45
+H2d: Positive 
+attitudes 
+towards FWAs
+5 3843 0.20 0.19 0.22 0.20 [0.04, 0.41] [−0.03, 0.47] 3.47 144.31*** 97.23
+H2e: Negative 
+affectivity
+4 1286 −0.07 0.12 −0.07 0.13 [−0.18, 0.05] [−0.21, 0.08] 23.13 17.29*** 82.65
+H3a: Perceived 
+org support
+14 7792 0.24 0.14 0.29 0.17 [0.20, 0.38] [0.07, 0.50] 8.24 169.89*** 92.35
+H3b: Supervisor 
+support
+25 14 605 0.28 0.19 0.31 0.23 [0.23, 0.40] [0.02, 0.61] 3.99 625.88*** 96.17
+H3c: Coworker 
+support
+9 3753 0.08 0.14 0.09 0.16 [−0.02, 0.2] [−0.10, 0.28] 13.04 69.05*** 88.41
+H3d: FWAs 
+normativity
+5 945 0.24 0.18 0.27 0.18 [0.10, 0.45] [0.06, 0.49] 14.90 33.57*** 88.08
+H3e: High 
+workload
+13 13 912 −0.004 0.12 0.001 0.13 [−0.01, 0.01] [−0.16, 0.15] 6.38 203.73*** 94.11
+H3f: 
+Commuting 
+demands
+4 928 −0.05 0.12 −0.05 0.13 [−0.16, 0.07] [−0.19, 0.10] 28.28 14.14** 78.79
+(Continues)
+
+[[page 11]]
+218 Journal of Organizational Behavior, 2026
+related to work- to- family conflict. Finally, enough effect sizes were 
+available to examine the relations between flextime + place and 
+11 outcomes. Flextime + place was significantly related to eight 
+outcomes. Higher flextime + place positively related to job satis -
+faction, organisational commitment, affective commitment, work 
+engagement, task performance, work–life balance and work- to- 
+family enrichment and negatively related to turnover intentions.
+Moderating comparisons were only conducted when significant 
+relationships emerged between at least one type of FWAs and a 
+given outcome (see Table  3). Compared to flextime alone, flex -
+time + place had stronger correlations in the expected direction for 
+four out of 10 possible comparisons: higher job satisfaction, task 
+performance and work–life balance and lower turnover intentions. 
+Unexpectedly, flextime alone was more negatively correlated to 
+work- to- family conflict than flextime + place. Thus, four out of 
+10 comparisons provided support for H8a. Compared to flexplace 
+alone, flextime + place had stronger outcomes in the expected 
+direction for four out of eight possible comparisons: higher job 
+satisfaction, task performance and work–life balance, and lower 
+turnover intentions. Thus, four out of eight comparisons supported 
+H8b. Compared to flexplace, flextime had stronger outcomes in 
+the expected direction for three out of 10 possible comparisons: job 
+autonomy, work–life balance and work- to- family conflict. Thus, 
+three out of 10 comparisons supported H8c.
+7.4 | The Moderating Effects of FWAs Availability 
+Versus Use
+As shown in Table 4, enough effect sizes were available to examine the relations between FWAs availability and 15 outcomes. 
+Twelve were significant. FWAs availability was positively re -
+lated to job satisfaction, organisational commitment, affective 
+commitment, work engagement, job autonomy, physical well- 
+being, work–life balance, work- to- family enrichment and mar -
+ital satisfaction, and negatively related to turnover intentions, 
+general strain and work- to- family conflict. Enough effect sizes 
+were available to examine the relations between FWAs use and 
+14 outcomes. Eight were significant. FWAs use was positively 
+related to job satisfaction, affective commitment, work engage -
+ment, job autonomy, work–life balance and work- to- family 
+enrichment, and negatively related to turnover intentions and 
+work- to- family conflict.
+Moderating comparisons were conducted only when significant 
+relationships emerged between FWAs availability and/or FWAs 
+use and a given outcome (see Table  4). We found support for 
+three out of five available comparisons testing whether FWAs 
+availability has more benefits than FWAs use (Hypothesis  9). 
+FWAs availability was more strongly correlated with higher job 
+satisfaction, affective commitment, and work engagement, but 
+surprisingly, FWAs use was more negatively related to turnover 
+intention.
+Furthermore, we found no support for expectations regard -
+ing FWAs use being more beneficial that FWAs availability 
+(Hypothesis 10). Of the six outcomes that could be examined, 
+one was not significant and five were in the opposite direction: 
+Compared to FWAs use, FWAs availability was more strongly 
+related to job autonomy, general strain, work–life balance, 
+work- to- family enrichment and work- to- family conflict (see 
+Table 4).
+7.5 | Exploratory Analyses: Antecedents With 
+Subdimensions of FWAs
+We also conducted exploratory analyses examining whether 
+antecedents may have differential relationships with different 
+types of FWAs. As shown in Table  5, among 18 of available 
+effect sizes, two demographic antecedents (managerial status 
+and wages) were positively related to flextime. Individuals' de -
+sire for FWAs, perceived organisational support, and supervi -
+sor support were positively related, while family workload was 
+negatively related, to flextime. Among 14 available effect sizes, 
+self- efficacy, desire for FWAs and FWAs normativity were pos -
+itively related to flexplace. By contrast, managerial status and 
+perceived supervisor support were more strongly related to flextime than flexplace.
+k N r
+SD 
+r ρ SDρ 95% CIρ 80% CVρ %Var Q I2
+H3g: Task 
+interdependence
+4 1384 −0.08 0.12 −0.09 0.12 [−0.21, 0.04] [−0.21, 0.05] 21.44 18.66*** 83.92
+H3h: Job 
+insecurity
+3 1081 −0.003 0.02 −0.002 0.02 [−0.02, 0.01] [−0.01, 
+−0.01]
+100 0.46 0
+H4a: Family 
+workload
+3 4747 −0.05 0.01 −0.06 0.02 [−0.08, 
+−0.04]
+[−0.06, 
+−0.06]
+100 0.78 0
+H4b: Partner 
+support
+3 954 0.02 0.06 0.02 0.07 [−0.05, 0.09] [−0.002, 
+0.05]
+92.27 3.25 38.49
+Note: Effect sizes were calculated only for variables that had three or more correlations with FWAs. k = number of independent samples; N = total sample size; r = mean 
+correlation weighted by sample size; SD r = standard deviation of r; ρ = mean correlation corrected for unreliability; SDρ = standard deviation of p; 95%CIρ = confidence 
+interval for ρ; 80%CVρ = credibility interval of ρ, %Var = variance attributed to sampling error. Gender: 0 = man, 1 = woman; marital status: 0 = unmarried, 1 = married; 
+parental status: 0 = not a parent, 1 = parent; care responsibilities: 0 = no care responsibilities for elderly/dependents, 1 = care responsibilities; managerial status: 0 = not 
+a manager, 1 = manager.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001. Bolded values indicate significant effect sizes. Italicised bold values indicate that the ρ was in the opposite direction than predicted.
+TABLE 1 | (Continued)
+
+[[page 12]]
+Journal of Organizational Behavior, 2026 219
+TABLE 2 | Meta- analytic estimates of the correlations between overall FWAs and outcomes.
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var Q I2
+H5a: Job 
+satisfaction
+33 24 023 0.17 0.16 0.18 0.18 [0.13, 0.24] [−0.06, 0.41] 5.17 638.35*** 94.99
+H5b: 
+Organisational 
+commitment
+9 3317 0.19 0.16 0.21 0.19 [0.10, 0.33] [−0.02, 0.45] 9.96 90.40*** 91.15
+H5c: Affective 
+commitment
+8 6670 0.13 0.07 0.15 0.09 [0.10, 0.21] [0.05, 0.25] 22.78 35.12*** 80.07
+H5d: 
+Continuance 
+commitment
+3 1054 −0.01 0.03 −0.02 0.04 [−0.07, 0.03] [−0.02, −0.02] 100 0.84 0
+H5e: 
+Normative 
+commitment
+Not enough effect sizes for calculation
+H6f: 
+Autonomous 
+motivation
+4 1401 0.05 0.07 0.05 0.09 [−0.03, 0.13] [−0.02, 0.13] 53.73 7.45 59.70
+H5g: Work 
+engagement
+16 12 249 0.13 0.09 0.14 0.11 [0.10, 0.19] [0.02, 0.27] 15.55 102.88*** 85.42
+H5h: Task 
+performance
+17 6492 0.06 0.17 0.06 0.19 [−0.02, 0.14] [−0.17, 0.27] 9.30 182.80*** 91.25
+H6i: OCBs 5 2512 0.06 0.15 0.08 0.18 [−0.09, 0.24] [−0.14, 0.29] 8.98 55.68*** 92.82
+H6j: Turnover 
+intentions
+11 7000 −0.09 0.10 −0.09 0.11 [−0.15, −0.03] [−0.22, 0.04] 15.69 70.12*** 85.74
+H5k: CWBs 4 1419 0.06 0.19 0.08 0.22 [−0.16, 0.32] [−0.17, 0.29] 7.95 50.31*** 94.04
+H7a: Job 
+autonomy
+18 16 855 0.37 0.16 0.43 0.18 [0.35, 0.52] [0.20, 0.66] 3.27 551.26*** 96.92
+H6b: 
+Psychological 
+qellbeing
+10 5996 0.003 0.18 0.01 0.21 [−0.18, 0.19] [−0.26, 0.27] 4.98 200.98*** 95.52
+H6c: Physical 
+wellbeing
+9 12 317 0.11 0.13 0.12 0.13 [0.03, 0.21] [−0.04, 0.28] 4.56 197.24*** 95.94
+H6d: General 
+wellbeing
+3 1785 0.21 0.03 0.28 0.06 [0.24, 0.33] [0.24, 0.32] 100 1.65 0
+H6e: Life 
+satisfaction
+4 2265 0.08 0.04 0.09 0.05 [0.05, 0.14] [0.09, 0.09] 99.34 4.03 25.49
+H6f: Burnout 9 5435 −0.09 0.18 −0.10 0.09 [−0.16, −0.04] [−0.20, 0.007] 24.55 36.66*** 78.18
+H6g: Job strain 3 1136 0.05 0.21 0.06 0.23 [−0.22, 0.34] [−0.23, 0.34] 6.30 47.62*** 95.80
+H6h: General 
+strain
+6 5177 −0.16 0.19 −0.19 0.25 [−0.37, −0.01] [−0.51, 0.13] 3.09 194.43*** 97.43
+H7a: Work–life 
+balance
+12 22 216 0.25 0.13 0.28 0.17 [0.20, 0.36] [0.06, 0.50] 3.02 397.22*** 97.23
+H7b: Work- 
+to- family 
+enrichment
+10 3868 0.23 0.12 0.26 0.14 [0.18, 0.34] [0.09, 0.43] 17.36 57.60*** 84.37
+(Continues)
+
+[[page 13]]
+220 Journal of Organizational Behavior, 2026
+As shown in Table  5, among 12 available examinations, manage -
+rial status, positive attitudes towards FWAs, as well as perceived 
+organisational support, supervisor support and coworker support 
+were positively related to flextime + place. By contrast, holding 
+managerial positions was more strongly related to flextime + place 
+than flextime alone or flexplace alone. Coworker support was more 
+strongly related to flextime + place than flextime alone, whereas 
+supervisor support was more strongly related to flextime than flextime + place, and more strongly related to flextime + place than flexplace alone.
+Shown in Table 6, among 16 available examinations, being older, 
+men, holding managerial positions, and number of children 
+were positively related to FWAs availability. Desire for FWAs, 
+positive attitudes towards FWAs, perceived organisational sup -
+port, supervisor support and coworker support also were posi -
+tively related to FWAs availability.
+Shown in Table  6, among 20 available examinations, managerial 
+status, work hours, number of children, positive affectivity, desire 
+for FWAs, normativity of FWAs, and perceived organisational 
+support were positively related to FWAs use. However, coworker 
+support and task interdependence were negatively related to FWAs 
+use. By contrast, age, being a man, managerial status, desire for 
+FWAs, perceived organisational support, supervisor support and 
+coworker support were more strongly related to FWAs availability 
+than use. Long work hours were more strongly related to FWAs 
+use than availability.
+8 | Discussion
+The current meta- analysis quantitatively summarises the an -
+tecedents and outcomes of overall FWAs, incorporating the 
+availability and use of all types of FWAs. We also assessed 
+assessing whether antecedents and outcomes differed accord -
+ing to the type of FWAs—flextime, flexplace, versus flex -
+time + place—and the availability and use of FWAs. The results 
+offer three key contributions to the literature. First, based on 
+JD- R theory, our meta- analysis is the first to comprehensively 
+examine 25 antecedents of overall FWAs. Second, we integrate 
+three theoretical perspectives that guide our examination of 25 
+outcomes of overall FWAs. Third, the meta- analysis advances 
+the understanding of the differential outcomes (and anteced -
+ents) associated with the types of FWA and the availability ver -
+sus use of FWAs.
+8.1 | Advancing Understanding of the Antecedents 
+of FWAs
+This meta- analysis is the first to comprehensively examine 10 
+demographics as well as five individual, eight work- related and 
+two family- related antecedents of overall FWAs (Table  7). For 
+demographic antecedents, managerial positions and a higher 
+number of children positively related to overall FWAs, indicat -
+ing that these demographics are correlated with the provision 
+of, and advantages associated with, FWAs. Despite being significant, the number of children only weakly related to FWAs, with 
+a corrected correlation of 0.04.
+Consistent with JD- R theory (Bakker and Demerouti  2017), 
+personal resources (self- efficacy, positive affectivity, desire for 
+FWAs, and positive attitudes towards FWAs), and job resources 
+(perceived organisational support, supervisor support and 
+FWAs normativity) positively related to FWAs. Notably, com -
+pared to other small effect sizes, desires for FWAs, perceived organisational support and supervisor support exhibited medium 
+effect sizes, indicating that both employees' desire for FWAs and 
+having organisational and supervisor support are key to promoting F WAs.
+Unexpectedly, family workload was negatively related to overall 
+FWAs (as well as flextime specifically). Thus, despite needing 
+FWAs the most, those with greater burdens in the home domain 
+may be less likely to perceive FWAs as available or effectively 
+use FWAs. For example, someone who needs to care for an ill 
+family member at home for an extended period may not perceive 
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var Q I2
+H7c: Marital 
+satisfaction
+4 3157 0.04 0.03 0.04 0.03 [0.01, 0.07] [0.04, 0.04] 100 2.19 0
+H7d: Family 
+satisfaction
+4 2949 0.08 0.04 0.08 0.04 [0.04, 0.13] [0.07, 0.10] 82.95 4.82 37.78
+H7e: Work- to- 
+family conflict
+35 28 573 −0.13 0.16 −0.14 0.19 [−0.20, −0.08] [−0.37, 0.10] 4.48 781.16*** 95.65
+Hf: Family- to- 
+work conflict
+14 8003 0.03 0.11 0.03 0.13 [−0.04, 0.10] [−0.12, 0.18] 14.07 99.54*** 86.94
+H7g: Family- 
+related stress
+3 1248 −0.12 0.11 −0.14 0.13 [−0.28, 0.002] [−0.29, 0.01] 18.91 15.87*** 87.39
+Note: OCBs = organisational citizenship behaviours. CWBs = counterproductive work behaviours. Effect sizes were calculated only for variables that had three or 
+more correlations with FWAs. k = number of independent samples; N = total sample size; r = mean correlation weighted by sample size; SD r = standard deviation of r; 
+ρ = mean correlation corrected for unreliability; SDρ = standard deviation of p; 95%CIρ = confidence interval for ρ; 80%CVρ = credibility interval of ρ, %Var = variance 
+attributed to sampling error.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001. Bolded values indicate significant effect sizes.
+TABLE 2 | (Continued)
+
+[[page 14]]
+Journal of Organizational Behavior, 2026 221
+TABLE 3 | Subgroup meta- analytic estimates of the correlations of flextime, flexplace and flextime + place with outcomes.
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(FT) 𝚫 ρ(FP) Q I2
+Job satisfaction
+Flextime 26 22 608 0.16 0.16 0.17 0.18 [0.10, 0.23] [−0.06, 0.4] 4.32 0.05 601.67*** 95.84
+Flexplace 13 12 032 0.11 0.07 0.12 0.07 [0.08, 0.16] [0.04, 0.2] 25.19 51.60*** 76.74
+Flextime + place 5 2365 0.23 0.11 0.25 0.13 [0.15, 0.36] [0.10, 0.41] 15.90 0.08*** 0.13*** 32.46*** 87.28
+Organisational commitment
+Flextime 3 1466 0.23 0.08 0.27 0.11 [0.16, 0.37] [0.15, 0.39] 27.95 0.21 10.73** 81.37
+Flexplace 3 868 0.05 0.15 0.06 0.16 [−0.13, 0.24] [−0.13, 0.24] 16.07 18.67*** 89.29
+Flextime + place 3 983 0.27 0.18 0.29 0.22 [0.07, 0.51] [0.02, 0.56] 8.29 0.02 0.23 36.19*** 94.47
+Affective commitment
+Flextime 4 5051 0.11 0.07 0.13 0.07 [0.05, 0.20] [0.05, 0.21] 17.61 NA 22.72*** 86.79
+Flextime + place 3 1526 0.17 0.11 0.20 0.15 [0.06, 0.33] [0.01, 0.38] 15.85 0.07 NA 18.92*** 89.43
+Work engagement
+Flextime 5 6232 0.13 0.09 0.13 0.11 [0.05, 0.22] [−0.0003, 0.26] 9.29 0.04 53.85*** 92.57
+Flexplace 5 2107 0.09 0.12 0.09 0.13 [−0.02, 0.21] [−0.06, 0.24] 15.37 32.53*** 87.70
+Flextime + place 7 3997 0.17 0.05 0.19 0.06 [0.15, 0.23] [0.14, 0.24] 70.89 0.06 0.10 9.87 39.24
+Task performance
+Flextime 6 1776 −0.07 0.16 −0.08 0.17 [−0.21, 0.06] [−0.28, 0.13] 13.02 NA 46.10*** 89.15
+Flexplace 6 2445 0.03 0.15 0.04 0.17 [−0.09, 0.17] [−0.16, 0.24] 11.10 54.06*** 90.75
+Flextime + place 9 3722 0.15 0.12 0.18 0.16 [0.08, 0.27] [−0.01, 0.36] 16.07 0.26*** 0.14*** 56.01*** 85.72
+Turnover intentions
+Flextime 5 5398 −0.06 0.07 −0.06 0.07 [−0.11, 0.003] [−0.14, 0.03] 20.85 NA 23.98*** 83.32
+Flexplace 6 5310 −0.04 0.07 −0.04 0.07 [−0.10, 0.02] [−0.12, 0.04] 22.01 27.27*** 81.66
+Flextime + place 5 1209 −0.23 0.11 −0.25 0.13 [−0.36, −0.15] [−0.40, −0.11] 31.91 −0.19* −0.21* 15.67** 74.47
+Job autonomy
+Flextime 12 14 153 0.42 0.10 0.49 0.11 [0.42, 0.56] [0.35, 0.63] 5.49 0.39*** 218.74*** 94.97
+Flexplace 7 4463 0.09 0.08 0.10 0.09 [0.03, 0.17] [−0.01, 0.20] 24.46 28.61*** 79.03
+(Continues)
+
+[[page 15]]
+222 Journal of Organizational Behavior, 2026
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(FT) 𝚫 ρ(FP) Q I2
+Psychological wellbeing
+Flextime 6 3496 0.07 0.16 0.08 0.18 [−0.06, 0.22] [−0.15, 0.30] 7.12 NA 84.32*** 94.07
+Flexplace 3 1329 −0.03 0.24 −0.02 0.28 [−0.21, 0.16] [−0.37, 0.33] 4.10 73.16*** 97.27
+Flextime + place 3 2174 −0.04 0.13 −0.06 0.14 [−0.24, 0.13] [−0.23, 0.12] 8.55 NA NA 35.09*** 94.30
+Burnout—flextime 4 3527 −0.13 0.05 −0.14 0.07 [−0.20, −0.09] [−0.21, −0.07] 41.26 9.69* 69.06
+Job Strain—flextime 3 1136 0.05 0.21 0.06 0.23 [−0.22, 0.34] [−0.23, 0.34] 6.30 47.62*** 95.80
+General strain
+Flextime 4 3973 −0.23 0.09 −0.29 0.14 [−0.40, −0.18] [−0.47, −0.12] 11.57 −0.30 34.59*** 91.33
+Flexplace 3 1962 0.02 0.20 0.01 0.23 [−0.14, 0.17] [−0.28, 0.30] 3.78 79.44*** 97.48
+Work–life balance
+Flextime 9 15 613 0.17 0.10 0.18 0.13 [0.11, 0.25] [0.02, 0.35] 5.05 0.09*** 178.16*** 95.51
+Flexplace 6 6495 0.08 0.06 0.09 0.06 [0.04, 0.14] [0.02, 0.16] 24.65 24.34*** 79.46
+Flextime + place 6 9460 0.35 0.09 0.44 0.14 [0.34, 0.53] [0.26, 0.61] 5.62 0.26*** 0.35*** 106.75*** 95.32
+Work- to- family enrichment
+Flextime 7 3270 0.23 0.12 0.25 0.16 [0.15, 0.36] [0.06, 0.45] 12.49 NA 56.05*** 89.29
+Flextime + place 4 767 0.25 0.05 0.31 0.05 [0.24, 0.37] [0.31, 0.31] 100 0.06 2.56 0
+Work- to- family conflict
+Flextime 26 23 965 −0.13 0.17 −0.14 0.20 [−0.22, −0.07] [−0.39, 0.11] 3.59 −0.03** 724.70*** 96.55
+Flexplace 13 9819 −0.10 0.12 −0.11 0.13 [−0.18, −0.04] [−0.27, 0.05] 8.82 147.38*** 91.86
+Flextime + place 6 2406 −0.06 0.17 −0.06 0.20 [−0.22, 0.09] [−0.31, 0.18] 8.74 0.08*** 0.05 68.64*** 92.72
+Family- to- work conflict
+Flextime 9 5681 0.07 0.10 0.08 0.11 [0.002, 0.16] [−0.05, 0.21] 15.75 0.11 57.14*** 86.00
+Flexplace 6 2340 −0.03 0.10 −0.03 0.11 [−0.13, 0.06] [−0.16, 0.09] 24.56 24.43*** 79.54
+Flextime + place 3 1909 −0.03 0.06 −0.04 0.07 [−0.10, 0.03] [−0.10, 0.03] 52.19 −0.12 −0.01 5.75 65.20
+Note: Effect sizes were calculated only for variables that had three or more correlations with FWAs. k = number of independent samples; N = total sample size; r = mean correlation weighted by sample size; SD r = standard deviation 
+of r; ρ = mean correlation corrected for unreliability; SDρ = standard deviation of p; 95%CIρ = confidence interval for ρ; 80%CVρ = credibility interval of ρ, %Var = variance attributed to sampling error. Δ ρ(FT) indicates the differences 
+in ρ values between flextime + place and flextime. Bolded differences in corrected correlation comparison represents significant comparisons. Δ ρ(FP) indicates the differences in ρ values between flextime and flexplace in the row of 
+flextime, and the differences in ρ values between flextime + place and flexplace in the row of flextime+place. Bolded differences in corrected correlation comparison represents significant comparisons.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001. Bolded values indicate significant effect sizes. Italicised bold values indicate effects contrary to what was predicted.
+TABLE 3 | (Continued)
+
+[[page 16]]
+Journal of Organizational Behavior, 2026 223
+TABLE 4 | Subgroup meta- analytic estimates of the correlations of FWAs availability and use with outcomes.
+k N r SD r ρ SDρ 95% CIρ
+80% 
+CVρ %Var 𝚫 ρ(U) Q I2
+H9a: Job satisfaction
+Availability 23 16 226 0.21 0.16 0.23 0.19 [0.16, 
+0.30]
+[−0.16, 
+0.47]
+4.94 0.11*** 465.95*** 95.28
+Use 15 13 864 0.11 0.09 0.12 0.10 [0.07, 
+0.17]
+[−0.01, 
+0.24]
+12.15 123.41*** 88.66
+H9b: Organisational commitment
+Availability 6 2449 0.24 0.13 0.28 0.16 [0.16, 
+0.39]
+[0.08, 
+0.48]
+12.69 0.22 47.30*** 89.43
+Use 3 868 0.05 0.15 0.06 0.16 [−0.13, 
+0.24]
+[−0.13, 
+0.24]
+16.07 18.67*** 89.29
+H9c: Affective commitment
+Availability 4 1585 0.22 0.08 0.27 0.11 [0.18, 
+0.36]
+[0.14, 
+0.39]
+39.47 0.15* 10.14* 70.40
+Use 5 5370 0.11 0.05 0.12 0.05 [0.07, 
+0.17]
+[0.08, 
+0.17]
+41.15 12.15* 67.08
+H9f: Turnover intentions
+Availability 8 5556 −0.08 0.11 −0.08 0.12 [−0.15, 
+−0.01]
+[−0.22, 
+0.06]
+12.28 0.06* 65.15*** 89.26
+Use 5 1974 −0.13 0.05 −0.14 0.06 [−0.19, 
+−0.09]
+[−0.16, 
+−0.12]
+88.38 5.66 29.29
+H9h: Work engagement
+Availability 8 5440 0.22 0.06 0.25 0.08 [0.20, 
+0.30]
+[0.17, 
+0.33]
+36.29 0.15*** 22.05** 68.25
+Use 11 9335 0.09 0.07 0.10 0.07 [0.05, 
+0.14]
+[0.01, 
+0.18]
+27.69 39.72* 74.83
+H9i: Task performance
+Availability 11 4382 0.08 0.16 0.08 0.20 [−0.02, 
+0.18]
+[−0.16, 
+0.33]
+9.41 NA 116.86*** 91.44
+Use 12 4743 0.02 0.15 0.01 0.17 [−0.07, 
+0.09]
+[−0.19, 
+0.22]
+10.8 111.15*** 90.10
+H10a: Job autonomy
+Availability 10 12 491 0.45 0.07 0.53 0.09 [0.47, 
+0.58]
+[0.42, 
+0.63]
+9.35 0.37*** 106.96*** 91.59
+Use 9 4818 0.14 0.15 0.16 0.18 [0.05, 
+0.27]
+[−0.07, 
+0.39]
+7.76 115.99*** 93.10
+H10b: Psychological Wellbeing
+Availability 7 4584 0.02 0.17 0.02 0.20 [−0.09, 
+0.13]
+[−0.23, 
+0.27]
+5.18 NA 135.10*** 95.56
+Use 5 3258 −0.05 0.15 −0.05 0.19 [−0.19, 
+0.09]
+[−0.29, 
+0.19]
+6.65 75.20*** 94.68
+H10c: Physical wellbeing
+Availability 5 3855 0.06 0.06 0.06 0.06 [0.01, 
+0.12]
+[0.002, 
+0.13]
+41.32 −0.07 12.10* 66.94
+(Continues)
+
+[[page 17]]
+224 Journal of Organizational Behavior, 2026
+that FWAs can meet their individual needs and, therefore, may 
+be less likely to view these arrangements as an available or beneficial resource. These results indicate that, rather than a one- 
+size- fits- all policy, organisations should consider the unique 
+needs of each employee to support FWAs that best serve those 
+with high family workload.
+Exploratory analyses examined whether antecedents differen -
+tially related to different types of FWAs. Holding managerial positions showed the strongest association with flextime + place, 
+followed by flextime and flexplace, indicating that managers 
+typically enjoy the most flexibility in both work schedule and 
+location. Supervisor support had the strongest correlation with 
+flextime, followed by flextime + place and flexplace alone. 
+While supervisory support may be associated with more free -
+dom in scheduling, it may not coincide with both flextime and 
+flexplace, perhaps because many jobs may require employees to 
+work onsite. Coworker support is more strongly related to flex -
+time + place than flextime alone, which suggests that employ -
+ees with supportive coworkers may better enjoy both types of 
+flexibility, possibly because coordinating virtual collaboration 
+requires support from colleagues.
+k N r SD r ρ SDρ 95% CIρ
+80% 
+CVρ %Var 𝚫 ρ(U) Q I2
+Use 6 10 901 0.11 0.14 0.13 0.14 [−0.001, 
+0.25]
+[−0.05, 
+0.30]
+2.84 211.37*** 97.63
+H10h: General strain
+Availability 3 3215 −0.27 0.02 −0.37 0.04 [−0.40, 
+−0.35]
+[−0.37, 
+−0.37]
+100 −0.38* 1.10 0
+Use 3 1962 0.02 0.20 0.01 0.23 [−0.14, 
+0.17]
+[−0.28, 
+0.30]
+3.78 79.44*** 97.48
+H10i: Work–life balance
+Availability 10 21 903 0.26 0.12 0.30 0.16 [0.21, 
+0.38]
+[0.09, 
+0.50]
+2.92 0.22*** 342.36*** 97.37
+Use 8 7253 0.07 0.09 0.08 0.10 [0.01, 
+0.14]
+[−0.04, 
+0.19]
+14.8 54.06*** 87.05
+H10j: Work- to- family enrichment
+Availability 5 2245 0.25 0.10 0.28 0.13 [0.18, 
+0.38]
+[0.12, 
+0.43]
+18.95 0.05* 26.38*** 84.84
+Use 5 1623 0.20 0.13 0.23 0.16 [0.11, 
+0.36]
+[0.05, 
+0.41]
+17.58 28.45*** 85.94
+Marital 
+satisfaction—
+availability
+4 3157 0.06 0.29 0.06 0.03 [0.03, 
+0.09]
+[0.06, 
+0.06]
+100 2.72 0
+H10m: Work- to- family conflict
+Availability 23 19 199 −0.17 0.16 −0.19 0.19 [−0.26, 
+−0.11]
+[−0.43, 
+0.06]
+4.29 −0.12*** 536.68*** 95.90
+Use 18 13 601 −0.07 0.13 −0.07 0.14 [−0.14, 
+−0.01]
+[−0.22, 
+0.10]
+7.98 225.46*** 92.46
+H10n: Family- to- work conflict
+Availability 10 6926 0.03 0.09 0.04 0.10 [−0.04, 
+0.11]
+[−0.08, 
+0.16]
+17.52 NA 57.07*** 84.23
+Use 8 3004 0.01 0.13 0.01 0.15 [−0.07, 
+0.09]
+[−0.16, 
+0.18]
+15.21 52.60*** 86.69
+Note: Effect sizes were calculated only for variables that had three or more correlations with FWAs. k = number of independent samples; N = total sample size; r = mean 
+correlation weighted by sample size; SD r = standard deviation of r; ρ = mean correlation corrected for unreliability; SDρ = standard deviation of p; 95%CIρ = confidence 
+interval for ρ; 80%CVρ = credibility interval of ρ, %Var = variance attributed to sampling error. Bolded effect sizes were significant. Δ ρ(U) indicates the differences in ρ 
+values between FWA availability and FWA use in the row of availability. Bolded differences in corrected correlation comparison represents significant comparisons in 
+the expected direction, while bolded and italicised differences represent significant comparisons in the opposite direction.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001.
+TABLE 4 | (Continued)
+
+[[page 18]]
+Journal of Organizational Behavior, 2026 225
+TABLE 5 | Subgroup meta- analytic estimates of the correlations of antecedents with flextime, flexplace and flextime + place.
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(FT) 𝚫 ρ(FP) Q I2
+Age
+Flextime 29 29 209 0.02 0.07 0.02 0.08 [−0.008, 0.05] [−0.07, 0.11] 18.38 157.78*** 82.25
+Flexplace 16 10 535 −0.002 0.09 −0.001 0.10 [−0.04, 0.04] [−0.11, 0.11] 16.94 94.44*** 84.12
+Flextime + place 7 3854 0.01 0.07 0.005 0.07 [−0.04.05] [−0.06, 0.07] 39.97 17.51** 65.74
+Gender (0 = man, 1 = woman)
+Flextime 29 26 847 −0.02 0.08 −0.02 0.08 [−0.04, 0.01] [−0.11, 0.08] 18.33 158.21*** 82.30
+Flexplace 22 13 678 0.01 0.09 0.01 0.09 [−0.03, 0.04] [−0.09, 0.10] 22.26 98.81*** 78.75
+Flextime + place 17 14 291 −0.04 0.06 −0.04 0.07 [−0.07, −0.01] [−0.11, 0.03] 33.37 50.95*** 68.59
+Tenure
+Flextime 8 6483 −0.003 0.06 −0.002 0.06 [−0.04, 0.04] [−0.06, 0.06] 38.29 20.89** 66.50
+Flexplace 9 7619 −0.02 0.09 −0.02 0.09 [−0.08, 0.04] [−0.13, 0.09] 13.70 65.67*** 87.82
+Flextime + place 6 3373 −0.03 0.09 −0.03 0.10 [−0.11, 0.05] [−0.14, 0.08] 23.09 25.98*** 80.75
+Managerial status (0 = not a manager, 1 = manager)
+Flextime 14 15 486 0.06 0.12 0.06 0.12 [0.0005, 0.12] [−0.09, 0.22] 6.51 0.06*** 214.93*** 93.95
+Flexplace 9 7613 0.005 0.06 0.005 0.06 [−0.03, 0.04] [−0.05, 0.06] 35.96 25.03** 68.04
+Flextime + place 7 9934 0.01 0.07 0.11 0.08 [0.06, 0.16] [0.01, 0.21] 16.17 0.05*** 0.11*** 43.29*** 86.14
+Wages—flextime 4 5574 0.17 0.08 0.17 0.08 [0.09, 0.25] [0.07, 0.27] 9.94 40.25*** 92.55
+Work hours
+Flextime 22 25 265 0.04 0.13 0.05 0.13 [−0.01, 0.10] [−0.12, 0.21] 5.40 407.11*** 94.84
+Flexplace 9 3912 0.06 0.12 0.06 0.12 [−0.02, 0.14] [−0.09, 0.20] 15.85 56.78*** 85.91
+Flextime + place 5 8760 −0.07 0.04 −0.08 0.05 [−0.12, −0.04] [−0.13, −0.03] 35.53 14.07** 71.58
+Marital status (0 = unmarried, 1 = married)
+Flextime 18 17 682 0.03 0.06 0.03 0.06 [−0.002, 0.05] [−0.04, 0.09] 30.78 58.47*** 70.93
+Flexplace 9 7501 0.01 0.07 0.01 0.07 [−0.03, 0.05] [−0.06, 0.08] 27.01 33.32*** 75.99
+Flextime + place 8 8977 0.01 0.04 0.01 0.05 [−0.02, 0.04] [−0.03, 0.05] 57.67 13.87 49.54
+Parental status (0 = not a parent, 1 = parent)
+(Continues)
+
+[[page 19]]
+226 Journal of Organizational Behavior, 2026
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(FT) 𝚫 ρ(FP) Q I2
+Flextime 6 4642 −0.02 0.05 −0.02 0.05 [−0.06, 0.02] [−0.07, 0.03] 52.25 11.48* 56.46
+Flexplace 4 1437 −0.02 0.06 −0.02 0.06 [−0.07, 0.04] [−0.04, 0.00] 90.53 4.42 32.10
+Flextime + place 7 9272 0.03 0.05 0.03 0.05 [−0.01, 0.07] [−0.02.08] 37.10 18.87** 68.20
+# of children
+Flextime 13 16 076 0.02 0.05 0.02 0.05 [−0.01, 0.05] [−0.03, 0.07] 37.82 34.38*** 65.09
+Flextime 8 6959 0.01 0.07 0.01 0.07 [−0.03, 0.06] [−0.06, 0.09] 25.18 31.77*** 77.96
+Care responsibilities (0 = no care responsibilities; 1 = care responsibilities for elderly/dependents)
+Flextime 4 3836 −0.04 0.08 −0.04 0.08 [−0.11, 0.03] [−0.14, 0.06] 17.60 22.73*** 86.80
+Flextime + place 3 1451 −0.09 0.05 −0.10 0.05 [−0.10, 0.09] [−0.10, −0.10] 86.71 3.46 42.19
+Self- efficacy—flexplace 3 634 0.14 0.04 0.15 0.05 [0.11, 0.20] [0.15, 0.15] 100 0.92 0
+Negative affectivity—flextime 3 1001 −0.07 0.13 −0.06 0.14 [−0.21, 0.08] [−0.21, 0.10] 17.41 17.23*** 88.39
+Desire for FWAs
+Flextime 5 7545 0.22 0.17 0.24 0.20 [0.08, 0.41] [−0.01, 0.49] 2.13 0.15 235.04*** 98.30
+Flexplace 5 5758 0.08 0.02 0.09 0.02 [0.07, 0.11] [0.09, 0.09] 100 2.74 0
+Positive attitudes—flextime + place 3 1005 0.48 0.13 0.50 0.14 [0.35, 0.64] [0.32, 0.67] 11.10 27.04*** 92.60
+Perceived organisational support
+Flextime 11 6666 0.23 0.13 0.29 0.18 [0.19, 0.39] [0.07, 0.51] 8.38 131.31*** 92.38
+Flextime + place 3 1126 0.29 0.17 0.30 0.16 [0.10, 0.50] [0.10, 0.50] 8.08 0.10 37.12*** 94.61
+Supervisor support
+Flextime 17 10 951 0.29 0.19 0.34 0.23 [0.23, 0.44] [0.04, 0.63] 3.71 0.29*** 457.96*** 96.51
+Flexplace 5 1805 0.04 0.13 0.05 0.14 [−0.07, 0.17] [−0.11, 0.21] 16.84 29.68*** 86.52
+Flextime + place 7 3592 0.27 0.18 0.30 0.21 [0.15, 0.44] [0.03, 0.56] 5.22 −0.04* 0.25*** 134.05*** 95.52
+Co- worker support
+Flextime 3 944 0.01 0.02 0.01 0.02 [−0.01, 0.03] [0.01, 0.01] 100 0.22 0
+Flextime + place 4 1846 0.17 0.09 0.20 0.11 [0.10, 0.30] [0.09, 0.32] 27.05 0.19* 14.79** 79.71
+FWAs normativity—flexplace 3 508 0.19 0.04 0.20 0.04 [0.15, 0.25] [0.20, 0.20] 100 0.83 0
+(Continues)
+TABLE 5 | (Continued)
+
+[[page 20]]
+Journal of Organizational Behavior, 2026 227
+Exploratory analyses also examined whether antecedents had 
+differential relationships with FWAs availability versus FWAs 
+use. Being older, male, holding managerial positions, having a 
+stronger desire for FWAs and perceiving more organisational, 
+supervisor and coworker support, correlated more strongly with 
+FWAs availability than with FWAs use. Surprisingly, coworker 
+support was negatively related to FWAs use. Although this cor -
+rected effect size was based on only three independent samples, 
+it suggests that employees who use less FWAs also tend to re -
+ceive more support from their coworkers. This may be due to 
+employees who have more synchronous, in- person contact with 
+coworkers being more likely to form stronger bonds and thus 
+perceive higher support. Future research will benefit from con -
+sidering how coworker relationships shape the need and uptake 
+of F WAs.
+Conversely, employees who had longer work hours tended to use 
+FWAs more than FWAs were perceived to be available. This indicates that FWAs become more necessary when people spend 
+many hours working, even if they are not readily available. 
+Interestingly, a related predictor, workload, was not related to 
+overall FWAs, types of FWAs, or the availability or use of FWAs. 
+Although there were fewer than half as many independent samples examining workload compared to work hours, this pattern 
+may suggest that FWAs may be linked to spending more hours 
+working irrespective of workload. Such potential employee cost 
+should be investigated using designs that can clarify the causal 
+direction.
+8.2 | Systematically Examining Outcomes of FWAs 
+Based on Three Key Theories
+Applying social exchange, COR and boundary theories, our 
+meta- analysis provides an extensive, up- to- date analysis on 25 
+potential outcomes of FWAs. First, based on social exchange 
+theory, we examined 10 outcomes covering job attitudes, mo -
+tivations, and behaviours. Overall FWAs were associated with 
+greater job satisfaction, organisational commitment, affective 
+commitment and work engagement, and lower turnover inten -
+tions. This pattern indicates that FWAs are related to the promotion of positive employee job attitudes and motivation. Notably, 
+FWAs were not related to any behavioural indicators, includ -
+ing task performance, organisational citizenship behaviours or 
+counterproductive work behaviours. These null findings indi -
+cate that there are no potential performance losses associated 
+with FWAs and thus no reason to be biased towards employees 
+who use FWAs.
+Based on COR theory (Hobfoll  2001), we examined eight out -
+comes, covering job autonomy, well- being and strain indicators. 
+FWAs were positively related to job autonomy, physical well- 
+being, general wellbeing and life satisfaction, and negatively 
+related to burnout and general strain. Thus, consistent with 
+COR theory, having valuable resources such as FWAs are asso -
+ciated with additional resources (i.e., job autonomy) and higher 
+well- being.
+Finally, based on boundary theory (Ashforth et  al.  2000), 
+we examined seven family- related outcomes. As predicted, 
+FWAs were correlated with higher work–life balance and 
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(FT) 𝚫 ρ(FP) Q I2
+Workload
+Flextime 10 13 487 −0.01 0.10 −0.002 0.11 [−0.02, 0.02] [−0.14, 0.13] 7.69 129.96 93.07
+Flexplace 3 1942 −0.06 0.06 −0.07 0.07 [−0.16, 0.01] [−0.15, −0.002] 42.74 7.02 71.51
+Commuting demands—flextime 3 843 −0.07 0.11 −0.07 0.12 [−0.21, 0.06] [−0.21, 0.06] 27.46 10.93** 81.70
+Task interdependence—flexplace 4 1384 −0.10 0.11 −0.10 0.11 [−0.22, 0.01] [−0.23, 0.03] 23.19 17.25*** 82.61
+Family workload—flextime 3 4747 −0.05 0.04 −0.06 0.05 [−0.11, −0.01] [−0.11, −0.01] 43.31 6.93* 71.13
+Note: Effect sizes were calculated only for variables that had three or more correlations with FWAs. k = number of independent samples; N = total sample size; r = mean correlation weighted by sample size; SD r = standard deviation 
+of r; ρ = mean correlation corrected for unreliability; SDρ = standard deviation of p; 95%CIρ = confidence interval for ρ; 80%CVρ = credibility interval of ρ, %Var = variance attributed to sampling error. Δ ρ(FT) indicates the differences 
+in ρ values between flextime+place and flextime. Bolded differences in corrected correlation comparison represents significant comparisons. Δ ρ(FP) indicates the differences in ρ values between flextime and flexplace in the row of 
+flextime, and the differences in ρ values between flextime + place and flexplace in the row of flextime + place. Bolded differences in corrected correlation comparison represents significant comparisons.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001. Bolded values indicate significant effect sizes. Italicised bold values indicate effects contrary to what was predicted.
+TABLE 5 | (Continued)
+
+[[page 21]]
+228 Journal of Organizational Behavior, 2026
+TABLE 6 | Subgroup meta- analytic estimates of the correlations of antecedents with FWAs availability and FWAs use.
+k N r SD r ρ SDρ 95% CIρ 80% CVρ %Var 𝚫 ρ(U) Q I2
+Age
+Availability 22 20 624 0.04 0.07 0.04 0.07 [0.01, 0.07] [−0.05, 0.12] 21.77 0.05*** 101.06*** 79.22
+Use 26 20 860 −0.01 0.08 −0.01 0.09 [−0.04, 0.02] [−0.11, 0.09] 18.22 142.71*** 82.48
+Gender (0 = man, 1 = woman)
+Availability 28 27 524 −0.03 0.06 −0.04 0.06 [−0.06, −0.01] [−0.11, 0.03] 28.82 −0.05*** 97.16*** 72.21
+Use 36 24 764 0.01 0.07 0.01 0.08 [−0.01, 0.04] [−0.07, 0.10] 26.57 135.49*** 74.17
+Tenure
+Availability 9 7863 −0.03 0.07 −0.04 0.08 [−0.08, 0.02] [−0.12, 0.06] 20.47 NA 43.98*** 81.81
+Use 11 5235 0.04 0.11 0.01 0.11 [−0.02, 0.11] [−0.08, 0.16] 19.02 57.84*** 82.71
+Managerial status (0 = not a manager, 1 = manager)
+Availability 12 18 185 0.09 0.11 0.09 0.13 [0.03, 0.16] [−0.07, 0.25] 5.06 0.04*** 237.13*** 95.36
+Use 14 9444 0.05 0.06 0.05 0.06 [0.02, 0.08] [−0.01, 0.10] 46.03 30.41** 57.26
+Wages—use 5 6420 0.12 0.15 0.12 0.15 [−0.01, 0.25] [−0.07, 0.30] 3.47 143.97*** 97.22
+Work hours
+Availability 19 27 

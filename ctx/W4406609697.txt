@@ -1,0 +1,921 @@
+[[page 1]]
+Human Resource Management Journal
+-
+RESEARCH ARTICLE
+OPEN ACCESS
+ForgingNewVoiceMechanismsFromaCrisis—Employee
+Voice on Social Media During COVID‐19
+MariaKhan1,2
+ | PaulaK.Mowbray3
+ | AdrianWilkinson3
+1CentreforWork,OrganisationandWellbeing,GriffithUniversity,Nathan,Australia | 2GriffithInclusiveFuturesBeacon,GriffithUniversity,Nathan,
+Australia | 3DepartmentofEmploymentRelationsandHumanResources,GriffithBusinessSchool,GriffithUniversity,Nathan,Australia
+Correspondence:MariaKhan(maria.khan@griffith.edu.au)
+Received:10January2024 | Revised:10December2024 | Accepted:12January2025
+Funding:Theauthorsreceivednospecificfundingforthiswork.
+Keywords:COVID‐19 | employeevoice | socialmedia | technologyaffordancelens
+ABSTRACT
+Externalcrises,suchastheCOVID‐19pandemic,haveincreasedjobinsecurityandoveralluncertaintyinthelabourmarket.
+Criseslikethesecansuppressemployeevoice;thatis,employeesmayfeelunabletoexpresstheirideasandopinionsabouttheir
+work,includingdissatisfactionorcriticism,becausetheymaybeworriedaboutdisagreeingwithmanagementandbeingseenas
+‘rocking the boat’ in times of uncertainty. Nonetheless, this study finds that employees' desire to voice during the global
+pandemicledtothemfindingwaystospeakupthroughsocialmedia(SM),withanonymitybeingacriticalfacilitator.Findings
+revealthatemployeesrealisedthatSMaffordancesallowedthemmoreagencyovertheagendaforvoiceregardlessofprevailing
+voicenorms.Despiteopencriticismnotbeingwellreceivedbymanagement,employeesrefashionedSM,whichwasprimarily
+usedfortop‐downcommunicationbeforethepandemic,intomoreofabottom‐upvoicemechanism.Indoingso,weanswerthe
+callofresearcherstoexplorethestateofvoiceduringacrisisandthepotentialofSMasapossiblevoicemechanismduringsuch
+times.
+1 | Introduction
+Amidst increased uncertainty andchange, employee voicecan
+help organisations navigate the dynamic business landscape
+better(DeClercqandPereira2021;Nyfoudi,Kwon,andWilkinson 2024). Employee voice is an opportunity for employees to
+have a say about their work by expressing ideas/suggestions,
+organisational or employee‐related concerns, or dissatisfaction
+and/or criticism (Kaufman 2015; Mowbray, Wilkinson, and
+Tse2015).Inacrisiscontext,employeesmaywithholdvoicedue
+tofearofjobinsecurityorbeingseenas‘rockingtheboat’(Abrams
+etal.2023).However,researchalsoindicatestheimportanceof
+diverseideasandopinionsduringacrisistoprotecttheorganisationand/ortheemployeesagainstadverseoutcomes(Kim&
+Lim, 2020; Wilkinson et al. 2015). This suggests the need for
+relevant voice mechanisms to facilitate employee voice during
+suchtimes(Salman,Ahmed,andJahangir2021).
+Recently,voicescholarshavebeenexploringtechnology'srole,
+suchassocialmedia(SM),infacilitatingemployeevoice(BernauerandKornau2022;Khan,Mowbray,andWilkinson2023)
+amiditsincreasinglypervasiveuseintheworkplace(Foss2021;
+Soto‐Acosta 2020). Although SM generally supports top‐down
+communication, its efficacy in facilitating employee voice is
+uncertain(Wilkinson,Barry,andMorrison2020a),especiallyin
+relation to remote work in the context of COVID‐19 and
+increasedrelianceononlinecommunicationmechanisms.The
+appealofSMisattributedtoitseaseofuseanditsprovisionof
+ThisisanopenaccessarticleunderthetermsoftheCreativeCommonsAttribution‐NonCommercial‐NoDerivsLicense,whichpermitsuseanddistributioninanymedium,providedtheoriginalwork
+isproperlycited,theuseisnon‐commercialandnomodificationsoradaptationsaremade.
+©2025TheAuthor(s). Human Resource Management JournalpublishedbyJohnWiley&SonsLtd.
+Human Resource Management Journal,2025;35:713–727 713of816
+https://doi.org/10.1111/1748-8583.12591
+
+[[page 2]]
+instant access to information and geographically dispersed
+people,makingitvaluabletoanorganisation'scommunication
+system(Chen&Wei,2020).Withsuchfunctionalities,SMcould
+empower employees to voice quickly and conveniently, especiallyduringacrisis,tobenefitthemselvesortheorganisation,
+butwehavescantevidenceofthis.
+Socialmediascholarsusetheterm‘affordance’todescribethe
+extenttowhichaparticulartechnology'sfeaturesareconsidered
+valuablebyitsusers(Gibson1986;Ronzhyn,Cardenal,andBatlle
+Rubio 2023). Researchers including Fox and McEwan (2017),
+Majchrzak et al. (2013), and Treem and Leonardi (2012) have
+identified various technology affordance frameworks that
+attempt to explain communication on digital technology (like
+SM).Amongthese,theworkbyTreemandLeonardi(2012)is
+considered the most influential due to its applicability and
+frequentuseindifferentliterature(Lietal.,2021).
+These affordancesmay pose opportunitiesfor voice depending
+on employees' perceived utility of SM features. For example,
+anonymity is an affordance that provides identity privacy (Fox
+andMcEwan2017)andcouldbeusefulforexpressingvoicein
+unfavourable voice climates (Kim & Leach, 2020; Mao and
+DeAndrea 2019). While SM affordances have not been considered in recent conceptual reviews of voice on SM (Ghani and
+Malik2022;KougiannouandHolland2022),anempiricalstudy
+byEllmerandReichel(2020)usedtheaffordanceframeworkby
+Treem and Leonardi (2012) to explore voice on SM. They
+concludedthatdifferentSMaffordancesshapedhowemployees
+perceived SM's utility for voice. For instance, the affordances
+thatallowedmessagestobeseenmorewidelywereconsidered
+valuable for voice. This study builds on Ellmer and Reichel's
+workbyexploringtheextenttowhichSMfacilitatedemployee
+voice during COVID‐19 lockdowns and considers whether it
+may be a valuable voice mechanism when faced with similar
+crises. Specifically, the study examines how a combination of
+differentSMaffordancesfacilitatescertaintypesofvoice(such
+ascriticismorcollectiveissues)whilstpresentingchallengesfor
+others(individualissuesorchallengingmanagement),whichis
+thusfarunclearintheliterature.
+Employinganexploratoryqualitativeapproachandutilisingthe
+theoretical technology affordance framework (Treem and Leonardi 2012), we examine the extent to which employees used
+SM to enhance their agency over the voice agenda in the
+COVID‐19context,duringwhichtimemanagerswerefocussing
+more on operational concerns than employee interests. Moreover, cases examined are situated in South Asia, an under‐
+researched region in voice studies (Adisa, Mordi, and
+Oruh2023;KwonandFarndale2020),thusprovidingvaluable
+insights into how local communication norms (often set by
+thoseinpower)shapevoiceinnon‐westerncontexts.Ourstudy
+contributestothehumanresourcemanagement(HRM)literature by highlighting the role of SM as a mechanism in facilitating employee voice during an external crisis. The study
+advances our understanding of SM as a unique mechanism
+throughclarifyinghowitfacilitatescertainvoicetypes (collective issues/criticism) while presenting challenges for others
+(individualconcerns/challengingmanagement)whichispreviously unexplored and garners future attention. Where current
+literature discusses a voice reduction during turbulence and
+change(Abramsetal.2023;ProuskaandPsychogios2018),this
+studydemonstrateshowmechanismsnotoriginallyintendedfor
+voice, such as SM, were refashioned by employees to enable
+themtohaveasay.Indoingso,ourstudyunderscorestheneed
+torevisithowvoiceisenabledinanincreasinglydigitisedworld
+of work, positioning SM as an important mechanism for
+scholarsandpractitionerstoexplorefurther.Therefore,wealso
+providepracticalrecommendationsandstrategiesfororganisations seeking to leverage SM for effective employee communication and engagement during turbulent times (Knoll, Feldt,
+andZacher2022;Prouskaetal.2023a).
+2 | Literature
+2.1 | Employee Voice During a Crisis
+Employeevoicecanhavearangeofgoalsandcontent,including
+‘contributions to decision‐making, suggestions for change and
+improvement,concernaboutworkissuesharmfultotheorganisation, opinions and different points of view, grievances, complaints,andemployees’individualinterests'(Mowbray,Wilkinson,
+and Tse 2015, 15). Voice mechanisms may be formal and/or
+informal and may facilitate collective and/or individual voice
+(Marchington2008;Morrison2023).Thesemechanismsinclude,
+forexample,teamorcommitteemeetings,employeeengagement
+surveys (EES), open‐door policies,informal interactions in theoffice, and meetings with voice targets (McCloskey and
+Summary
+� WhatisCurrentlyKnown?
+◦ Employeevoicetendstoreduceduringacrisisdueto
+fearofuncertainty.
+◦ Management often prioritises operational outcomes
+over employee interests during a crisis, further suppressingvoice.
+� WhatThisPaperAdds?
+◦ Despite the uncertainty of an external crisis, employees'needtovoicedidnotdiminish.
+◦ DuringCOVID‐19lockdowns,employeesusedSMto
+expressconcernsandcriticismthattheywerepreviously unable to do on traditional in‐person voice
+mechanisms.
+◦ SpecificfeaturesofSM,suchasanonymityandaccess
+to others to build support for mutual issues, allow
+employeestofeelsafetovoiceduringacrisis.
+� TheImplicationsforPractitioners
+◦ ManagerscanstrategicallyleverageSMasanefficient
+meanstogaugeemployeesentiment,invitefeedback,
+andaddressoperationalissuesduringacrisis.
+◦ Management should ensure that internal SM providestheoptionforanonymitytocapitaliseonideas
+and concerns expressed without fear of reprisal for
+improved response to organisational/employee
+issues.
+◦ TooptimisetheuseofSMforcommunicationinthe
+hybrid work context, organisational culture and
+managerial attitudes need to be more accepting of
+employeevoiceonSM.
+714of816 Human Resource Management Journal,2025
+
+[[page 3]]
+McDonnell 2018; Wilkinson, Barry, and Morrison 2020b). Employees'decisiontochooseamechanismmaydependonmultiple
+factors, including the nature of the mechanism (features/
+embeddedness)(MarchingtonandWilkinson2005),thetargetsof
+voice(suchaspersonalityoropennesstovoice)(Burris,Detert,and
+Romney 2013), and/or the work context (voice climate/labour
+conditions)(KwonandFarndale2020).
+Thelimitedresearchonemployeevoiceduringacrisissuggests
+thatemployeeswithholdtheirideas,opinionsandconcernsas
+theyfearcareerconsequencesandbeingseenascausingnegativity(Schreursetal.2015).Forexample,intheirresearchonthe
+Greek economic crisis, Prouska and Psychogios (2018, 2019)
+suggestthatemployeesusuallyoptforsilenceduringacrisisas
+theyworryabout(thelackof)jobsecurity.Salman,Ahmed,and
+Jahangir(2021)foundsimilarinsightsintheirstudyof50service
+organisations during COVID‐19. They discuss how employees
+refrainedfromspeakingupastheyhadhighlevelsofjobinsecurityduringthepandemic.So,intimesofincreasedturbulence
+causedbyanexternalcrisis,likeapandemic,employeesmayfeel
+discouragedtospeakup(Lietal.,2018).Suchvoicesuppression
+mayresultinincreasedlowtrustandmorale(Abramsetal.2023).
+DuringCOVID‐19,managersfocussedmoreonoperationalprioritiesthanemployeeinterests(DeWeesandMiller2020)which
+ledemployeestobelievethatvoicingisfutile(Harlos2001).For
+instance, in their study of nurses' voice behaviour during the
+pandemic,Abramsetal.(2023)foundthatnursesfeltlowagency
+overtheirworkconditionsasmanagementignoredsuchvoices.
+The nurses ultimately chose to be silent due to management's
+attemptstosuppresstheirconcerns,leadingtoresentmentand
+fear. When managers are more open to voice during a crisis,
+employeesfeelmoresecureinraisingconcerns.Intheirstudyof
+111 employees in the United States of America (USA) during
+COVID‐19,BelkinandKong(2021)foundthatwhensupervisors
+wereempathetictowardsemployees,itencouragedthemtovoice
+constructive ideas for the organisation. Wee and Fehr (2021)
+discusssimilarinsightsintheirSingaporeanstudy.Inshort,in
+timesofcrisis,ifmanagementismorereceptivetovoice(Huang
+etal.,2023b)thishelpsemployeestocopewithfearsanduncertainty(Prouskaetal.2023b).
+2.2 | Social Media Communication During
+COVID‐19
+Using SM at work has risen significantly during and after the
+pandemiclockdowns(Kamal2020).Socialmediaallowsusersto
+conveyindividualandcollectiveknowledgeandgeneratecreative
+content(KaplanandHaenlein2010).Organisationsusevarious
+types of SM, including informal/personal‐use applications like
+WhatsAppandWeChat,andformalenterpriseSM(ESM)platforms,includingWorkplacebyMeta(Workplace)andMicrosoft
+Teams(MSTeams)(LiuandBakici2019).DuringCOVID‐19,SM
+fulfiledthesocialneedsatworkofemployees(Wangetal.2023);
+however, increasedonline presence caused excess mental load
+and reduced work/life balance (Shoshan and Wehrt 2022;
+Yen2022).WhileZoom,Slack,andMSTeamsfacilitatedonline
+collaboration,theylackedmediarichness(DaftandLengel1986)
+thatreplicatedin‐personinteractions(Jamaletal.2021)which
+discouragedemployeesfromvoicingtheirideasandconcernson
+SMduringthepandemic(FuchsandReichel2021).
+DespitetheubiquitoususeofSM,thereislimitedknowledgeof
+employees'useofSMforvoice(Behrend,Ravid,andThapa2024).
+Inparticular,welackunderstandingofSMasavoicemechanism
+during a crisis, except for the work by Martin, Parry, and
+Flowers(2015).IntheirUKstudy,Martinandcolleaguesfound
+thatemployeesavoidedaskingchallengingquestionsorengaging
+indebatesonSMduringanexternalfinancialcrisisastheyfeared
+uncertainty.Nevertheless,duetoitseaseofuse,SMmaycompete
+withother,moreestablishedvoicemechanisms(McCloskeyand
+McDonnell2018).Giventheimportanceofvoiceduringtimesof
+crisis(BelkinandKong2021)andtheincreaseduseofSMduring
+andafterCOVID‐19,itispertinenttoexaminetheextenttowhich
+SMfacilitated(orconstrained)voice(Abramsetal.2023;Sheng,
+Keeler, and Keener 2021). Moreover, understanding the complexityofvoiceonSMisvitalasitcanrevealevolvingpatternsof
+voicethatareshapedbyunevenpowerdynamicsinanincreasinglydigitisedworldofwork.
+Using the technology affordance framework (Treem and Leonardi 2012), we explore SM use for voice during COVID‐19.
+Affordance is ‘the intersection between people's goals and a
+technology's material features' (Leonardi and Vaast 2017, 7),
+whichindicatesdifferencesinhowatechnology'scapabilitiesare
+perceivedandused(Chen&Peng,2022)’.Voicescholarshave
+recentlyusedthislenstoexamineSM'scapabilitiesforvoice.For
+instance,EllmerandReichel(2020)exploredtheexpressionof
+worksatisfactiononSM,findingthatSMaffordances,managerial
+reactions,andvoiceclimateinfluencedvoiceonSM.Moreover,a
+recentliteraturereviewbyKhan,Mowbray,andWilkinson(2023)
+discussedhowdifferenttypesofvoice(withvaryingmotives)are
+potentiallyfacilitatedandconstrainedbySMaffordances.Treem
+and Leonardi's (2012) framework (Table 1) comprehensively
+considers different digital communication technologies (including SM) and has been applied to various organisational
+TABLE 1 | Technologyaffordanceframework.
+Affordance Interpretation
+Visibility Efforttolocate/viewinformation
+Persistence Contentretrievabilityovertime
+Editability Abilitytomodifycontent
+Association Abletoestablishconnectionsbetweenindividualsthemselvesorbetween
+individualsandinformation/content
+Source: AdaptedfromTreemandLeonardi(2012).
+715of816
+
+[[page 4]]
+communicationcontexts(Lietal.,2021),makingitsuitablewhen
+exploringvoiceonSMduringacrisis.
+Forinstance,whereSMoffershigh visibility (suchaspublicposts
+onWorkplace,YammerorX),itcouldallowemployeestohave
+theiropinions,suggestions,andconcernsviewedmorewidelyby
+different stakeholders. This is particularly significant in the
+context of a pandemic where the visibility of information addressesthechallengesofincreasedsocialdistancingandremote
+work(Knoll,Feldt,andZacher2022).Acombinationof visibility
+and association also displays the potential to facilitate lateral
+voice, especially during WFH, in that employees can access
+geographicallydispersedpeerstogathersupportfortheirissues/
+concernsandbuildcollectiveissues(Li,2024;Palmer2020).A
+lackofsuchsupportmaymeanthatvoicingondigitalmechanismsisineffectiveasmanagementmaydismississuesraisedas
+irrelevantornotapriority(SchouandBucher2023).Similarly,
+persistence and editability alsohavepotentialtofacilitatevoice.
+For example, where employees can use persistence to review
+previous responses to queries and suggestions made on SM to
+gaugethesafetyofvoicinginthefuture,editabilitycanallowthem
+moretimetocrafttheirmessageinsynchronouscommunication
+settings(Khan,Mowbray,andWilkinson2023).
+ItshouldbenotedthatSMalsoposeschallengesforvoice.For
+instance,Gode,Johansen,andThomsen(2019),intheirstudyof
+employees'ideationoninternalSM,revealedthat visibility and
+persistence causedemployeestoperceivelesssafetytovoicedue
+tonegativeconsequencesfortheircareers.Thiscanleadtoselective voice (Madsen and Verhoeven 2016), or what could be
+viewed as silence on certain issues, because employees may
+perceivethattheirviews(preservedonlineovertime)couldbe
+usedagainstthem(FoxandMcEwan2017)andthisfearmaybe
+exacerbated especially in times of increased job insecurity
+(Abramsetal.2023;ProuskaandPsychogios2018).Giventhis
+mixed picture on the potential of SM to facilitate voice, we
+employanin‐depthempiricalanalysistounderstandtheextent
+to which SM affordances can allow employees to have a say
+duringthepandemic.
+WhilenotconsideredinTreemandLeonardi's(2012)affordances
+framework,we alsoconsider anonymity,thatis,theprivacyof
+onlineidentity(MaoandDeAndrea2019),aswewouldarguethis
+isimportantinprovidingperceivedsafetytovoiceonSM(Ellmer
+andReichel2020)andthisisoftenomittedintheliteratureon
+voiceandSMaffordances.Anonymity maybevaluableincontexts
+whereemployeesdonotwanttodisagreewiththeirsupervisors
+openly(Brooks2018)orwheretheyhaveincreasedjobinsecurity
+suchasduringCOVID‐19(Abramsetal.2023;Sheng,Keeler,and
+Keener 2021). In such contexts, anonymity could also allow
+typically silent or under‐represented individuals to voice their
+viewsonwork‐relatedissues(Barnesetal.2019)thatbenefitthe
+organisationand/oremployees.
+Itisimportanttounderstandthatamongstmanycountriesand
+organisationsduringtheCOVID‐19lockdowns,thetypicalvoice
+mechanisms (in‐person meetings and informal conversations) usuallyusedbyemployees wererestricted,reducingopportunities tovoice. As a result, SMbecame the main form of
+communication. This real‐life scenario provides the optimal
+conditionsto,therefore,empiricallyexaminehowSMwasused
+during this time (COVID‐19 and associated lockdowns and
+remoteworkingarrangements)andtoexplorehowSMcouldbe
+used as a mechanism to voice in place of more traditional
+mechanisms. In doing so, our study also considers the role of
+SM in voicing employee‐focused issues (such as salary, work
+conditions) and organisational issues (including operational
+problemsandnewideas)inatimeofcrisisandhowthismay
+comparetomoretraditionalvoicemechanismsduringthistime,
+withourkeyresearchquestionbeing:
+To what extent did SM facilitate employee voice during
+COVID‐19?
+3 | Materials & Methods
+3.1 | Data Collection
+This study adopts an exploratory qualitative approach, which is
+suitableforemergingorunderstudiedphenomena(Creswelland
+Creswell2018),suchasunderstandingtheroleoftechnologylike
+SMforfacilitatingvoiceduringanexternalcrisis.Thisopen‐ended
+andflexibleapproachallowstheopportunitytoexplorethecomplexnuancesassociatedwithvoicingduringturbulenttimesona
+mechanismthatwasnotdesignedorimplementedforvoice.This
+in‐depth analysis allowed us to contextualise our findings and
+developmoretargetedfutureresearchdirections(Hennink,Hutter,andBailey2020).Datawascollectedfromtwolargemultinational telecommunication subsidiaries in South Asia labelled as
+TelWesandTelEas(eachsubsidiaryhasbetween1500and3000
+employees). This industry was chosen because telecommunications employees are more likely to use some form of SM to
+communicateinternally(Oksaetal.2022)duetoincreasedfamiliarity with technology and growing innovation in this sector
+(MGI2019).Weconducted52semi‐structuredinterviews(inEnglish)withfull‐timeemployeesatdifferentorganisationalhierarchicallevels(Table2),withanaverageinterviewlengthof50min.
+TABLE 2 | Sampledetails.
+Participant type TelWes TelEas Participant coded as
+Seniormanagement 6 5 N‐SEMm
+HR/Communicationmanagers 4 4 N‐HRm
+Linemanagers 7 5 N‐LMm
+Employees 12 9 N‐Em
+Total 29 23 52
+Abbreviations: m = participantnumber, N = Companyname(TelWesorTelEas).
+716of816 Human Resource Management Journal, 2025
+
+[[page 5]]
+AllinterviewswereconductedusingMSTeamsduetoCOVID‐
+19 lockdowns, which brought data collection closer to the
+research question by providing insights into online communicationcomplexities(deVilliers,Farooq,andMolinari2021).The
+questions for Senior Managers and HR/Communication Managers gauged voice climate, the purpose of SM, and the
+perceived utility of voice mechanisms during COVID‐19 lockdowns. Questions for Line Managers and Employees explored
+theenacted voiceclimateand how SMplatforms facilitatedor
+constraineddifferentvoicetypesduringCOVID‐19lockdowns.
+Data collection spanned July to December 2020, capturing
+evolvingperspectivesonSMasacommunicationtool.Initially
+perceived as temporary, many participants (including senior
+management) later discussed how SM allowed employees to
+openlyvoice(especiallycriticism)toseniormanagement,which
+was previously not possible. These insights proved valuable in
+understanding voice on SM as participants became more
+familiarwithitsfeatures.
+3.2 | Data Analysis
+The data was analysed using thematic analysis (Braun and
+Clarke 2022), a valuable and flexible approach for developing
+patterns of similarities and differences in perceptions
+(King 2004). In this context, thematic analysis enabled a rich
+explorationofanticipatedandunexpectedinsights(Braunand
+Clarke2022)regardingtheextenttowhichemployeesfoundSM
+useful for voice when working remotely during COVID‐19
+lockdowns. The thematic analysis framework is shown in
+Figure1.
+First, interviews were transcribed verbatim, and notes taken
+during the interview process were collated to allow for familiarisationwiththedata(CreswellandCreswell2018,193).The
+interviewrecordingswereconsultedseveraltimestoensurethat
+conversational nuances and non‐verbal communication were
+noted(Lawrence2022).DatawasimportedintoNVivo(edition
+release 1.6.1 (1137)) which is useful in identifying possible
+nodes and contextual nuances associated with data that an
+automatedprogrammelikeLeximancermaymiss(Wilk,Soutar,
+andHarrigan2019).Afterdeidentificationofthedatatomaintainconfidentialityofidentity,steptwoincludedahybridcoding approach using both inductive and deductive coding
+techniques (Swain 2018). The goal of hybrid coding is to integrate existing theories to generate new insights (Fereday and
+Muir‐Cochrane2006)whichsuitsthisresearchasweadoptthe
+technological affordance lens (Treem and Leonardi 2012) and
+integrateitwithemployeevoiceliterature.Theprocessisshown
+inFigure2below.
+AsshowninFigure2,initialcodesweregenerateddeductively
+basedonthetheoreticalframework(suchascodingfor association where participants indicated ease of access to others on
+WhatsApp and Workplace), after which, further coding was
+done inductively to ensure unique ideas and any unexpected
+insights are not missed. Step three and four of the thematic
+analysis process included re‐organisation of codes through
+assigningparentandchildnodesaswellasexploringemerging
+FIGURE 1 | Thematicdataanalysis.
+717of816
+
+[[page 6]]
+themes. We used features like matrix coding query to explore
+codinglinkagesanddepth.Forinstance,amatrixcodingquery
+examined all instances where the child node ‘concerns’ was
+coded to the child node ‘anonymity’ and ‘association’. At this
+time, no new codes emerged which suggested a saturation in
+data (Braun and Clarke 2022). Step five included a closer
+analysisofdata codedtotheseoverlaps whichrevealedgenerated new themes such as how TelEas employees valued anonymity of identity and visibility of messages when expressing
+concerns during COVID‐19. These themes included dense information and were categorised as Refined Themes (see
+Figure 2). These coding retrievals and further iterative
+enhancementofthemeswereeventuallylabelledastheGlobal
+ThemeswhicharediscussedintheFindingssection.
+A common concern regarding NVivo is that it may generate
+biased interpretations of data (Cretchley, Rooney, and Gallois 2010). However, through researcher triangulation techniques(LincolnandGuba1985)suchassharingcodebookdata
+within the research team and regularly discussing emerging
+themes, we ensured the rigour and authenticity of findings
+(MerriamandTisdell2016).
+3.3 | Findings
+3.3.1 | Voice Context
+Before we discuss the extent to which the SM affordances
+influenceditsuseasavoicemechanismduringthisperiod,itis
+importanttounderstandthecontextofthestudyandhowSM
+fitswithcommunication,moregenerally.
+3.3.1.1 | Communication Norms and COVID‐19. Inour
+cases, values of authority and formality dominate the country
+wheretheorganisationsoperate(Adisa,Mordi,andOruh2023).
+Wefoundemployeesperceiveinformalrelationshipswithvertical
+(leaders)orlateral(peers)voicetargetsasimportanttobuilding
+trust.Whilethistrustbuildspsychologicalsafetytovoice(Huang
+etal.,2023b),italsospeakstothefragilityofvoiceinthiscontext,
+asinformalrelationshipscanalsofostermistrustandencourage
+silencetoavoiddamagingrelationships(Brinsfield2013).Dueto
+relianceononlinecommunication,withlimitedmediarichness,
+employees felt disconnected from managers and peers during
+lockdowns,makingitdifficulttomaintainpreviousinformalrelationshipsorbuild newones.Furthermore,managersdidnot
+favourusingSMforvoice,whichaffectedemployees'confidence
+tovoiceonSM,asoneTelEasemployeediscussed:
+[During lockdowns] I am unable to guess my boss'
+mood[orsee]whetherheisbusyornot.So,Iwould
+think twice before reaching out to him [about]
+whetherIshouldtalktohim(…)Iamunsureabout
+therighttimetodiscussthingsnow.(TelEas‐E5)
+There was pressure from management on staff to maintain a
+harmonious work environment, which meant expressing criticism was not considered appropriate (Donaghey et al. 2011;
+Pfrombecketal.2022).Thisunderscorestheimportanceoflocal
+communicationnormsofthecountrywhichwasdominatedby
+respectforauthorityandsavingfacewheremaintainingharmony
+maycomeattheexpenseofvoicingopenly(Adisa,Mordi,and
+Oruh2023).Insuchacontext,managementcontrolledthesetting
+oftheformalvoiceagendaandprioritisedwhatwassuitabletobe
+discussed(Donagheyetal.2011).Therefore,managerspunished
+(verbal reprimanding or negative consequences for career) or
+discouraged(lackofresponse)voicingofissuestheydeemedas
+causingdisharmony,asaTelEasemployeediscussed:
+Evenif a senior [manager] is wrong,people will tell
+himheisright(…)Idonotthinkit’s[justthe]company’sculture;it’sbecauseof[thecountry’s]culture.
+(TelEas‐E5)
+FIGURE 2 | Generatingthemesfromdata.
+718of816 Human Resource Management Journal,2025
+
+[[page 7]]
+The pandemic heightened job insecurity, particularly for non‐
+essential roles, which impacted employees' confidence to
+speakup,asdescribedbyaTelWesemployee:
+[BeforeCOVID‐19],Icoulddoanalysis[ofwork],and
+IcouldoutrightlysaytomyDirectorthat,“Iwouldnot
+do this” and “I don’t like what you are saying (…)”.
+[Now]it’salotlike“focusyourenergiesonwhatthe
+CEOhasaskedyoutodo,asyoudon’tneedtolookat
+[otherthings]”.Sothatisonepartthathasgenerally
+affectedhowIwork,asIneedmyspaceandtheliberty
+tothink.(TelWes‐E2)
+3.3.1.2 | Communication Mechanisms During COVID‐
+19 Lockdowns. Before the pandemic, employees in both organisations relied on in‐person voice mechanisms such as
+formal/informal meetings, in‐person town halls and lunch/tea
+breaks. During COVID‐19 lockdowns, all communication
+shifted to phone calls and/or online (including emails, MS
+Teams,WhatsApp),whichlackedmediarichness,asdiscussed
+earlier. In both organisations, employees used WhatsApp
+before the pandemic for informal chats and work updates/
+check‐ins,whileWorkplacewasintroducedafewyearsbefore
+the pandemic specifically for organisational announcements/
+updates. In contrast, MS Teams was introduced at the start of
+COVID‐19 lockdowns as a tool for team communication
+ratherthanforvoice,asaTelEasmanagerexplained:
+WeuseMSTeamsjustformeetingsandofficialwork;
+it’snotthere for raisingconcerns orany suchthing.
+It’sstrictlyusedformeetings,andthat’s alsomainly
+usedduringCOVID‐19.(TelEas‐LM2)
+In both organisations, management preferred employees to
+voice inperson or on mechanisms offering one‐to‐one conversations, especially anything they considered could spread
+negativity (criticism/concerns). Management did not implement/useSMforvoice,nordidtheyintendemployeestouseSM
+forvoice,andtheydidnotalwaysrespondtovoiceraisedonSM.
+3.3.2 | Voice Facilitated by Social Media Affordances
+3.3.2.1 | Building a Collective Voice Through Visibility,
+Association and Anonymity. Despite management's lack of
+implementation of SM for voice, as COVID‐19 progressed,
+dependence on virtual communication allowed employees to
+explore SM affordances for different voice types. For instance,
+visibility and association enabledemployeesinbothorganisations
+to reach out to others quickly and conveniently with similar
+concerns and build collective issues. Without SM, collective
+issueswerenotbuiltasquicklyorseenaswidelyduetonorms
+that prioritised harmony. A TelEas employee discussed how
+HumanResources(HR)managersnoticedthisaswell:
+[DuringCOVID‐19]fortwo/threedaystherewereissues[withamedicalpolicy],andalotofpeople[posted]
+onWorkplaceandreportedtheseissues[together],and
+then[therelevantmanager]describedthewholeprocess and timeline on which it will be resolved [on
+Workplace](…)[thepost]wasnotonlygettingtraction;
+itwasgettingnoticedbyHRaswell.(TelEas‐LM5)
+While expressing concerns on SM with high visibility (such as
+Workplace or conference calls on MS Teams) was considered
+unacceptable by managers, it enhanced employee agency over
+whatwasdiscussedandhowtheyworked.Forexample,during
+COVID‐19, TelWes employees faced ‘SM fatigue’ (Yang and
+Zhang2022)andonanMSTeamsmeetingwithHRmanagers
+andpeers,employeesrealisedotherswerealsofacingthis(high
+association and visibility). They collectively pressed HR managerstoescalatetheissuetoseniormanagement,resultinginan
+organisation‐wide policy instructing managers not to contact
+employeesafterworkhours.OneTelWesemployeerecalled:
+We had a discussion with HR [about how] we [are
+made to] actively [work] over the weekends, so we
+[voiced together] that “this needs to end”, and “[supervisors]needtostopbombardinguswithfollow‐ups
+overtheweekends”,andthatdidstopafteracoupleof
+feedback sessions [with HR] (…) over MS Teams.
+(TelWes‐E2)
+This brought attention to issues (work‐life balance, mental
+health and well‐being) previously not discussed openly as
+management considered them individual/personal issues and,
+intheirview,inappropriatetoraiseonSM.Inreality,thesewere
+oftencollectiveissuesandemployeesvoicingthemonSM(even
+ifhesitantly) forcedmanagementtoacknowledgethemas collectiveconcerns(andthereforeputthemonthevoiceagenda).
+Similarly,inTelEas,beforethepandemic,employeescouldnot
+speak up in in‐person town halls about other collective concerns, such as low salary bands or lack of career growth, as
+managers considered this criticism that disrupted harmony.
+However, as these town halls shifted to Workplace and MS
+Teams town halls during the lockdowns, this provided association and anonymity to voice such concerns. A TelEas line
+manager discussed oneinstance wheretheanonymous raising
+oftheissueofsalaryinthisforum,encouragedotherstojoinin
+andforcedseniormanagementtorespond:
+Therewasananonymousquestion[onanMSTeams
+townhall]:“Areoursalariesgoingtobecutdown,or
+are[parent‐companyemployees]gettingaraise?”(…)
+[senior management was] being very politically correct [in front of others] (…) [but] if the question is
+comingoverandoveragain,it’sverydifficult[toavoid
+it]becauseit’salivestream,soyoucantellif[managementis]avoidingthequestion.(TelEas‐LM4)
+This demonstrates that employees did not always see that
+maintaining a harmonious work environment (as defined by
+management)wasintheirinterestsandwereattimesprepared
+to raise issues to ask challenging questions which they knew
+719of816
+
+[[page 8]]
+management did not want toanswer. Having said that, where
+employees understoodthepotentialof SMtogeneratesupport
+(throughcommentsandlikes),forcingaresponsedidnotmean
+managementprovidedasuitable resolution totheissuesraised,
+asmanagerswerenotwelldisposedtothisstrategy.
+If you want public support, then you go on social
+media.Ifyouwantyourvoicetobe[actually]heard,
+you[use]moreprivate[mechanisms].(TelWes‐SEM3)
+Thisresponsewastodiscouragevoicethatmanagementconsidered negative. Nevertheless, SM was an additional avenue for
+employeestoexpresstheircollectiveconcernswheretheypreviouslycouldnotdosoduetofearofbeingidentifiedandreprimanded. This demonstrates the value of SM for allowing
+employees to organise collective issues and express them to
+managersinrelativesafety,throughtheaffordanceof anonymity.
+3.3.2.2 | Safety to Express Criticism Through Visibility,
+Editability, Persistence, and Anonymity. Similar to collective issues, SM allowed employees to express criticism more
+openly to senior management. Utilising persistence, editability
+and anonymity (where available), together with visibility, employeesnowusedvirtualtownhalls(suchasonMSTeamsor
+Workplace)toquestionthestatusquoopenly.Thiswasunusual
+assuchvoicewasusuallylimitedtoin‐personinformalchats.A
+TelEas employee talked about how issues concerning
+organisational strategies and job security were discussed more
+openlyinvirtualtownhallsdueto anonymity and visibility.
+[Duringthevirtualtownhall]therewereverytough
+questionswhich [theleadership] did notanswer (…)
+they were about the future of the company, all the
+doubts and jobs and contradicting ideas about what
+wassaidbeforeandwhatwas[being]saidnow.Iam
+surenoonewouldhaveaskedthesethingsinaface‐to‐
+face [in‐person town hall] (…) it’s easy to ask this
+[anonymously]onMSTeams.(TelEas‐E8)
+The importance of such safety is crucial in a context where
+criticising those in power (managers/decision‐makers) may
+resultinretaliation.Inthiscontext, anonymity wasparticularly
+important as employees faced significant power distance and
+found that challenging the status quo or expressing opinions
+that managers did not favour/agree with was difficult (Adisa,
+Mordi,andOruh2023;Jingetal.2023).Thiswasacknowledged
+byaTelWesHRmanager:
+Theprobabilityof[retaliation]happeningexists[and]
+that is why people would prefer posting comments
+anonymously [rather] than with their names [when
+voicing].(TelWes‐HR4)
+While the employee engagement survey (EES) was also anonymous,employeesagreedthatastheyhadtologintothesystem
+withtheircredentialstofillthesurvey,theyworriedthattheir
+responsescouldbetraced:
+When we log into the portal where we answer the
+[EES],weloginwithourcredentials,soIfeellike[our
+responses]canbetracked.(TelWes‐E5)
+In contrast, employees perceived SM to provide genuine anonymity, which empowered them to express opinions in synchronous settings that could force management to take notice
+and create awareness regarding their interests which was not
+possibleonnon‐SMmechanisms.
+We have this anonymous question feature in MS
+Teams,right?So,onthevirtualtownhall,wefound
+thatpeoplewereaskingmorequestionsanonymously
+(…)whenwetalkaboutsometrickyquestions[suchas
+when]youwanttotalkaboutyoursalary,oryouwant
+totalkaboutyourfuture[or]where[thecompanyis]
+going[then]Iwant[anonymity].(TelEas‐E7)
+Moreover, persistence and editability on all SM allowed employeestoarticulatetheirideasbetterinsynchronouscommunication (online meetings, town halls) and preserve their
+questions online over time (so that management could not
+ignoreit),whichtheycouldnotdoinin‐personformal/informal
+interactions. This gave a voice to employees who did not feel
+safe to speak up in offline communication or felt that managementignoredtheirvoice,asaTelWesemployeeexplained:
+Ineverparticipatedinphysicaltownhalls…butnow
+whenwehavethemonWorkplace,Idoparticipate(…)
+[Workplace] allows me to edit the response before
+sendingit(…)face‐to‐face[communication]isconvenientifyouhavetodiscusswork,butifyouhaveto
+raise your voice oryou have to give[nuanced]comments,itisdifficult(TelWes‐E7)
+And,
+I think the answers [from management] are more
+concrete when you are using a medium where the
+conversationcouldprobablyberecorded(…)soIthink
+the [management is] more accountable, and their
+[answers]aremoreconcrete.(TelEas‐E9)
+So,acombinationofSMaffordancessuchas visibility, persistence,
+and anonymity alongwith editability providedsafetyandconfidencetovoiceandforcedamanagementresponse,whichwasnot
+possibleinin‐personmeetingsandtownhalls.TheseSMaffordancesallowed employeesidentity privacy,greatervisibilityof
+their issues, increased ability to attract a response/acknowledgementoftheirvoice,andmoretimetorespond/voiceinsynchronouscommunication.Inacrisiscontext,despitemanagerial
+preferences, employees still had agency and could express
+720of816 Human Resource Management Journal, 2025
+
+[[page 9]]
+concernsandopinionsonSMthattheywouldusuallykeepsilent
+onoronlydiscussinformallywithtrustedpeers.
+3.3.3 | Challenges Posed by Social Media Use for Voice
+The use of any technology is also reliant on the context it
+operatesin(Adairetal.2024;Behrend,Ravid,andThapa2024).
+In this case, while SM affordances provided employees an
+additionalopportunitytohaveasay,managerialpreferencesfor
+non‐SM and fear of uncertainty played a role in employees'
+hesitance to use SM for voicing on matters such as salaries,
+career growth and general criticism of the status quo. These
+issuesarediscussedbelow.
+3.3.3.1 | Employee‐Focused Opinions and Informal
+Conversations Limited due to High Visibility and
+Association. During the pandemic, job insecurity meant
+thatemployeeswereunlikelytoraiseissuesaboutpayorcareer
+development (Budd, Johnstone, and Lamare 2022; Nyfoudi,
+Kwon,andWilkinson2024),whichwasthecaseinbothorganisations.However,personalopinionsaboutworkorotherdepartments were also limited. Such conversations would
+generally occur between employees and voice targets in in‐
+person informal chats (that afforded privacy) but were not
+well received by management on SM (especially with high
+visibility and association). One TelEas manager cautioned that
+such open expression of concerns by an individual employee
+maybeconsideredspreadingnegativity:
+When you put [your concerns regarding others] on
+Workplace,it’snotonlyyourteamoryourdepartment
+thatwillviewthat,but[all]peopleacrosstheorganisation (…) when they see you complaining about
+something related to the organisation, you are
+spreadingnegativity.(TelEas‐LM1)
+In discouraging the expression of such opinions on SM with
+high visibility and association, one may assume that managementmayalsobediscouragingthebuildingofsupportforsuch
+voice that may reflect negatively on them. Employees in both
+organisations hesitated to express their individual opinions
+whentheyreliedonSMforcommunicationduringCOVID‐19.
+Inaddition,employeeshesitatedtohaveinformalconversations
+relatedtopersonalinterestsatwork(likegrowthopportunities
+orworkdesignchanges)onSMbecausetheyworriedthatthey
+maybeseenbyunintendedaudiences(duetohigh visibility and
+with most SM having high persistence as well). A TelWes
+employeediscussedthis:
+Weallhavethatinherentfear(…)allthese[sensitive]
+conversations,weusedtohavethemin‐person[before
+COVID‐19]; [For example] “I’m planning to switch
+[my role], so if there is a vacancy, then let me
+know”(…) [On SM] we are very cautious as to what
+[wetalkabout]becauseevenifit’snotusedparticularlyagainstus,itisstillwrittenproofofanythingthat
+wehavesaid.(TelWes‐E2)
+WhileCOVID‐19heightenedconcernsaboutpersonalopinions
+and interests, the opportunity to express such voice was
+limited due to heavy reliance on SM. Even managers
+acknowledged the loss of informal discussions that were an
+important part of the organisational voice system as they did
+not translate the same way on SM. One TelEas manager
+discussed:
+[BeforeCOVID‐19]Iwouldoftenmeetpeopleinthe
+smoking break, and we would discuss a lot of [concerns],butnow,it’snotthesamething[online](TelEas‐LM3)
+So,whilenuancedconversations(usuallyconductedinformally
+in person) were not perceived to translate well online (Fuchs
+andReichel2021),thehesitancetoutiliseSMaffordancesalso
+stemmedfromemployees'fearofuncertainty(duetothecrisis)
+and possible managerial backlash due to expressing concerns
+openlyduringCOVID‐19.Employeesdidnotwanttobeseenby
+managers as contributing to negativity when expressing concernsuniquetothem(theirowncareergrowthorconflictswith
+others) especially where anonymity was low. The absence of
+spontaneous/informal,in‐personinteractionswithothers(chats
+or coffee breaks), especially at the start of the pandemic, left
+employees unable to gauge if employee‐related concerns were
+sharedbytheirpeers.This,coupledwithunfamiliaritywithSM
+use for employee‐related voice, led to a sense of isolation and
+reluctancetovoiceopinionsorconcerns.
+3.3.3.2 | Withholding Views That Challenged
+Management Narrative—The Role of Affordances. Findings also show that employees hesitated to voice employee‐
+focusedororganisational‐focusedopinions(Shiptonetal.2023)
+that did not fit the prevailing narrative (usually set by
+management)onSMwithhigh visibility, association, persistence,
+and low anonymity. This is because employees did not want
+managers to perceive them as challenging the status quo
+and disrupting harmony, as it could result in negative
+consequences.OneTelEasmanagerdiscussed:
+During the pandemic, when one of the offices was
+[deciding]toopenup,somebodycomplained(…)[he]
+didnotputituponWorkplace,[rather]heputitupon
+Twitter that “[TelEas] is opening up and this isn’t
+really recommended”, and stuff like that (…) 95% of
+the rumour was that the person was laid off after a
+week.(TelEas‐LM1)
+MostSMhavepersistencewherecontentcanbestoredandretrieved
+over time, so employees avoided challenging management‐set
+agendaonSM.ATelEasemployeediscussedthisfear:
+[If] you are raising a concern, like right now, our
+conversationisbeingrecorded,so,ifIsaysomething
+negative,itcanhurtme.So,thereisalotofsensitivity
+[whenvoicingonSM].(TelEas‐E2)
+721of816
+
+[[page 10]]
+Due to this fear, where anonymity was low, and visibility,
+persistence, and association were high, employees over‐edited
+their ideas (using editability) to avoid possible reprimanding.
+Thisconstrainedgenuineideasandopinionsbecauseemployees
+focussed more on how the target would perceive their voice
+ratherthanontheactualissue.OneTelEasmanageracknowledgedthistojustifywhySMwasunsuitableforvoice:
+WhatreachesWorkplaceis,ofcourse,morecautious
+andmoresugar‐coated,andalotoftherealnoisedoes
+notreachthere.(TelEas‐SEM1)
+Again, we see how managerial attitudes to SM shaped employees' perception of the potential of SM for voice. Our
+researchrevealstheunderlyingfactors,suchasthecapabilities
+of SM and managerial voice priorities/norms, shaping managers' responseto voice on SM (Ellmer andReichel 2020) and
+emphasises the importance of the right combination of SM
+affordances(usually, high visibility, association, persistence and
+anonymity) needed for employees to consider using SM for
+criticism,concernsorwhenchallengingthestatusquo.
+4 | Discussion
+This research examines the factors that explain voice on SM
+(Behrend,Ravid,andThapa2024).Incontrasttotheprevailing
+viewintheliteratureregardingreducedemployeevoiceduringa
+crisis(Abramsetal.2023;ProuskaandPsychogios2018),weshow
+howemployeesfoundadditionalopportunitiesforvoiceonSM.
+Where managers prioritised operational outcomes during
+COVID‐19,employeesharnessedSMaffordancestoasserttheir
+voice. In particular, we identified a combination of SM affordances that affected employees' perceived safety to voice and
+ability to build support for shared concerns, determining how
+theyvoicedonSM.High visibilityand associationfacilitatedemployeestobuildandexpresstheircollectiveissuesquickly,whilst
+an additional combination of anonymity and editability forced
+managementtorespond,whichallowedemployeestochallenge
+existingnormsforvoice(Pfrombecketal.2022).Theseinsights
+expand HRM literature by uncovering voice patterns during a
+crisisandunderscorethepivotalroleofamechanism'snaturein
+shaping when and where voice occurs (Marchington 2008;
+McCloskeyandMcDonnell2018).
+WhilemanagementgenerallydidnotfavourSMasavehiclefor
+voice, its affordances could provide employees psychological
+safety and the opportunity to build support for their collective
+issues by allowing instant and easy access to others, opportunitiesforarticulationand/orprovidingidentityprivacy,whichis
+not always possible on non‐SM mechanisms. This shifts our
+understandingofvoiceinacrisisinthatemployeesmaystillbe
+able to express their voice (on SM with suitable affordances)
+even when they perceive it as not welcome (Burris 2012;
+Pfrombeck et al. 2022), and that voice on SM may not be
+without teeth (Holland, Cooper, and Hecker 2019; Khan,
+Mowbray,andWilkinson2023).
+ButwealsoofferacautionaryperspectiveonthepotentialofSM
+asavoicemechanisminacrisis.WhereSMaffordancesdidnot
+grant suitable privacy or opportunity to gather/demonstrate
+support, employees did not feel safe to express voice on SM.
+Without such safety, employees did not want to counter
+management‐set communication norms during the context of
+high uncertainty (COVID‐19) and especially in an environmental context (South Asia)where respect for authority is the
+normandvoicenormsaremoreconservative(Adisa,Mordi,and
+Oruh2023).Astheconceptualisationofaffordancesfocuseson
+possible actions(Leidner, Gonzalez, andKoch2018; Ronzhyn,
+Cardenal,andBatlleRubio2023),thismeansthattheeventual
+use of SM may vary depending on its features and employee
+need.
+Wedelineatetheseinteractionsbetweendifferentcombinations
+of SM affordances and the types of voice facilitated and constrained in Figure 3. In explaining how SM affordances allow
+employeestheconfidenceandsupporttovoicesharedissuesor
+criticism (where anonymous) while posing limitations for individual employee issues and opinions, our study offers a key
+FIGURE 3 | Dynamicsofsocialmediaaffordances'abilitytofacilitateorconstrainemployeevoice.
+722of816 Human Resource Management Journal,2025
+
+[[page 11]]
+contribution of explaining the unique role of SM in providing
+additionalopportunitiesforemployeestohaveasayandchallengethemanagementvoiceagenda.Ourstudystrengthensour
+understandingofhowthefeaturesoftechnologyrelatetopower
+dynamics(EllmerandReichel2021)andthis,togetherwiththe
+contextofvoice,shapeshowemployeesvoiceasagroupversus
+asindividuals–somethingoftenoverlookedinexistingliterature
+that mostly focuses on offline contexts (Kwon and Farndale 2020). We answer the call of scholars such as Behrend,
+Ravid,andThapa(2024)andKougiannouandHolland(2022)to
+furtherexplorehowdigitalmechanisms(suchasSM)havethe
+potentialtoreshapehowandwhereemployeesvoiceasworkplacecommunicationisincreasinglydigitised.
+Ourstudyispivotalinadvancingvoicescholars'understanding
+ofemployerresponsestovoiceonSM(EllmerandReichel2020)
+andexplainsthetypesofvoicefacilitatedonSMasweexplain
+how SM affordances may threaten the totality of managerial
+controloverthevoiceagenda.Ourfindingsextendourknowledgeinthecontextofanexternalcrisis(Budd,Johnstone,and
+Lamare2022;Nyfoudi,Kwon,andWilkinson2024)aswellasin
+an understudied South Asian region (Adisa, Mordi, and
+Oruh2023)byhighlightingmanagerialcontroloverSMwhich
+affectedemployees'perceptionofitsvalueforvoice.WhileSM
+openedupwhatcouldberaised,somewhatreducingmanagerial
+controlovertheagenda,inpractice,employeesnotedmanagers'
+unfavourable responses to any voice expressed on SM. Our
+framework (Figure 4) strengthens our understanding of the
+value of SM for voice through explaining the complexities
+associated with how SM facilitates and constrains voice in a
+context of an external crisis and where voice norms favour
+management.
+5 | Theoretical Contributions and Future
+Research
+The study provides several important contributions to theory
+and opens avenues for future research. Findings demonstrate
+howtheutilityofatechnology'sfeaturesshapetheexpressionof
+voice in such a context. This allows future researchers (and
+practitioners) to glimpse the state of voice on SM in a crisis
+context.Ourfindingsextendvoicetheoriesbyhighlightinghow
+a mechanism's features are important in understanding how
+voice can be expressed (Ellmer and Reichel 2020; McCloskey
+and McDonnell 2018) when employees might otherwise be silent in a crisis context (Abrams et al. 2023). We use the technologyaffordanceframework,typicallyusedinICTstudies,to
+provideanuancedunderstandingoftechnology'sroleinfacilitatingandimpedingvoiceduringuncertaintimes.Indoingso,
+our findings expand the discussion by Budd, Johnstone, and
+Lamare (2022) regarding how the nature of a communication
+mechanism affects how and where employees voice during
+COVID‐19.Furthermore,werevealtheinfluenceoflocalvalues,
+that is, respect for authority, saving‐face behaviour, and
+emphasis on refraining from expressing criticism in front of
+others that shaped how employees perceived and used SM for
+voice during COVID‐19 in cases in South Asia. This enriches
+voice literature that mostly focuses on western contexts to
+explainthevalueoflocalcommunicationnormsininfluencing
+employees' voice decisions (Kwon and Farndale 2020; Wilkinson,Barry,andMorrison2020c).
+Wealsorevealspecificfactorsthatprovidesafetytovoiceduring
+a crisis (Nyfoudi, Kwon, and Wilkinson 2024), which include
+identity privacy and having the opportunity to formalise voice
+(through better articulation and recording it online) in synchronous communication settings. In addition, we identify
+employees being able to build support for collective issues
+through increased access to others and opportunities to
+formaliseandrefinetheirvoicetoamplifytheircollectiveconcerns.Thisunitedsupportcanonoccasioncompelmanagement
+to acknowledge such voice. This advances HRM literature
+through enhancing our understanding of voice behaviour in a
+crisis and suggests future research into how different crisis
+contexts may shape these safety factors (Morrison 2023; Wilkinsonetal.2021).OurframeworkshowshowSMaffordances
+provided employees psychological safety to voice (through
+identity privacy and ability to refine voice) and provided opportunities for building support, therefore, giving them some
+influenceoverwhatwasdiscussed.Weanswerquestionsposed
+by scholars such as Behrend, Ravid, and Thapa (2024) and
+MayfieldandMayfield(2023)onmotivationstouseSMforvoice
+inthefuturebyemphasisinghowthenatureofthemechanism
+(affordances) can allow additional opportunities for voice in a
+FIGURE 4 | Voiceonsocialmediaduringacrisis.
+723of816
+
+[[page 12]]
+contextwherevoicemaynotbeseenbymanagersasapriority
+(crisis and conservative voice norms). The lack of such safety
+and support on SM has previously been discussed by Martin,
+Parry, and Flowers (2015) and Schou and Bucher (2023) as a
+reason why employees and workers would be reluctant to use
+SM for voice. Indeed, management often viewed SM as
+disruptive (to the voice norms set by them) and discouraged
+voiceonSMbutweresometimesforcedtotakenoticewhenSM
+proved to be a rallying point for collective issues on which
+employeesfeltstrongly.
+Whileourstudyprovidessomesupportfortheoptimisticviewof
+SM as a voice mechanism (Ghani and Malik 2022; Holland,
+Cooper,andHecker2019),wealsocautionthatSMaffordances
+mustprovideemployeessafetytovoice(especiallyforindividual
+concernsorforexpressingcriticism)ortheabilitytobuildsupport
+(whereissuesmaybeshared/requiresupportfromothers)toinfluence what is discussed in the organisation (Pfrombeck
+etal.2022).Thisopensnewavenuesofresearchthatcouldfocus
+onwhethertraditional/non‐SMmechanismscancontinuetobe
+perceivedasvaluableforthetypeofvoicethatneedstobediscussed/actionedquickly.Itisalsoimportanttoacknowledgethat
+theseinsightswereobtainedatthebeginningofthepandemic
+lockdowns before which the use of SM for organisational
+communicationwasprimarilyinformalandvoluntary.Thiscould
+haveaffectedemployees'hesitancytouseSMforvoice,whichhas
+sinceevolvedasSMusewasnormalisedforcommunicationina
+hybrid work context. Such temporal dimensions highlight the
+evolving nature of employee voice (Budd, Johnstone, and
+Lamare2022)andencouragefutureresearcherstopursuelongitudinal studies that track employee voice on SM over time in
+different contexts (Huang et al., 2023a). Nevertheless, where
+scholarshavespeculatedwhatvoiceonSMlookslikeinthenew
+normal(GhaniandMalik2022;KougiannouandHolland2022),
+this research provides empirical evidence regarding how employeesvoicedonSMandtheroleofmanagerialagencyonSM
+duringCOVID‐19whichspeakstoitspotentialasamechanism
+forvoiceinthenewnorm.
+6 | Practical Implications
+The implications of this study extend beyond research as it
+providesactionableinsightsformanagersandleaderswhomust
+ensure effective organisational communication in an increasingly digitised and uncertain world of work. The findings
+highlight SM's potential to provide new opportunities for employees to have a say through its provision of access to others
+andprivacyofidentity.Therefore,ratherthanviewingSMinan
+adversarialrolethatmayshiftmanagerialpoweroverwhenand
+where voice occurs (Pfrombeck et al. 2022), managers and
+leadersshouldutiliseSMasaquickandefficientwayofgauging
+thesentimentoftheiremployeesaswellasinvitefeedbackand
+solutionstooperationalandemployeeissuesduringacrisis.
+Our findings provide practical insights for organisations to
+integrate SM into their crisis management systems to capture
+employee sentiment during challenging times and serve as an
+earlywarningsystemforemergingproblems(Khan,Mowbray,
+andWilkinson2023).Thiscanbedonebycultivatingaculture
+andattitudes(especiallyformanagers)thataremoreaccepting
+of SM use for voice and ensuring that those SM are used to
+facilitate employee needs (such as anonymity for concerns).
+Such voice may also come in the form of criticism or challengingthestatusquo;however,acultureoftransparencyand
+commitmenttoemployeewell‐beingcanultimatelyensurethe
+exchangeoftimelyandaccurateinformationexchange,support
+andcollaborationintimesofuncertainty.Inthisway,SMcould
+beleveragedasavaluabletoolforemployeesandmanagersto
+proactively anticipate emerging organisational and employee
+issues,therebypromotingvoiceinahybridworkcontext.
+Acknowledgements
+Wethanktheparticipantsinoursamplewhosparedtheirvaluabletime
+during a global pandemic. Their insights and candour helped us understandthegroundrealityofemployeevoiceonsocialmediaduringan
+externalcrisis.OpenaccesspublishingfacilitatedbyGriffithUniversity,
+aspartoftheWiley‐GriffithUniversityagreementviatheCouncilof
+AustralianUniversityLibrarians.
+Conflicts of Interest
+Theauthorsdeclarenoconflictsofinterest.
+Data Availability Statement
+Thedatathatsupportthefindingsofthisstudyareavailableonrequest
+fromthecorrespondingauthor.Thedataarenotpubliclyavailabledue
+toprivacyorethicalrestrictions.

@@ -1,0 +1,1257 @@
+[[page 1]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Annual Review of Organizational Psychology and
+Organizational Behavior
+Work Engagement: Feeling
+Happy, Motivated, and
+Resilient at Work
+Jari J. Hakanen1,2 and Janne Kaltiainen1
+1The Centre of Expertise for Research and Services, Finnish Institute of Occupational Health,
+Helsinki, Finland; email: jari.hakanen@ttl.fi
+2Faculty of Policy Management, Keio University, Minato, Japan
+Annu. Rev. Organ. Psychol. Organ. Behav. 2026.
+13:23–48
+The Annual Review of Organizational Psychology and
+Organizational Behavior is online at
+orgpsych.annualreviews.org
+https://doi.org/10.1146/annurev-orgpsych-020924064233
+Copyright © 2026 by the author(s). This work is
+licensed under a Creative Commons Attribution 4.0
+International License, which permits unrestricted
+use, distribution, and reproduction in any medium,
+provided the original author and source are credited.
+See credit lines of images or other third-party
+material in this article for license information.
+Keywords
+work engagement, employee engagement, job design, organizational
+behavior
+Abstract
+Work engagement refers to an enduring, positive, affective-motivational
+state of employee well-being. Specifically, work engagement is a state of
+mind that is characterized by vigor, dedication, and absorption. In this review, after a brief introduction to other conceptualizations of engagement
+at work, we discuss the temporal and social aspects of work engagement and
+the main theoretical perspectives from which it is investigated. We also summarize the abundant information on the key antecedents and consequences
+of work engagement that over 20 years of research has produced and review
+work engagement in different contexts: in various groups, during organizational changes, and in remote work. After discussing different types of
+interventions that aim to boost work engagement, we end by presenting
+practical implications and future research options.
+23
+
+[[page 2]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+INTRODUCTION
+Henry works at the checkout in a superstore. There are constantly long lines at his counter because he stops to
+listen and talk to customers and helps elderly people pack their purchases. He explains his work philosophy: “I
+wasn’t hired to just scan yogurt containers. I was hired to create positive feelings in people. Or so I see it anyway.
+What’s the point in trying to make only my boss happy, if I can make customers happy and, through this, enjoy
+my work?” Above his checkout counter is a sign, placed there by his boss: Slow checkout.
+Obviously, Henry is an engaged employee in a job that arguably offers limited autonomy.
+Many would not consider his job fulfilling and rewarding. However, research shows that work
+engagement can be experienced in any job or profession. This example illustrates that the key
+characteristics of work engagement—the positive affective and motivational state of feeling vigorous, dedicated, and absorbed (Schaufeli & Bakker 2010)—can lead to behavioral consequences.
+Not only does their surplus energy enable engaged employees to perform what is expected, but also
+they are likely to be proactive at work. Hence, work engagement also has been labeled proactive
+engagement (Kanfer et al. 2017).
+Since the first studies on work engagement (Schaufeli et al. 2002a,b) more than 20 years ago,
+considerable research evidence on the positive outcomes of work engagement has accumulated,
+including many different types of potential benefits. Work-engaged employees seem to be more
+proactive (Sonnentag 2003) and creative (Bakker et al. 2020) and to perform better (Salanova et al.
+2005) at work. They also are more likely to be more satisfied with their jobs, to be committed to
+their organization (Mazzetti et al. 2023), and to have better mental (Hakanen & Schaufeli 2012)
+and physical (Seppälä et al. 2012) health. The benefits of work engagement also may extend beyond
+the individual, as work engagement is contagious and transmitted from one person to another
+(Bakker & Xanthopoulou 2009).
+The first studies on work engagement were published in occupational health psychology and
+work and organizational psychology journals. Today, work engagement research also is regularly
+published in, for example, management, business, epidemiological, health care, educational, and
+social scientific journals.
+Due to its many positive, highly practical consequences, work engagement also has gained a
+great deal of attention from various HR consultancy companies, which have their own tools for
+assessing and improving employee (work) engagement (e.g., Harter et al. 2002). It is noteworthy
+that in some countries, governments have highlighted the importance of work engagement for
+improving the quality of work life and performance. In the United Kingdom, the government
+commissioned a comprehensive report called “Engaging for Success: Enhancing Performance
+Through Employee Engagement” (MacLeod & Clarke 2009) to help tackle the consequences of
+the recession after 2008. In Finland, work engagement was one of the key indicators of a flourishing work life in a government-led work life development vision in 2012 (Ministry of Economic
+Affairs and Employment in Finland 2012).
+For scholars, work engagement has enabled a novel, positive approach to work life issues such
+as employee well-being and optimal job performance. For practitioners and policy makers, work
+engagement has provided solution-focused means to develop sustainable work lives and working careers in a world of work that is becoming increasingly characterized by growing global
+competition, demands to accomplish more with fewer resources, insecurity, and constant changes.
+WHAT IS WORK ENGAGEMENT?
+Arguably the most examined and used definition of work engagement in organizational psychology
+(Bailey et al. 2017) was published in 2002 by Wilmar Schaufeli, Arnold Bakker, and colleagues.
+They conceptualized work engagement as “a positive, fulfilling, work-related state of mind that is
+24 Hakanen  Kaltiainen
+
+[[page 3]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+characterized by vigor, dedication, and absorption” (Schaufeli et al. 2002b, p. 74). This concept of
+a positive state of mind aligned with and fostered the examination of the positive sides of work in
+organizational psychology, which thus far and for long had mostly focused on the negative side of
+employee well-being, such as job stress and burnout.
+In their work, Schaufeli and colleagues reinvented and conceptually modified William Kahn’s
+conceptualization of personal engagement, to which the origins of work engagement can be traced.
+A decade before the formulation of work engagement, Kahn (1990) introduced the concept of
+personal engagement, defined as “harnessing organization members’ selves to their work roles” so
+that when engaged, “people employ and express themselves physically, cognitively, or emotionally
+during role performances” (p. 694) and thus express their “preferred selves” when working.
+Kahn (1990) defined personal disengagement as the direct opposite of personal engagement—
+withdrawal of a person’s self through behaviors that promote a lack of connections; physical,
+cognitive, and emotional absence; and passive, incomplete role performances. Similarly to Kahn,
+although from a different perspective, Maslach et al. (2001) conceptualized work (/employee) engagement and burnout as the opposite poles of a single continuum, arguing that burnout resulted
+from the erosion of engagement in the job. From this view, the subdimensions of burnout, exhaustion, cynicism, and lack of professional efficacy are caused by the erosion of work engagement, i.e.,
+energy, involvement, and efficacy.
+Later, Rothbard (2001) defined engagement at work and in the family domain as consisting
+of two dimensions: attention (i.e., cognitive availability and time spent thinking about a role) and
+absorption (i.e., being engrossed in a role). Again, at the turn of the 2000s, another conceptualization of work engagement was introduced by Harter et al. (2002). Representing consulting and
+business fields, they defined employee engagement as an “individual’s involvement and satisfaction with as well as enthusiasm for work” (Harter et al. 2002, p. 269). A few years later, yet another
+approach to work engagement was presented, this time by Saks (2006) who argued that there were
+two types of engagement: job engagement and organization engagement. Arguably, to a certain
+extent, an employee might feel engaged in their core job but at the same time disengaged from
+their company and its practices.
+In addition to the academic definitions of and approaches to work engagement described above,
+practitioners have introduced a wide set of other definitions for work engagement. These definitions typically either comprise or mix together existing concepts of job satisfaction—behavioral
+aspects such as extra-role behaviors, emotional and intellectual commitment to the organization,
+and involvement in one’s job (Schaufeli & Bakker 2022, Shuck & Wollard 2010). Moreover, the
+concept of work engagement has spread from the work domain to other spheres of life, such as
+family engagement (Rothbard 2001), study engagement (Ouweneel et al. 2011), and domain-free
+general engagement (Schaufeli 2017).
+MEASURING WORK ENGAGEMENT
+Various scales have been developed to capture many of the conceptualizations of work engagement
+(Harter et al. 2002, Maslach et al. 2001, May et al. 2004, Rothbard 2001, Schaufeli et al. 2002b). In
+this article, we focus on studies applying the Utrecht Work Engagement Scale (UWES), as it is the
+most widely used engagement measure (Bailey et al. 2017). The UWES captures work engagement as defined by Schaufeli and colleagues (2002b). It was originally based on interviews with
+employees to shed light on the defining characteristics of an engaged employee and comprised
+17 items (Schaufeli et al. 2002b). The scale consists of three highly correlating dimensions: vigor
+(i.e., feeling energetic at work), dedication (i.e., having a positive attitude toward one’s work),
+and absorption (i.e., becoming immersed in one’s work due to its enjoyability). Later, a nine-item
+www.annualreviews.org  Feeling Engaged 25
+
+[[page 4]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+version (UWES-9) was validated using samples from ten countries (Schaufeli et al. 2006). Most
+recently, a shorter version, the UWES-3, with one item for each of the three dimensions, was
+validated across five countries (Schaufeli et al. 2019).
+The psychometric qualities of the UWES have been widely studied, and although some
+studies have found a one-factor solution instead of the hypothesized three-factor solution, the
+scale has been shown to be a sound instrument (Schaufeli & Bakker 2022). Importantly, a study
+by Christian et al. (2011) showed incremental validity of work engagement, so that it explained
+additional variance in job performance over and above job satisfaction, job involvement, and
+organizational commitment.
+WORK ENGAGEMENT THEORIES
+Work engagement has been studied from several theoretical perspectives to determine and test its
+driving forces and impacts on various outcomes. Obviously, the most often employed framework
+for studying work engagement has been the job demands–resources ( JD-R) model, which was
+developed just before (Demerouti et al. 2001) the first studies of work engagement were published.
+After later expansions and new propositions, the model was labeled JD-R theory (Bakker et al.
+2023). Work engagement has played a significant role in JD-R theory, as part of the motivational
+process in which various resources, both job related and personal, are proposed to predict work
+engagement, which in turn is expected to lead to favorable work-related outcomes such as job
+performance and organizational commitment (Bakker et al. 2023).
+In their narrative synthesis, Bailey et al. (2017) described five other theoretical frameworks
+that have been used to understand work engagement and its antecedents and consequences. According to their review, after JD-R theory, the next most widely used theory is social exchange
+theory (SET). According to SET, the norms of reciprocity lead to a tendency to react to positive treatment with positive treatment: When employees receive favorable treatment and their
+organization values their job resources, they are likely to reciprocate with greater levels of work
+engagement (Cropanzano & Mitchell 2005, Saks 2006).
+Conservation of resources (COR) theory (Hobfoll et al. 2018) is the third most widely employed theory to explain work engagement. This dynamic theory has enabled the study of work
+engagement from several perspectives. For example, work engagement has been studied as part
+of the gain spirals between job and/or personal resources and positive outcomes (Xanthopoulou
+et al. 2009a). It also has been explored to test the theory’s assumption of the particular salience of
+resource gains (e.g., job resources) in the context of resource loss (high job demands or changes)
+(Bakker et al. 2007, Hakanen et al. 2017).
+Bailey et al. (2017) also talked about the broaden-and-build theory and Kahn’s original engagement theory. The broaden-and-build theory posits that positive emotions, such as feeling
+engaged in one’s work, broaden people’s momentary thought–action repertoires, thus helping
+them build enduring resources (Fredrickson 2001). Kahn’s theory, in turn, is based on the assumption of three psychological conditions—meaningfulness, psychological safety, and experienced
+availability—as enablers of work engagement, thus drawing on the job characteristics theory,
+which also posits three critical psychological states for positive employee- and work-related
+outcomes: responsibility, knowledge, and meaningfulness of work (Oldham & Hackman 2010).
+Lastly, it is worth mentioning the social psychology of work engagement (Bakker 2022). This
+refers to several social-psychological theoretical frameworks and processes based on workplace interactions that can boost work engagement. For example, the emotional contagion theory posits
+that people tend “to automatically mimic and synchronize facial expressions, vocalizations, postures, and movements with those of another person and, consequently, to converge emotionally”
+26 Hakanen  Kaltiainen
+
+[[page 5]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Positive workand individualrelated
+consequences
+Broadenand-build
+theory
+Positive
+emotions
+Emotional
+contagion
+theory
+Spontaneous
+spread of
+emotions and
+related behaviors
+Personal
+engagement
+theory
+Psychological
+conditions of
+meaningfulness,
+safety, and
+availability
+Social
+exchange
+theory
+Fair treatment,
+justice, and
+organizational
+support
+Job demands–
+resources
+theory
+Job and
+personal
+resources
+Conservation
+of resources
+theory
+Resources
+in general
+and work
+engagement
+as a resource
+itself
+WORK 
+ENGAGEMENT
+Figure 1
+Resources as key drivers of work engagement based on broaden-and-build theory, emotional contagion theory, personal engagement
+theory, social exchange theory, job demands–resources theory, and conservation of resources theory.
+(Hatfield et al. 2014, p. 168). Thus, it is theorized that work engagement is contagious among
+colleagues, leaders, and partners and also is transmitted at the team level.
+All these theories underline the importance of various resources for work engagement. In
+Figure 1 we have depicted the key resources in each theory from positive emotions and their
+contagion to general importance of resources from the micro to macro level.
+TEMPORAL AND SOCIAL NATURE OF WORK ENGAGEMENT
+Temporally, the study of work engagement has ranged from a daily perspective to follow-ups
+spanning several years. In addition, although most work engagement research has focused on
+individuals, work engagement also has been examined as a group-level phenomenon.
+Interestingly, work engagement seems to be a rather stable state in the long-term, although
+it also can fluctuate in the short-term. A seven-year follow-up study by Seppälä et al. (2015)
+that tested a stability and change model of work engagement found that 69–77% of the variance of work engagement was stable, whereas the change component accounted for 23–31% of
+the variance in work engagement and thus was alterable. In their review of five longitudinal studies, Mäkikangas et al. (2016b) found that on average, 44% of the variance of work engagement
+was explained by previously measured work engagement. Stability was greater among older than
+younger employees. Even during organizational change processes, work engagement can remain
+relatively stable (see the section entitled Work Engagement During Organizational Changes).
+Despite the fairly stable nature of work engagement, especially in unchanging circumstances,
+moods and attitudes can vary from one moment to another. Although originally, work engagement was defined as a stable and persistent rather than a momentary state, quantitative daily diary
+studies have shown that work engagement also can fluctuate on a daily and weekly basis (Bakker
+2014; Sonnentag 2003, 2011). Typically, in daily diary studies, data are collected once or even several times a day, for example, over five consecutive working days. Consequently, in these studies,
+the items measuring work engagement have been formulated to fit with current feelings of engagement, for example, “Today, I felt bursting with energy” (Scharp et al. 2021). These studies,
+like longitudinal studies, have shown that momentary work engagement arises from similar but
+fluctuating antecedents, and that it also may be similarly related to important positive outcomes
+(Xanthopoulou et al. 2009b). This gives us two temporally diverse types of work engagement:
+daily work engagement and enduring work engagement.
+www.annualreviews.org  Feeling Engaged 27
+
+[[page 6]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Another important characteristic of work engagement is its social nature, i.e., in addition to
+being an individual-level experience, it can exist at the group level. Colleagues working together
+tend to display shared positive feelings and attitudes (e.g., Costa et al. 2014a, Mäkikangas et al.
+2016a, Tom & Derks 2025, Torrente et al. 2012). Team work engagement has been defined as
+a shared, motivational emergent state, characterized by team vigor, team dedication, and team
+absorption (Costa et al. 2014b). To measure team engagement, the original UWES has often been
+adapted and the team used as a referent, for example, “At our work, we feel bursting with energy”
+(Costa et al. 2014a).
+Team engagement becomes possible through various mechanisms when interacting and
+sharing experiences in a team. For example, positive emotions and attitudes cross over from
+one colleague to another (Bakker & Xanthopoulou 2009), from a supervisor to team members
+(Gutermann et al. 2017), or even from team members to a supervisor (Wirtz et al. 2017). Team
+members also often share similar positive working conditions that may collectively increase
+work engagement. Moreover, team dynamics may boost work engagement among less motivated
+team members, so that energetic, dedicated colleagues encourage, give positive feedback, and
+remind others of the significance of their work at both the team and individual levels (Costa et al.
+2014b).
+Work engagement also may cross over between partners at home. A study of 186 Indonesian
+dual-earner couples with preschool children (Hamsyah et al. 2024) tested a spillover-crossover
+model and found that one partner/spouse’s work engagement was related to the other’s mental
+well-being in terms of work-to-family enrichment (positive spillover experiences from work to
+family), recovery experiences, and mental well-being. Workaholism had opposite effects.
+ANTECEDENTS OF WORK ENGAGEMENT
+Guided by JD-R theory, COR theory, SET, and other theoretical frameworks, as well as by
+wide-ranging practical interest, the vast body of research on work engagement has focused on
+identifying its main drivers. We next separately address the antecedents of work engagement in
+terms of job factors, individual factors, and distal sources of work engagement. Figure 2 summarizes these antecedents. Although immediate factors, such as different types of job and personal
+resources, are the main drivers of work engagement, other, more indirectly related contextual
+factors, such as cultural features, also may provide resources that promote work engagement.
+Job Factors
+Meta-analyses and systematic reviews have confirmed the key role of various job resources in
+driving work engagement (e.g., Christian et al. 2011, Crawford et al. 2010, Lesener et al. 2020,
+Mazzetti et al. 2023). Job resources are work characteristics that can help a person achieve work
+goals, reduce and cope with job demands, and/or stimulate personal growth (Bakker & Demerouti
+2017). Thus, job resources are important for work engagement, as they may play an intrinsically motivating role in promoting professional growth, but they also can function as external
+motivators by helping the employee meet demands at work.
+In their meta-analysis of 55 longitudinal studies (Lesener et al. 2020), Lesener et al. (2019)
+found that job resources at all levels—group (e.g., social support, climate, and quality of relationships), leader (e.g., supervisor support), and organization (e.g., how work is organized, designed,
+and managed)—were important longitudinal predictors of work engagement. Organization-level
+job resources were the most often studied and the strongest predictors of work engagement.
+In another meta-analysis that synthesized the findings of 94 studies, Mazzetti et al. (2023) similarly found that all types of job resources contributed to work engagement. Using slightly different
+28 Hakanen  Kaltiainen
+
+[[page 7]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Personal resources
+Proactive behaviors
+Task-related resources at work
+Social resources at work
+Organizational resources
+Work careers and work-nonwork interaction
+Organizational culture and strategy
+National and cultural characteristics
+Figure 2
+From proximal to distal antecedents of work engagement: personal resources, proactive behaviors, job
+resources, organizational culture and strategy, work careers and work-nonwork interaction, and national and
+cultural characteristics.
+categorization, they found that developmental resources (e.g., feedback, learning opportunities)
+were more strongly related to work engagement than other types of job resources.
+Few studies have systematically and simultaneously compared the relative importance of different job resources for work engagement in different jobs. Hakanen et al. (2024) compared eight
+job resources in eleven professions, including blue-collar (e.g., protection and security employees), lower white-collar (e.g., nursing assistants), and white-collar (e.g., managers, physicians, and
+researchers) employees. They found that, regardless of the profession, the three most important
+job resources were skill discretion (being able to use one’s skills, be creative, and learn new things
+at work), job feedback (seeing the meaning and the results of one’s accomplishments), and team
+empowerment (working in a team with shared potency, meaningfulness, autonomy, and impact).
+Moreover, in the longitudinal sample of the same study, the same three job resources predicted
+the most work engagement over three years. Their predictive relationship was stronger than, for
+example, job autonomy, role clarity, leadership, and justice.
+Similarly, a review by Christian et al. (2011) found that task variety (similar to skill discretion) and task significance (similar to job feedback) were more significant predictors of work
+engagement than autonomy or social and leadership resources. Moreover, a study in 30 European
+countries (Hakanen et al. 2019a) compared the relative importance of five job resources for work
+engagement in three different employment groups: permanent, temporary, and temporary agency
+workers. For all these groups, job feedback made the strongest contribution to work engagement
+followed by supervisor support and positive climate.
+In addition to job resources, certain type of job demands may promote work engagement. A
+meta-analysis of 55 studies by Crawford et al. (2010) distinguished challenge demands (e.g., job
+responsibility, workload) from hindrance demands (e.g., role conflict, administrative problems).
+They found that although both types of job demands were positively related to burnout, unlike
+hindrance demands, challenge demands also were positively related to work engagement.
+www.annualreviews.org  Feeling Engaged 29
+
+[[page 8]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Research also has shown that employees can proactively aim at increasing their resources and
+challenges at work by job crafting, which according to many studies has positively impacted work
+engagement (Zhang & Parker 2019). Job crafting, either individually or collaboratively, refers to
+self-initiated behaviors that employees take to shape, mold, and change their jobs (Tims et al.
+2022).
+Individual Factors
+In addition to job resources, personal resources, i.e., positive aspects of the self that are generally
+linked to resiliency (Hobfoll et al. 2003), are known to positively influence work engagement. In
+their two-wave study, Xanthopoulou et al. (2009a) found that both job resources and personal
+resources (self-efficacy, organizational-based self-esteem, and optimism) predicted higher work
+engagement, which in turn predicted both types of resources. Similarly, a three-wave study found
+that sense of coherence—a personal resource that enables an individual to perceive life as comprehensible, manageable, and meaningful—predicted both work engagement and job resources
+(e.g., job control, social support, and development opportunities), which in turn predicted sense
+of coherence (Vogt et al. 2016).
+Further evidence of the importance of personal resources was provided by a meta-analysis by
+Mazzetti et al. (2023), which showed that personal resources such as resilience, self-efficacy, optimism, and proactivity contributed to work engagement. Interestingly, the relationship between
+personal resources and engagement was stronger among more highly educated workers. Dispositional characteristics such as conscientiousness, positive affect, and a proactive personality also
+have been positively related to work engagement (Christian et al. 2011).
+Distal Sources of Work Engagement
+In addition to proximal work characteristics and personal resources, work engagement has other
+more distal and indirect work-related antecedents. These include the work-family interface (or
+work-nonwork interface), career aspects, and national cultures.
+Research on the work-family interface, such as a seven-year follow-up study among
+1,560 Finnish dentists (Hakanen & Peeters 2015), has shown that work-family enrichment, i.e.,
+positive spillover from work to family, may positively impact work engagement. Bakker et al. (2005)
+also found that in a sample of 323 Dutch dual-earner couples, work engagement spread to the
+home domain, that is, from the employee to the partner.
+Scholars have found several career-related antecedents of work engagement. For example,
+career competency, career values, perceived career support, career adaptability, and career management self-efficacy have been shown to predict work engagement (Lee et al. 2016). Many studies
+have conceptualized these antecedents as career-related job and/or personal resources (Lee et al.
+2016).
+At an even more distal level, culture and national context also may influence work engagement.
+A meta-analysis by Rattrie et al. (2020), comprising 120 studies across five global regions, found
+that certain cultural features moderated the relationship between job resources and work engagement. The findings suggest that in national cultures characterized by individualism or short-term
+orientation, i.e., cultures that prioritize time-honored traditions and norms, job resources are more
+strongly related to work engagement. In these cultures, individuals are likely to gain and employ
+their available resources at work and instantly focus on them rather than postponing their current
+needs and concentrating on long-term goals.
+Comparing work engagement levels in 35 European countries, Schaufeli (2018) found that
+people in economically active and productive countries who worked fewer hours and valued leisure
+30 Hakanen  Kaltiainen
+
+[[page 9]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+over work were more engaged. Similarly, workforces in countries with a strong democracy, low
+levels of corruption, and high gender equality were more engaged, suggesting that economic and
+cultural characteristics also may play the role of a distant antecedent of work engagement.
+CONSEQUENCES OF WORK ENGAGEMENT
+The interest of researchers and practitioners in the positive consequences of work engagement has
+focused on its relationship with job performance and productivity. Today, there is a vast amount of
+evidence on the many diverse types of positive outcomes related to work engagement, including
+job performance and productivity. We now discuss these outcomes in terms of job performance
+and productivity, work attitudes and proactive behaviors, employee health, and the potential dark
+side of work engagement.
+Job Performance and Productivity
+Engaged employees’ performance is better because they experience more positive emotions and
+thus more effectively use their personal capacities, are healthier, and are more proactive at work.
+Their engagement also is transferred to their close colleagues (Bakker 2011). Indeed, several studies have confirmed the close association between work engagement and self- and other-rated job
+performance (e.g., Christian et al. 2011, Harter et al. 2002, Kim et al. 2013, Neuber et al. 2022).
+Some studies have used objective or other than self-rated measures to investigate the role
+of work engagement in performance and productivity. A study by Xanthopoulou et al. (2009b)
+showed that fast-food restaurant employees experiencing daily work engagement were positively
+associated with financial returns. Salanova et al. (2005) showed that organizational resources, work
+engagement, and service climate predicted high customer ratings of employee performance and
+customer loyalty. The 2-year follow-up study using a representative sample of Finnish employees
+found that work engagement predicted register-based outcomes, such as increases in wages, rising
+in occupational rankings, and less likelihood to become unemployed (Hakanen et al. 2021). The
+aforementioned studies also are valuable because they show that work engagement is beneficial
+not just for white-collar knowledge workers—who often have several job resources available—but
+for all types of employees.
+Work Attitudes and Proactive Behaviors
+To date, several studies have shown that work engagement is related to positive work attitudes and
+proactive behaviors. A three-year follow-up study among Finnish dentists (Hakanen et al. 2008b)
+showed that after burnout was controlled for, work engagement predicted higher organizational
+commitment. Work engagement also has been related to job satisfaction and (lower) turnover
+intentions (Mazzetti et al. 2023).
+Work engagement has further been associated with several types of extra-role performance
+and proactive behaviors, i.e., discretionary actions and behaviors that go beyond the formal job
+description and are self-initiated and future oriented. For example, Demerouti et al. (2015) found
+that work engagement was positively related to both creativity and contextual performance (e.g.,
+voluntarily helping colleagues), as rated by their supervisors. In another study using supervisor ratings of employees’ behaviors, Bakker et al. (2012) showed that, in addition to task and contextual
+performance, work engagement was linked to active learning, particularly among highly conscientious employees, i.e., those who tend to be careful, goal-oriented, and hardworking. Moreover,
+Hakanen et al. (2008a) found positive and reciprocal cross-lagged associations between job resources and work engagement, and between work engagement and personal initiative, which in
+turn was related to work unit innovativeness over time.
+www.annualreviews.org  Feeling Engaged 31
+
+[[page 10]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Various job crafting strategies, such as increasing job resources and positive work challenges,
+are well-known predictors of work engagement (Tims et al. 2022). Being engaged in one’s work
+also increases the likelihood of crafting one’s job in the future (Hakanen et al. 2018, Harju et al.
+2016). Zeijen et al. (2018) showed that work engagement was positively related to job crafting
+behaviors via self-management by self-goal-setting and self-observation strategies. Thus, engaged
+employees seem to have surplus energy to perform well in their tasks and be creative, as well as to
+learn and try out new, proactive ways of working.
+Employee Health
+Work engagement research has often been guided by JD-R theory, which posits a connection
+between work engagement and job-related outcomes on the one hand and burnout and healthrelated outcomes on the other. However, several studies have found a connection between work
+engagement and better physical and mental health.
+A two-wave survey of employees in a Japanese company (Shimazu et al. 2015) showed that
+although work engagement and workaholism had a weak positive association, over a two-year time
+period, work engagement also was associated with decreases in psychological distress and physical
+complaints and increases in life satisfaction, whereas workaholism was not. A longitudinal study in
+another Japanese company (Imamura et al. 2016) classified work engagement into three groups:
+high, middle, and low levels of engagement. Based on self-reports, the low work engagement
+group was at the highest risk of a major depressive episode, but the high work engagement group
+was at a higher risk than the middle work engagement group. The explanation could be that in
+Japan, in contrast to some European countries, work engagement is more strongly correlated with
+workaholism, particularly with working compulsively (Schaufeli et al. 2019).
+Innstrand et al. (2012), employing a large two-wave dataset gathered from around 3,500 respondents from different occupational groups in Norway, found that work engagement,
+particularly its vigor dimension, negatively predicted symptoms of depression and anxiety in a
+two-year time interval. Similarly, a three-year follow-up study of Finnish dentists showed that
+work engagement negatively predicted depression symptoms and positively predicted life satisfaction, whereas burnout had the opposite impact on these general states of well-being. This supports
+the notion that work engagement is not merely the opposite of burnout (Hakanen & Schaufeli
+2012).
+Using register-based sickness absenteeism data on Dutch telecommunications managers,
+Schaufeli et al. (2009) showed that work engagement negatively predicted sickness frequency,
+whereas burnout positively predicted sickness duration. The health-protecting potential of work
+engagement was further supported by a meta-analysis (Neuber et al. 2022) comprising an
+overall sample size of N D 139,182 that confirmed a negative association between work engagement and absenteeism. In their study among Finnish cleaners, Seppälä et al. (2012) found
+that work engagement was associated with healthy, adaptable cardiac autonomic activity and increased parasympathetic activity in particular. Finally, a study using a representative sample of
+Finnish working-aged employees found that work engagement reduced the likelihood of disability
+pensions (Hakanen et al. 2021).
+Does Work Engagement Have a Dark Side?
+After the first years of inspired research on the positive correlates and consequences of work engagement at the beginning of the 2000s, the observed sunny side of work engagement began to
+raise new questions—namely, does work engagement also have a dark side (Bakker et al. 2011),
+and is work engagement truly a win-win situation for everyone (George 2011)? However, little
+32 Hakanen  Kaltiainen
+
+[[page 11]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+research shows that work engagement comes with a high cost to employees and leads to negative
+consequences.
+A multi-sample study by Halbesleben et al. (2009), comprising a four-month and a one-year
+follow-up, showed that work engagement was related to organizational citizenship behaviors
+(OCBs), which in turn were related to work-family conflict. They theorized that engaged employees invest the surplus energy they gain in the work domain back into their work by showing
+more OCBs. Therefore, they have less energy and time resources left to invest in family life. Later
+a three-wave, seven-year follow-up study by Hakanen & Peeters (2015) was unable to replicate this
+finding and instead found not only that work engagement predicted (less) work-family conflicts
+but also that work engagement and work-family enrichment positively and mutually predicted
+each other over time. The difference in these findings could be due to different time lags and/or
+the fact that the Halbesleben et al. study mainly consisted of blue-collar workers, whereas the latter study consisted of highly educated dentists with access to many job resources. Thus, it seems
+that work engagement can either burden or facilitate and enrich family life.
+A study by Shimazu et al. (2018) of the Japanese working population found a U-shaped curvilinear relationship between work engagement and psychological distress, as at higher levels, work
+engagement was related to greater psychological distress. However, they also found that work engagement was related to less psychological distress seven months later. These results suggest that
+even if work engagement has a negative effect on mental health in the short-term, this effect is
+not long-lasting.
+Finally, Junker et al. (2021) found that higher levels of work engagement were related to increased exhaustion over time. Thus, although engaged employees are less exhausted, they may
+be at a higher risk of exhausting themselves over time. In short, some research evidence suggests
+that work engagement may lead to negative outcomes for the employee. However, we feel it safe
+to conclude that the potential dark side of work engagement seems to be marginal in proportion to the numerous positive consequences of work engagement that a vast body of research has
+reported.
+WORK ENGAGEMENT IN DIFFERENT CONTEXTS
+Who Is Engaged?
+Today, work engagement is studied around the globe, and the UWES has more than 30 language
+versions. However, no nationally representative studies have compared the prevalence of work
+engagement in different countries and cultural contexts around the world.
+Using the data of the Sixth European Working Conditions Survey (EWCS), Schaufeli (2018)
+compared the levels of work engagement in 35 European countries. According to the results,
+the most engaged employees were in northwestern Europe and the Alpine region, and the least
+engaged were in southern Europe, the Balkans, and Turkey.
+From a wider cultural perspective, one study found that work engagement scores were much
+lower in Japan than in the four European countries examined (Schaufeli et al. 2019). According
+to the authors, these differences do not necessarily reflect true differences in the frequency of
+feeling engaged in one’s work. Instead, it may be that in Japan (and perhaps other Asian countries)
+there is a tendency to suppress the expression of positive experiences such as work engagement,
+whereas Western cultures tend toward self-enhancement, i.e., promoting the independence and
+uniqueness of the self (Shimazu et al. 2010).
+On the individual level, according to the above-mentioned extensive EWCS data on more than
+35,000 employees across Europe, levels of work engagement were higher among well-educated
+employees, which supports the well-known finding of health inequality in epidemiological
+www.annualreviews.org  Feeling Engaged 33
+
+[[page 12]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+research (Hakanen et al. 2019b). In addition, those with permanent work contracts, managers, the
+self-employed, women, and workers over 60 years of age were significantly more engaged. Interestingly, jobs that are known to be stressful, i.e., jobs in health care, social services, and education,
+were associated with higher levels of work engagement. A comparison of several sociodemographic and work-related factors using dominance analysis revealed that occupational group
+(68% of all the explained variance) and industry (17%) contributed the most to work engagement.
+Sector, employment contract, job tenure, and the size of company were far less important.
+Work Engagement During Organizational Changes
+What happens to work engagement during organizational changes? Two studies have suggested
+slight decreases in work engagement during an organizational change process lasting 19 (Belschak
+et al. 2020) and 24 months (Kaltiainen et al. 2020). In these studies, the within-construct correlations were relatively high across time, ranging from 0.54 to 0.74, which suggests that work
+engagement was rather stable. Edwards & Clinton (2023) found that work engagement changed
+differently in different groups during an organizational change that lasted 24 months. For the
+majority (51%), whose work engagement was initially high, it remained high. For a sizable proportion (41%), work engagement decreased slightly, and for a minority (8%), work engagement
+even increased.
+Studies have suggested that organizations with an engaged workforce are in a better position
+to succeed during organizational changes because engaged workers are more supportive of and
+satisfied with changes (Mäkikangas et al. 2019). Kaltiainen et al. (2020) showed that those whose
+engagement was initially high and increased over the first year of organizational changes were
+more likely to perceive the change process more positively and less negatively over time. This decline in negative expectations promoted subsequent work engagement. This finding substantiates
+the findings of Belschak et al. (2020), who demonstrated that a decline in beliefs that changes were
+beneficial was associated with a decline in work engagement.
+In addition to having initially high work engagement, less uncertainty and greater job control may promote work engagement during organizational changes (Edwards & Clinton 2023).
+Regarding what employees can do themselves, studies have found that job crafting may benefit
+work engagement during organizational changes (Petrou et al. 2018). Interestingly, Seppälä et al.
+(2020) showed that job crafting may be especially useful when several crafting strategies are used
+simultaneously, especially for those affected by organizational changes.
+Work Engagement in Remote Work
+Research on work engagement in teleworking contexts has bloomed since the COVID-19 pandemic. However, it is not yet clear whether teleworking has beneficial effects on work engagement,
+and if so, for whom and why.
+Some findings indicate that teleworking may have been most beneficial in the early stages of
+the COVID-19 pandemic. Ishii et al. (2023) found that during the first year of the pandemic, work
+engagement was higher among those who switched to remote work in comparison to those who
+did not. Similarly, work engagement seemed to increase slightly more among teleworkers than
+non-teleworkers in the spring of 2020 (Kaltiainen & Hakanen 2022).
+Examining both within- and between-person relationships, Delanoeije & Verbruggen (2020)
+found that during teleworking days, employees experienced more work engagement. Yet, when
+a quasi-experimental field study compared teleworkers to non-teleworkers, it found that the
+levels of work engagement of these two groups did not differ (Delanoeije & Verbruggen 2020).
+Conversely, Hodzic et al. (2024) found that weekly work engagement was lower during the weeks
+34 Hakanen  Kaltiainen
+
+[[page 13]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+when participants teleworked more but that supervisory support could mitigate such harmful
+effects. Another possible disadvantage is that teleworking may mitigate the beneficial effects
+of work-nonwork enrichment on work engagement (Chambel et al. 2023). Nonetheless, other
+studies have not found teleworking to be associated with monthly (Stavrova et al. 2023) or daily
+work engagement (de Vries et al. 2019). Such contradictory findings offer avenues for future
+research on when and why teleworking can affect work engagement.
+Possible reasons for why teleworking may promote work engagement are more frequent use
+of self-regulation strategies (Patterer et al. 2024) and better concentration (Toscano et al. 2025).
+Teleworking may indeed make self-regulation even more important. For instance, Costantini &
+Weintraub (2022) found that among teleworkers, self-goal-setting was associated with higher
+weekly work engagement directly and indirectly via higher social job crafting. Teleworking also has
+been associated with higher work engagement via greater job autonomy (Kaltiainen & Hakanen
+2023, Ma et al. 2023).
+Conversely, the potential reasons why teleworking may harm work engagement are high worknonwork conflict (Kaltiainen & Hakanen 2023; e.g., Ma et al. 2023), the use of communication
+software ( Jin et al. 2024), and the loss of social relationships (Kaltiainen & Hakanen 2023). According to the results of Shi et al. (2024), identity leadership may potentially mitigate the harmful
+effects of teleworking associated with negative experiences at work (e.g., lower work engagement)
+caused by less connectedness with one’s team. For teleworkers, leadership may be more important
+than for on-site workers. When comparing various job resources in large datasets from 34 countries, Tsen et al. (2023) found that high-quality management (managerial support, recognition, and
+respect) emerged as the most important predictor of work engagement among daily teleworkers.
+The substantial changes in work life also have inspired scholars to propose new methods for
+measuring work engagement. For instance, Tanaka et al. (2024) demonstrated how to measure
+work engagement using text-based chat platforms.
+WORK ENGAGEMENT INTERVENTIONS
+Inspired by the growing evidence that work engagement has positive impacts on various outcomes,
+developing and studying interventions for promoting work engagement have become popular.
+Overall, researchers have theorized that in practice, work engagement can be increased via many
+different ways and mechanisms. However, according to some reviews and meta-analyses, work
+engagement interventions have provided mixed results. In their meta-analysis of only studies with
+control groups, Vîrga et al. (2021) found that interventions aiming to enhance work engagement
+had only a small effect. Similarly, a systematic review and meta-analysis of bottom-up interventions
+to promote work engagement by Björk et al. (2021) found a small but still promising intervention
+effect on work engagement.
+Knight et al. (2019), in turn, summarized that 50% (20) of the intervention studies in their review had a statistically significant positive effect on work engagement or one of its subcomponents,
+whereas nearly as many (45%) had no effect, and two (5%) even had a statistically significant negative effect. The authors also found tentative initial evidence that job crafting and health promotion
+interventions, particularly those based on mindfulness, were effective.
+What different approaches have been used to increase work engagement? In their narrative
+systematic review and meta-analysis, Knight et al. (2017) grouped work engagement interventions into four categories on the basis of their intervention focus: personal resource building, job
+resource building, leadership training, and health promotion. Job resource building referred to
+top-down types of interventions, such as role redesign aiming to increase job and personal resources and to reduce job demands through team redesign (Cifre et al. 2011). However, only a
+www.annualreviews.org  Feeling Engaged 35
+
+[[page 14]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+few of the job resource–building interventions focused on job resources: Instead, they focused on
+educating leaders and job training (Bakker et al. 2023).
+Interventions based on building personal resources can be categorized into three main types.
+Most often, interventions have focused on building a specific personal resource, such as selfefficacy (Ouweneel et al. 2013), self-compassion, and positivity (Lee et al. 2024), or resilience
+(Boniwell et al. 2023). Some interventions have more broadly focused on a set of personal resources
+such as assertiveness, self-efficacy, and resilience (Bakker & van Wingerden 2021) or psychological
+capital such as hope, optimism, self-efficacy, and resilience (van Wingerden et al. 2017). The third
+type of personal resource–focused interventions have aimed to increase career-related resources
+such as career competencies (Akkermans et al. 2015) and career management preparedness (Vuori
+et al. 2012).
+Another popular emphasis of individual-focused interventions has been health promotion. The
+aim of such interventions is to encourage employees to adopt and sustain healthier lifestyles and to
+reduce and manage stress (Knight et al. 2017), thereby also increasing work engagement. Mindfulness interventions are a popular example of this category (e.g., Lu et al. 2021, Michel et al. 2021).
+In addition, some interventions have primarily aimed to improve physical health by, for instance,
+reducing occupational sedentary time (e.g., Edwardson et al. 2018). In their cluster randomized
+controlled trial, Edwardson et al. (2018) found that in addition to changes in sitting and standing
+time, higher work engagement was a secondary positive outcome of their intervention.
+Job crafting interventions have emerged in the past decade and have gained considerable
+attention among researchers. Many job crafting intervention studies have been based on JD-R
+theory. Participation in such interventions is expected to lead to crafting one’s job, i.e., to proactively increase job resources and decrease hindrance demands. Such intervention studies often
+have had positive effects on work engagement, either directly or via changes in job characteristics
+(Gordon et al. 2018, Seppälä et al. 2023, van Wingerden et al. 2016). For example, van Wingerden
+et al. (2016) used JD-R theory in their intervention among health-care workers and found that
+their participants’ work engagement increased, as did their personal resources, job crafting, and
+self-rated job performance.
+Kuijpers et al. (2020), in turn, conceptualized job crafting as adjusting one’s job to match one’s
+personal resources. They found that for workers with a heavy workload, participating in the intervention was significantly related to crafting their job in such a way that it matched their interests,
+which in turn was associated with the two dimensions of work engagement of increased dedication
+and absorption, although not with vigor.
+Earlier job crafting interventions were typically based on face-to-face workshops facilitated by
+a trainer. More recently, interventions have used electronic technologies. Seppälä et al. (2023) used
+a web-based learning management system, supported by guidance and feedback from an online
+coach. We describe the content of this intervention in Table 1 as an example to inspire future
+interventions and measures to promote work engagement in organizations. The findings show
+that work engagement increased via increased job crafting immediately after the intervention but
+was not higher at a six-month follow-up, whereas job crafting also had increased at a six-month
+follow-up.
+Thus, it seems that work engagement can be increased by interventions that aim to modify
+the job (e.g., by job crafting) or by means focusing on the individual (e.g., increasing personal
+resources, mindfulness). As digital solutions are constantly developing and becoming more available, and the transition from in-office to remote work has increased, it is likely that cost-effective
+web-based interventions to boost work engagement will become more common.
+It is noteworthy that only a few interventions have focused on building work engagement via
+organizational-level job redesign, such as through developing leadership practices or increasing
+36 Hakanen  Kaltiainen
+
+[[page 15]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Table 1 Summary of six-week job crafting eLearning intervention (Seppälä et al. 2023)
+Introduction, Week 1
+Becoming a job crafter,
+Week 2 Job resources, Week 3
+Hindering job
+demands, Week 4
+Challenging job demands,
+Week 5
+Future job crafting,
+Week 6
+Videos and materials
+Introduction of coach
+and description of
+training process and
+technical instructions
+for LMS. Bottom-up
+approach of job
+redesign and proactive
+perspective of how to
+self-manage work
+engagement.
+A researcher provides more
+detailed information on job
+crafting, job resources, job
+demands, work engagement,
+and the beneficial outcomes
+of work engagement.
+A researcher provides
+more detailed
+information on
+increasing structural
+and social job
+resources.
+A researcher provides
+more detailed
+information on
+decreasing hindering
+job demands.
+A researcher provides more
+detailed information on
+increasing challenging
+job demands.
+The coach encourages
+participants to assess
+the intervention
+period and plan
+future job crafting
+and goals. The
+researcher briefly
+reviews the idea of
+job crafting and the
+content of work
+engagement.
+Exercises
+Individual exercise:
+■ Set a personal
+studying and job
+crafting timetable
+with your supervisor
+to ensure supervisor
+support and
+acceptance for the
+crafting process.
+Group exercise:
+■ Share your thoughts
+on job crafting, work
+engagement and the
+intervention process
+with your work team.
+Individual exercise:
+■ Write a detailed overview of
+all your work tasks. Next, sort
+them into smaller categories.
+Then, consider how you feel
+when doing these work tasks
+and place them into
+categories of resourceful
+(inspiring and motivating
+tasks) and demanding (energy
+weakening) parts of work,
+based on your experience.
+Evaluate whether these
+resourceful and demanding
+parts are in balance. This
+overview of your work tasks
+will be utilized as a “crafting
+map” in subsequent exercises.
+Group exercise:
+■ Consider and share
+information on the factors
+that may increase and
+decrease work engagement.
+Individual exercise:
+■ Identify the important
+job resources that
+energize and motivate
+you, and then use one
+of these resources on
+a selected workday.
+Test your structural
+and social job
+resources via two
+exercises that focus on
+developing autonomy
+and skill variety at
+work and asking for
+feedback at work.
+Group exercise:
+■ Increase social job
+resources at work by
+providing feedback
+and advice and
+sharing ideas and
+being friendly at
+work. Discuss the
+results of your actions.
+Individual exercise:
+■ Identify the hindering
+job demands that you
+experience in your
+work and consider
+what you are able and
+willing to change in
+your work to reduce
+them. Think of
+specific ways in which
+to decrease hindering
+job demands.
+Group exercise:
+■ Share anonymously
+ways in which to
+decrease hindering
+job demands and then
+vote which of these
+ways you personally
+consider most useful.
+Individual exercise:
+■ Identify work situations
+that inspire you to
+increase challenging job
+demands. Choose a
+specific work situation or
+work task in which you
+increase challenging job
+demands. Discuss your
+plans and opportunities to
+increase challenging job
+demands with a colleague.
+Group exercise:
+■ Read the fictional story of
+a hairdresser’s work
+(which describes the need
+for more challenges).
+Based on the story, discuss
+and share different ways
+in which the hairdresser
+could craft her job.
+Individual exercise:
+■ Consider what you
+have learned during
+the process, which
+job crafting
+activities you
+performed, and
+which activities were
+beneficial for you;
+consider how to
+maintain job
+crafting in the
+future and make an
+individual job
+crafting plan for the
+next three months.
+The exercise
+includes further
+instructions for
+setting the goal.
+Abbreviation: LMS, learning management system. Reproduced with permission from American Psychological Association. No further reproduction or distribution is permitted.
+www.annualreviews.org  Feeling Engaged 37
+
+[[page 16]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+job resources at the organization level. Similarly to burnout—the negative antipode of work
+engagement—interventions, it might be worth developing and testing work engagement interventions that combine individual- and organization-level interventions (Ahola et al. 2017, Awa
+et al. 2010). The development, implementation, and assessment of such interventions require
+more effort and time than when interventions focus solely on the individual. However, they could
+have pervasive, long-lasting impacts on work engagement and more broadly on organizational
+culture and practices.
+PRACTICAL IMPLICATIONS
+Work engagement can be practically enhanced by focusing on many different—both proximal and
+distal—employee- and work-related aspects, as illustrated in Figure 2 and shown by several types
+of interventions aiming to boost work engagement. First, at the macro level, national work life
+strategies and programs can increase knowledge about the value of work engagement at both the
+macro and micro levels of society and work life (MacLeod & Clarke 2009, Ministry of Economic
+Affairs and Employment in Finland 2012). They also can direct measures to improve the quality of
+work life and thereby build a sustainable basis for promoting engagement at the workplace level.
+In addition, understanding specific cultural features at the national level may help build more
+engaging workplaces.
+Second, at the organizational level, culture, strategy, and organizational structure also can be
+effective in enhancing engagement. According to Groysberg et al. (2018), cultures that encompass
+shared norms, values, and behaviors can affect engagement and motivation. Their review showed
+that employee engagement was most closely related to cultural aspects, including greater flexibility, in the form of enjoyment, learning, shared purpose, and caring. Cultures that dominantly
+focus on results—outcome-oriented and merit-based work environments in which people aspire
+to achieve top performance—were less engaged. Becoming aware of the existing culture, defining a target culture, and implementing core change practices through, for instance, leadership
+and organizational conversations and organizational design, are useful means for building more
+engaging organizational cultures (Groysberg et al. 2018).
+As work engagement is beneficial for productivity, health, and work ability, and as it can be enhanced via leadership and employee-initiated actions, promoting work engagement is very much
+in the interests of all the stakeholders of an organization. Building and sustaining work engagement makes it a strategic asset that brings together human resource management and occupational
+health and safety professionals, as well as the management and employees. Thus, in addition to
+culture, work engagement can be incorporated into company strategy.
+Recently, self-managing organizations with their questioning of hierarchical and bureaucratic
+structures and building on formal decentralization of decision-making authority throughout the
+organization have raised interest. Findings from a Finnish study suggest that not only employee
+self-management but also organizational self-management are positively related to work engagement and negatively related to burnout, and thus could provide another option to boost
+engagement (Morikawa et al. 2024).
+Third, at the workplace level, identifying the most important job resources for work engagement via, for example, a regular feedback survey is often a useful starting point for top-down
+developmental measures to increase work engagement. After identifying the key drivers of work
+engagement, leaders can directly aim to enable and enhance these drivers among their employees.
+Leaders also can benefit from training in how to engage employees by, for instance, providing
+more autonomy and opportunities to use their skills and learn.
+Organizations also may use participatory approaches (Nielsen et al. 2025) such as workshops or
+offer training to employees, teams, and leaders on how to increase job resources that are considered
+38 Hakanen  Kaltiainen
+
+[[page 17]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+important, for example, via job crafting. As personal resources such as self-efficacy, hope, and
+optimism also are important drivers of work engagement, organizations could arrange personal
+resource building training and interventions (Mazzetti et al. 2023, Xanthopoulou et al. 2009a).
+Due to increased transition from in-office to remote work and advancements in digitalization, we
+also encourage utilizing context-independent, electronic learning technologies to support learning
+and practicing how to increase work engagement (e.g., Seppälä et al. 2023).
+To strengthen the impact of measures to increase work engagement, organizations could adapt
+a comprehensive multilevel approach to JD-R theory (Bakker et al. 2023). As employees are nested
+within teams, which in turn are nested within organizations, this means that the functional chain,
+from actions and decisions at the top management level to building resourceful jobs, can impact
+HR and leader practices and even teams’ job resources and demands, and finally indirectly affect
+individual employee well-being and motivation. This approach could lead to accumulative benefits
+for the whole organization.
+Fourth, in addition to organizational actions to generally increase work engagement so that
+employees feel more motivated and energized, there may be specific situations and needs in which
+engagement is even more beneficial or may be threatened. In these situations, it is important
+to identify and increase the specific job resources that are useful in these contexts. For example,
+newcomers may partially benefit more from different types of job resources (e.g., information,
+supervisor support, and feedback) than those with longer tenure (Saks & Gruman 2018). In
+addition, during organizational changes, reducing uncertainty and increasing job control could
+be particularly important to protect and promote work engagement (Edwards & Clinton 2023).
+As a third example, as discussed above, for teleworkers, social contact with colleagues, managerial
+support, and recognition can be essential for tackling the threat of isolation and loneliness
+(Kaltiainen & Hakanen 2023, Shi et al. 2024). A fourth example is lessons learned from daily work
+engagement research (Bakker 2014). For instance, when one is approaching project deadlines,
+it can be extremely useful to identify the greatest daily triggers of work engagement during this
+period.
+Fifth, in addition to job (re)design by top-down managerial actions, various bottom-up
+employee-initiated behaviors, such as job crafting and self-management strategies, can effectively
+enhance work engagement. Although job crafting, at both the team and individual levels, is voluntary and self-initiated, it can be cultivated via an encouraging climate so that it becomes a
+workplace habit (Harju et al. 2016).
+Finally, when visiting companies to lecture or consult on how to build work engagement, we
+have been asked many, often recurring questions about work engagement. Table 2 presents some
+of these questions and our replies, in the hope that they are useful for practitioners when dealing
+with questions and doubts about work engagement.
+FUTURE RESEARCH
+Research on work engagement is still flourishing after more than 20 years of extensive interest
+all over the globe. By now, many puzzling issues regarding work engagement have been resolved.
+However, there are still gaps in our knowledge about this phenomenon, and new questions are
+likely to emerge as work life constantly changes.
+In Table 3, we propose several options for future research on work engagement that can be
+important for both researchers and practitioners. These suggestions cover a wide range of yet
+unanswered research needs, such as determining cutoff points for different levels of engagement,
+perhaps by combining self-reports with objective indicators of work engagement. Today, although
+we can determine the risk levels of burnout (Schaufeli et al. 2023), we still have no valid way to
+determine the mean UWES score for high (or low) work engagement.
+www.annualreviews.org  Feeling Engaged 39
+
+[[page 18]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Table 2 Common questions posed by practitioners, employees, and managers about work engagement
+Topic Question Answer
+Stability Can work engagement be increased, as it
+seems to be very stable over the years?
+Yes, it can, based on intervention and longitudinal studies,
+although work engagement is indeed quite stable
+particularly when the working conditions remain stable
+too.
+Dark side Can work engagement lead to negative
+consequences?
+There is some research evidence that work engagement
+may have negative consequences, related to, e.g.,
+work-family conflict. However, contrasting evidence is
+much more common, e.g., work engagement may
+positively impact work-family interface and reduce
+burnout.
+Nature of working hard
+and passionately
+Is work engagement different from
+workaholism?
+There is no or only a minor positive relationship between
+work engagement and workaholism. The absorption
+dimension (difficulty in stopping working) of work
+engagement shows some overlap with excessive and
+compulsive working, i.e., workaholism.
+Scope Is it possible to feel engaged in any type
+of job, or is it limited to white-collar,
+well-educated employees?
+While it is true that many white-collar jobs possess more
+job resources boosting work engagement, work
+engagement is possible in any type of job providing job
+resources and/or possibilities for job crafting. It also is
+noteworthy that employees in sectors known for high
+workload and stress, e.g., social services and health care,
+report on average high levels of work engagement due
+to job resources and meaningful jobs.
+Personality Is work engagement all about
+personality?
+Personal resources are important ingredients of work
+engagement. However, job resources are needed to stay
+engaged in the long-term. One also could intuitively
+reflect on this issue by thinking about different jobs
+during one’s work career and whether one has always
+felt similarly engaged despite the job and different work
+characteristics.
+Age Is work engagement possible among
+elderly employees?
+Yes, it is. Research evidence shows no big differences in
+the levels of work engagement between age groups.
+Actually, those over 60 years of age have been found to
+report the highest work engagement, which partly may
+relate to the fact that at that age, those least engaged and
+most burned out may have withdrawn from work life.
+Leadership Can leaders increase work engagement
+in their followers?
+Yes, e.g., by inspiring and acting as role models for their
+followers or by increasing their job resources and
+optimizing job demands. Employees and leaders also
+can increase their own work engagement by
+self-initiated behaviors, such as job crafting, adaptive
+performance, self-leadership, and playful work design.
+We also urge further investigation into whether the most important job (and personal) resources for work engagement are more or less similar across various jobs (Hakanen et al. 2021) or
+whether they are context and time specific, as stated in JD-R theory (Bakker & Demerouti 2024).
+In addition, we encourage research that focuses on work engagement among a growing number
+of people not employed in organizations, such as the self-employed and platform workers. Work
+40 Hakanen  Kaltiainen
+
+[[page 19]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Table 3 Topics and directions for future research on work engagement
+Research area Research question(s)
+Defining criteria for high (versus average and
+low) work engagement
+Is it possible to define cutoff points for high versus average or low work
+engagement?
+Would it be possible to use a combination of survey self-reports of work
+engagement and some objective, e.g., physiological, measure to indicate
+high work engagement?
+What is the combination of job and personal resources among the most
+engaged employees?
+Most important drivers of work engagement To what extent are the most important drivers of work engagement context
+specific or more universal across different jobs?
+Long-term nonwork-related antecedents of work
+engagement and its long-term consequences
+What are the key nonwork-related resources over the life course that drive
+and sustain work engagement?
+What are the very long-term consequences, for instance across 10 years and
+longer, of work engagement?
+Is it possible that over time work engagement could turn into workaholism?
+Work engagement in the changing world of work What are the drivers of work engagement in increasingly common jobs, such
+as in platform jobs, and among self-employed workers?
+How does the growing role of technology at work, such as the use of artificial
+intelligence and technology for teleworking, change job characteristics and
+consequently preconditions for work engagement?
+Interplay between organizational, job, home, and
+personal resources
+Is the effect of one type of resource (e.g., job resources) on work engagement
+strengthened when some other resource (e.g., home resources) is high?
+Can an existing resource in a certain field substitute for the presence of other
+resources?
+Reciprocity between work engagement and
+productivity
+Several studies have found that work engagement is positively associated with
+various indicators of productivity. Does productivity, in turn, predict more
+work engagement, and what are the mechanisms explaining this association?
+Culture and work engagement Differences in the prevalence of work engagement have only been compared
+and found between European countries and some Asian countries, such as
+Japan. Using comparable study designs, how common is work engagement
+in different cultures and countries?
+To what extent are the preconditions and antecedents of work engagement
+culturally dependent?
+What are impactful interventions to boost work engagement in non-Western
+societies?
+is constantly changing in many ways, and we also call for more work engagement research that
+considers, for example, the new demands and resources related to the increased use of artificial
+intelligence (AI) and the prominence of teleworking.
+Moreover, although some longitudinal studies have already covered several years, studies are
+needed of people before they enter work life, to identify the key nonwork-related resources that
+foster work engagement from, for example, the sustainable career perspective (De Vos et al. 2020).
+Demerouti & Bakker (2023) have theorized that reinforcing and substituting resources from different contexts, such as organizational, job, home, and personal resources, would be possible.
+Further empirical testing of the interplay between different resources would be valuable, especially
+in work contexts characterized by high job demands and insecurity and low job resources.
+Job resources promote work engagement, which in turn has the potential to generate further
+job resources (Hakanen et al. 2008a, Xanthopoulou et al. 2009a). Likewise, an important future
+research option would be to investigate whether the relationship between work engagement and
+www.annualreviews.org  Feeling Engaged 41
+
+[[page 20]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+productivity could be reciprocal. Productivity could, in turn, build work engagement via, for example, improved job and personal resources such as positive feedback and self-efficacy resulting
+from successful job performance.
+Finally, more cross-cultural research is needed to clarify whether the most important antecedents of work engagement vary depending on cultural context and whether effective
+interventions find culture-dependent differences. Many organizations also have employees and
+managers from different cultural backgrounds, and it would be beneficial to understand the
+potential differences in the drivers of work engagement.
+CONCLUSION
+Based on the reviewed research, we dare to conclude that work engagement is the most beneficial
+and sustainable state of work-related well-being. The evidence suggests that work engagement
+can be promoted at work via both top-down, e.g., follower-focused leadership practices and job
+design that enhance job resources, and bottom-up, e.g., proactive job crafting behaviors by employees, practices. There is still a need for future research to identify the most important factors
+that drive work engagement in different contexts. Challenges such as the expanding use of AI,
+the impact of increasing teleworking on employees’ sense of belonging, the rise of atypical employment contracts, and financial insecurity caused by unexpected crises such as pandemics and
+wars are all raising important new questions for work engagement research. These challenges also
+present practical difficulties in keeping employees engaged.
+The major potential benefits of work engagement include higher productivity, commitment to
+one’s organization, initiative-taking work-related behaviors, and health and workability. Importantly, it is possible to experience work engagement in any type of job. While research suggests that
+more is better when it comes to experiencing work engagement, scholars have not yet clarified classification of low, medium, or high levels of work engagement. Taken together, work engagement
+is, and should be, in the interests of every stakeholder in organizations.
+DISCLOSURE STATEMENT
+The authors are not aware of any affiliations, memberships, funding, or financial holdings that
+might be perceived as affecting the objectivity of this review.
+LITERATURE CITED
+Ahola K, Toppinen-Tanner S, Seppänen J. 2017. Interventions to alleviate burnout symptoms and to support
+return to work among employees with burnout: systematic review and meta-analysis. Burnout Res. 4:1–11
+Akkermans J, Brenninkmeijer V, Schaufeli WB, Blonk RWB. 2015. It’s all about CareerSKILLS: effectiveness
+of a career development intervention for young employees. Hum. Resour. Manag. 54:533–51
+Awa WL, Plaumann M, Walter U. 2010. Burnout prevention: a review of intervention programs. Patient Educ.
+Couns. 78:184–90
+Bailey C, Madden A, Alfes K, Fletcher L. 2017. The meaning, antecedents and outcomes of employee
+engagement: a narrative synthesis. Int. J. Manag. Rev. 19:31–53
+Bakker AB. 2011. An evidence-based model of work engagement. Curr. Dir. Psychol. Sci. 20:265–69
+Bakker AB. 2014. Daily fluctuations in work engagement: an overview and current directions. Eur. Psychol.
+19:227–36
+Bakker AB. 2022. The social psychology of work engagement: state of the field. Career Dev. Int. 27:36–53
+Bakker AB, Albrecht SL, Leiter MP. 2011. Work engagement: further reflections on the state of play. Eur. J.
+Work Organ. Psychol. 20:74–88
+Bakker AB, Demerouti E. 2017. Job demands–resources theory: taking stock and looking forward. J. Occup.
+Health Psychol. 22:273–85
+42 Hakanen  Kaltiainen
+
+[[page 21]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Bakker AB, Demerouti E. 2024. Job demands–resources theory: frequently asked questions. J. Occup. Health
+Psychol. 29:188–200
+Bakker AB, Demerouti E, Sanz-Vergel A. 2023. Job demands–resources theory: ten years later. Annu. Rev.
+Organ. Psychol. Organ. Behav. 10:25–53
+Bakker AB, Demerouti E, Schaufeli WB. 2005. The crossover of burnout and work engagement among
+working couples. Hum. Relat. 58:661–89
+Bakker AB, Demerouti E, ten Brummelhuis LL. 2012. Work engagement, performance, and active learning:
+the role of conscientiousness. J. Vocat. Behav. 80:555–64
+Bakker AB, Hakanen JJ, Demerouti E, Xanthopoulou D. 2007. Job resources boost work engagement,
+particularly when job demands are high. J. Educ. Psychol. 99:274–84
+Bakker AB, Petrou P, Op Den Kamp EM, Tims M. 2020. Proactive vitality management, work engagement,
+and creativity: the role of goal orientation. Appl. Psychol. 69:351–78
+Bakker AB, van Wingerden J. 2021. Do personal resources and strengths use increase work engagement? The
+effects of a training intervention. J. Occup. Health Psychol. 26:20–30
+Bakker AB, Xanthopoulou D. 2009. The crossover of daily work engagement: test of an actor–partner
+interdependence model. J. Appl. Psychol. 94:1562–71
+Belschak FD, Jacobs G, Giessner SR, Horton KE, Bayerl PS. 2020. When the going gets tough: employee reactions to large-scale organizational change and the role of employee Machiavellianism. J. Organ. Behav.
+41:830–50
+Björk JM, Bolander P, Forsman AK. 2021. Bottom-up interventions effective in promoting work engagement:
+a systematic review and meta-analysis. Front. Psychol. 12:730421
+Boniwell I, Osin E, Kalisch L, Chabanne J, Zaki L. 2023. SPARK Resilience in the workplace: effectiveness of
+a brief online resilience intervention during the COVID-19 lockdown. PLOS ONE 18(3):e0271753
+Chambel MJ, Castanheira F, Santos A. 2023. Teleworking in times of COVID-19: the role of FamilySupportive Supervisor Behaviors in workers’ work-family management, exhaustion, and work engagement. Int. J. Hum. Resour. Manag. 34:2924–59
+Christian MS, Garza AS, Slaughter JE. 2011. Work engagement: a quantitative review and test of its relations
+with task and contextual performance. Pers. Psychol. 64:89–136
+Cifre E, Salanova M, Rodríguez-Sánchez AM. 2011. Dancing between theory and practice: enhancing work
+engagement through work stress intervention. Hum. Factors Ergon. Manuf. Serv. Ind. 21:269–86
+Costa P, Margarida Passos A, Bakker A. 2014a. Empirical validation of the team work engagement construct.
+J. Personal. Psychol. 13:34–45
+Costa PL, Passos AM, Bakker AB. 2014b. Team work engagement: a model of emergence. J. Occup. Organ.
+Psychol. 87:414–36
+Costantini A, Weintraub J. 2022. The benefits of being proactive while working remotely: leveraging selfleadership and job crafting to achieve higher work engagement and task significance. Front. Psychol.
+13:833776
+Crawford ER, LePine JA, Rich BL. 2010. Linking job demands and resources to employee engagement and
+burnout: a theoretical extension and meta-analytic test. J. Appl. Psychol. 95:834–48
+Cropanzano R, Mitchell MS. 2005. Social exchange theory: an interdisciplinary review. J. Manag. 31:874–900
+De Vos A, Van der Heijden BIJM, Akkermans J. 2020. Sustainable careers: towards a conceptual model.
+J. Vocat. Behav. 117:103196
+de Vries H, Tummers L, Bekkers V. 2019. The benefits of teleworking in the public sector: reality or rhetoric?
+Rev. Public Pers. Adm. 39:570–93
+Delanoeije J, Verbruggen M. 2020. Between-person and within-person effects of telework: a quasi-field
+experiment. Eur. J. Work Organ. Psychol. 29:795–808
+Demerouti E, Bakker AB. 2023. Job demands-resources theory in times of crises: new propositions. Organ.
+Psychol. Rev. 13:209–36
+Demerouti E, Bakker AB, Gevers JMP. 2015. Job crafting and extra-role behavior: the role of work engagement
+and flourishing. J. Vocat. Behav. 91:87–96
+Demerouti E, Bakker AB, Nachreiner F, Schaufeli WB. 2001. The job demands–resources model of burnout.
+J. Appl. Psychol. 86:499–512
+www.annualreviews.org  Feeling Engaged 43
+
+[[page 22]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Edwards MR, Clinton M. 2023. Profiling employee psychological responses during restructuring and
+downsizing in the public sector: “Flourishers”, “Recoverers” and “Ambivalents.” Pers. Rev. 52:1916–35
+Edwardson CL, Yates T, Biddle SJH, Davies MJ, Dunstan DW, et al. 2018. Effectiveness of the Stand More
+AT (SMArT) Work intervention: cluster randomised controlled trial. BMJ 363:k3870
+Fredrickson BL. 2001. The role of positive emotions in positive psychology: the broaden-and-build theory of
+positive emotions. Am. Psychol. 56:218–26
+George JM. 2011. The wider context, costs, and benefits of work engagement. Eur. J. Work Organ. Psychol.
+20:53–59
+Gordon HJ, Demerouti E, Le Blanc PM, Bakker AB, Bipp T, Verhagen M. 2018. Individual job redesign: job
+crafting interventions in healthcare. J. Vocat. Behav. 104:98–114
+Groysberg B, Lee J, Price J, Cheng JYJ. 2018. The leader’s guide to corporate culture: how to manage the
+eight critical elements of organizational life. Harv. Bus. Rev. 96:44–52
+Gutermann D, Lehmann-Willenbrock N, Boer D, Born M, Voelpel SC. 2017. How leaders affect followers’
+work engagement and performance: integrating leader member exchange and crossover theory. Br. J.
+Manag. 28:299–314
+Hakanen JJ, Bakker AB, Turunen J. 2024. The relative importance of various job resources for work
+engagement: a concurrent and follow-up dominance analysis. Bus. Res. Q. 27:227–43
+Hakanen JJ, Peeters MCW. 2015. How do work engagement, workaholism, and the work-to-family interface
+affect each other? A 7-year follow-up study. J. Occup. Environ. Med. 57:601–9
+Hakanen JJ, Peeters MCW, Schaufeli WB. 2018. Different types of employee well-being across time and their
+relationships with job crafting. J. Occup. Health Psychol. 23:289–301
+Hakanen JJ, Perhoniemi R, Toppinen-Tanner S. 2008a. Positive gain spirals at work: from job resources to
+work engagement, personal initiative and work-unit innovativeness. J. Vocat. Behav. 73:78–91
+Hakanen JJ, Ropponen A, De Witte H, Schaufeli WB. 2019a. Testing demands and resources as determinants
+of vitality among different employment contract groups. A study in 30 European countries. Int. J. Environ.
+Res. Public Health 16:4951
+Hakanen JJ, Ropponen A, Schaufeli WB, De Witte H. 2019b. Who is engaged at work? J. Occup. Environ. Med.
+61:373–81
+Hakanen JJ, Rouvinen P, Ylhäinen I. 2021. The impact of work engagement on future occupational rankings, wages, unemployment, and disability pensions—a register-based study of a representative sample
+of Finnish employees. Sustainability 13(4):1626
+Hakanen JJ, Schaufeli WB. 2012. Do burnout and work engagement predict depressive symptoms and life
+satisfaction? A three-wave seven-year prospective study. J. Affect. Disord. 141:415–24
+Hakanen JJ, Schaufeli WB, Ahola K. 2008b. The job demands-resources model: a three-year cross-lagged
+study of burnout, depression, commitment, and work engagement. Work Stress 22:224–41
+Hakanen JJ, Seppala P, Peeters MCW. 2017. High job demands, still engaged and not burned out? The role
+of job crafting. Int. J. Behav. Med. 24:619–27
+Halbesleben JRB, Harvey J, Bolino MC. 2009. Too engaged? A conservation of resources view of the
+relationship between work engagement and work interference with family. J. Appl. Psychol. 94:1452–65
+Hamsyah F, Shimazu A, Hakanen JJ. 2024. How work engagement and workaholism relate to individuals’ and
+their intimate partners’ mental well-being: a test of the spillover-crossover model among Indonesian
+dual-earner couples. Ind. Health 62:377–91
+Harju LK, Hakanen JJ, Schaufeli WB. 2016. Can job crafting reduce job boredom and increase work
+engagement? A three-year cross-lagged panel study. J. Vocat. Behav. 95–96:11–20
+Harter JK, Schmidt FL, Hayes TL. 2002. Business-unit-level relationship between employee satisfaction,
+employee engagement, and business outcomes: a meta-analysis. J. Appl. Psychol. 87:268–79
+Hatfield E, Bensman L, Thornton PD, Rapson RL. 2014. New perspectives on emotional contagion: a review
+of classic and recent research on facial mimicry and contagion. Interpersona 8:159–79
+Hobfoll SE, Halbesleben J, Neveu J-P, Westman M. 2018. Conservation of resources in the organizational
+context: the reality of resources and their consequences. Annu. Rev. Organ. Psychol. Organ. Behav. 5:103–28
+Hobfoll SE, Johnson RJ, Ennis N, Jackson AP. 2003. Resource loss, resource gain, and emotional outcomes
+among inner city women. J. Personal. Soc. Psychol. 84(3):632–43
+44 Hakanen  Kaltiainen
+
+[[page 23]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:04:47
+OP13_Art02_Hakanen ARjats.cls December 4, 2025 8:51
+Hodzic S, Prem R, Nielson C, Kubicek B. 2024. When telework is a burden rather than a perk: the roles
+of knowledge sharing and supervisor social support in mitigating adverse effects of telework during the
+COVID-19 pandemic. Appl. Psychol. 73:599–621
+Imamura K, Kawakami N, Inoue A, Shimazu A, Tsutsumi A, et al. 2016. Work engagement as a predictor
+of onset of major depressive episode (MDE) among workers, independent of psychological distress: a
+3-year prospective cohort study. PLOS ONE 11:e0148157
+Innstrand ST, Langballe EM, Falkum E. 2012. A longitudinal study of the relationship between work
+engagement and symptoms of anxiety and depression. Stress Health 28:1–10
+Ishii K, Yamamoto I, Nakayama M. 2023. Potential benefits and determinants of remote work during the
+COVID-19 pandemic: evidence from Japanese household panel data. J. Jpn. Int. Econ. 70:101285
+Jin W, Li PP, Ma H, Qin MY. 2024. The impact of communication software usage on work engagement in
+remote work: the mediating role of distraction and FOMO. Curr. Psychol. 43:23156–77
+Junker NM, Kaluza AJ, Häusser JA, Mojzisch A, Van Dick R, et al. 2021. Is work engagement exhausting? The
+longitudinal relationship between work engagement and exhaustion using latent growth modeling. Appl.
+Psychol. 70:788–815
+Kahn WA. 1990. Psychological conditions of personal engagement and disengagement at work. Acad. Manag.
+J. 33:692–724
+Kaltiainen J, Hakanen J. 2022. Changes in occupational well-being during COVID-19: the impact of age,
+gender, education, living alone, and telework in a Finnish four-wave population sample. Scand. J. Work
+Environ. Health 48:457–67
+Kaltiainen J, Hakanen JJ. 2023. Why increase in telework may have affected employee well-being during the
+COVID-19 pandemic? The role of work and non-work life domains. Curr. Psychol. 43(13):12169–87
+Kaltiainen J, Lipponen J, Fugate M, Vakola M. 2020. Spiraling work engagement and change appraisals: a
+three-wave longitudinal study during organizational change. J. Occup. Health Psychol. 25:244–58
+Kanfer R, Frese M, Johnson RE. 2017. Motivation related to work: a century of progress. J. Appl. Psychol.
+102:338–55
+Kim W, Kolb JA, Kim T. 2013. The relationship between work engagement and performance: a review of
+empirical literature and a proposed research agenda. Hum. Resour. Dev. Rev. 12:248–76
+Knight C, Patterson M, Dawson J. 2019. Work engagement interventions can be effective: a systematic review.
+Eur. J. Work Organ. Psychol. 28:348–72
+Knight C, Patterson M, Dawson J, Brown J. 2017. Building and sustaining work engagement – a participatory
+action intervention to increase work engagement in nursing staff. Eur. J. Work Organ. Psychol. 26:634–49
+Kuijpers E, Kooij D, van Woerkom M. 2020. Align your job with yourself: the relationship between a job
+crafting intervention and work engagement, and the role of workload. J. Occup. Health Psychol. 25:1–16
+Lee ASY, Fung WK, Chung KKH. 2024. Empowering the helping hands: a positive psychological intervention
+for enhancing work engagement and reducing stress among preschool social workers in Hong Kong.
+Stress Heal

@@ -1,0 +1,1462 @@
+[[page 1]]
+Human Resource Management, 2025; 64:1381–1399
+https://doi.org/10.1002/hrm.22318
+1381
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+From Strategic HRM to Sustainable HRM? Exploring 
+a Common Good Approach Through a Critical Reflection on 
+Existing Literature
+Fang Lee Cooke
+Monash Business School, Monash University, Melbourne, Australia
+Correspondence: Fang Lee Cooke (fang.cooke@monash.edu)
+Received: 15 September 2024 | Revised: 1 May 2025 | Accepted: 15 May 2025
+Funding: The author received no specific funding for this work.
+Keywords: common good HRM | green HRM | research activism | Sustainable Development Goals | sustainable HRM
+ABSTRACT
+The emergence of sustainability discourse has provided new avenues and momentum for human resource management (HRM) 
+scholars to extend existing lines of enquiry and to generate new ones. This has led to a surge of research interest in sustaina -
+bility in the last decade, not least as a response to the growing environmental concerns and, more recently, to the Sustainable 
+Development Goals launched by the United Nations in 2015. The rapidly emerging body of research is accompanied by confusion 
+and critiques regarding what sustainable HRM entails, how it can be measured, and who may benefit. This perspective paper 
+discusses these issues by focusing on common good HRM as the latest variant of sustainable HRM and identifies challenges as 
+well as opportunities for research. It draws on stakeholder theory, legitimacy theory, cultural perspective, and HR ecosystem theory to illustrate how future studies can advance our knowledge of common good HRM by building on the existing strong body of 
+HRM scholarship and embracing a broader range of stakeholders, epistemological perspectives, and methodological approaches.
+1 | Introduction
+The emergence of sustainability discourse has provided new avenues and momentum for human resource management (HRM) 
+scholars to extend existing lines of enquiry and to generate 
+new ones. This has led to a surge of interest in sustainability- 
+HRM research in the last decade or so, not least as a response 
+to the growing environmental concerns and, more recently, to 
+the Sustainable Development Goals (SDGs) launched by the 
+United Nations (UN) in 2015 (United Nations Development 
+Program, 2024). The UN SDGs are a universal call to action to 
+end poverty, protect the planet, and ensure that all people enjoy 
+peace and prosperity. The term sustainable HRM has been used 
+to refer to different strands of HRM research, such as the eco -
+nomic/financial sustainability of a firm; socially responsible 
+HRM focusing on the workforce and society; green HRM that 
+examines the environmental/ecological dimension of sustain -
+ability for firm, community, and society; triple bottom line 
+HRM, and more recently, common good HRM, that emphasizes 
+the economic, social, and environmental dimensions (e.g., Aust 
+et al. 2020; Kramar 2022; Ren et al. 2023; Stahl et al. 2020).
+Despite the enthusiasm and the burgeoning literature on sus -
+tainable HRM in recent years, there is much confusion about 
+what sustainable HRM includes and skepticism as to why firms 
+would adopt it. So, what are the driving forces for promoting the 
+sustainability agenda? In what ways have researchers been en -
+gaged with this agenda through researcher activism that has fuelled the rapid growth in sustainable HRM literature? What are 
+the differences between strategic HRM and sustainable HRM? 
+What are the variants and core arguments of sustainable HRM? 
+Is common good HRM (Aust et al.  2020), the latest variant of 
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, 
+provided the original work is properly cited.
+© 2025 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+[Correction added on 18 November 2025, after first online publication: The manuscript received date was incorrectly published as “24 April 2025” due to a metadata 
+error and has been corrected to “15 September 2024”.]
+
+[[page 2]]
+1382 Human Resource Management, 2025
+sustainable HRM, the way forward? If so, how can common 
+good HRM research be advanced intellectually and provide 
+valuable evidence to inform policy actions? This perspective 
+paper addresses these questions, using them as the structure to 
+frame the discussion. “Perspectives articles are about reshaping 
+narratives or offering new ones”, and “are especially about opinions, that are also positioned within a literature” (Narula  2024, 
+254, original emphasis). The intention of this paper is to stimu -
+late debates and strengthen the scholarship on common good 
+HRM through critiques of existing literature on sustainable 
+HRM, which has been presented in different terms and causes 
+confusion to readers unfamiliar with the field. As is often the 
+case, the broad coverage will come at the expense of depth and 
+focus. I encourage more papers to provide more focused and in- 
+depth analysis.
+This paper contributes to the field of sustainable HRM by re -
+flecting critically on the existing research and highlighting limitations, challenges, and opportunities for advancing the field, 
+research, in particular, for promoting common good HRM as a 
+new strand of sustainable HRM. It draws on stakeholder theory, 
+legitimacy theory, cultural perspective, and HR ecosystem the -
+ory to illustrate how future studies of common good HRM can 
+build on the existing strong body of HRM scholarship and em -
+brace a broader range of stakeholders, epistemological perspec -
+tives, theoretical perspectives, methodological approaches, and 
+analytical angles. It argues that, by adopting a phenomenon- 
+based and contextual approach to research, we can better un -
+derstand how organizations manage their legitimacy with the 
+stakeholders by aligning their strategy, process, practice, and 
+reputation management with cultural beliefs, values, and es -
+tablished norms. This helps researchers better connect their re -
+search with local reality and make their findings more relevant 
+to policy and practice.
+2 | The Sustainability Agenda and Researcher 
+Activism
+Although firms have long been expected to conduct business 
+ethically, the 2008 Global Finance Crisis hit home the need 
+for businesses to take social responsibility more seriously. 
+Increasingly, businesses are expected to pursue several goals—
+economic, ecological, and social—instead of profit alone. In 
+1994, Elkington coined these goals as the Triple Bottom Line 
+(i.e., Profit, People and the Planet, Elkington  2018). Firms are 
+increasingly required to report their ecological, social, and gov -
+ernance (ESG) performance in their annual report (Voegtlin 
+et al. 2022). In recent years, there have been renewed calls for 
+firms to reimagine their purpose, take greater social responsibility, be a moral agent, and act as a force for good (e.g., Dyllick and 
+Muff 2016; Frémeaux and Michelson  2017; McPhail et al.  2024; 
+Rehg 2023). UN's 17 SDGs and the 169 items offer a common 
+global language and a tool for response and action (Chams and 
+García- Blandón 2019).
+In addition to UN agencies, institutional activism that drives the 
+sustainability agenda has been intensifying through education, 
+research, and publication. Business schools have been required 
+to embed corporate social responsibility (CSR) into their cur -
+ricula. The Principles for Responsible Management Education 
+(PRME) were introduced as an instrument. 1 There have also 
+been calls for researchers to make management research rele -
+vant to practice, underpinned by the Responsible Research in 
+Business and Management (RRBM) principles (Doh et al.  2023; 
+McKiernan and Tsui  2019; Tsui and McKiernan  2022). The 
+RRBM principles include: (1) service to society; (2) valuing 
+both basic and applied contributions; (3) valuing plurality and 
+multidisciplinary collaboration; (4) sound methodology; (5) 
+stakeholder involvement; (6) impact on stakeholders; and (7) 
+broad dissemination (Doh et al.  2023). Some universities have 
+listed sustainability as one of their core strategic goals in their 
+research plan and are providing funding support toward these 
+goals. Some national research funding councils prioritize fund -
+ing support for projects addressing environmental and social 
+concerns, including those identified in the SDGs. Leading pub -
+lishers such as Springer, Elsevier, and Edward Elgar have been 
+actively promoting SDGs by encouraging and curating research 
+related to SDGs and marketing these publications widely.
+In response to the institutional driving forces in promoting the 
+sustainability agenda, individual researchers have joined forces 
+to promote the sustainability agenda through research activism 
+and a proliferation of other agency roles and initiatives, such as 
+participating in research projects on sustainability- related topics, journal editorship (e.g., special issues), authorship, confer -
+ences, symposia, organizing and participating in workshops and 
+seminars, and advocacy in social media and HR professional 
+associations. This activism has led to the flourishing of sus -
+tainability research and scholarship, including the sustainable 
+HRM field (e.g., Aust et  al.  2024; Ren et  al.  2023). This body 
+of scholarship has, to some extent, (re- )engaged HRM research 
+with a bigger debate that has societal relevance and aligns management research for the greater public good. For example, 
+Boxall (2021, 834) illustrates “how HRM academics can make 
+a better contribution to understanding the impacts of HRM on 
+societal well- being” and argues that “we should target the ‘so 
+what?’ questions that matter to society.”
+The growing research interest in sustainable HRM is not at the 
+expense of that of strategic HRM, nor are the two streams of 
+research distinct from each other. Instead, sustainable HRM 
+reflects a progressive value shift from the interest of strategic 
+HRM that focuses primarily on firm profits, but the scholarship 
+of sustainable HRM builds on that accumulated in strategic 
+HRM, as discussed in the next section.
+3 | From Strategic HRM to Common Good HRM: 
+A Path of Value Shift
+3.1 | Varieties of Strategic HRM (Examples)
+Strategic HRM has been a focus of research since the mid- 
+1990s, and various definitions have been put forward (e.g., Jiang 
+et al. 2013; Schuler 1992; Wright and McMahan  1992). Jackson 
+et al. (2014, 2) define strategic HRM scholarship as:
+The study of HRM systems (and/or subsystems) 
+and their interrelationships with other elements 
+comprising an organizational system, including the 
+
+[[page 3]]
+1383
+organization's external and internal environments, 
+the multiple players who enact HRM systems, and the 
+multiple stakeholders who evaluate the organization's 
+effectiveness and determine its long- term survival.
+Over the last three decades, strategic HRM has burgeoned into 
+many strands (see Figure  1). These include, for example, cost- 
+versus investment- centric HRM practices contingent upon the 
+perceived values of the employees to the firm, enabling and 
+empowering types of HRM practices to provide employees 
+with the skills, motivation and opportunities to perform well, 
+relationship- oriented, and more recently, system- oriented in 
+treating HRM as an eco- system that involves external and in -
+ternal stakeholders. These varieties of strategic HRM research 
+reflect the development of this field and the growing sophisti -
+cation of scholarship. The theorization of HRM has gone a long 
+way in the last four decades, from treating “HR as a resource 
+for shareholder value” (Becker et  al.  1997, 39), to Lepak and 
+Snell's  (1999) human resource architecture that differentiates 
+employees into different categories based on their human capi -
+tal, to the emerging common good approach that focuses on the 
+long- term benefits of society and mutual gains (Aust et al. 2020; 
+Aust et al. 2024).
+While it is not the intention here to provide a detailed appraisal 
+of the strategic HRM literature, it is helpful to broadly outline 
+the key argument and focus of strategic HRM before outlining 
+the key features of sustainable HRM literature and then com -
+paring the two briefly (see also Kramar 2022). Broadly speaking, 
+strategic HRM comprises the following features:
+• A close “fit” or alignment between business strategy and 
+HRM to improve organizational bottom- line performance 
+(so that both cost- centric and investment- centric HRM may 
+be used for different categories of employees);
+• Economic- based logic, often at the expense of human 
+aspects;
+• How external and internal factors may affect the config -
+uration, implementation, and effectiveness of the HRM 
+practices;
+• Stakeholders' influence (primarily focusing on the 
+shareholders);
+• Employee perceptions (i.e., their understanding and inter -
+pretation of the HRM system and practices implemented at 
+the workplace) and HRM system strength; and
+• Theory- oriented, conceptually rigorous scientific studies.
+The earlier approaches to strategic HRM focus primarily on 
+the firm's performance, competitiveness and profit, with a 
+relatively narrow range of stakeholders. Recent scholarship 
+FIGURE 1 | From strategic to sustainable. HRM: mapping the value shift. Source: Developed by the author.
+
+[[page 4]]
+1384 Human Resource Management, 2025
+in strategic HRM adopts a systems approach (e.g., Roundy 
+and Burke- Smalley 2022; Snell and Morris  2021). For exam -
+ple, Snell et al. (2023, 5) advanced a theoretical model of the 
+HR ecosystem of organizing work that goes beyond “the traditional boundaries of the firm” to include workers in different 
+employment modes and multiple organizations. Core com -
+ponents of this multi- level model include “(1) technological 
+mediation, (2) impermanence and adaptation, and (3) shared 
+governance,” which are identified as “the emerging ecosys -
+tems of work and organization” (Snell et al.  2023, 11). Wright 
+and Steinbach  ( 2022, 22) observed that, over the years, the 
+field of strategic HRM research has “narrowed its focus to be 
+primarily, if not solely, on one stakeholder: the shareholders” 
+despite claims for the relevance of stakeholders to the HR function. “While many authors have paid lip- service to the fact 
+that other stakeholders exist,” Wright and Steinbach  ( 2022, 
+22) pointed out, “little attention was devoted to what these 
+stakeholders meant for the HR function.” In comparison, re -
+cent research on sustainable HRM represents a return to the 
+pluralistic approach that takes into account the interests of a 
+broadened range of stakeholders and an emphasis on the im -
+portance of employee care, as discussed below.
+3.2 | Sustainable HRM: Varieties and Foci
+Sustainable HRM has been defined as “the pattern of planned 
+or emerging HR strategies and practices intended to enable 
+the achievement of financial, social and ecological goals while 
+simultaneously reproducing the HR base over a long term” 
+(Kramar  2014, 1084). It “seeks to achieve positive economic, 
+social, human and environmental outcomes simultaneously, in 
+the short term and the long term” (Kramar 2022, 142). As shown 
+in Figure  1, this broad category of literature consists of several 
+overlapping strands, some of which belong to the same strand 
+but using different terms (see also Aust et al. 2020; Brewster and 
+Brookes 2024; Gomes et al. 2024, for reviews).
+More specifically, ethical HRM is an earlier strand of sustainable 
+HRM that centers on the ethical issues in HRM, including labor 
+standards and human rights, often discussed as part of CSR 
+(Cooke 2022; Greenwood 2013; Shen and Zhu 2011). Sustainable 
+HRM focuses on the financial, social, and ecological aspects of 
+HRM (Kramar 2014, 2022; Ren et al. 2023). Triple Bottom Line 
+HRM also focuses on financial, social, and ecological aspects 
+of HRM (i.e., profit, people and the planet, Bush  2020), often 
+through CSR reporting or ESG reporting (Voegtlin et al.  2022). 
+Socially responsible HRM emphasizes the social responsibility 
+of firms through HRM policies and practices; its argument is 
+a bit similar to that of ethical HRM (Shen and Benson  2016). 
+The CSR- HRM line strand of research examines how HRM can 
+contribute to CSR as well as how firms can assume social re -
+sponsibility through ethical HRM practices (Jamali et al.  2015; 
+Voegtlin and Greenwood  2016; Xiao et  al.  2020). Green HRM 
+examines how particular types of HRM practices can help elicit 
+employees' behavior to address environmental concerns, thus enhancing firms' environmental performance (Chams and García- 
+Blandón  2019; Renwick et  al.  2016). Human- centered HRM, 
+unpinned by the notion of sustainability, is a relatively more re -
+cent notion that puts the emphasis on employees through investing in them to develop their skills and employability, respecting 
+their rights and dignity at work, enhancing equity and fairness 
+through employee voice and empowerment, and caring for 
+employees' well- being through employee- well- being- oriented 
+HRM practices and assistance programs (Cooke et  al.  2022; 
+Cooke and Rogovsky  2023). The common good HRM is an im -
+portant recent development of the sustainable HRM field intro -
+duced by Aust et al. (2020). It takes a holistic view of balancing 
+the needs of people, planet, and prosperity, which are essential 
+for sustainable development. Compared with other strands of 
+sustainable HRM, common good HRM places even more em -
+phasis on society, so much so that Aust et al. (2020) argue that an 
+outside- in approach should be adopted (see Section 4 for further 
+discussion).
+Broadly speaking, sustainable HRM research exhibits the fol -
+lowing characteristics:
+• Value- based and society- oriented;
+• Phenomenon- oriented and ideology/value- driven;
+• A broader set of stakeholders than strategic HRM; and
+• Moral case + business case.
+Underpinning the notion of sustainable HRM, especially the 
+common good HRM strand, is the inclusion of a broad range 
+of stakeholders and the adoption of a pluralistic approach that 
+emphasizes mutual gains, which are the roots of personnel 
+management and employment relations that influenced earlier 
+accounts of HRM (Boxall  2021; Brewster and Brookes  2024). 
+But it goes beyond the pluralistic approach and accentuates 
+the obligations of firms to their stakeholders. Despite this, 
+existing research on sustainable HRM often slips into a busi -
+ness case argument in similar ways to earlier research on 
+high- performance work practices. For example, Dixon- Fowler 
+et al. (2020) argue that organizations adopting sustainability- 
+based HRM strategies and practices send an important signal 
+to employees that the organizations for which they work care, 
+thus invoking ideology- infused psychological contracts that 
+engender employee commitment, citizenship behavior, and 
+job satisfaction, and maintain the organization's public image 
+and reputation.
+The orientation toward the business case for sustainable HRM 
+research can be traced through the conceptualization of the 
+human aspect of organizational assets, which has been primar -
+ily based on financial terms or the ability to translate these capital and resources into financial wealth, such as human capital, 
+human resources, talent, and social capital, and how these as -
+sets can be acquired, developed, utilized, and retained to maxi -
+mize business investment returns. Much less attention has been 
+paid to the health and wellbeing of the workforce as a critical 
+asset for the organization and society (e.g., Bartram et al.  2024; 
+De Cieri and Lazarova  2021). It was not until recent years that 
+HRM research started to focus on the role of HRM in improving 
+employees' well- being (e.g., Cooper et al.  2019; Guest  2017; Ho 
+and Kuvaas  2020; Li et al.  2024). Employee health and wellbe -
+ing are critical assets or wealth for organizations and society, 
+which may be grown or depleted. A common good approach to 
+sustainable HRM emphasizes both employees' well- being and 
+performance (Lu et al. 2023).
+
+[[page 5]]
+1385
+3.3 | Sustainable HRM Research: State of the Art
+Interest in sustainable HRM research has surged since the mid- 
+2010s. Existing studies of sustainability- HRM cover a wide 
+range of research designs, ranging from studying a comprehen -
+sive set of sustainable HRM practices (e.g., Lee  2019) to specific 
+aspects of sustainable HRM practices and effects, or certain 
+HRM practices and implications for sustainable HRM, sustain -
+able workforce/sustainable development of HR, and sustainable 
+workplace. The majority of sustainable (esp. green) HRM stud -
+ies are positivist and normative, with specific presumptions and 
+are concerned with mapping how sustainable HRM practices 
+should work given certain conditions. These scholarly enqui -
+ries mainly follow a chain of HRM practices → employee cognitive understanding → attitudinal change → employee behavior 
+→ outcomes (e.g., Usman et  al.  2023; Zhao et  al.  2021; Zhao 
+et al. 2022), as illustrated in Figure 2.
+Extant sustainable HRM literature tends to examine the following issues:
+• Why (motivation for adopting sustainable HRM, values- 
+based), such as institutional pressure, legitimacy, repu -
+tation, better governance, competitive advantage (e.g., 
+Albareda and Sison 2020; Girschik 2020);
+• How (a normative approach with an external focus), such 
+as CSR reporting, ESG reporting, supply chain monitor -
+ing, and so on (e.g., Reinecke and Donaghey 2021; Voegtlin 
+et al. 2022);
+• How (a normative approach with a focus on benefits for 
+firms), focusing on organizational practices such as leader -
+ship and sustainable HRM practices to shape behavior (e.g., 
+Hu et al. 2024; Pham et al. 2023; Zhao et al. 2021);
+• How (preventive, remedial actions with a focus on em -
+ployee wellbeing), focusing on employee health and well- 
+being, such as well- being- oriented HRM practices (e.g., Lu 
+et al. 2023);
+• So what (assumed outcomes/effects)—often focusing on 
+positive relationships and, therefore, a business case (e.g., 
+Lopez- Cabrales and Valle- Cabrera 2020).
+There is a tendency for existing research to emphasize the 
+beneficial outcomes of implementing sustainable HRM (i.e., a 
+business case). As Matthews et al. ( 2018) observed, although 
+the primary aim of adopting green HRM practices is to ad -
+dress environmental issues, findings suggest economic and 
+organizational benefits. Karman  ( 2020) observed that sus -
+tainable HRM research has focused primarily on outcomes, 
+albeit using different dimensions and at different levels, and 
+that there is scope for extending sustainable HRM research 
+that links to organizational values to measure the strength of 
+the sustainable HRM system. However, do the findings of the 
+studies reflect or capture the realities in organizations? For 
+example, Kulik  ( 2022) warns that gender diversity research 
+should not over- promote the business case because it would 
+mislead business managers into thinking that adopting gen -
+der diversity practices will yield financial benefits, while the 
+opposite may be true. Instead, a moral case is essential to 
+promote sustainable HRM. Developing organization leaders' 
+sustainability consciousness may be an effective way to help 
+promote organizational sustainable behavior, as was found in 
+Hu et al.'s (2024) study of green HRM.
+It is important to note that not all categories of sustainable HRM 
+offer the same incentives or pressure. For example, the incentive 
+for implementing green HRM may be heavier than that for im -
+plementing diversity and inclusion initiatives in China because 
+of the government's strategic drive to address the climate change 
+issue, whereas implementing diversity and inclusion initiatives 
+may meet with much stronger cultural resistance in workplaces.
+Few studies examine the dark side of sustainable HRM (e.g., 
+the negative impact of extra- role green behavior on employ -
+ees by depleting their job resources) or how sustainable HRM 
+can be adopted to reduce harm to employees. For example, 
+Mariappanadar and Aust (2017) examined the social harm of 
+overwork and work recovery experience and suggested that 
+sustainable HRM may be introduced to mitigate harm (see 
+also Mariappanadar  2024). De Prins et  al.  ( 2020) study is 
+one of the few that investigated how revitalizing social dia -
+logue at workplaces and promoting a cooperative industrial 
+relations climate and sustainable HRM practices can help re -
+duce employee harm. Similarly, more research efforts should 
+FIGURE 2 | Examples of conceptual models of sustainable HRM studies. Some examples of moderators have also been used as mediators in 
+different studies. Source: Developed by the author.
+
+[[page 6]]
+1386 Human Resource Management, 2025
+be extended to examining poor HRM practices that are de -
+liberately adopted by firms and how firms can get away with 
+them. For example, Crane  ( 2013, 49) drew our attention to 
+modern slavery as a management practice and presented a 
+theoretical model explaining “how these microorganization- 
+level capabilities enable enterprises that deploy slavery to take 
+advantage of the macroinstitutional conditions that permit 
+the practice to flourish in the face of widespread illegality 
+and illegitimacy.” There is still much to be researched on the 
+practice and prevention of modern slavery to promote CSR 
+and sustainable development (Michailova et al. 2020; Stringer 
+and Michailova  2018). In other words, we need to do HRM 
+research that seeks to add value as well as HRM research that 
+mitigates harm.
+Although sustainable HRM research has been criticized for 
+the lack of theorization, attempts are being made to improve 
+its conceptual and theoretical rigor. Such efforts, notably pos -
+itivist studies, primarily connect the discussion of sustainable 
+HRM with existing HRM theories (e.g., HR content, process, 
+perception, and strength) and OB theories. Notably, researchers 
+have called for a contingency approach to advancing sustainable 
+HRM research and practice. For example, Lopez- Cabrales and 
+Valle- Cabrera  (2020, 1) suggest that to use the Triple Bottom 
+Line as drivers to improve competitiveness, firms should adopt 
+specific systems of HRM practices in light of “the type of em -
+ployment relationship and sustainable HRM strategy” they 
+pursue.
+Following the trajectory of HRM research, sustainable HRM research has drawn on a wide range of theories, as illustrated in 
+Table 1.
+The focus is on how firms can adopt sustainable HRM prac -
+tices to yield positive outcomes for employees and organiza -
+tions. They primarily focus on inputs, processes, and intended 
+desirable outcomes by mobilizing theories from resource (e.g., 
+resource- based view), relationship (social exchange theory), and 
+managerial functions (e.g., person- organization fit) perspec -
+tives. By contrast, there is limited attention to a critical perspective and the dark side of sustainable HRM, with some exceptions 
+(e.g., Albareda and Sison  2020; Brewster and Brookes  2024). 
+Similarly, by being preoccupied with searching for solutions, 
+existing studies tend to underplay or ignore workplace tensions 
+and conflicts, as well as tensions among some HRM practices. 
+For example, tension may exist between equality, diversity, and 
+inclusion (EDI) and the common good aspiration, as not all 
+employees share the same values, a point we will return to in 
+Section 5.
+3.4 | Summary
+In summary, sustainable HRM is not a new discourse or ap -
+proach that replaces strategic HRM. Instead, sustainable HRM 
+and strategic HRM are different strands of HRM research with 
+some commonalities and overlaps and are part of the eco- system 
+of HRM research. Intellectually, sustainable HRM research 
+builds on existing strategic HRM theories, conceptual models, 
+and methods and, thus, suffers from theoretical and method -
+ological limitations similar to those identified in strategic HRM 
+research (see Guest 2024 for a review of HRM theories and how 
+to strengthen the links between HRM research, practices, and 
+outcomes).
+Morally, the core argument of sustainable HRM is not a fun -
+damental departure from existing strategic HRM arguments 
+but an extension. The shift from strategic HRM to sustainable 
+HRM represents a shift from an employee- firm- stakeholder 
+(but often shareholder) orientation to a firm- employee- society 
+orientation and from an economic value orientation to a 
+multiple- value orientation. Adopting sustainable HRM prac -
+tices, especially common good HRM practices, means adopt -
+ing HRM practices that are job- resource enriching rather than 
+resource- depleting for employees (e.g., Li et al.  2024). These 
+are necessarily employee- investment- oriented, relational- 
+oriented (Bannya et  al.  2023), and collaborative, accentuat -
+ing the social value of HRM that may be more likely to exist 
+in cooperatives and non- profit organizations (e.g., Ridder 
+TABLE 1 | Examples of theories used in sustainable HRM research.
+HR orientation Examples of theories
+HR input- oriented Resource- based view (RBV), 
+social RBV (shared value), 
+knowledge- based theory 
+(capability), human capital 
+theory, competence- based 
+perspective, ergonomics of 
+workforce sustainability 
+(i.e., working conditions 
+and health from an RBV)
+Stakeholder- oriented Institutional theory, 
+stakeholder theory, 
+upper- echelons theory, 
+agency theory
+Process- oriented Social relationship, 
+institutional 
+entrepreneurship
+HR outcome- oriented HRM system strength, 
+organizational value
+Process and 
+outcome- oriented
+Social practice theory (e.g., 
+employees as consumers), 
+social exchange theory 
+(attitude- based), social 
+justice, ethics (e.g., the effect 
+of ethical leadership on 
+employees' environmental 
+and charitable behavior)
+Perceived 
+cause- consequence- oriented
+Attribution theory
+HRM/organizational 
+behavior (OB)- oriented
+Ability- motivation- 
+opportunity (AMO), 
+contingency theory, person- 
+organizational fit theory, 
+job demands- resources, 
+conservation of resources
+Source: Developed by the author.
+
+[[page 7]]
+1387
+et  al.  2012). In fact, businesses in cooperative mode have a 
+long tradition of adopting a common good perspective through 
+the co- creation of values (Cabral et  al.  2019; Paranque and 
+Willmott 2014). Nonetheless, the growing interest in sustain -
+able HRM research signals the much- needed response to calls 
+for phenomenon- based research to develop theories (Fisher 
+et al. 2021) and to make management research relevant to so -
+ciety (Doh et al. 2023).
+4 | Common Good HRM as the Way Forward? 
+Challenges and Opportunities
+So, as the new variant of sustainable HRM, is common good 
+HRM the way forward? In this section, I discuss the core ar -
+guments of common good HRM, challenges to adopting it in 
+practice, the driving force for common good as an ideological 
+pursuit, and a practical need.
+4.1 | Common Good HRM: Core Arguments
+Common good HRM represents a deliberate shift from a profit- 
+centered and short- term success orientation to a human- and 
+environment- centered long- term orientation. This is a strategic 
+approach that emphasizes firms' social responsibility to secure 
+and enhance their legitimacy as the moral license to operate 
+(Dyllick and Muff  2016). Firms are expected to exercise their 
+corporate stewardship in which they serve not only as economic 
+actors but also as critical solution providers to address global 
+challenges and achieve SDGs (Aust et  al.  2024; Kolk and Van 
+Tulder 2010; Sama et al. 2022).
+Common good HRM is grounded in values such as dignity, 
+solidarity, and reciprocity (Aust et al. 2020). Its aim is not only 
+to enhance organizational effectiveness but also to drive pos -
+itive contributions toward societal sustainability issues (Aust 
+et  al.  2024; Lu et  al.  2023; Pham et  al.  2023). It places col -
+lective interests (common good) above the interests of indi -
+vidual firms and is open to non- business objectives such as 
+decent work, workplace democracy, societal fairness, and en -
+vironmental protection (Frémeaux and Michelson  2017). The 
+common good HRM perspective calls for firms to re- define 
+the purpose of HRM by restructuring how resources and 
+competencies can be leveraged to contribute to overcoming 
+sustainability issues and to serve the common good (Dyllick 
+and Muff 2016). It promotes an “outside- in” approach to con -
+figuring HRM practices instead of the “inside- out” approach 
+adopted by strategic HRM (Aust et al.  2020). It is, therefore, 
+collective- , relational- , and process- oriented, prioritizing society and grand societal challenges.
+4.2 | Challenges in Practice
+That organizations should adopt a common good approach to 
+HRM and contribute to achieving SDGs, such as decent work 
+and mitigating climate change, is agreed upon; but how we get 
+there, by whom, and who will benefit more are heatedly debated 
+at all levels. Aspirational as it is, configuring and implementing 
+common good HRM practices is by no means a straightforward 
+endeavor. The world and workplaces are increasingly divided, 
+making goals challenging to share (e.g., what is a common good, 
+for whom, by whom). The purpose of the firm and other stake -
+holders is important if we are to understand the feasibility of 
+adopting the common good. For companies focusing on share -
+holders' short- term return on investment, it will be difficult to 
+embed the notion of sustainability. However, although ESG has 
+been criticized as being mainly used by firms as a corporate re -
+porting exercise rather than for making real improvements, ESG 
+may put institutional pressure on firms operating in the global 
+value chain, as they need to respond to global regulatory pres -
+sure. Key questions need to be addressed: Where is the pressure 
+or incentive for stakeholders to unify for the common good? 
+Where is the pressure or incentive for firms to adopt common 
+good HRM? Will employees' job resources be depleted if they are 
+required to carry out additional tasks to meet environmental requirements? There may be tensions between diversity/inclusion 
+and the common- good aspiration—collective identity and iden -
+tification are difficult to achieve, and resource allocations and 
+power distributions remain uneven. There are conflicting interests among stakeholders locally and globally—common good 
+HRM is value- laden and can be approached and understood in 
+different ways by different stakeholders in different settings.
+4.3 | Common Good HRM: A Scholarly Ideological 
+Pursuit
+Common good HRM is necessarily an ideological pursuit un -
+derpinned by collectivist and altruistic values. Its practicality 
+needs to be understood through an economic and political lens. 
+In some way, strategic HRM vs. sustainable (socially responsi -
+ble) HRM research (and practice) reflects the right- wing (profit) 
+versus center- left wing (human rights and social justice) stand -
+point; both are seeking mobilization and legitimacy through 
+research activism. There are tensions between the two camps 
+(i.e., strategic HRM and sustainable HRM) in terms of theory- 
+based versus values- based HRM research and scholarship–
+critics suggest that the latter has yet to resolve scientific issues 
+such as definitions, constructs, and theories (e.g., Brewster and 
+Brookes 2024). Common good HRM presumes the recognition 
+of shared values, and conflicts among stakeholders are under -
+played in research. And as noted earlier, there is a tendency for 
+sustainable HRM research to slip into the business case uncrit -
+ically, a tendency that is shared with strategic HRM research 
+(e.g., Matthews et al.  2018). Empirical studies of common good 
+HRM are only emerging, and there is a risk for this line of en -
+quiry to fall into the same business case argument uncritically.
+4.4 | Common Good HRM: The Time Is Right
+Despite the intellectual and practical challenges, the time is 
+right for stakeholders to embrace a common good approach to 
+managing the workforce. In recent years, strike actions have 
+risen and occurred in different parts of the world. These inci -
+dents indicate a failure of the HRM practices adopted by organizations to meet the needs and expectations of the workforce. 
+These adversarial management–labor relationships accentu -
+ate the need for attention to the common good, collaborative 
+HRM and the notion of sustainability. This is because, on the 
+
+[[page 8]]
+1388 Human Resource Management, 2025
+one hand, labor scarcity is spreading—AI can only go so far 
+to help. On the other hand, employment precarity is becom -
+ing the norm, not only for traditional manufacturing workers 
+such as those in the automotive companies, but also in highly 
+specialized skill areas such as air traffic controllers, which 
+jeopardizes the career value of these workers, as they have 
+limited career options outside this field. In some countries 
+such as Australia and the United Kingdom, many categories 
+of workers in the public sector or those providing public ser -
+vices (e.g., police force, airport workers, civil servants, doc -
+tors and passport office staff) have opted to go on strikes in 
+strong protest about their employment terms and conditions 
+(9News 2024; Sky News 2023). Sustainable HRM needs a sustainable business to support it and vice versa.
+In short, a common good approach to managing the workforce 
+is beneficial because industrial relations institutions matter, 
+and so does the role of the state. A collaborative and pluralistic 
+approach that acknowledges multiple interests and a construc -
+tive way to resolve workplace issues brings benefits. There are 
+shared interests because good jobs and a healthy workforce im -
+prove productivity, which will enhance shareholder value and 
+societal wellbeing.
+5 | Making Common Good HRM Work: 
+Implications for Research and Researchers
+So, what can we do to advance common good HRM research to 
+develop knowledge and insights with practical relevance? In this 
+section, I discuss five related aspects researchers may consider. 
+These include intellectual lenses, scope, epistemology, theorization, and methods.
+5.1 | Intellectual Lenses—A Pluralistic Approach
+Common good HRM advocates for an outside- in approach and 
+stresses the balance of economic, social, and ecological interests, 
+involving different stakeholders with different levels of resources 
+and power. Structural issues need to be addressed beyond the 
+advocacy of common good HRM, including institutional, social, 
+and organizational structures and the distribution of resources, 
+power, and benefits within these structures (see also Vincent 
+et al. 2020 for an argument for theorizing HRM from a political 
+economy perspective). This suggests that a pluralist approach 
+will be a fruitful one, which complements and extends the cur -
+rent predominance of micro- level positivist OB- HRM studies. It 
+is important to note that there is a stream of HRM scholarship, 
+especially earlier studies, that adopts a pluralistic perspective, 
+although it has been largely neglected in current HRM research 
+(Beer et al. 2015). Boxall (2021) argues that a pluralistic and mutual perspective is necessary for HRM to have an impact on so -
+cietal wellbeing.
+Furthermore, perspectives and arguments from industrial rela -
+tions and critical management studies (CMS) may offer more explanatory power to yield nuanced insights. Common good HRM 
+research can borrow the analytical framework from the indus -
+trial relations field, in which formal and informal institutional 
+actors, processes through which industrial relations are gov -
+erned, and the outcomes of these processes are the three main 
+components (Felli 2014; Heery 2016). With the focus on societal 
+concerns, a common good approach to HRM necessitates the 
+broadening of stakeholders beyond those traditionally covered 
+in strategic HRM research to include political institutions (e.g., 
+the state), and the broadening of the role of existing institutional 
+actors such as the trade union (e.g., Felli  2014). Institutional 
+actors, established or emerging, have the potential to shape in -
+stitutions and their functioning, promote certain social causes, 
+such as climate change action (Felli  2014), and push for policy 
+reform beneficial to the workforce, such as vocational training 
+policy reform as found in Germany (Busemeyer 2012), and wage 
+regulations reform in the United States (Howell 2021). However, 
+the potential roles of these actors are contingent upon the socio- 
+economic and political settings and national institutional con -
+ditions in which they operate and, relatedly, their space, power, 
+and resources for operation.
+Similarly, the CMS perspective can inform common good HRM 
+research by examining how firms operate within the broader 
+societal contexts and the respective roles of stakeholders. In a 
+critique of organizational studies from the sustainability per -
+spective, Delbridge et al. (2024, 7) argue for an “organizing perspective,” which
+Is particularly sensitive to (1) a variety of forms 
+and practices of sustainable organizing in different 
+societal spheres and on different levels, (2) the social 
+institutions, logics and value systems in which these 
+forms and practices are embedded, (3) the power 
+and politics of promoting (or blocking) sustainable 
+organization, and (4) the ways in which work, voice, 
+participation, and inclusion are organized and 
+contribute to developing societal capabilities.
+Delbridge et al. (2024, 7) put forward four key themes that are 
+critical in sustainability research: “sustainability requires social 
+justice; connecting local and global scale shifts; democratizing 
+governance; and acting collectively.”
+There has been a long tradition in industrial relations and CMS 
+that recognizes shared and competing interests between em -
+ployers and workers and, therefore, “creating scope for cooper -
+ation and conflict at work” (Ackers  2014; Yu and Pekarek 2023, 
+1253). For example, De Prins et  al.'s (2020) study in Belgium 
+shows that adopting a cooperative industrial relations climate 
+through social dialogue and sustainable HRM practices can re -
+duce employee harm.
+Achieving the common good requires shared governance 
+across stakeholders, some much more powerful and involved 
+than others (e.g., Emmenegger and Seitzl  2020); this port -
+folio of stakeholders goes beyond the organizations identi -
+fied in Snell et al.'s ( 2023) HR ecosystem model. This means 
+that we need to understand the enduring role of class (polit -
+ical and social) in shaping inequality and exclusion (Guerci 
+et al. 2022). As Guerci et al. (2022) suggest, “sustainable HRM 
+research could explore if social class affects whether certain 
+
+[[page 9]]
+1389
+HRM practices become more prominent than others, with 
+differentiated effects on attitudes and behavior.” Reinecke 
+and Donaghey (2021, 14) put forward the concept of “worker- 
+driven supply chain governance” to examine how decent work 
+may be promoted through democratic worker participation 
+in the global supply chain. In short, we should ask for more 
+political- and sociological- oriented research questions when 
+conducting research on common good HRM in addition to 
+economic- and psychological- oriented research questions, 
+which have been the dominant approach to HRM research in 
+the last three decades and in many sustainable HRM studies.
+Adopting an outside- in approach to common good HRM also 
+means that we can examine how stakeholders/institutional ac -
+tors such as the state and the educational institutions can play a 
+role in developing a sustainability mindset and skills of the fu -
+ture workforce. Recognizing the important role of the state in the 
+common good HRM and sustainability agenda is crucial if we 
+are to adopt an outside- in approach to common good HRM and 
+broaden the research to different societal contexts and political 
+settings. However, there has been resistance to examining the 
+role of the state in HRM research, especially in political regimes 
+that are very different from the West. The role of the state as a 
+legitimate actor is assumed in industrial relations research but 
+much less so in the HRM field (Martinez Lucio and Stuart 2011; 
+Martínez Lucio and MacKenzie  2017). How the states collab -
+orate with firms to address challenges associated with sus -
+tainability issues for the common good is a highly valid and 
+informative research question, especially in developing country 
+contexts, as the state's role remains essential in the development 
+of the future workforce through education, skill training, em -
+ployment, and organizational strategy and policy (Cooke  2011). 
+Equally, it is worth examining the role of HR professional bodies 
+in developing HR professionals to enable them to play an agency 
+role (Ren and Jackson  2020) in promoting common good HRM 
+through, for example, co- creating HRM systems and practices 
+with stakeholders “to optimize value through collaborative ef -
+forts” (Hewett and Shantz  2021, 1), despite the HR's limited or -
+ganizational power to initiate changes.
+Common good HRM research needs to be based on empirical 
+facts and social phenomena through historical and comparative 
+lenses (Guerci et al. 2022; Wood et al. 2024). Social phenomena 
+are heterogeneous, and this heterogeneity brings variability be -
+tween individuals, firms, and societies. Much of the OB- HRM 
+research has examined individual differences and, to a lesser extent, firm differences; this can be broadened to the societal level 
+and cross- country comparative level. It is through these com -
+parisons that we can identify more precisely the key challenges 
+and opportunities for adopting common good HRM to enhance 
+societal benefits. For example, inequality, a key problem to be 
+tackled in the SDGs, is an outcome of heterogeneity. By developing a deeper understanding of the formation and characteristics 
+of heterogeneity in a specific country, we can develop appropri -
+ate HRM interventions to address workplace inequity. Viewed 
+from this perspective, one of the most important aspects of en -
+gaging in common good HRM research is to embrace empathy, 
+which is to look at problems from other people's perspectives. 
+This means that researchers need to conduct fieldwork on site 
+where possible to experience the research phenomena and to 
+imagine better how these phenomena can be conceptualized 
+and practical solutions conceived. Such an approach is common 
+in sociological studies, critical management studies, and earlier 
+studies in the HRM field.
+5.2 | Scope—Adopting a Global View That Is 
+Sensitive to Diversity, Complexity, and Local 
+Context
+As discussed above, in the effort to promote the common good 
+HRM discourse, existing studies primarily emphasize the 
+shared interests of stakeholders and how adopting common 
+good HRM will help firms enhance their legitimacy, while 
+stakeholder conflicts, causes, and complexity are under -
+played. In reality, stakeholders' interests and roles in sustain -
+able HRM may vary significantly across different institutional 
+and cultural contexts, and so may the engagement and disen -
+gagement of firms with sustainable HRM differ across coun -
+tries (Aust et  al.  2018). The perceived legitimacy of specific 
+stakeholders cannot be taken for granted; some may even en -
+counter violence and aggression from other stakeholders, such 
+as state suppression of trade unions (e.g., Baccaro et al.  2019; 
+Smith 2022) and aggression from peers and customers against 
+the lesbian, gay, black, and transgender (LGBT) employees 
+(e.g., Mills and Owens 2023). Equally, critiques of sustainable 
+HRM research have been primarily about the lack of theori -
+zation and poor measurement rather than illuminating what 
+is theoretically and practically significant. As a new strand of 
+sustainable HRM, common good HRM research should ad -
+dress these limitations in order to advance the field.
+To do so, common good HRM research can benefit from a broader 
+scope to take into account the diversity and complexity of issues 
+related to sustainability and the local context because, as Dau 
+et al. (2022) argue, the grand challenge of sustainability issues 
+takes place in three Cs, that is, context (adopting a local view), 
+connections (with stakeholders), and complexity (different interests of stakeholders). Social influence is critical in shaping peo -
+ple's perceptions and behavior. In some societal contexts, people 
+might be more willing to accept instruction from the authority, 
+whereas, in more liberal societies, people may be less willing to 
+accept policies and initiatives and change their behavior accordingly if they feel that these policies challenge their values and 
+freedom. In some societies, employee care programs and mate -
+rial support may be more effective than workplace democracy in 
+changing workers' behaviors. This also aligns with a paternal -
+istic culture and helps organize and distribute scarce resources 
+more effectively to those in need. For instance, Chinese compa -
+nies tend to adopt a pragmatic approach and focus on material 
+incentives (e.g., improving canteen food quality and working 
+conditions) rather than environmental activism in addressing 
+environmental issues; this has proved to be more effective than 
+restrictive policies (e.g., fining the workers for not meeting environmental targets) on the shop floor (Cooke  2015). Adopting a 
+contextual approach (Aust et al. 2020, 2024), therefore, provides 
+a richer understanding of the local conditions embedded in the 
+institutional and cultural systems, opportunities and challenges 
+in promoting common good HRM and sustainable development. 
+That is, once the human rights principle is established, then 
+what constitutes the social aspect of common good HRM prac -
+tices may be contingent upon the local conditions.
+
+[[page 10]]
+1390 Human Resource Management, 2025
+In terms of complexity, there is a rise of diverse, sometimes 
+even polarized, political views and competing ideologies glob -
+ally, manifested in different ways and underpinned by several 
+factors, including polarization and fragmentation within and 
+across societies, not least as a result of political, ideological, re -
+ligious, and cultural differences, and the intersectional effects 
+of these differences. The rise of populism and nationalism has 
+gone hand- in- hand in recent years as politicians seek to mobi -
+lize support from grassroots citizens who have been disadvan -
+taged by economic globalization (Ciravegna et  al.  2023). The 
+recent pushback and retraditionality vis- à- vis the movement of 
+group- based identity politics is another example of the dynamics 
+of diverse political views and competing ideologies at the global 
+scale. For instance, the politics of the LGBT movement has been 
+observed and discussed, and its expansion into developing countries has been met with strong resistance and pushback (e.g., 
+Bosia et  al.  2020), and even pre- emptive counter mobilization 
+from nation states (Currier and Cruz 2020).
+Diverse political views and competing ideologies manifest themselves not only in the politico- socio- economic space (such as diversity and inclusion in political systems, gender equality and 
+migrant workers) but also in the environmental domain, as the 
+world is challenged by climate change. Environmental and cli -
+mate justice movements have called for fair and more equitable 
+solutions because climate change has had uneven impacts on 
+people in different parts of the world, and climate actions place 
+unequal and disproportionate burdens on different nation states, 
+leading to renewed injustice (Sultana  2022). As such, strategies 
+proposed to privilege green HRM to address the environmen -
+tal aspect of the common good need to have this backdrop in 
+mind when assessing management attitudes and employee 
+behaviors. It has been argued that diverse political views and 
+ideologies can undermine liberal democratic values promoted 
+by Western countries, leading to a shift of power toward non- 
+Western civilizations and a new equilibrium of world power 
+(e.g., Huntington  1996). In short, the rise of diverse political 
+views and competing ideologies, although a global phenomenon, 
+takes various forms and affects different regions and groups of 
+people differently, contingent upon local political, institutional, 
+and cultural traditions and the level of resistance toward the 
+trend of diversity. Global diverse political views and competing 
+ideologies, and the actions associated with them, may contribute 
+to a polycrisis (World Economic Forum 2023; Penner 2023) that 
+will no doubt intensify the challenges of promoting common 
+good HRM and SDGs, especially in the multinational enterprise 
+setting (Wood et al. 2024).
+The global, diverse, and complex nature of promoting sustain -
+ability means that common good HRM research may benefit 
+from adopting an ecosystem approach that extends the current 
+HR ecosystem models (e.g., Roundy and Burke- Smalley  2022; 
+Snell et al.  2023) and goes beyond the inside- out or outside- in 
+approach to examine the issues of concern by taking into ac -
+count the broader systems that shape the opportunities for and 
+barriers to achieving mutual benefits. Again, this is not novel 
+to HRM research, as scholars have long argued the significance 
+of firms' external environment in shaping their HRM strategy, 
+policy, and practice (e.g., Schuler and Jackson  2014). Common 
+good HRM research enables researchers to go back to these in -
+tellectual roots.
+5.3 | Epistemology
+The sustainability literature often carries a prescriptive tone to -
+ward firms' role in sustainable development, as is the case in the 
+emerging common good HRM literature. This approach is in -
+creasingly challenged by scholars from a critical perspective on 
+sustainable development. For example, the notion of the “global 
+south” is contested (Haug  2020), and there have been calls for 
+decolonizing sustainability research to prevent the field from 
+being dominated by Western ideologies and to give developing 
+countries a stronger voice (Krauss et al. 2022).
+Common good HRM implicitly conveys a moral universal -
+ism. However, morality is a complex concept that is histori -
+cally dependent and culturally informed. What is considered 
+moral is anything but universally agreed upon. Morality is 
+underpinned by values and ideologies. According to Rohan 
+and Zanna, “values can be understood as underlying causes 
+for attitudinal and behavioral decisions, and ideologies can 
+be understood in terms of conscious deliberation of values- 
+driven decisions”  ( 2001, 458). Theorization underpinned 
+by one perspective may not hold universally. Similarly, an 
+ideology that prevails in one society may not be accepted in 
+another. Kessler (2000) has warned us against the danger of 
+false universalism in the context of globalization. That is, 
+Western- based theories may be unable to capture local prac -
+tices' uniqueness and essence. Each society has its systems, 
+traditions, cultural values, sentiments, narratives and stories. 
+They have their own merits and legitimacies that make society 
+function and malfunction. (Common good) HRM systems are 
+developed based on a particular society's institutional tradi -
+tions and cultural values. In globalizing the notion of common 
+good HRM, researchers should abandon presumptions, be 
+more inclusive of different voices, and listen to stories and lessons from different parts of the world, especially those that are 
+under- researched. For example, researchers may ask: What 
+are the social experiments (e.g., policy initiatives) taking place 
+in different parts of the world in addressing sustainable issues 
+and what is the role of and impact on HRM, and then theorize 
+the findings. As Voegtlin et  al.  ( 2022, 1, original emphasis) 
+contended: Grand societal challenges (GSC) “are value- laden” 
+that can be examined and interpreted in different ways con -
+tingent upon “the value system, worldview, or socialization 
+of the involved actors who interpret GSCs and their signif -
+icance”; and individuals “and social groups use such judge -
+ments to evaluate and construct their view on the nature, 
+implications, and relevance of GSCs.” Further, O'Lear ( 2016, 
+5) cogently argued:
+Despite the richness of social science and humanities 
+work on climate and climate change, the dominant 
+narrative, at least in the economically industrialized 
+parts of the world, is a technoscientific approach 
+that reduces climate to measurable, quantifiable 
+observations about environmental systems. Reliance 
+on grand narratives of mathematical, natural science 
+erase[s] or significantly discount[s] the presence 
+of humans and hide[s] uneven power and social 
+relations rooted in neoliberalism.
+
+[[page 11]]
+1391
+O'Lear  (2016, 4) urged that instead of foreclosing “other ways 
+of understanding human- environment interactions,” it is nec -
+essary to re- politicize climate change and consider “exam -
+ples of alternative narratives and efforts towards equity and 
+transparency.”
+Common good HRM is an integral part of HRM research, and 
+researchers should take advantage of its orientation to expand 
+the epistemology. The majority of positivist studies have ignored 
+or underplayed the influence of societal culture on HRM prac -
+tices and employees' perceptions of them, leading to varied out -
+comes. Common good HRM emphasizes shared interests and 
+beneficial mutual outcomes; this makes relational HRM and 
+collectivism- oriented HRM approaches particularly relevant 
+and adequate for advancing this field.
+Specifically, relational HRM is a sub- field in HRM research 
+which includes the examination of both positive and negative 
+relationships at workplaces, the studies of more than one HRM 
+practice, multi- level analysis (see Bannya et al.  2023 for a com -
+prehensive review), as well as “the relational activities as the HR 
+function's advisory and informative activities toward its internal 
+stakeholders (i.e., line managers, employees, and senior man -
+agers) to help the stakeholders meet their goals and needs” (Jo 
+et al. 2024, 5). Given the significance of stakeholder involvement 
+in common good HRM, relational HRM will play an important 
+role in informing the research and advancing this field.
+Collectivism advocates organizations and employees to build 
+harmonious interpersonal relationships, and individuals tend to 
+rely on groups to complete work. According to Chen et al. (2016), 
+collectivism- oriented HRM practices refer to the integration of 
+collectivist values into the organization's HRM practices. It is an 
+HRM model with characteristics of local contexts. Collectivism- 
+oriented HRM practices are team- based; they focus on the 
+common interests of the entire organization or team, allowing 
+members of the same team to form a more consistent percep -
+tion of the organization's policies, which are reflected in their 
+cognition, attitudes, emotions, and behaviors in teamwork. In 
+addition, team members guided by collectivist values pay more 
+attention to shared goals, which has been proven to effectively 
+increase the number of creative ideas generated in the team 
+(Chen et al. 2016). Compared with the Western- originated high- 
+performance work systems, collectivism- oriented HRM pays 
+more attention to embedding societal culture and values into 
+HRM practices. As Su (2010) observed, Chinese culture and values have weakened the application and effect of the American 
+high- involvement work system in China to a certain extent. The 
+high- involvement work system emphasizes work decentraliza -
+tion and employee participation, which matches the Western 
+democratic and participatory culture. By contrast, Oriental cul -
+ture emphasizes hierarchy, power distance, and group harmony, 
+so it is more suitable to adopt collectivism- oriented HRM practices to ensure that the organization's HRM practices are con -
+sistent with the culture, thereby promoting the organization's 
+various management tasks and providing a good development 
+environment and cultural atmosphere for the organization.
+Many developing countries have a collectivist culture. 
+Collectivist culture is likely to be prevalent in organizations 
+in collectivist societies. So, what are the HRM practices that 
+match collectivist culture and values? How do they differ from 
+other types of HRM practices? Can collectivism- oriented HRM 
+practices enhance sustainability? Research can examine how 
+collectivism- oriented HRM may share similar features and 
+display distinct characteristics across collectivist societies and 
+uncover regional- specific stories. Comparative studies can also 
+examine how these features may resonate or not in developed 
+countries with strong socialist values and/or consensual cul -
+tures. In other words, ideological divides are not necessarily 
+based on the level of economic development, but within and 
+across societies. Similarly, what is the role of religious values 
+in influencing sustainable HRM practices and work behav -
+iors? How can these values be conceptualized to develop value- 
+attitude- behavior theories (e.g., Ab. Wahab 2017)?
+Common good HRM research needs to be sensitive to the growing societal tensions that are caused by the polycrisis. According 
+to the 2023 Edelman Trust Barometer Global Report, which 
+surveyed 32,000 respondents from 28 countries (Edelman Trust 
+Barometer 2023), the world is increasingly divided, with some 
+countries becoming more polarized than others (e.g., Argentina, 
+the United States, South Africa, Spain, and Sweden). The report 
+also suggests that wealth disparity, the media, and government 
+leaders have been the main driving forces for the polarization 
+(Edelman Trust Barometer  2023). These developments reflect 
+the increasingly complex, uncertain, ambiguous, and rapidly 
+changing political and economic contexts for business organizations. Sustainable development is a non- linear process requiring 
+all actors to persist, be resilient, develop innovative and creative 
+solutions, collaborate with partners from other sectors and institutions, and be hopeful as well as willing and able to overcome 
+tensions and complexity in managing this huge transition.
+5.4 | Theorization
+The common good HRM approach does not reject the legitimacy 
+of business interest as it does in Marxist theory (Kaufman 1993; 
+see also Doellgast et al. 2021). Rather, it calls for a better balance 
+by taking into account stakeholders' interests and prioritizing 
+collective interests and societal benefits instead of business in -
+terests and benefits (Aust et al. 2020, 2024). This requires strong 
+institutions to counterbalance capitalist power. There have been 
+outcries about the weakening of formal industrial relations in -
+stitutions (e.g., Baccaro and Howell  2011; Doellgast et al. 2021). 
+This has not only given space for managers to shape HRM practices to serve the business/shareholder interest but has also cre -
+ated opportunities for other stakeholders and academic activism 
+to place demands on firms to act in a socially responsible way 
+by taking into account the common good of society as the li -
+cense to operate (e.g., through PRME as discussed in Section 2). 
+We should, of course, not be naïve about the (limited) strengths 
+of these alternative, emerging forms of institutional activism as 
+equivalent counterforces of business power and managerial prerogative. Instead, this opens up an opportunity for new ways of 
+theorizing common good HRM through the combined lens of 
+multiple theories, such as stakeholder theory, legitimacy theory, 
+cultural perspective, and eco- system theory, as illustrated below.
+First, there can be a much stronger emphasis on the role of stakeholders, as well as a broadened category of them beyond the 
+
+[[page 12]]
+1392 Human Resource Management, 2025
+usual focal ones in common good HRM research. This will have 
+the potential to extend stakeholder theory in conjunction with 
+other theories. For example, central to stakeholder theory are 
+three “relationship attributes: power, legitimacy, and urgency” 
+(Mitchell et al. 1997, 853), in which urgency is defined as the “degree to which stakeholder claims call for immediate attention” 
+(Mitchell et al. 1997, 869). Power, dependence, and reciprocity in 
+relationships are critical aspects of stakeholder theory, and eight 
+typologies can be created according to the number of attributes 
+present, namely dormant stakeholder, discretionary stakeholder, 
+demanding stakeholder, dominant stakeholder, dangerous 
+stakeholder, dependent stakeholder, definitive stakeholder, and 
+nonstakeholder (Mitchell et al. 1997). For firms to embrace common good HRM, there should be stakeholders who have power 
+and influence over the firms to counterbalance the dominance 
+of firms in stakeholder relationships. These stakeholders could 
+be, for example, the trade union, the local government, the local 
+community, or religious organizations, depending on the local 
+context in which the firm operates.
+Second, related to stakeholder theory and stakeholder actions 
+is legitimacy theory. Legitimacy is “a generalized perception or 
+assumption that the actions of an entity are desirable, proper, 
+or appropriate within some socially constructed system of 
+norms, values, beliefs, and definitions” (Suchman  1995, 574; 
+see also Suddaby et  al.  2017). It is a subjective concept “that 
+involves consciousness and awareness” and legitimation is a 
+“process whereby legitimacy is acquired” (Zhong  1996, 204). 
+What constitutes “legitimacy” needs to be understood in spe -
+cific societal contexts (McNulty  1975; Tyler  2006) and legiti -
+mation is a dynamic social process. Moreover, Suchman ( 1995, 
+571) categorizes three main types of legitimacy: “pragmatic, 
+based on audience self- interest; moral, based on normative ap -
+proval; and cognitive, based on comprehensibility and taken- 
+for- grantedness.” Existing research on sustainable HRM has 
+tended to use the concept of legitimacy in an undifferentiated/
+simplistic manner without looking into the types of legitimacy 
+specific stakeholders may pursue and espouse—the two are not 
+necessarily aligned, resulting in greenwashing (Du  2015) and 
+sustainability washing (Greenland et al.  2023). Common good 
+HRM research should be aware of these limitations and adopt 
+a more nuanced approach to examining the types of legitimacy 
+stakeholders adopt, why and to what effect in addressing sus -
+tainable issues.
+Mitchell et  al.  (1997) advocated a social constructivist episte -
+mology because the three attributes (i.e., power, legitimacy, and 
+urgency) they identified are based on how stakeholders perceive 
+and interact. Common good HRM research can exemplify this 
+approach by examining in depth the motives of firms to adopt 
+sustainable HRM practices to gain legitimacy with various 
+stakeholders, including employees, and what consequences this 
+may have (e.g., depletion of employees' resources when they 
+are asked to take on voluntary green behavior). Common good 
+HRM research can also examine how different types of legit -
+imacy that firms seek may affect their choices and resource 
+allocations in pursuing different aspects of the common good 
+(economic, ecological, and social) to reveal demands on and 
+gains for different stakeholders. For instance, why do firms pri -
+oritize certain aspects of the common good over and above oth -
+ers (e.g., employee green behavior vs. good labor standards and 
+equitable employment outcomes)? How do these pursuits shape 
+their corporate sustainability actions and HRM practices? How 
+can stakeholder pressure be mobilized to address the imbalance? 
+More critically, how do stakeholders (e.g., managers, employees, 
+and external stakeholders) move into the sustainability space to 
+gain legitimacy and enhance their careers and vested interests 
+through creative negotiation and engagement? More and more 
+companies have created designated managerial positions for 
+CSR, for climate strategy, and more recently sustainability, for 
+example. Will these roles lead to enhanced common good? What 
+may be the key factors for success?
+Third, adopting an epistemologically inclusive approach to common good HRM research enables researchers to engage with 
+theorization from phenomenon- based evidence underpinned 
+by the acceptance of the legitimacy of multiple values, that is, 
+values- based instead of value- based. This calls for researchers to 
+be aware of, and even receptive to, multiple societal values, in -
+cluding those they may not be familiar with or identify with. This 
+also signals a shift from individualistic to collectivist/shared values and solidarity (Frémeaux et al. 2023), as noted earlier. While 
+collectivism is more likely to be found in developing countries, 
+it may also exist in welfare states. Future research can inves -
+tigate different forms of collectivism across societies and how 
+these inform common good HRM. For example, the prevailing 
+collectivist culture in Asian societies emphasizes hierarchy, 
+power distance, and group harmony; the role of the state may be 
+more effective in addressing societal issues in these contexts. In 
+other words, how can we reimagine the role of collectivism and 
+collaboration in HRM? Relatedly, how can scholarship in rela -
+tional HRM (Bannya et al. 2023; Jo et al. 2024; Soltis et al. 2023) 
+and social resource management (Soltis et al. 2018) inform common good HRM research and be extended? Building on existing 
+scholarship in HRM research and extending it is an important 
+undertaking for any strand of HRM research, including com -
+mon good HRM.
+Fourth, for common good HRM practices to be effective, they 
+need to be an integral part of the firm's HRM system. This is 
+because, as some nations believe, “one cannot understand the 
+part without understanding the whole” (Burgelman  2011, 599). 
+Here, Snell et al.'s (2023) argument about an ecosystem approach 
+lends considerable explanatory power, which can be extended, 
+as discussed earlier, with an enriched portfolio of stakeholders, 
+intellectual perspectives, and epistemological lenses. By investigating how firms may embed common good HRM into their HR 
+ecosystem, research can shed light on effective processes and 
+mechanisms that will contribute to sustainability goals.
+Drawing the four theoretical perspectives (stakeholder theory, 
+legitimacy theory, cultural perspective, and HR ecosystem 
+theory) together, we can investigate how organizations man -
+age their legitimacy with the stakeholders by aligning their 
+strategy, process, practice, and reputation management with 
+cultural beliefs, values, and established norms (see Figure  3). 
+Girschik  (2020, 775) argues, “companies construct the legiti -
+macy of their involvement by engaging in relational work, that 
+is, by investing efforts in shaping their relations with others and 
+thereby redefining roles and responsibilities.” To acquire, maintain, and enhance their legitimacy, organizations may adopt 
+various strategies, including, for example, maintaining outdated 
+
+[[page 13]]
+1393
+practices, carrying out illegitimate actions “toward the socially 
+desirable goals endorsed by broader constituencies … to obtain 
+endorsement and support from those constituencies” (Elsbach 
+and Sutton  1992, 699), and introducing new practices which 
+may encounter opposition from some stakeholders in order to 
+maintain status quo. To advance our knowledge of how firms 
+manage (i.e., gain, maintain and enhance) their legitimacy 
+through HRM practices, future research can examine: how do 
+firms continue to adopt outdated HRM practices to maintain legitimacy or adopt new ones (e.g., common good HRM) to gain 
+legitimacy? What is the role of values and societal culture in 
+maintaining established practices and creating new ones toward 
+common good? How can common good HRM be embedded in 
+the HR ecosystem research and practice?
+5.5 | Methods
+There has been limited theorization and empirical evidence 
+demonstrating the positive effect of sustainable HRM under -
+pinned by common good values on employee well- being and 
+performance (Lu et al.  2023; Stahl et al.  2020). Existing empirical studies of sustainable HRM and the emerging studies of 
+common good HRM rely heavily on quantitative methods and, 
+to a much lesser extent, case studies for data collection; the lat -
+ter often relied on relatively small sample sizes and were pub -
+lished in lower- ranked journals. Sustainable HRM has been 
+criticized as another management fad that lacks conceptual 
+clarity and construct validity (e.g., Brewster and Brookes  2024). 
+The criticisms leveled against sustainable HRM research and 
+its common good variant resonate with those against strategic 
+HRM research. Such shortcomings need time to be resolved, 
+and criticisms are helpful to encourage researchers to become 
+better at conducting scientifically rigorous research with prac -
+tical values by aligning HRM theories, practices, and outcomes 
+(Guest  2024). In that light, future research on common good 
+HRM should take the opportunity to address these criticisms 
+and advance the field through more robust research design and 
+methodology.
+Researchers can also improve the common good HRM scholar -
+ship by embracing an inductive approach, with more qualitative 
+studies, in- depth case studies, and cross- country comparative 
+studies, and conceptualize from the findings. Common good 
+HRM research is necessarily phenomenon- based and, by de -
+fault, empirically driven, context- rich, and process- oriented. 
+Quantitative and qualitative methodological paradigms both 
+have value and utility, and each fulfills different objectives. 
+More attention should be given to high- quality qualitative re -
+search, as it has been increasingly marginalized in the HRM 
+field. It has been argued that, for sustainable HRM to add value, 
+we need to get the theories and measurements right (Brewster 
+and Brookes  2024). For phenomenon- based topics, theories 
+may derive from research findings, and measurements may 
+differ depending upon contexts, which warrants a level of prag -
+matism based on the context of research, but this is not to be 
+achieved by lowering the scientific rigor of the research. Leidner 
+et al.'s (2019) study of implementing green HRM at workplaces 
+offers a good example of how practice- driven qualitative studies 
+can reveal what is going on at workplaces in implementing sus -
+tainable HRM relevant to the context.
+Future research on common good HRM can make contributions 
+by conducting rigorous case studies and generating theoretical 
+insights from them. The fundamental questions to address are 
+how, why, and so what and then conceptualize findings with -
+out being overly preoccupied with what the construct is, what 
+dimensions should be included, and what can be measured and 
+validated upfront to ascertain associated relationships or causality. In- depth, historical case studies will be insightful in under- 
+researched settings, and findings may resonate with other 
+countries. At the firm level, in- depth case studies can be very 
+useful in unpacking the nuances of HRM practices, processes of 
+implementation, and innovative work behaviors.
+Here, Halme et  al.'s (2024, 36) argument is apt; they contend 
+that the “application of Western methodological conventions 
+to low- income settings may result in decontextualized and dis -
+torted knowledge that does not advance societal betterment.” 
+Halme et al. (2024, 36) proposed the concept of “rigor- within- 
+context” as an alternative to “rigor- by- convention” to reconcile 
+“the seemingly opposing goals of rigorous and contextualized 
+research”; in this approach, “researchers contextualize their re -
+search, even if this means deviating from established conven -
+tions.” Reuber et  al.  ( 2022, 22) also make a similar argument 
+and call for researchers in the international business (IB) field 
+to study a greater diversity of IB phenomena “in order to gener -
+ate theoretical insights about empirical settings that are under- 
+represented in the scholarly IB literature.” Reuber et al.'s (2022) 
+argument is highly relevant for common good HRM research in 
+the multinational enterprise setting.
+Researchers can also expand the research methods by making 
+more effective use of the advantages that big data and artificial 
+intelligence can bring to facilitate our data collection, while 
+being aware of the pitfalls. For instance, understanding how 
+news media frame the concept of sustainability is essential for 
+HRM researchers and practitioners, as this framing inherently 
+FIGURE 3 | Common good HRM research from a multi- theory 
+perspective and diverse epistemological lenses. Source: Developed by 
+the author.
+
+[[page 14]]
+1394 Human Resource Management, 2025
+shapes public perceptions and, consequently, HRM policies 
+and practices, workplace culture, and employee perceptions 
+and behaviors. Media narratives have a profound influence on 
+societal attitudes and behaviors, which firms need to navigate 
+and respond to in order to maintain legitimacy. In other words, 
+common good HRM aiming to contribute to sustainability can -
+not be conceived in the void without taking into account pub -
+lic perceptions and expectations. By systematically analyzing 
+media narratives and portrayals, with an acute awareness of 
+the limitations and biases such views may carry, researchers 
+can provide valuable insights to facilitate firms to develop more 
+informed and effective HRM strategies, policies, and practices. 
+Acknowledging the growing influence of social media in shap -
+ing workplace practices and behaviors in the current polycrisis 
+context will help HR researchers and practitioners develop a better understanding of the evolving workplace dynamics, in part 
+as a result of (growing) societal tensions (I will discuss this fur -
+ther in the next subsection).
+In short, common good HRM offers ample opportunities for re -
+searchers to advance the field through novel ways of theoriz -
+ing informed by different epistemologies, methodologies, and 
+phenomena. As Boxall ( 2021, 834) pointed out, in advancing a 
+pluralist agenda, “we must become better at theoretical integration, at synergising our research methods and at engaging con -
+structively with practitioners and policy makers.” In practical 
+terms, this boils down to three key research questions: (1) What 
+do stakeholders want? (2) How can resources be generated and 
+(re)allocated to maximize societal benefits (i.e., achieving com -
+mon good)? And (3) How can return on investment/benefits be 
+distributed equitably for the common good?
+6 | Discussion: Moving Forward by Building on 
+Existing Scholarship
+Common good HRM promotes sustainability by addressing 
+economic, environmental, and social issues through better gov -
+ernance involving various stakeholders. It is an important way 
+for firms to contribute to the sustainable development agenda. 
+Despite the compelling arguments for sustainable HRM and 
+calls for reimagining business and management purposes for 
+the common good, translating these intellectual aspirations and 
+public discourses into organizational practices is challenging, 
+not least because of the ambiguity and disagreement of how, 
+by whom, and for whom. This paper argues that strategic HRM 
+and sustainable HRM are not mutually exclusive. Much of the 
+sustainable HRM research draws on similar research methods 
+and theories from strategic HRM, and scholars have striven to 
+integrate the two, some subconsciously or implicitly, in order 
+to provide a conceptual framework for analyzing how firms' 
+strategic and sustainability- oriented HRM contributes to their 
+sustainability and competitiveness (cf., Lopez- Cabrales and 
+Valle- Cabrera 2020; Stahl et al.  2020). This approach is some -
+what narrow and does not serve the aims of common good HRM 
+which needs to take into account stakeholder interests and local 
+contexts more fully.
+The shift from strategic HRM toward sustainable HRM is more 
+of a shift in values than in a scientific research approach. By 
+highlighting key characteristics and limitations in existing 
+research in the sustainable HRM field, I argue that common 
+good HRM, as an emerging research strand of sustainable HRM, 
+can build on the vast body of scholarship in HRM research and 
+other cognate fields and advance the field. To facilitate this, I 
+have identified several aspects for future research in terms of 
+intellectual lenses, scope, ideological awareness, theorization, 
+and methods. Arguably, these arguments are not new, but are 
+important for common good HRM research to consider, as this 
+subfield has yet to develop.
+In terms of research approaches and methodologies, existing 
+studies and debates have been preoccupied with constructs, measures, theories, and conceptualization through a positivist lens. 
+An inductive approach may be suitable to allow political, his -
+torical, and local voices to be heard and then theorize based on 
+the findings. There is a false dichotomy of theory- based research 
+(as superior) versus phenomenon- based research (as inferior and 
+atheoretical). Intellectual/academic rigor and social values and 
+relevance to society/practice are not mutually exclusive. Both 
+types of scholarship are needed and can complement, support, 
+and influence each other and converge. Pursuing scholarship 
+excellence does not need to be at the expense of phenomenon- 
+based research addressing societal issues. Similarly, research on 
+sustainability issues needs to be conducted with robust scholar -
+ship to be valid, reliable, credible, and actionable to create so -
+cial impact. Some of the criticisms leveled at sustainable HRM 
+research are not unique to this field, nor should this field of re -
+search be cocooned by a theory- driven approach. Instead, global 
+challenges require local understanding, solutions, and concep -
+tualization based on the phenomenon. Researchers pursuing 
+common good HRM research should have the confidence and 
+open- mindedness to embrace different research approaches and 
+methods to best advance our knowledge.
+In terms of epistemology and theoretical underpinning, com -
+mon good HRM research can benefit from drawing on indus -
+trial relations and international comparative HRM literature to 
+broaden its analytical lens and levels of focus. It can also benefit 
+from a broader range of perspectives, including sociology, crit -
+ical management studies, cultural perspectives, and history. It 
+calls for a re- engagement with the pluralistic approach charac -
+teristic of industrial relations research and the earlier HRM lit -
+erature. The ecosystem of common good HRM research draws 
+nutrition from diverse voices, disciplinary perspectives, conceptual approaches, research methods, and knowledge of local contexts to generate theoretical insights and practical implications.
+In terms of themes and lenses, social sustainability is perhaps 
+the most challenging and, at the same time, the most relevant 
+aspect of sustainability that HRM can contribute to. HRM 
+scholars have highlighted that economic logic prevails at the expense of human needs (Wright  2021) and planet health (Stahl 
+et al. 2020). Common good HRM and, indeed, sustainable HRM 
+research has primarily adopted a soft approach by focusing on 
+how organizations can add value by aligning their HRM prac -
+tices with employees' needs instead of tackling the harder issues 
+of what harms organizations might be doing and how these can 
+be reduced; for example, cross- border crime (Enderwick  2019) 
+and human rights violations (Wettstein et  al.  2019), such as 
+modern slavery (Burmester et al. 2019) and work- based violence 
+(Pariona- Cabrera et  al. 2020). Similarly, conflicting interests 
+
+[[page 15]]
+1395
+among stakeholders locally and globally, competing societal 
+values and ideologies, and competition for resources have been 
+underplayed, and the history of societies, industries, commu -
+nities, and social groups has not been given sufficient research 
+attention.
+This perspective paper contributes to the sustainable HRM 
+scholarship and, more generally, the HRM scholarship by pre -
+senting a critical reflection on the development of the field 
+and suggestions to take the field forward, as summarized in 
+Section 5 and this section. In particular, I argue that the devel -
+opment of common good HRM scholarship can benefit from a 
+broader range of theoretical perspectives, including stakeholder 
+theory, legitimacy theory, cultural perspective, and HR ecosys -
+tem theory. This will move beyond the current preoccupation 
+with economic and organizational behavior perspectives and 
+offer more explanatory power, given the emphasis of common 
+good HRM on the outside- in approach and alignments of stakeholders' interests to achieve the common good. Advancing the 
+sustainable HRM research based on these critical reflections 
+and broadened theoretical engagements will have the prospect 
+of developing new theories and extending existing ones.
+Reflections and suggestions in this perspective paper will also 
+have practical implications for organizations. Firms are under 
+growing pressure to act in a socially responsible way and align 
+their business goals and outcomes with the sustainable devel -
+opment agenda. They need to satisfy a diverse range of stake -
+holders while remaining competitive. Common good HRM can 
+support the business in achieving its financial, social, and eco -
+logical goals. Firms can review their HRM strategy, policy, and 
+practice toward a common good approach. The HR function of 
+the organization should consider how to embed common good 
+HRM as an integral part of their HRM eco- system rather than 
+keeping it as a separate initiative for compliance and organiza -
+tional reputation. This means there will be many challenges, 
+and HR professionals can play an active agency role by engag -
+ing in advocacy and relational activities with internal and ex -
+ternal stakeholders. For multinational enterprises operating in 
+different parts of the world, there are added challenges for their 
+common good HRM strategy, policy, and practice to take into 
+account local contexts and conditions.
+7 | Conclusion
+Perspective papers are stimulating and opinionated pieces for 
+the authors to present criticisms and address controversies of a 
+specific field or topical area they choose to reflect on. They are 
+subjective reflections, representing the authors' personal per -
+spectives, but are at the same time forward- looking and even 
+visionary. In this light, this perspective paper reflects on the 
+development of sustainable HRM scholarship and what it will 
+take to promote its latest strand—common good HRM—re -
+search and practice. Common good HRM is an aspiration and 
+a necessity, which requires collective efforts and coordination 
+from the HRM research community for capability and capacity 
+building. The development of the emerging common good HRM 
+scholarship can benefit from opening up a broader theoretical 
+and methodological umbrella, as well as a more in- depth examination of the agentic role of a diverse range of stakeholders in 
+shaping the sustainability agenda and in configuring and implementing common good HRM practices. Common good HRM research requires a combination of intellectual strength, empathy, 
+humanity, and inclusiveness if it is to contribute to the common 
+good in the global setting.
+Acknowledgments
+This paper was developed from the keynote speech by the author at the 
+5th Human Resource International Conference 2024 of the Academy of 
+Management, held at Otago Business School, University of Otago, New 
+Zealand, on January 10–12, 2024. The author would like to thank the 
+conference organizer for this valuable opportunity. The author takes 
+full responsibility for the views expressed in this paper. Open access 
+publishing facilitated by Monash University, as part of the Wiley - 
+Monash University agreement via the Council of Australian University 
+Librarians.
+Conflicts of Interest
+The author declares no conflicts of interest.
+Data Availability Statement
+The author has nothing to report.
+Endnotes
+ 1 The Principles for Responsible Management Education (PRME) is a 
+United Nations- supported initiative founded in 2007 that aims to raise 
+the profile of sustainability in business and management education 
+through Seven Principles focused on serving society and safeguarding 
+our planet (see: https:// www. unprme. org/ about/ ).

@@ -1,0 +1,819 @@
+[[page 1]]
+Full Length Article
+Humanistic human resource management for digital 
+transformation: Addressing the challenges of AI advancement in 
+the workplace☆
+Binhua Eva Huang a,*,1, Haiying Kang b,1, Elana Zur c, Lindie H. Liang c
+a Faculty of Business and Economics, Algoma University, Canada
+b School of Management, College of Business and Law, Adelaide University, Adelaide, Australia
+c Lazaridis School of Business and Economics, Wilfrid Laurier University, Waterloo, Ontario, Canada
+ARTICLE INFO
+Keywords:
+Digital transformation
+Humanistic HRM
+Dignity
+Well-being
+Social and environmental challenges
+ABSTRACT
+The rise of generative AI, such as ChatGPT, is transforming workplaces, society, and the environment. While these technologies enhance efficiency and competitiveness, they also threaten 
+fundamental aspects of human dignity, such as privacy, autonomy, and fairness, and they pose 
+risks to employee well-being and societal sustainability. Human resource management (HRM) 
+plays a central role in guiding organizations through AI-driven transformations, balancing digital 
+advancement with the protection of human centric values. However, current Sustainable HRM 
+models are insufficient to address the unique challenges posed by generative AI. This paper introduces the Humanistic HRM model, which comprises three dimensions: dignity-facilitating 
+HRM, well-being-enhancing HRM, and common-good-enabling HRM. This model aims to align 
+technological progress with human-centered values, ensuring AI serves humanity rather than 
+undermines it. Our study extends existing HRM theories by proposing a novel framework that 
+integrates individual and societal concerns, with a particular emphasis on sustainability and 
+ethical governance in AI-driven digital transformation. The Humanistic HRM model provides 
+practical insights for organizations to manage technological disruptions responsibly, fostering 
+ethical and future-ready HRM practices.
+1. Introduction
+The rapid development of digital technologies, particularly generative AI associated with the “Fourth Industrial Revolution”, is 
+transforming current and future work in unprecedented ways (Bankins et al., 2022; Chowdhury et al., 2023). Since the release of 
+ChatGPT-style systems in 2023, generative AI has begun to reshape workplace tasks, jobs, and decision processes at scale. While these 
+technologies offer gains in efficiency, innovation, and market competitiveness (Votto et al., 2021), they also introduce heightened 
+volatility, complexity, and ambiguity, resulting in profound human and societal challenges.
+At the individual level, generative AI and related systems can undermine core aspects of human dignity through intensified data 
+☆ This article is part of a Special issue entitled: ‘HRM for the greater good’ published in Human Resource Management Review.
+* Corresponding authors.
+E-mail addresses: eva.huang@algomau.ca (B.E. Huang), kanghy8@hotmail.com (H. Kang), zurx3350@mylaurier.ca (E. Zur), lliang@wlu.ca
+(L.H. Liang). 
+1 The first two authors contributed equally to this paper.
+Contents lists available at ScienceDirect
+Human Resource Management Review
+journal homepage: www.elsevier.com/locate/hrmr
+https://doi.org/10.1016/j.hrmr.2026.101151
+Received 13 December 2024; Received in revised form 14 February 2026; Accepted 16 April 2026 
+Human Resource Management Review 36 (2026) 101151 
+Available online 25 April 2026 
+1053-4822/© 2026 The Authors. Published by Elsevier Inc. This is an open access article under the CC BY license 
+( http://creativecommons.org/licenses/by/4.0/ ). 
+
+[[page 2]]
+collection and the erosion of privacy (Gozum & Flake, 2024), reduced autonomy via opaque automated decision-making (Bankins & 
+Formosa, 2023), and unfair outcomes driven by biased algorithms in hiring and evaluation (Hickok & Maslej, 2023). These systems 
+may undermine well-being by increasing screen time and strain (Moreira et al., 2022), heightening stress and anxiety associated with 
+job insecurity and cognitive overload (Golgeci et al., 2025), and weakening interpersonal connections through increasingly fragmented and mediated forms of collaboration (De Cremer, 2024). At wider societal and environmental levels, AI-driven disruption 
+raises concerns about energy consumption and environmental impacts (Gruetzemacher et al., 2020), as well as the adequacy of existing 
+regulatory and ethical systems (Varma et al., 2023).
+Human resource management (HRM) is central to how organizations adopt and govern generative AI. HRM can facilitate digital 
+transformation and promote more human-centered AI decision-making (Fenwick et al., 2024). It can also mitigate AI-related risks, 
+such as job displacement and workplace inequalities (Varma et al., 2023). However, dominant HRM models, such as high-performance 
+work systems, high-commitment HRM, and high-involvement HRM, are primarily designed to improve organizational performance 
+and do not explicitly address the ethical, social, and environmental challenges of AI-driven change (Aust et al., 2020). Current sustainable HRM approaches (e.g., Socially Responsible HRM, Green HRM, Triple Bottom Line HRM, and Common Good HRM) have 
+broadened the scope of HRM to include social and ecological concerns (Aust et al., 2020; Cooke, 2025). However, technology is 
+generally treated as a contextual backdrop rather than a central and rapidly evolving source of transformation and risk. As a result, 
+these approaches are not well equipped to tackle the challenges arising from digital transformation.
+Given the limitations of existing approaches and the growing complexity of AI-related challenges for employees, organizations, and 
+society, this paper proposes a new HRM model that aligns technological progress with human-centered values and sustainability. In an 
+era shaped by automation and digitalization, humanism must remain at the core of HRM (Cooke et al., 2022). Technology should serve 
+humanity, not the reverse. To this end, we introduce Humanistic HRM in response to AI-driven digital transformation (hereafter 
+“Humanistic HRM”), a system of practices that respect and affirm human dignity, promote individual well-being, and contribute to the 
+common good in response to the challenges of digital transformation.
+We conceptualize Humanistic HRM around three core dimensions that are particularly at risk in AI-facilitated workplaces. First, 
+human dignity refers to the inherent worth of every person and requires that organizations safeguard employees' privacy, autonomy, 
+and fair treatment, rather than treating them as mere inputs into algorithmic systems (Floridi, 2016; Hodson, 2001; Pirson et al., 2023). 
+Second, well-being is understood as a multidimensional construct comprising employees' physical, psychological, and social functioning and health, beyond the absence of illness to include optimal functioning and quality of life (Ryan & Deci, 2001; World Health 
+Organization, 2024). Third, the common good denotes concerns related to social, environmental, and regulatory gaps that are critical 
+to enabling individuals and communities to flourish (Argando˜na, 1998; Cooke, 2025; Mel´e, 2009).
+This paper contributes to HRM theory in two significant ways. First, we extend sustainable HRM literature by proposing a model 
+that explicitly addresses the challenges posed by technological advancement. By placing generative AI and digital transformation at 
+the center, this model identifies AI-related risks and challenges in relation to human dignity, employee well-being, and the common 
+good. Second, we move beyond diagnosis to design by articulating a human-centered roadmap for AI implementation, identifying 
+actionable HRM levers through which organizations can shape the way that AI systems are introduced, governed, and constrained to 
+support more responsible, ethical, and future-ready HR practices.
+2. Theoretical background
+2.1. Why Humanistic HRM?
+Between 2000 and 2010, Strategic Human Resource Management (SHRM) emerged as a central framework for understanding how 
+human resources can help organizations achieve and sustain competitive advantage, heavily informed by the resource-based view 
+(RBV) of the firm (Boxall, 1996; Gerhart & Feng, 2021). The RBV posits that resources which are valuable, rare, inimitable, and non- 
+substitutable can serve as the foundation for long-term competitive advantage (Barney, 1991). In contrast to traditional strategic 
+models that prioritize external market forces (e.g., Porter's Five Forces), the RBV focuses on the internal strengths of a firm, particularly 
+its unique resources, capabilities, and competencies (D'Oria et al., 2021). SHRM complements the RBV by emphasizing the strategic 
+role of human capital and the alignment of HR practices with business strategies to enhance organizational performance (Wright et al., 
+2001). This perspective has changed the role of HR from an administrative function to a strategic partner, emphasizing how HR 
+systems contribute to business performance (Becker & Huselid, 1998; Wright & McMahan, 1992).
+By focusing on creating unique HR systems that are difficult to replicate, organizations can build a workforce that not only adapts to 
+strategic changes but also drives innovation and growth (Boxall, 1996; Wright et al., 2001). This synergy between RBV and HRM 
+underscores the importance of creating HR systems that support dynamic capabilities and foster improved performance, which has 
+been supported by numerous empirical studies. For instance, De Sa´a-P´erez and García-Falc´on (2004) found that strategically coherent 
+HR systems in Spanish savings banks significantly enhanced organizational capabilities and profitability, while Karami et al. (2004)
+highlighted the strategic role of HRM in enhancing firm performance in the British electronic manufacturing industry. Building on 
+these insights, the field has advanced toward developing bundled HRM systems, such as high-performance work systems, high- 
+commitment HRM, and high-involvement HRM, designed to drive superior organizational outcomes and economic gains (Boxall 
+et al., 2019; Cooke, 2025; Guest, 2024). However, these approaches have been criticized for their inability to address societal concerns 
+and ecological challenges (Aust et al., 2020; Lu et al., 2023).
+To tackle this criticism, over the past two decades, there has been increasing attention to HRM models that focus on sustainability, 
+such as Socially Responsible HRM, Green HRM, and Triple Bottom Line HRM. Specifically, Socially Responsible HRM refers to HRM 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+2 
+
+[[page 3]]
+policies and practices that integrate corporate social responsibility (CSR) principles, with a strong focus on the well-being of employees, society, and the environment, while still supporting the organization's goals (Shen & Benson, 2016). Green HRM refers to the 
+integration of environmental management into HRM policies and practices, aiming to promote both sustainable economic and 
+environmental outcomes (Ren et al., 2018). Triple Bottom Line HRM simultaneously aims to address the needs of the business, 
+environment, and society (Aust et al., 2020; Lu et al., 2023). In general, these models prioritize business performance while addressing 
+both economic and environmental goals (Aust et al., 2020; Lu et al., 2023). However, their primary focus on firm profitability makes it 
+difficult for organizations to make meaningful contributions to society and the environment. This is particularly evident in conflicts 
+arising between firms' profits and social or environmental responsibility.
+More recently, Sustainable HRM has broadened its scope by explicitly integrating financial, social, and ecological goals, and 
+adopting a long-term, multi-stakeholder, outside-in perspective (Kramar, 2014, 2022; Ren et al., 2023). Within this stream of research, 
+Common Good HRM represents the most recent variant of sustainable HRM, placing societal and environmental welfare at the center 
+of HRM, and viewing organizations as instruments for addressing broader challenges (Aust et al., 2020). Despite these advances, in the 
+Sustainable HRM literature, technology is typically treated as a peripheral consideration rather than a core and dynamic force 
+reshaping work and organizations. Consequently, existing approaches offer limited guidance for addressing the challenges associated 
+with digital transformation. Moreover, as the impacts of technology advancement increasingly intersect with social and sustainability 
+concerns, and as AI-related challenges facing employees, organizations, and society become more complex, there is an urgent need to 
+develop a new variant of Sustainable HRM that explicitly aligns technological progress with human-centered values and sustainability 
+objectives.
+Humanistic HRM shares core principles with Sustainable HRM, including a long-term orientation, an emphasis on employee well- 
+being, and a multi-stakeholder perspective (Kramar, 2014; Ren et al., 2023). At the same time, it extends this literature, particularly 
+Common Good HRM, in three important ways. First, it makes generative AI and digital transformation a central object of analysis 
+rather than treating technology as a generic contextual factor, systematically examining how AI reshapes risks related to dignity, well- 
+being, and the common good. Second, it treats human dignity as a distinct dimension of HRM, rather than an implicit background 
+value, and operationalizes it through concrete HR practices that protect privacy, autonomy, and fairness in AI-facilitated work. Third, 
+it offers more micro-macro integration by explicitly linking societal aspirations (e.g., environmental sustainability, responsible AI 
+governance) to the everyday experiences and constraints of employees and managers in AI-facilitated workplaces.
+More specifically, Common Good HRM focuses on broader social goals, and aims to address grand challenges such as climate 
+change, poverty, and inequality (Aust et al., 2020; Cooke, 2025). Humanistic HRM, by contrast, focuses on challenges and risks posed 
+by AI and emerging technologies, and examines how HR can help individuals, organizations, and society mitigate these risks. Additionally, Common Good HRM places collective well-being at the center, focusing on how HR practices can contribute to broader 
+societal benefits, whereas Humanistic HRM principally centers on protecting and enhancing the intrinsic human value of individual 
+employees, particularly in AI-driven workplaces, by emphasizing personal dignity, well-being, and care. Furthermore, although 
+Common Good HRM incorporates values such as dignity, it does not clearly specify how dignity is embedded within specific HR 
+policies and practices. In much of this work, dignity appears to be treated primarily as a guiding value and operationalized indirectly 
+Table 1 
+Comparison between common good HRM and humanistic HRM.
+Aspects Common good HRM Humanistic HRM
+Primary purpose Addresses grand societal challenges (e.g., climate change, poverty, 
+inequality) and advance the common good of society.
+Addresses the specific risks and challenges posed by AI and digital 
+transformation for individuals, organizations, and society, ensuring 
+technology serves humans rather than undermines them.
+Center of HRM Places the common good at the center of HR practices; adopts an 
+explicit “outside-in” orientation toward societal and planetary 
+needs.
+Places people at the center of HR practices; focuses on protecting and 
+enhancing human dignity and well-being in AI-facilitated work.
+Main level of focus Emphasizes collective welfare and social justice at the societal level, 
+HR is a lever for wider societal and ecological progress.
+Begins from individual ethics and care (dignity, well-being) and then 
+links these to collective/societal implications.
+Core values Dignity, solidarity, reciprocity, common good, multi-stakeholder. Human dignity, multidimensional well-being, and the common 
+good; explicit person-centered orientation under conditions of AI- 
+driven change.
+Primary context General sustainability and sustainable development goals (SDG) 
+agenda (economic, social, environmental) across issues and 
+industries.
+AI-driven digital transformation (e.g., generative AI, algorithmic 
+decision-making, surveillance, and platform work) as the core 
+context.
+Treatment of 
+dignity
+Recognizes dignity as a value, but typically operationalizes it 
+indirectly via broad HR practices (e.g., fair pay, participation).
+Treats dignity as a distinct and explicit dimension; operationalized 
+via privacy protection, autonomy preservation, and fairness in AI- 
+facilitated HR decisions.
+Dimensions Conceptual focus on the common good; empirical work often adapts 
+ability, motivation, and opportunities (AMO-type) or sustainable 
+HRM scales. Specifically, common good is the overarching 
+normative aim centered on societal and environmental outcomes.
+Specifies three dimensions: 1) dignity-facilitating HRM, 2) well- 
+being-enhancing HRM, and 3) common-good-enabling HRM, each 
+directly tied to AI-related risks. Common good is one explicit 
+dimension (common-good-enabling HRM) that complements dignity 
+and well-being and is tailored to AI's societal, environmental, and 
+regulatory impacts.
+Connection to 
+lived 
+experience
+Focuses mainly on macro-level societal benefits; micro-level 
+implementation issues (e.g., role ambiguity, work intensification, 
+stress) are often underplayed.
+Links macro-level aspiration to micro-level experiences (e.g., 
+technostress, surveillances, job insecurity, workload) of employees 
+and managers in AI-driven workplaces.
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+3 
+
+[[page 4]]
+through broad practices such as fair pay and employee participation (Cooke, 2025). By contrast, dignity is a core principle of humanism and a central dimension of Humanistic HRM. Accordingly, it is treated as a distinct and critical construct and operationalized 
+through concrete practices such as safeguarding privacy, preserving employee autonomy, and ensuring fairness in AI-supported HR 
+decisions. Table 1 summarizes the key differences between Common Good HRM and Humanistic HRM.
+By adopting a clear human-centered perspective, Humanistic HRM offers effective solutions for mitigating the risks and negative 
+impacts of technological advancement on individuals, organizations, and society as a whole. In the following section, we will discuss 
+the historical roots of humanism and humanistic management, and introduce the three key dimensions of Humanistic HRM.
+2.2. The evolution of humanistic management
+2.2.1. Humanism
+The concept of Humanistic HRM is rooted in humanism, which is originally derived from the Latin word Humanitas, meaning “the 
+development of human virtue, in all its approaches, to its fullest extent” (Grudin, 1989, p. 723). The dialogue of humanism has a long 
+history as it is deeply rooted in religious and philosophical ideologies. In the Hellenistic and Roman eras, humanism was considered as 
+“love to the human condition”, which was a desirable virtue (Mel´e, 2003, p. 78). During the Renaissance (14th to 17th centuries), 
+humanistic thinking began to develop, and it was believed that human beings' futures are not predetermined; rather, humans have the 
+self-determination to make their own choices (Arnaud & Wasieleski, 2014). In the era of Enlightenment (17th to 18th centuries), 
+philosophers advanced the ideas of individual civil rights, personal freedoms, and democratic participation. Humanism, in this context, 
+places the highest value on human beings (Arnaud & Wasieleski, 2014).
+In the 20th century, French philosopher Jacques Maritain integrated personalism to humanism, seeking to make individuals more 
+fully human by engaging them with all that nature offers to enrich their inherent dignity and potential (Acevedo, 2012). The modern 
+conception was developed by Mel´e (2003), who defined humanism as “an outlook emphasizing common human needs” and “human 
+characteristics” (p. 78). Accordingly, humanism is emphasized as being concerned with the autonomy and proper treatment of individuals (Arnaud & Wasieleski, 2014), putting the human being at the core of any reflection (Domingo & Mel´e, 2022).
+2.2.2. Humanistic management
+Humanism was later introduced to the field of management, and the concept of humanistic management has evolved through 
+several stages of development. The term “humanistic management” first appeared in the book “Management: A Humanistic Art”, in 
+which the author stressed the co-dependence between profit maximization and employee well-being (Lilienthal, 1967). At this initial 
+stage, this term started to occasionally be used in business and management literature (Mel´e, 2016). Later, humanistic management 
+was used to tackle the traditional problems of “motivation, work satisfaction, morale, and productivity” (Swart, 1973, p. 41). In the 
+1980s, humanistic management focused on enhancing performance with a commitment to fostering human potential (Daley, 1986). In 
+the 1990s, the importance of humanistic aspects in management was affirmed and established (Aktouf, 1992). Clearly, most definitions 
+of humanistic management emphasized both productivity and human potential.
+Since the beginning of the 21st century, contemporary humanistic management has increasingly emphasized a people-centered 
+approach, with many scholars advocating for principles such as “putting people first” (Mel´e, 2013, p. 56). This approach prioritizes 
+human dignity, well-being, and development over purely economic or profit-driven goals (Keir, 2017; Pirson, 2017, 2018). From a 
+humanistic management perspective, individuals are appreciated for their intrinsic worth rather than merely seen as instruments to 
+achieve organizational objectives. For example, Spitzeck (2011) defined humanistic management as “fundamentally a concept of 
+management that upholds the unconditional human dignity of every woman and man within an economic context” (p. 51). Similarly, 
+Mel´e (2013) asserted that “man is the source, the centre and the purpose of all economic and social life” (p. 53). Expanding on this 
+view, scholars such as Pirson (2017) and Dierksmeier (2016) conceptualize humanistic management more broadly as any approach 
+aimed at protecting human dignity and promoting human well-being within organizational and economic systems.
+In addition to human dignity and well-being, the importance of the common good has also recently been stressed in the concept of 
+humanistic management. From the embedded perspective (Marcus et al., 2010), business is not separate from society; rather, it 
+emerges from it, operates within it, and directly influences it. As such, business legitimacy depends on how well it serves the welfare of 
+the broader community (Mel´e, 2016). Based on this view, humanistic management is defined as “a management philosophy that 
+emphasizes the welfare of all stakeholders of an organization while the organizational goals are pursued” (Flores et al., 2023, p. 36). As 
+such, “the care for others and a concern for the common good” is a central tenet of humanistic thought (Arnaud & Wasieleski, 2014, p. 
+321).
+Based on the above discussions, the key characteristics of humanistic management include dignity, well-being, and achieving 
+common good for society (e.g., Dierksmeier, 2016; Mel´e, 2016; Pirson, 2017; Spitzeck, 2011). Accordingly, we propose a framework of 
+Humanistic HRM comprising human dignity, well-being, and the common good. This framework is consistent with the proposed AI 
+Beneficence of “promoting well-being, preserving dignity, and sustaining the planet” (Floridi et al., 2018, p. 696).
+3. Dimensions of Humanistic HRM
+3.1. Dignity-facilitating HRM
+Dignity is a key component of humanistic management, defined as “the ability to establish a sense of self-worth and self-respect and 
+to appreciate the respect of others” (Hodson, 2001, p. 3). This definition highlights the relational nature of the construct: it not only 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+4 
+
+[[page 5]]
+entails the right for people to be treated with dignity, but also the duty to treat others with dignity (Bal & de Jong, 2016). Dignity, in 
+this view, is a fundamental characteristic of our shared humanity (Bolton, 2010).
+The concept of dignity encompasses the protection of an individual's privacy, autonomy, and a sense of fairness and equity, elements that are fundamental to one's self-worth and identity (Gibson et al., 2023; Hodson, 2001). Respecting privacy is a way to 
+acknowledging a person's dignity, allowing them to maintain control over their personal space, choices, and identity (Floridi, 2016). 
+The foundation of dignity also lies in individual autonomy and self-worth (Arnaud & Wasieleski, 2014). Autonomy enables individuals 
+to make choices aligned with their values and beliefs, which contributes to dignity by enabling self-realization (Hodson, 2001). 
+Moreover, dignity is experienced through fair treatment in the workplace (Pirson et al., 2023). Practices such as fair remuneration, 
+evaluation of work performance, and fair hiring and dismissal reinforce a culture of fairness, which supports and affirms human dignity 
+(Mel´e, 2013).
+3.1.1. How does technology advancement pose threats to dignity?
+In the age of digital transformation, technological advancements, particularly generative AI, pose various risks to human dignity. 
+One significant concern is that the use of AI can threaten dignity by violating an individual's right to privacy (Gozum & Flake, 2024). AI 
+systems, especially those powered by machine learning, often rely on large volumes of data, raising serious concerns about how that 
+data are collected, stored, and used (Bankins & Formosa, 2023). For example, AI-driven recruitment tools may access sensitive personal information about candidates, potentially infringing on their privacy and increasing the risk of data misuse. These tools also track 
+and analyze extensive data points related to applicants' behaviors during interviews (Hunkenschroer & Kriebitz, 2023). If such systems 
+are hacked or breached, personal information, such as private emails, health information, or disciplinary records, could be exposed, 
+leading to severe consequences for individual rights and dignity (Humphreys et al., 2024). Furthermore, companies are increasingly 
+using AI-powered surveillance tools to monitor employee performance (Bankins & Formosa, 2023). The data collected and analyzed 
+through these systems pose threats not only to informational privacy, but also to biometric privacy, such as voice patterns and facial 
+expressions, as well as to bodily privacy, social relationships, and personal space (Mettler, 2024). These practices raise fundamental 
+questions about the balance between technological efficiency and the preservation of human dignity through privacy in the workplace 
+(Whittlestone et al., 2019).
+Second, advancements in technology, particularly AI, can significantly undermine workers' autonomy. When we use AI, we 
+‘willingly cede’ our decision-making power (Floridi et al., 2018, p. 698). A key example is the 2023 SAG-AFTRA strike, where 
+Hollywood writers and actors protested the growing use of AI in entertainment. They feared losing creative control, fair compensation, 
+and consent over AI replacement of their work, threatening both their livelihoods and sense of dignity (Groves et al., 2024). By taking 
+over tasks that typically require independent thinking and creativity, AI may reduce workers' control over key aspects of their jobs. 
+This, in turn, limits their ability to autonomously make decisions and exercise judgment (Bankins & Formosa, 2023). For example, in 
+the healthcare industry, AI-driven tools like risk assessments and predictive modelling can enhance efficiency (Fox, 2025). However, 
+these tools can also pressure healthcare providers to follow AI-generated recommendations, which may hinder their autonomy to make 
+their own decisions based on their professional judgment (Gozum & Flake, 2024). In addition, AI systems often optimize for efficiency 
+by standardizing processes. This can lead to rigid and repetitive work, with little room for flexibility regarding how work is performed. 
+For example, Uber's algorithm-driven platform controls key aspects of drivers' work, such as assignments, schedules, and pricing. This 
+lack of control limits their ability to shape their work according to personal values, leading to a sense of disconnection and reduced 
+meaning in their roles, ultimately threatening their sense of dignity (Fox, 2025; Schultz et al., 2025).
+Third, while AI and algorithmic tools can significantly enhance decision-making efficiency, they also raise serious concerns about 
+their ability to uphold fairness and equity in the workplace, both of which are essential to preserving dignity. Notably, algorithms are 
+inherently limited in their capacity to account for human emotions, intentions, and contextual nuances, elements that are crucial in 
+making sound human resources decisions (Bankins et al., 2022; Lutfi & Mohammadi, 2025). For example, when organizations deploy 
+AI-powered surveillance systems to monitor employee behavior, such as tracking arrival times or evaluating performance metrics, the 
+underlying context behind an employee's actions may be overlooked, resulting in misinterpretations, unfair disciplinary actions, or 
+even wrongful terminations (Hickok & Maslej, 2023; Killoran et al., 2024). Moreover, AI tools are increasingly used in recruitment 
+processes, particularly for resume screening (Abhishek et al., 2025). A well-known example is Amazon's AI recruiting tool, which was 
+trained on a decade's worth of resumes, the majority of which came from male candidates. As a result, the system learned to favor male 
+applicants and penalize resumes that included certain indicators, such as references to women-only colleges. It also downgraded 
+applicants with non-traditional career paths, many of whom were women or from underrepresented backgrounds (Dastin, 2022). This 
+example illustrates how biased hiring algorithms can unintentionally reinforce systemic inequalities and disadvantage specific groups 
+of workers, which ultimately undermines their dignity.
+3.1.2. Dignity-facilitating HRM practices
+To address concerns about privacy threats, organizations can adopt practices that protect workers' personal data. First, it is critical 
+for organizations to establish and enforce strict policies when collecting and utilizing sensitive data. For example, when using AI 
+recruiting tools, organizations need to ensure transparency by clearly communicating their data privacy policies and practices, and 
+obtain explicit consent from applicants for the use of their personal data (Schade, 2023). Organizations also need to adhere to the 
+principle of data minimization by only collecting and storing a minimal amount of information necessary and relevant for the 
+recruitment process (Hunkenschroer & Kriebitz, 2023). Second, regular training on data protection should be offered within the organization to enhance data protection and minimize risks of security breaches (Gozum & Flake, 2024). Third, it is critical to develop 
+and regularly update an incident response plan specifically tailored to data breaches involving AI. Organizations need to establish clear 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+5 
+
+[[page 6]]
+procedures for detecting, reporting, containing, and mitigating breaches to address privacy concerns that may affect individuals' sense 
+of dignity (Schade, 2023).
+To mitigate the risk of diminished autonomy in the workplace, organizations need to foster a human-centered culture. This begins 
+by actively involving employees in the development and implementation of AI systems. For example, inviting employees to participate 
+in the co-design and review of AI-related processes (e.g., performance evaluation, compensation) with meaningful opportunities to 
+provide input and feedback (Bankins et al., 2022; Brink et al., 2024). Such engagement fosters a sense of ownership and control over 
+the use of AI (Varma et al., 2023). In addition, managers should retain full autonomy and take full responsibility for both the decision- 
+making process and its outcomes, particularly in areas that directly impact individuals' careers and well-being, such as promotions, 
+performance evaluations, or dismissals (Bankins et al., 2022). It is important to find the right balance between leveraging the advantages of AI and maintaining human oversight to avoid an excessive loss of control. Moreover, organizations should give workers 
+flexibility and choice in how and when they use AI which has been shown to promote a sense of autonomy (Leyer & Schneider, 2021).
+Third, to address concerns of fairness and equity, organizations should conduct thorough technical reviews and regular audits of 
+their AI systems, datasets, and algorithm designs to minimize the risk of bias and discrimination. When there are cases of bias or 
+discrimination, it is important for organizations to be transparent in reporting incidents of discrimination and providing relevant 
+details (Hunkenschroer & Kriebitz, 2023). Engaging an objective third party to conduct these audits can further reduce bias, enhancing 
+credibility. It is particularly important for the process to be fair and transparent when AI tools are used in performance evaluation. In 
+this case, organizations should involve multiple appraisers, particularly human evaluators such as co-workers and supervisors to verify 
+and support AI's decisions. It is essential for organizations to provide clear guidance and training on the limitations of AI tools to both 
+appraisers and employees, in order to ensure that employees feel respected and valued. To prevent the undervaluing of human 
+contributions, organizations should implement clear policies for credit attribution. It's important to ensure that employees are 
+recognized and rewarded for the value created with the assistance of AI (De Cremer, 2024), thereby helping to restore fairness and 
+equity.
+3.2. Well-being enhancing HRM
+Well-being is a broad concept that refers to the global subjective experience of how well an individual likes the life that they lead, 
+and “their optimal psychological functioning and experience” (Ryan & Deci, 2001, p. 142). Well-being encompasses a broad spectrum 
+of physical, psychological (i.e., emotional and mental), and social experiences (Danna & Griffin, 1999). Echoing this view, one of the 
+key principles in the World Health Organization's Constitution (World Health Organization, 2024) is that “health is a state of complete 
+physical, mental and social well-being and not merely the absence of disease or infirmity”. Accordingly, we conceptualize well-being as 
+having three key dimensions: (1) physical, (2) psychological, and (3) social well-being. The constantly changing work environment, 
+driven by the rapid advancement of generative AI, introduces significant risks to all three dimensions of well-being.
+3.2.1. How does technological advancement pose threats to well-being?
+First, the rise of AI and automation introduces risks for physical well-being (Nazareno & Schiff, 2021). Many AI systems are 
+designed to minimize human effort. While beneficial in terms of efficiency, this can reduce movement and physical activity due to 
+increased screen time, which can affect health outcomes such as eye strain, and musculoskeletal problems (Moreira et al., 2022). 
+Additionally, the acceleration of work pace driven by automation has increased employees' workload by requiring them to constantly 
+adapt to change, make quicker decisions, and manage greater quantities of information (Chesley, 2010). For example, a recent survey 
+found that 77% of employees believe AI tools have added to their workload (Segal, 2024). Increased workload could lead to health 
+issues such as fatigue and lower energy levels, undermining physical well-being (Robinson, 2024).
+Second, the rapid advancement of AI in the workplace poses significant risks to employees' psychological well-being. The automation of tasks, particularly in roles involving repetitive or data-driven work, can create uncertainty about job security. This ongoing 
+fear of being replaced by AI may lead to chronic stress and anxiety (Kang et al., 2024). Additionally, the frequent need to adapt to new 
+AI tools and workflows can lead to “technostress”, a form of stress caused by the pressure to learn and adjust to unfamiliar technologies 
+(Golgeci et al., 2025). This learning curve can cause psychological strain, as integrating new systems often disrupts established routines 
+and requires continuous upskilling. Furthermore, generative AI is increasingly embedded in tools that monitor, analyze, and optimize 
+employee performance, sometimes in real time (Varma et al., 2023). This can leave employees feeling increased pressure due to feeling 
+constantly evaluated or compared against AI-driven benchmarks; as a result, burnout and stress levels may rise (Charlwood & Guenole, 
+2022). Managers often expect AI tools to deliver immediate solutions to complex problems. When those expectations are unmet, the 
+resulting pressure typically shifts to employees, who must bridge the gap, which further compounds their stress, negatively impacting 
+their psychological well-being (Segal, 2024).
+Third, the use of AI raises important concerns regarding social well-being. Specifically, increasing reliance on AI reduces the 
+frequency and quality of human interaction. For example, a team member might turn to AI tools like ChatGPT for idea generation, 
+rather than collaborating with colleagues, which reduces opportunities for interpersonal communication and idea-sharing (De Cremer, 
+2024). As a result, employees may experience a loss of connection to their coworkers, leading to heightened feelings of isolation and 
+loneliness (Wright & Schultz, 2018). In addition, while AI tools such as chatbots or virtual assistants can help facilitate communication, 
+they often lack empathy, nuance, and emotional intelligence, qualities essential for effective interpersonal relationships (Zimmerman 
+et al., 2024). This can lead to misunderstandings or depersonalized interactions between colleagues. Moreover, AI surveillance and 
+electronic monitoring may undermine employees' relationships with leadership. While such technologies are often implemented to 
+improve productivity, they can also create an environment of suspicion and control. As a result, employees may begin to question the 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+6 
+
+[[page 7]]
+sincerity of leadership, leading to a breakdown in trust (Thiel et al., 2022), which further erodes their social well-being.
+3.2.2. Well-being enhancing HRM practices
+To address concerns about physical well-being, organizations can establish comprehensive occupational health and safety management systems that ensure AI-driven work environments promote physical safety and prevent injury. AI systems, such as AI-assisted 
+scheduling, can be used to enhance workplace health by mitigating physical strain and preventing musculoskeletal disorders (Pereira 
+et al., 2023). This could involve establishing clear health and safety standards, identifying and eliminating health hazards, and promoting ergonomics to avoid repetitive work-related injury (e.g., carpal tunnel syndrome) (Huang et al., 2023). Organizations can also 
+proactively foster a culture of safety by encouraging healthy work behaviors (e.g., taking regular breaks, avoiding after-hours 
+communication) and promoting personal physical health (e.g., providing dental plans, gym memberships, or nutrition counselling). 
+Additionally, AI has the ability to process large amounts of data quickly, and as such can be used to conduct health and safety audits by 
+reviewing data regarding absences, accidents, and health insurance claims, analyzing hazards, and forecasting health and safety trends 
+to predict and prevent burnout and injuries at work, supporting physical well-being (De Obesso et al., 2023).
+To mitigate the psychological risks associated with AI, particularly concerns around job replacement or insecurity, managers 
+should have open and clear communications about AI and its role in the organization. Organizations should facilitate the development 
+and implementation of human-AI team processes (i.e., employees working together with AI) to accomplish tasks (i.e., action processes) 
+or to regulate emotions (i.e., interpersonal processes) as these have been shown to reduce the stressful effects of AI (Klonek & Parker, 
+2025). In addition, organizations should redesign roles to emphasize higher-value, creative, and purpose-driven work that aligns with 
+employees' values and interests, reducing the disconnect caused by excessive algorithmic control and a singular focus on efficiency 
+(Fox, 2025). Second, to alleviate stress and promote healthier work environments, organizations must actively manage the human 
+impact of AI-driven performance management systems. For example, organizations need to ensure AI-generated KPIs are reviewed and 
+adjusted by managers who understand the human context, especially accounting for factors that AI might miss, such as illness and 
+personal challenges. Third, organizations can leverage AI tools and technologies, such as voice analysis software, to quickly detect 
+issues affecting the psychological well-being of employees to gain deeper insights into the root causes of stress. They can also offer 
+mental health support, such as online therapy programs, to help employees navigate these challenges and build psychological resilience as they adapt to AI-driven workplaces.
+To protect and enhance social well-being in the workplace, organizational leaders should prioritize fostering social integration 
+among employees, especially in light of growing concerns of human isolation resulting from heavy reliance on AI. For example, team- 
+building activities (e.g., team lunches, virtual coffee breaks) can strengthen interpersonal connection among team members (Hertel 
+et al., 2005). Additionally, mentoring programs or social clubs that bring staff with experience using AI tools together can provide 
+opportunities to share success stories, lessons learned, and general tips for navigating new technologies (Golgeci et al., 2025). Second, 
+it is important to encourage employees to voice concerns or suggestions about AI's role in their work. For example, establishing an 
+appeal system for AI-generated decisions gives employees a channel to express concerns and offer input (Bennett & Martin, 2025). 
+Third, organizations should provide regular updates on AI initiatives, provide detailed explanations about how systems function (Brink 
+et al., 2024), and promote open dialogue about the use of AI, thereby helping to improve employees' social well-being.
+3.3. Common good-enabling HRM
+The common good is a core principle of humanistic management, referring to the conditions that enable individuals and communities to flourish (Argando˜na, 1998). It reflects the responsibility of organizations to contribute meaningfully to sustainability 
+challenges (Dyllick & Muff, 2016). The common good represents a holistic integration of “the well-being of society including all 
+different aspects of human flourishing” (Mel´e, 2009, p. 235) and encompasses the well-being of society and its members through social 
+and environmental systems that benefit all (Cooke, 2025; O'Brien, 2009).
+The concept of the common good plays a pivotal role in the development of AI, as there has been a consensus that AI should 
+contribute to the common good (Coeckelbergh, 2025). For example, major AI companies like Open AI claim that the purpose of 
+developing AI is for the common good (Coeckelbergh, 2022). The notion of the common good is echoed in various forums, such as the 
+2018 World Economic Forum and the AAAI Spring Symposium on “AI for the social good”, which highlight AI's potential to serve 
+society in positive ways (Siau & Wang, 2020). The UN AI advisory body was also established to harness AI for the common good, so as 
+to maximize its benefits and contain or diminish its risks to all of humanity (United Nations, 2023). To achieve the common good, we 
+must address the risks posed by AI, ranging from social issues (e.g., large-scale job displacement and growing socio-economic 
+inequality to social manipulation) (Kitsara, 2022), to environment concerns including resource consumption, pollution, and long- 
+term sustainability (United Nations Environment Programme, 2024; Welch et al., 2025). These issues are compounded by the lack 
+of effective AI regulation (Wach et al., 2023). Accordingly, we focus on the three key areas: societal impacts, environmental sustainability, and AI regulations gaps.
+3.3.1. How does technological advancement pose threats to the common good?
+The rapid advancement of AI technologies carries significant societal implications, including large-scale job displacement, 
+widening social inequality, and risk of social manipulation. While AI offers substantial productivity gains, its ability to automate a wide 
+range of human tasks threatens employment in vulnerable industries, disproportionately affecting particularly low-skilled workers 
+who face reduced opportunities and heightened unemployment (Gruetzemacher et al., 2020; Tai, 2020). These job losses exacerbate 
+wage disparities and contribute to a widening wealth gap between the richest and poorest in the society (Khogali & Mekid, 2023; 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+7 
+
+[[page 8]]
+Ramarajan et al., 2024). Beyond labor markets, most AI knowledge and resources are held by just a few countries and large companies, 
+which worsens global inequalities (Wach et al., 2023). At the same time, AI technologies can be misused to manipulate social behavior 
+and erode ethical norms. By spreading misinformation and reducing trust in institutions, algorithmic systems can weaken social 
+goodwill and destabilize societal cohesion, ultimately undermining the common good (Sievi & Pawelec, 2025).
+Second, AI advancement may also pose significant challenges to environmental sustainability, particularly in terms of resource 
+consumption, pollution, and long-term sustainability. AI systems require vast amounts of electricity, water, and rare minerals, placing 
+pressure on ecosystems and communities (United Nations Environment Programme, 2024). For example, Meta's proposed data center 
+in drought-prone Talavera de la Reina, Spain was projected to consume over 665 million liters of water annually (Welch et al., 2025). 
+The proliferation of data centers contributes to rising greenhouse gas emissions, embodied and growing levels of electronic waste-
+—much of which contains hazardous substances such as lead and mercury and is inadequately recycled (Welch et al., 2025). 
+Alarmingly, only about 22% of e-waste is formally processed, with the remainder often exported to developing economies in Africa, 
+Southeast Asia, and Latin America, where it poses significant risks to human health and the environment (United Nations Environment 
+Programme, 2024; Welch et al., 2025). With the expansion of AI infrastructure, biodiversity is also at risk. For example, development 
+of a planned Meta AI data center project was suspended because rare bee species were found at the site (Welch et al., 2025). This 
+concern has highlighted the growing importance of biodiversity laws, such as the United Kingdom's Biodiversity Net Gain regulation, 
+tackling the environmental impacts and putting ecosystems under control (Maphosa, 2024; Welch et al., 2025). Together, these 
+challenges highlight a paradox: although AI could advance sustainability through better planning, its unregulated expansion risks 
+could negate its benefits (Floridi et al., 2018).
+Third, the unprecedentedly rapid development of AI technologies, characterized by opacity and unsupervised learning, present 
+serious regulatory and ethical challenges that impact the common good (Matthews et al., 2025). A primary concern is the spread of 
+misinformation and deepfake content. Poor-quality AI outputs frequently circulate false narratives and reinforce harmful stereotypes 
+(Moravec et al., 2020), while deepfakes increase the risks of deception, social manipulation, and reputational damage (Kietzmann 
+et al., 2020). Such threats undermine trust and can distort decision-making in fields like business, economics, and management 
+(Dwivedi et al., 2023; Palladino, 2022). Accountability is another critical issue, since the “black box” nature of AI makes it difficult to 
+attribute responsibility for errors, biases, or discriminatory outcomes (Siau & Wang, 2020; Yu et al., 2023). Studies reveal that up to 
+85% of AI projects contain bias due to flawed design and inadequate data, with real-world consequences such as Google's facial 
+recognition misclassifying Black individuals as gorillas or AI-generated images underrepresenting women and minorities in the 
+workforce (Currie et al., 2024; Maphosa, 2024). These challenges highlight the urgent need for coherent and enforceable AI regulation 
+as the absence of adequate AI regulation poses significant risks, while AI development is advancing much faster than existing regulatory systems can adapt (Floridi et al., 2018; Maphosa, 2024; Wach et al., 2023). This gap, compounded by fragmented and sometimes 
+conflicting ethical guidelines, highlights an urgent need for unified global standards to prevent misuse and safeguard privacy, security, 
+and the common good (Floridi & Cowls, 2019; Whittlestone et al., 2019).
+3.3.2. Common-good enabling HRM practices
+Organizations play a pivotal role in mitigating the societal challenges posed by AI adoption. First, to address the risk of job 
+displacement, organizations can develop proactive workforce planning initiatives, including targeted reskilling and upskilling programs that equip employees—especially those in at-risk roles—with competencies for emerging AI-augmented positions (Li, 2024; 
+Ramarajan et al., 2024). Organizations are also well-positioned to facilitate internal mobility programs that integrate human–AI 
+collaboration, enabling employees to transition into new roles rather than being replaced (Bessen, 2019). In tackling social inequality, 
+organizations can ensure equitable access to training and career development, particularly for low-skilled and marginalized groups, 
+and advocate for compensation models that distribute productivity gains more inclusively. Furthermore, organizations can reinforce 
+organizational commitments to ethical AI adoption by establishing governance structures, embedding diversity and inclusion into 
+algorithmic decision-making processes, and fostering transparency and accountability in the workplace (Maphosa, 2024). By 
+combining workforce development with ethical oversight, organizations serve as a vital bridge between organizational practices and 
+the larger societal imperative to manage AI's transformative impact responsibly.
+Second, to reduce resource consumption, organizations can promote green HRM initiatives such as environmental training, 
+employee engagement, and incentive systems that encourage efficiency in energy, water, and material use (Chiappetta Jabbour & 
+Renwick, 2020; Renwick et al., 2013). Organizations can also advance green talent acquisition and workforce development to build 
+expertise in sustainable technologies and responsible AI (Kramar, 2014). In tackling pollution, organizations can raise awareness of 
+AI's hidden environmental costs, integrate sustainability principles into training, and align performance management with sustainability targets to hold managers accountable for their impact on environment (United Nations Environment Programme, 2024). 
+Corporate social responsibility initiatives can further ensure that e-waste is responsibly recycled rather than exported to vulnerable 
+regions (Welch et al., 2025). For long-term sustainability, environmental ethics can be embedded into the employer value proposition 
+and train employees to consider biodiversity and community rights in decision-making (Zibarras & Coan, 2015). By fostering a precautionary culture, organizations can anticipate unintended ecological consequences, ensuring that technological innovation aligns 
+with ecological preservation and social equity, thereby contributing to the common good (Floridi et al., 2018; Tai, 2020).
+Third, organizations are central to ensuring that regulatory and ethical concerns associated with AI adoption are addressed. To 
+counter misinformation and deepfake content, organizations can implement training programs that equip employees with digital 
+literacy and critical evaluation skills, while also developing internal guidelines for responsible AI use to minimize the spread of harmful 
+narratives (Kietzmann et al., 2020). To enhance accountability, organizations can ensure that AI-driven decisions (e.g., recruitment, 
+training and promotion, performance appraisal, and compensation) have human oversight and documented responsibility chains. This 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+8 
+
+[[page 9]]
+avoids over-reliance on “black box” systems and clarifies who is accountable when errors or biases occur (Siau & Wang, 2020). Organizations can also develop AI governance policy that define roles for HR, Informational Technology (IT), legal, and diversity officers 
+in monitoring and reviewing AI applications (Birkstedt et al., 2023). In the absence of adequate and coherent AI regulation, organizations can adopt internal governance frameworks that emphasize transparency, fairness, and accountability in AI-driven HR practices, including regular audits of recruitment and performance management systems to mitigate risks of bias and misuse (Floridi & 
+Cowls, 2019; Maphosa, 2024). Organizations can further safeguard employee trust and organizational legitimacy engaging in industry- 
+wide collaborations to promote unified standards and regulations aligned with societal values and the common good (Floridi et al., 
+2018; Wach et al., 2023; Whittlestone et al., 2019).
+Table 2 summarizes the risks of these technological advancements, and outlines key HR practices to protect dignity, promote well- 
+being, and achieve the common-good.
+4. Discussion
+Generative AI, such as ChatGPT, Microsoft Copilot, Claude, or Meta AI, has transformed the workplace and society by enabling 
+unprecedented efficiency and innovation. However, its rapid advancement raises critical concerns about employee dignity, well-being, 
+and broader societal and environmental impacts. These challenges underscore the need to preserve human values and ensure that AI 
+development serves, rather than undermines humanity (United Nations, 2024). This concern has naturally extended to the field of 
+HRM, where scholars advocate for a shift toward more human-centered approaches (Cooke et al., 2022; Fenwick et al., 2024). 
+Correspondingly, we propose the Humanistic HRM model, which specifically aims to tackle the organizational, societal, and environmental challenges brought on by the rapid advancement of generative AI. This model offers a transformative approach to HRM that 
+is aligned with the imperatives of an AI-driven world, paving the way for more responsible, ethical, and future-ready HRM practices.
+4.1. Theoretical contributions
+This study makes several important contributions to the HRM literature. First, we introduce Humanistic HRM as a novel and 
+explicitly AI-focused extension of HRM theory. In contrast to dominant HRM perspectives that prioritize productivity and performance 
+outcomes (Garengo et al., 2022), and current Sustainability HRM approaches that treat technology advancement as a contextual 
+condition (Aust et al., 2020; Cooke, 2025), our model places generative AI and digital transformation at the center of analysis. We 
+systematically theorize how AI reshapes core HRM risks and responsibilities, linking algorithmic management, datafication, and 
+automation to ethical challenges surrounding dignity, well-being, and societal outcomes. By positioning human dignity as a distinct 
+dimension, alongside well-being and the common good, Humanistic HRM reconceptualizes the role of HR in an AI-driven world as one 
+Table 2 
+Humanistic HRM dimensions.
+Dignity Practices to protect 
+dignity
+Well-being Practices to promote 
+well-being
+Common good Practices to achieve common 
+good
+1. Risks to privacy 
+* Data collection 
+without consent 
+* Invasive to 
+biometric data
+* Develop clear 
+policies for data 
+collection and data 
+utilization 
+* Regular training 
+on data protection 
+* Develop incident 
+response plan
+1. Threats to physical 
+well-being 
+* Reduced movement 
+and physical activity 
+* Intensified work
+* AI-assisted scheduling 
+* Promote safety 
+culture 
+* Conduct health and 
+safety audits
+1. Concerns about 
+societal impacts 
+* Large-scale job 
+displacement 
+* Deepening social 
+inequality 
+* Possible social 
+manipulation
+* Developing proactive 
+workforce planning 
+initiatives and internal 
+mobility programs 
+* Equitable access to training 
+and career development and 
+inclusive compensation 
+* Establishing inclusive, 
+transparent governance 
+structures
+2. Risks to autonomy 
+* Limit decision 
+making autonomy 
+* Standardization of 
+workflows
+* Human co-design 
+and review AI 
+processes 
+* Human + AI 
+decision making
+2.Threats to 
+psychosocial well-being 
+* Stress and anxiety 
+caused by job insecurity 
+* Burnout due to high 
+key performance 
+indicators 
+* Stress due to constant 
+adaptation/learning
+* Human-AI team 
+processes 
+* Role redesign 
+* Human impact of AI- 
+driven performance 
+systems 
+*AI-Mental health 
+support
+2. Concerns about 
+environmental 
+sustainability 
+* Resource 
+consumption 
+* Pollution 
+* Long-term 
+sustainability
+* Embedding green HRM 
+practices 
+* Education on hidden 
+environmental costs of AI 
+* Aligning value proposition 
+with environmental ethics
+3. Risks to fairness and 
+equity 
+* Opaque 
+performance 
+management 
+* Biased hiring
+* Regular technical 
+review and audit 
+* Multiple 
+appraisers 
+* Credit attribution 
+system
+3.Threats to social well- 
+being 
+* Isolation and 
+loneliness due to lack of 
+social connections 
+* Trust erosion due to 
+constant monitoring 
+* Communication 
+barriers
+* Team building 
+activities, mentoring 
+and social clubs 
+* Appeal system for AI- 
+generated decisions 
+* Regular updates and 
+open communication 
+on AI initiatives
+3. Concerns about AI 
+regulation 
+* Lack of clear 
+accountability 
+* Absence of 
+adequate AI 
+regulation
+* Training on digital literacy 
+and critical evaluation skills 
+* Human oversight 
+responsibility chains and AI 
+governance policy for 
+accountability 
+* Internal governance 
+frameworks and industry 
+collaborations to promote 
+unified AI regulations
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+9 
+
+[[page 10]]
+of ethical stewardship and governance, aligning HRM scholarship with broader debates on responsible AI, accountability, and 
+transparency (Cheong, 2024; Dyllick & Muff, 2016; Griep et al., 2025; Pirson, 2017).
+Second, we extend Sustainable HRM, with particular relevance to Common Good HRM. Humanistic HRM shares Sustainable HRM's 
+long-term and multi-stakeholder perspective and Common Good HRM's concern with social and environmental common goods (Aust 
+et al., 2020, 2024; Cooke, 2025; Ren et al., 2023). However, rather than conceptualizing the common good in broad, largely 
+technology-neutral terms, our model is purpose-built for AI-driven transformation and explicitly recenters people as the primary focus 
+of HRM. We articulate three distinct dimensions (i.e., dignity-facilitating, well-being-enhancing, and common-good-enabling HRM) 
+and directly link each to concrete AI-related issues. By doing so, we respond to calls for Sustainable HRM approaches that address 
+“long-term human, social, and ecological interests” (Nuis et al., 2025, p. 2).
+Third, the Humanistic HRM model provides a structured bridge between micro- and macro-analysis in the context of AI. It connects 
+individual-level concerns (e.g., autonomy, fairness, privacy, psychological safety, and meaningful work in AI-facilitated workplaces) 
+with macro-level goals such as social justice, environmental sustainability, and responsible AI governance. By positioning HRM as a 
+key actor in mediating the paradoxes of technological progress (e.g., efficiency vs. dignity, innovation vs. equality), our framework 
+responds to recent calls to understand how organizations can contribute to the sustainable development goals and reducing 
+technology-driven disparities (Fenwick et al., 2024; Ren et al., 2023). By explicitly linking societal aspirations to the everyday experiences of employees and managers exposed to AI (e.g., monitoring, algorithmic evaluation, job insecurity), the model offers a 
+realistic account of how humanistic and common-good principles can be simultaneously enabled in practice.
+Finally, our framework moves beyond diagnosis to prescription, offering practical implications for HR managers and practitioners. 
+It not only identifies how AI and automation threaten dignity, well-being, and the common good, but also articulates actionable HRM 
+levers (i.e., dignity-facilitating, well-being-enhancing, and common-good-enabling practices) that can be used to shape AI implementation. In this sense, Humanistic HRM functions as a proactive design and governance template for HR and organizational leaders, 
+guiding concrete choices about how AI systems are introduced, overseen, and bounded to ensure that technological innovation serves, 
+rather than undermines, human flourishing.
+4.2. Future research directions
+The unprecedented rapid advancement of generative AI calls for new HRM approaches that can guide AI implementation in humane and sustainable ways. Our Humanistic HRM model, which integrates dignity, well-being, and the common good, offers a conceptual starting point. To fully realize its potential, future research should examine how this model can be operationalized, tested, and 
+refined specifically in AI-facilitated workplaces.
+4.2.1. Measurement of Humanistic HRM
+An essential step for future research is to empirically test this three-dimensional construct in AI-facilitated workplaces. Qualitative 
+methodologies such as case studies and ethnographic research in organizations that are introducing or scaling AI systems can provide a 
+sound understanding of how these practices are being implemented in organizations. Interviews and focus groups with HR professionals, line managers, and employees in different industries and cultural contexts can be used to explore how they experience and 
+interpret Humanistic HR practices in AI-facilitated workplaces. Findings generated from interviews or focus groups can help to refine 
+the meaning of each dimension. For example, they can show which HR practices around data use, transparency, participation, and 
+oversight foster or undermine dignity, which practices buffer or intensify AI-related stress and job insecurity, and which practices are 
+seen as contributing to or harming the broader common good through AI strategies. Building on these qualitative insights, future 
+research should focus on developing and validating a context-sensitive measure of Humanistic HRM that explicitly references AI- 
+enabled HR processes.
+4.2.2. Empirical validation of the effectiveness of the proposed theoretical model
+Once the Humanistic HRM measures have been validated, future research should examine their effects specifically in AI implementation contexts at the individual, organizational, and societal levels. At the individual level, future research can test whether 
+dignity-facilitating and well-being-enhancing HR practices around AI (e.g., transparent and contestable algorithmic decisions, human 
+oversight, reskilling and redeployment support) are associated with employees' trust in AI-enabled HR processes, perceived fairness, AI 
+acceptance, job satisfaction, psychological safety, and burnout. At the organizational level, research could assess whether organizations that roll out Humanistic HRM principles (e.g., participatory design with employees, responsible automation policies, and well- 
+being-oriented practices) report better employer reputation, fewer AI-related conflicts or grievances, and a more positive climate in 
+highly digitized units. At the societal and environmental level, scholars could explore whether Humanistic HRM approaches to reskilling, workforce transitions, and inclusive talent management during AI implementation influence inequality, employability, and 
+workforce polarization across different occupational groups. Comparative or longitudinal studies could also explore whether Humanistic HRM practices contribute to fairer labor transitions and reduced technology-driven inequality. Across these levels, unpacking 
+the “black box” of how concrete AI-related HR practices activate or undermine dignity, well-being, and common-good perceptions will 
+help clarify the mechanisms through which Humanistic HRM shapes responses to AI in the workplace.
+4.2.3. Human-AI work design
+Greater attention is needed to the role of HRM in shaping how work is redesigned with the introduction of AI. Rather than focusing 
+only on whether AI replaces or supports human labor, future research could examine how HRM decisions about job redesign, task 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+10 
+
+[[page 11]]
+division between humans and AI, and skill use influence employees' day-to-day work experiences. For example, studies could explore 
+how HRM determines which tasks are automated, which tasks remain human-led, and how much discretion employees retain when 
+working with AI systems. Future research should assess whether HRM-led human-AI work design enhances employee autonomy, 
+meaningful work, and psychological safety, or whether poorly designed implementations lead to work intensification, loss of judgment, or fear of being replaced.
+4.2.4. Sustainability and AI integration
+The rapid adoption of AI in workplaces presents a valuable opportunity for research to investigate how HR's choices influence both 
+human and environmental sustainability. Future research should examine how organizational policies about the use of AI in the 
+workplace affect sustainability. For example, studies could analyze how HR policies around hybrid work, AI-enabled scheduling, and 
+digital collaborations tools influence both employee well-being and environmental outcomes (e.g., commuting patterns, and office 
+energy use). Researchers could investigate the effect of training and communication that build employee awareness of AI's environmental footprint and foster “green” behaviors in the use of AI tools (e.g., limiting unnecessary data processing, and choosing lower- 
+impact configurations). Another promising line of inquiry is to study how HR participates in deliberating trade-offs when AI-driven 
+efficiency gains (e.g., automated rostering, and predictive maintenance) increase energy use or e-waste, and how dignity-, well- 
+being-, and common-good-oriented criteria are incorporated into these decisions. By focusing on such AI-specific HR practices, 
+future work can identify strategies through which HR can steer AI adoption so that it supports both organizational performance and 
+long-term environmental sustainability.
+4.2.5. AI governance and ethical oversight
+Future research is recommended to explore the role of HRM in governing generative AI in organizations, particularly as AI tools 
+become increasingly embedded in routine HR decisions such as recruitment, performance evaluation, promotion, and employee 
+development. Although AI governance is often discussed in terms of organizational policies or external regulation, relatively little is 
+known about how HR professionals contributes to these governance policies and practices, or how they draw ethical boundaries 
+around AI use. Therefore, a promising line of inquiry is to examine how HR becomes involved in the design, monitoring, and evaluation 
+of AI-enabled systems in organizations, such as through bias audits, transparency routines, ethics committees, or cross-functional 
+oversight teams. Further research is also needed to understand how HR supports compliance with emerging AI regulations and 
+translates ethical principles into concrete organizational processes, for example, training, internal communication, grievance mechanisms, and employee protections. Importantly, scholars should assess whether stronger HR engagement in AI governance improves 
+ethical oversight outcomes, for example, fairness, accountability, privacy protection, decision contestability, and procedural justice.
+4.2.6. Regulatory frameworks and HRM
+Future research should examine more concretely how AI-related regulation shapes HRM practice and, in turn, how HR practice 
+shapes AI-related regulation. With governments' introduction of rules on automated decision-making, data protection, algorithmic 
+transparency, and workplace surveillance, studies could analyze how HR translates these requirements into specific AI-enabled HR 
+processes (e.g., recruitment algorithms, AI-based performance appraisal, monitoring tools, and scheduling systems). For example, 
+researchers might investigate how consent procedures, impact assessments, and documentation can comply with emerging laws (e.g., 
+EU AI Act) without stifling AI-supported innovation. Comparative research across countries or sectors could explore how different 
+regulatory regimes constrain or enable Humanistic HRM in AI projects, and how HR can collaborate with legal, IT, works councils or 
+unions, and regulators to develop internal AI governance frameworks that protect dignity, well-being, and employee rights through the 
+deployment of AI.
+4.2.7. Examining cross-cultural and global perspectives on Humanistic HRM
+Future research should also investigate the role of Humanistic HRM in AI implementation across different cultural and institutional 
+contexts. The relevance and impact of AI-enabled HR practices (e.g., algorithmic hiring, AI-based performance appraisal, and digital 
+monitoring) are likely to vary substantially across countries and sectors, due to differences in cultural values, labor market institutions, 
+and levels of digitalization. Comparative studies could, for example, examine how dignity-facilitating practices in AI-based recruitment (e.g., transparency about algorithms, the right to human review) are perceived in collectivist versus individualist cultures, or how 
+employees in high- versus low-power-distance contexts respond to AI-mediated monitoring. Similarly, research could explore how 
+institutional settings (e.g., strong employment protection, active unions, and robust data-protection regimes) enable or constrain the 
+adoption of common-good-oriented AI policies. By focusing on these AI-specific HR practices in diverse contexts, future work can 
+identify which elements of Humanistic HRM in AI implementation are globally robust and which require local adaptation, thereby 
+advancing a model that is both humanistic and contextually grounded.
+4.3. Practical implications
+Our paper has several implications for managers and practitioners. First, it is critical for organizations to safeguard human dignity 
+when pursuing efficiency through generative AI by providing sound pay, benefits, and working conditions. AI-assisted HR practices, 
+such as recruitment, selection, and performance management should be designed to be transparent, fair, and free from biases. Organizations should have regular audits of HR systems to ensure ethical standards, accountability, and alignment with organizational 
+values. In addition, managers should foster an inclusive work environment by encouraging employee voice, transparency in decision- 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+11 
+
+[[page 12]]
+making, and fair performance evaluations. Managers should also provide opportunities for meaningful work, job security, and autonomy to counteract the dehumanizing potential of AI and automation.
+Second, given the potential threats derived from generative AI to employee well-being (Budhwar et al., 2023; Charlwood & 
+Guenole, 2022), managers should ensure that AI adoption enhances, rather than undermines, employee health and well-being. Organizations should prioritize the physical, psychological, and social well-being of employees by investing in comprehensive health 
+benefits, work-life balance initiatives, and mental wellness programs. Organizations should also foster a culture of empathy by actively 
+listening without judging, avoiding actions based on assumptions, and letting employees know that help is available. They can foster a 
+supportive workplace culture by providing opportunities for team building, mentoring, and inclusion initiatives to strengthen 
+workplace relationships.
+Third, to support the sustainability of the organization, society, and the environment, organizations should go beyond compliance- 
+driven sustainability efforts to actively integrate common-good principles into their business practices. These approaches could 
+include, but are not limited to, supporting societal sustainability goals, promoting ethical labor practices, and reducing negative 
+environmental impact. These approaches not only enhance the organization's social responsibility but also foster long-term trust with 
+stakeholders. Organizations are also encouraged to have collective governance involving relevant stakeholders to participate in the 
+organizational operations.
+4.4. Tensions and limitations in implementing Humanistic HRM
+While our Humanistic HRM model is normatively grounded in protecting dignity, enhancing well-being, and advancing the 
+common good, we acknowledge that, similar to Common Good HRM (Austen & Piwowar-Sulej 2025; Cooke, 2025), these principles 
+may be challenging to implement in practice. Translating broad common-good aspirations into everyday HR responsibilities can 
+generate organizational-level complexities, particularly in contexts where organizational incentives or institutional environments do 
+not support long-term collective interests (Cooke, 2025). Moreover, stakeholder interests are often conflicted, and the “common good” 
+can be understood and interpreted differently by different stakeholders, which makes the implementation even more challenging 
+(Cooke, 2025).
+In addition, Humanistic HRM operating within capitalist systems may at times be compromised by pressures to prioritize efficiency, 
+cost-reduction, and profit maximization. HR practices are embedded within structural power relations and economic constraints, 
+rather than being implemented in a normative vacuum (Cooke, 2025). This is particularly salient in AI-driven contexts, where under- 
+resourced organizations may adopt automation and algorithmic optimization primarily as a means of survival. In such cases, extensive 
+retraining, reskilling, or comprehensive well-being programs, which are central to our common-good-enabling dimensions, may be 
+difficult to realize at the scale and depth that our framework ideally prescribes. Rather than assuming that dignity and well-being will 
+simply override economic imperatives, we conceptualize Humanistic HRM as a directional ideal that guides prioritization, establishes 
+boundaries (e.g., non-negotiable protections of dignity such as avoiding demeaning surveillance), and informs incremental change 
+within real resource constraints. Organizations may resist Humanistic HRM for fear that adopting it could ultimately undermine efficiency and productivity, a concern similarly raised in discussions of Common Good HRM (Austen & Piwowar-Sulej, 2025).
+Moreover, we recognize that some tensions cannot be fully resolved at firm level and instead require support from governments, 
+social partners, and industry-wide initiatives to make humanistic responses to AI economically and institutionally feasible. Such 
+initiatives may include, but are not limited to public investment in upskilling, stronger social safety nets, and sectoral agreements on 
+the responsible AI use. However, scholars have criticized Common Good HRM for paying limited attention to the role of governments, 
+regulators, and supranational bodies (e.g., national labor law, ESG regimes, or UN/SDG infrastructures) in shaping what is realistically 
+possible for organizations (Cooke, 2025). This limitation also applies to Humanistic HRM, which places insufficient emphasis on the 
+critical role of government in enabling and supporting the implementation of the model.
+Recognizing these tensions does not invalidate Humanistic HRM. Rather, it underscores HR's role in making trade-offs explicit, 
+facilitating dialogue about acceptable compromises, and pushing back against practices that systematically erode dignity, well-being, 
+and the common good in the name of AI-driven efficiency. Under such circumstances, our model should be read not as a friction-free 
+solution, but as a critical, normative framework that operates within, and continuously negotiates with, the economic and political 
+realities of AI-facilitated workplaces.
+5. Conclusion
+As organizations face rapid technological change, particularly the rise of generative AI, the role of HRM has never been more 
+important. The Humanistic HRM model offers a way to manage AI responsibly while placing people at the center. By prioritizing 
+employee dignity, well-being, and the common good, this model illustrates how HR can guide AI implementation and mediate tensions 
+across individual, organizational, and societal levels. It also extends Sustainable HRM theory by making AI-related risks and governance a central concern and by linking individual employee experiences with broader societal aspirations. In practice, this approach 
+can help organizations harness AI's potential while minimizing harm, positioning HR as a critical steward of both technological 
+progress and sustainable, human-centered work.
+Declaration of generative AI and AI-assisted technologies in the writing process
+ChapGPT was used in the writing process to improve the readability and language of the manuscript. The authors take full 
+B.E. Huang et al. Human Resource Management Review 36 (2026) 101151 
+12 
+
+[[page 13]]
+responsibility for the content of the published article.
+Data availability
+No data was used for the research described in the article.

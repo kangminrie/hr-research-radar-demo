@@ -1,0 +1,1122 @@
+[[page 1]]
+eprints@whiterose.ac.uk
+https://eprints.whiterose.ac.uk
+Universities of Leeds, Sheffield and York
+Deposited via The University of York.
+White Rose Research Online URL for this paper:
+https://eprints.whiterose.ac.uk/id/eprint/225793/
+Version: Published Version
+Article:
+Saarala, Riikka, Post, Corinne, Doh, Jonathan et al. (2025) Advancing Research on the 
+Future of Work in the Age of Artificial Intelligence (AI). Journal of Management Studies. pp.
+1863-1884. ISSN: 1467-6486 
+https://doi.org/10.1111/joms.13195
+Reuse 
+This article is distributed under the terms of the Creative Commons Attribution (CC BY) licence. This licence 
+allows you to distribute, remix, tweak, and build upon the work, even commercially, as long as you credit the 
+authors for the original work. More information and the full terms of the licence here: 
+https://creativecommons.org/licenses/ 
+Takedown 
+If you consider content in White Rose Research Online to be in breach of UK law, please notify us by 
+emailing eprints@whiterose.ac.uk including the URL of the record and the reason for the withdrawal request. 
+
+[[page 2]]
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Advancing Research on the Future of Work in the Age 
+of Artificial Intelligence (AI)
+Riikka M. Saralaa , Corinne Postb, Jonathan Dohc and 
+Daniel Muziod
+aUniversity of North Carolina at Greensboro; bVillanova School of Business; cVillanova University; 
+dUniversity of York
+ABSTRACT Technological developments – particularly related to artificial intelligence (AI), 
+machine learning, and digitalization – are disrupting the workplace in unprecedented ways, 
+particularly in professional and knowledge- intensive sectors. Scholars’ views on the implications 
+of these disruptions range from optimism and pessimism to scepticism. Disciplines vary in how 
+extensively they have considered the implications of these technological developments. With 
+much prior work focusing on the more macro- level phenomena and effects, the role of institutions, organizations and individuals – as well as their interrelatedness – remains less examined. 
+In this introductory article to the special issue, we discuss the scope, extent and new domains 
+of change related to the Future of Work and, especially, to AI. We also reflect on the consequences of these changes as well as the related processes and mechanisms through which they 
+will manifest. Then, we introduce and summarize the articles included in this special issue along 
+the above dimensions. We conclude by reflecting on the overall contribution of the special issue 
+and on future directions for examining the Future of Work from the perspective of management 
+studies.
+Keywords: AI, future of work, generative artificial intelligence, professions, technology
+INTRODUCTION
+The challenges presented by the Future of Work have generated attention among aca -
+demics, practitioners, policy makers and the general public for a while (Aronowitz and 
+Journal of Management Studies 0:0 Month 2025
+doi:10.1111/joms.13195
+Address for reprints: Riikka M. Sarala, Virginia Batte Phillips Distinguished Professor of International Business, 
+University of North Carolina at Greensboro, PO Box 26165, Greensboro, NC 27402- 6165, USA (rmsarala@
+uncg.edu).
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.
+
+[[page 3]]
+2 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+DiFazio, 1994; Balliester and Elsheikhi, 2018; Nolan and Wood, 2003; Susskind, 1996). 
+This subject, however, has never been more pressing than today when technological 
+developments – such as artificial intelligence (AI), machine learning and digitalization 
+– are contributing to a ‘Fourth Industrial Revolution’ (Schwab, 2018). Radical advances 
+in technology are disrupting established work practices, organizational structures and societal institutions such as labour markets, fiscal regimes and education/training systems. 
+Further amplifying the effects of technological disruptions are societal shifts, includ -
+ing demographic shifts due to immigration, declining fertility rates, aging populations 
+and socio- political shifts, such as new generational preferences regarding work, careers 
+and family life, and new political agendas challenging the benefits of globalization, de- 
+regulation and neo- liberalism. Finally, beyond these predictable societal shifts, the Future 
+of Work will continue to be affected by ‘black swan’ effects – rare, sudden and unex -
+pected events, like the recent COVID- 19 crisis, which will disrupt, deflect and accelerate 
+many of the changes already underway.
+So far, academic commentary on these matters has been very divided among optimists, 
+pessimists and sceptics. Optimists, despite acknowledging challenges, welcome the transformative potential of technology and see this as yielding more prosperity and collabo -
+rative and meaningful forms of work (Brynjolfsson and McAfee, 2014; Gratton, 2014; 
+Neufeind et al., 2018) while also playing a crucial role in meeting current grand chal -
+lenges. Optimists would argue that new jobs are likely to appear, created by entirely 
+new markets and entrepreneurial opportunities. Robots and other new production techniques may help to bring manufacturing back to developed economies (Balliester and 
+Elsheikhi, 2018). Pessimists, in contrast, predict a jobless future where many jobs are 
+automated (Frey and Osborne, 2017) and replaced by machines. Importantly, pessimists 
+anticipate that, unlike previous rounds of technological development, the current one 
+will likely affect traditionally secure middle- class ‘white collar’ jobs such as those in the 
+professions (Susskind, 1996; Susskind and Susskind, 2015). They further argue, as ex -
+emplified by debates on the platform economy, the precariat (Standing, 2011) and in- 
+work poverty, that any new jobs are likely to be less secure and less rewarding, careers 
+more fragmented, while workplaces may become more unequal, transactional, and with 
+increasingly pervasive surveillance and disciplinary systems. Furthermore, these devel -
+opments may increase existing inequalities as a new digital divide could further penal -
+ize traditionally marginalized groups (Haskel and Westlake, 2017; Rubery et al., 2018; 
+WEF, 2017). Sceptics question some of these scenarios and predict more limited changes, 
+arguing that there will be ‘strong complementarities that increase productivity, raise earnings and augment demand for skilled labour’ (Autor, 2014, p. 130) so that the processes 
+of de- skilling will be offset by gains in productivity and upskilling requirements con -
+nected with the digital economy. Exemplifying such a sceptical stance, Arntz et al. (2016) 
+predict that job losses to automatization in OECD countries will be limited to 9 per cent.
+As this debate between utopia, dystopia and business as usual suggests, and despite 
+agreement on the significance of current technological, demographic, and socio- political 
+trends, there is little consensus on how these forces will impact the world of work, how 
+these changes should be understood, regulated and managed across global, national, organizational and individual levels of analysis, and how governments, education systems 
+and firm human resources (HR) systems can facilitate this transition.
+
+[[page 4]]
+3Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Reflecting disciplinary divides, many of the conversations around the Future of 
+Work tend to be at the macroeconomic level. Yet, the effect of these technological 
+and societal changes is likely to be mediated and moderated by a series of institu -
+tional, organizational and individual responses. Formal and informal institutions can 
+enhance the positive effects of technological disruptions while protecting societies and 
+individual employees from adverse ones. In addition, organizations can play a key role 
+in designing new types of organizational forms, structures, systems and practices that 
+are dynamic, interconnected and able to support new technologies and work patterns. 
+Furthermore, employee knowledge, skills and abilities need to adjust, which in turn 
+may require changes in education systems and human resource mechanisms, both in 
+terms of content and delivery.
+Accordingly, the aim of this special issue is to advance our understanding of the Future 
+of Work in the age of AI, reflecting on its impact on actors at multiple levels of analysis. 
+In this introductory article, we highlight some of the important aspects within the study 
+of Future of Work, including scope, extent and new domains of change; consequences 
+of change; and mechanisms and processes of change. We then introduce the articles 
+included in this special issue. Finally, we discuss the overall contributions of the special 
+issue and put forward suggestions for future research.
+SCOPE, EXTENT AND NEW DOMAINS OF CHANGE
+In order to best understand the contemporary and impending implications of the Future 
+of Work in terms of scope, extent and domains of change, it is worth briefly reviewing 
+the recent trends and black swan effects that provide the foundational context for the 
+discussion of Future of Work. These include changing demographics, trends in orga -
+nized labour and unionization, economic technology, globalization and the COVID- 19 
+pandemic.
+Demographic changes have resulted in the population of high- income countries stagnating 
+in the 1980s and 1990s, and then declining through the 2000s and 2010s (there are some 
+notable exceptions such as the United States). Since the turn of the century, these trends 
+then extended to a number of middle- income countries, notably China, where concern 
+about the population ‘bomb’ of the 1960s and 1970s gave way to the population ‘bust’ of 
+the 2010s and 2020s, and the population began to fall in 2022 (Abeliansky et al., 2020). 
+Even countries that had recently experienced a ‘demographic dividend’ of a plentiful 
+youthful workforce, such as those in Africa and South Asia, are also seeing rapid de -
+creases in birth rates (IHME, 2024). Globally, the population is expected to level off by 
+mid- century and then slowly decline throughout the remainder of the century. Within 
+these trends is a rapidly aging population, with broad implications for societal well- being, 
+welfare provision and work, including more older workers continuing employment be -
+hind historical ages.
+Organized labour’s role and scope have also changed, another key trend likely to in -
+teract with technological disruptions. In the United States, unionization rates have 
+steadily fallen over the past half century to the point that as recently as 2020, many 
+commentators were predicting ‘the end the union’. In the United States, unionization 
+
+[[page 5]]
+4 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+rates fell from 20 per cent of the workforce in 1980 to 10 per cent in 2023 (BLS, 2024). 
+However, since then there have been signs of a resurgence with several important 
+developments, including the first successful unionization of an automotive plant in 
+the US South and a widespread and successful United Auto Workers strike, in which 
+President Biden joined the walk out. In Europe, unions and collective bargaining 
+remain a powerful force as they do in parts of Latin America. Elsewhere, union rates 
+vary by country, political, cultural and economic setting. Accompanying this trend 
+has been the proliferation of low- skilled, low- paying service jobs, especially in the US, 
+resulting in the need for many families to have two wage earners in order to support 
+themselves (Autor and Dorn, 2013).
+Technology has exerted deep and profound influences on work ever since humans have 
+been engaging in efforts to harness their environment. The positive impact of technology 
+in improving productivity has been documented for decades. By automating, routinizing, 
+digitizing and otherwise enhancing the quality and quantity of output, technology has 
+had productivity- enhancing properties that are unassailable (Chun et al., 2015). These 
+improvements have led to higher incomes, greater availability of better- quality of goods 
+and services, greater convenience and overall well- being. At the same time, observers 
+have documented the dehumanizing, mind- numbing, sometimes degrading and job- 
+displacing effects of technology, resulting in unemployment, underemployment, work 
+stress and disillusionment (Acemoglu and Restrepo, 2017). Scholars of the Future of 
+Work have focused especially on technology and all of its dimensions. A key contention 
+here, largely supported by the papers in our special issue, is that the impact of new 
+technologies will be most felt in the domain of professional and knowledge work, as AI 
+and machine learning tools will be able to take on an increasing range of analytical and 
+decision- making tasks, which had historically been the preserve of human discretion 
+(Susskind and Susskind, 2015). This is important because previous technological revolutions have tended to be more limited to manual and craft- based work.
+Globalization has also had major impacts on employment and work, generating a wide 
+range of impacts. Focusing on more recent developments, the inclusion of China in the 
+World Trade Organization (WTO) resulted in discernible increases in the availability 
+of cheap manufactured products but also undermined and displaced workers employed 
+in industries that were disrupted by this phenomenon (Rodrick, 2017). Relatedly, the 
+process of economic integration of developed and developing countries resulted in the 
+‘offshoring’ of lower- skilled manufacturing activities. The digitization of financial and 
+other information allowed for the decoupling and disaggregation of some value- adding 
+services from others, resulting in a massive increase in offshore outsourcing in the form 
+of the relocation of information technology, financial, legal and other services from de -
+veloped regions such as North America and Europe to developing ones such as India and 
+the Philippines (Bunyaratavej et al., 2011; Doh, 2005).
+The Black Swan Effect of the COVID- 19 pandemic has had substantial impacts on pre- 
+existing trends, decelerating some – such as slowing or even reversing the trend of global -
+ization and economic integration among countries – while accelerating others, such as the 
+advent of remote work. Among other impacts, in developed countries the Pandemic trans -
+formed some work practices, including work- from- home, prompted a ‘great resignation’, 
+and changed work and home responsibilities in families (George et al., 2024; Muzio and 
+
+[[page 6]]
+5Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Doh, 2020). In lower- income countries less reliant on advanced services, COVID- 19 caused 
+more economic damage, exacerbating poverty, inequality and other societal challenges.
+From a sectoral perspective, in the early months of the pandemic, manufacturing was 
+substantially curtailed, while advanced services were much less affected. Retail and some 
+services that required human- to- human interaction, such as restaurants, hotels, personal 
+care and others were considerably impacted and still have not fully recovered (Muzio and 
+Doh, 2020). In addition, downstream effects, such as the relocation of a permanently remote workforce, provided new opportunities in regions previously known for recreation 
+and lifestyle that were more attractive to workers, while some urban and commercial 
+areas became less attractive, resulting in high vacancy rates in commercial real estate, as 
+underscored by large companies vacating elaborate corporate campuses they had built 
+just a few years earlier.
+In sum, although contemporary forces have and are having profound impacts on 
+the Future of Work, these forces have origins stretching back decades and even longer. 
+Further, these pressures sometimes have offsetting or exacerbating effects, reflecting the 
+dynamic nature of work–human–environment interactions.
+CONSEQUENCES OF CHANGES
+Consequences from technology advancements, intertwined with developing societal trends, 
+are difficult to predict, but research evidence, polls and reports from a range of actors suggest 
+that employees, organizations, and policy makers will need to make important trade- offs. As 
+discussed above, for individuals, the Future of Work presents optimistic possibilities, including productivity gains from technology, potential income increases and improved quality 
+of goods and services, balanced against the risks of job displacement, work stress and the 
+dehumanizing effects of automation, particularly in professional and knowledge work.
+Consequences for Employees
+To deal with the range of outcomes from the Future of Work, individuals will need to assess 
+carefully what skills to acquire and how they might upskill their existing knowledge to re -
+spond to evolving labour market needs. One example of unexpected areas of job growth is 
+the creative industries, which are anticipated to expand significantly as they increasingly overlap with digital industries and leverage similar technologies. This trend is likely to continue 
+with the expanding role of AI, new approaches to visual effects (including the use of gaming 
+platforms in film and TV production), and advanced collaboration tools (Deloitte, 2021).
+Workers will also have to navigate new mental- health challenges generated by the Future 
+of Work, including the stress- inducing effects of new technologies from firms’ surveillance 
+capabilities, that extend to (and can punish) employees’ activities outside of work (Thompson 
+et al., 2020), algorithmic management (Tarafdar et al., 2019), and feelings of vulnerability 
+(Alcover et al., 2021). Managers and employees will be navigating changing power dynamics 
+as algorithmic work management evolves (Jarrahi et al., 2021), for example as HR decision 
+support systems that measure and evaluate workers’ performance gain more traction or as 
+employers increasingly rely on automated scheduling systems.
+
+[[page 7]]
+6 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+It is not just employers that may induce work- related stress in the Future of Work. 
+New research suggests professional social network sites (e.g. LinkedIn; Xing), which 
+offer benefits such as greater information about open jobs and a wide range of con -
+nection opportunities, also have a dark side, including information overload and de -
+pressive feelings (Marder et al., 2024), similar to those experienced on other social 
+media platforms.
+Employees’ expectations and demands from employers are shifting. Workers who ex -
+perienced a degree of autonomy and flexibility in their experience of working through 
+the COVID- 19 pandemic are likely to expect and demand increased autonomy in some 
+aspects of work, including where to work from, when to work and with whom to work 
+(Malhotra, 2021).
+Employees are increasingly seeking to work for employers who address their environ -
+mental and social concerns (Farooq et al., 2017). Two thirds of Europeans aged 20–29 
+say that they consider firms’ climate impact in their employment decisions (European 
+Investment Bank, 2024). The importance of working for a firm aligned with their values 
+is such that workers are willing to forego higher wages for the opportunity to work in 
+more socially responsible firms (Burbano, 2016) and may pressure their employers to 
+address their concerns (e.g. Maks- Solomon and Drewry, 2021).
+Evidence also points to how employees’ political ideologies shape interactions with 
+others – including through stereotyping, interpersonal conflict and beliefs about fitting 
+in (Bermiss and McDonald, 2018; Swigart et al., 2020). Executives and others in upper 
+corporate echelons are also affected by their political ideology: research suggests it shapes 
+strategic decisions (Gupta et al., 2019), CEO dismissals (Park et al., 2020) and gender 
+inequalities in employment policies (Briscoe and Joshi, 2017).
+Consequences for Organizations
+At the organizational level, the rise of remote work, together with a sense of dimin -
+ished benefits from onsite work (Rockmann and Pratt, 2015), will challenge employers to design blended work environments of remote and in- person workers that are 
+healthy for all and do not reproduce or generate new inequalities at work or in career 
+opportunities (Grzegorczyk et al., 2021). Organizations will need to meet the chal -
+lenge of establishing, developing and sustaining organizational culture if they want 
+to effectively navigate the changes wrought on by the Future of Work (Byrd, 2022; 
+Spicer, 2020).
+Changing cybersecurity threats, the increasing pace of technological changes and 
+advances in AI will require carefully balancing the game- changing potential of new 
+technologies with data privacy and security risks. Knowledge workers seem intent on 
+giving AI a try. As of May 2024, 75 per cent of knowledge workers reported using AI 
+at work, using tools that have not been sanctioned by their organization (Microsoft and 
+LinkedIn, 2024). Leaders will need to become more fluent in issuing guidance on the use 
+of AI that balances the potential for efficiency and productivity gains, innovation and 
+cost reductions with downsides of privacy and data breach risks, while complying with 
+continuously evolving regulatory demands.
+
+[[page 8]]
+7Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Considering the increasing political polarization in the United States and increased social and investor activism, technology could exacerbate divisiveness within organizations, 
+for example via misinformation and social network algorithms. Conflict over workplace 
+policies and social issues could hinder profitability and require firms to take a balanced 
+approach to promoting their purpose and values. As geographic polarization increases 
+organizations will be stimulated to develop new strategies for encouraging collaboration 
+across an array of divides.
+Consequences for Policy Makers and Society
+Technological developments, including AI, are likely to generate a host of policies and 
+regulations – such as copyright laws applying to AI training and outputs, or limitations 
+on the use of facial recognition data – that will impact firms’ regulatory and competitive 
+environments. Additionally, as political parties become increasingly polarized, doing and 
+undoing environmental and social policies, regulatory uncertainty is likely to increase for 
+businesses, hindering long- term planning and investment, and muddling environmental, 
+social and governance (ESG) goals.
+Achieving the Future of Work has important environmental costs, even as new tech -
+nologies may help slow global warming. The extraction of minerals and materials that 
+support new technologies – like lithium, cobalt, nickel and copper – is harmful for hu -
+mans and other species. The energy needed to train and run AI models will represent 
+14 per cent of global greenhouse gas emissions in 2040 (Nordgren, 2023). Similarly, 
+whether other technologies, like 3D printing and teleworking, can reduce the aggregate 
+environmental costs associated with manufacturing or business travel remains to be seen, 
+making it increasingly difficult to calculate the environmental costs of the Future of 
+Work.
+Generative AI could adversely impact a range of human rights, according to the 
+United Nations Human Rights Office (B- Tech, 2024). For example, AI could contribute to violations of human rights for freedom from physical and psychological harm 
+by spreading disinformation that incites violence or creating sexualized deepfakes 
+targeting women and children (NBC News, 2023). Because the development of gen -
+erative AI has been concentrated in the US and Europe, it is likely to overrepresent 
+western cultural, intellectual and epistemological schemas, potentially aggravating 
+global inequalities.
+In short, the Future of Work will require complicated trade- offs for individuals, orga -
+nizations and society, making it difficult to anticipate the full scope of consequences for 
+work and workers.
+MECHANISMS AND PROCESSES OF CHANGE
+In the above section, we reflected on the multifaceted consequences of change at var -
+ious levels of analysis. In this section, we take a related, yet distinct angle by focusing 
+more specifically on the underlying mechanisms and processes of change to understand 
+how the constituents affected by the changes actively interpret and navigate the realities 
+of Future of Work over time. By mediating and moderating the impact of AI, these 
+
+[[page 9]]
+8 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+mechanisms and processes explain why the effects are not necessarily uniform and why 
+some individuals and organizations may fare better than others.
+Employee Mechanisms and Processes
+From the mechanisms and processes perspective, employees are not simply passive recipients but can – actively and over time – mediate and even ‘negotiate’ the outcomes 
+of change through mechanisms such as coping behaviour (Stephenson et al., 2024), 
+resistance (Bollmann and Krings, 2016), worker voice (Wilkinson et al., 2021), technological framing (Spieth et al., 2021) and creativity. For instance, although AI may 
+initially take over some of the work previously conducted by humans, human creativity can eventually create new types of jobs and industries that combine technological 
+and human capabilities in complementary ways (Cascio and Montealegre, 2016). In 
+such ‘human- AI symbiosis’, AI extends and augments, rather than replaces, human 
+cognition and organizational decision- making because AI excels at solving complex 
+problems through analytical approaches while humans can handle uncertainty and 
+equivocality through creativity and intuition (Jarrahi, 2018). Yet, as AI continues to 
+blend the boundaries between work performed by humans and technology, employees 
+need to actively negotiate and navigate the human–technology interface, including 
+the extent to which a non- human but human- like AI can be considered a team member (Brown et al., 2024) or can be liable in a legal sense. Compared with workers from 
+other generations, millennials may find such adjustments easier because they view 
+technology as an inherent part of interaction in the workplace and excel at digital 
+immersion, content creation, and engaged virtual interaction while lagging in social 
+interactions and in their ability to critically assess online information (Hershatter and 
+Epstein, 2010).
+Organizational Mechanisms and Processes
+Similarly, at the organizational level, organizational structures, systems and practices 
+play an important role in moderating and mediating the effects of technological and 
+societal changes. Opportunities and challenges generated by drastic changes require 
+new, often more flexible, work designs and forms of organizing (Sparrow, 2000) as 
+well as new ways of resource mobilization (Inceoglu et al., 2024) and human re -
+source management (Chowdhury et al., 2024). Organizations may need to become 
+less mechanistic in their behaviour through more organic forms of organizing, such 
+as self- organization, to increase the organizational capacity to respond to continuous 
+and increasingly rapid technological change (Wheatley and Kellner- Rogers, 1996). 
+This may require fundamental changes in work roles and practices to better integrate 
+technical and human expertise across different organizational layers (Lam, 1996) and 
+across organizational boundaries.
+At the same time, technology through datafication is enabling new digital control and 
+coordination mechanisms for organizations to mechanistically track and evaluate worker 
+activities, such as algorithmic tracking (Bellesia et al., 2023) smart technology (Stein 
+et al., 2019) and digital footprinting (Leonardi, 2021). Yet, the ultimate effect of such 
+technologies on organizations is mediated by complex and fragmented processes, such 
+
+[[page 10]]
+9Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+as the workers’ perceptions of the system design and work context (Stein et al., 2019), of 
+how the collected data are being used (Leonardi, 2021) and of the dynamic affordances 
+of technology (Bellesia et al., 2023; Nguyen and Malik, 2022).
+Sense- Making Processes and Boundary Work
+Based on the relational view on the Future of Work, work is not only shaped by the new 
+realities, but workers also actively shape the Future of Work through their sense- making 
+and identity work, which reflects their underlying interests, values, identities and biases. 
+Employees construct meaning as they attempt to make sense of new technological and 
+institutional environments (Gattringer et al., 2021). Sense- making and worker responses 
+are, therefore, inherently influenced by a web of socio- cultural and socio- institutional 
+factors, such as gender, class, and race (Kelan, 2023), identity (Radcliffe et al., 2022), 
+cultural values (Srite and Karahanna, 2006) and belonging to different social groups, 
+professions and communities (Pinch, 2012). Accordingly, sense- making processes feature 
+interpersonal variability, inter- professional role variability and inter- organizational level 
+variability, thereby explaining differences in the processes and mechanisms related to the 
+Future of Work.
+The relational view also focuses on organizational and professional boundaries (Lamont 
+and Molnár, 2002) and the professionals’ boundary work to maintain or reconfigure 
+these boundaries (Oldenhof et al., 2016). The new realities of the Future of Work influence, and are influenced by, societal and organizational power structures, thereby shift -
+ing relations and power dynamics in and across organizations, professions and societies 
+while actors also actively engage in boundary management work (Azambuja et al., 2023) 
+and institutionalize new practices (Reay et al., 2013). The relational perspective further 
+emphasizes the intermingling of social relations and material aspects of technology be -
+cause the actor and the technology are seen as existing in relation to each other through 
+interpretations (Cascio and Montealegre, 2016).
+In conclusion, consideration of the processes and mechanisms of change from technology disruptions suggests a Future of Work where technology both shapes and is shaped 
+by individuals, organizations, professions, communities and societies. Accordingly, the 
+worker – with specific interests, identity, values and biases – is both a recipient and an 
+active co- creator of what constitutes the Future of Work.
+KEY CONTRIBUTIONS OF THE SI ARTICLES
+An overview of the articles included in the special issue is presented in Table I. The 
+special issue articles address how individuals’ cognitions, beliefs and emotions about 
+AI shape and are shaped by their perceptions of it; and how organizations, profes -
+sions and experts might (successfully) be able to negotiate the extent of AI’s influence 
+on their work.
+Bellesia et al.’s (2023) study of freelancers shows that gig workers’ belief about what 
+algorithmic ratings can do for them shifts as they spend more time on gig work plat -
+forms and get more reviews. When they first join a platform, gig workers – who do not 
+yet have a rating – see algorithmic rating systems as a critical barrier to their viability. 
+
+[[page 11]]
+10 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Table I. Overview of articles included in the special issue (in order of appearance)
+Authors Title Sample Key findings/argument Novel contributions
+Future directions and 
+questions
+Bellesia 
+et al. (2023)
+Algorithms and 
+their affordances: How 
+crowdworkers 
+manage algorithmic scores 
+in online labour 
+markets
+Online labour 
+market 
+freelancers
+Understanding online 
+labour market freelancers’ responses 
+to algorithmic 
+scores requires 
+understanding of 
+perceived algorithmic affordances 
+and constraints, 
+that is, how workers interpret such 
+scores and what 
+such scores can do 
+for them
+Perceived affordances 
+of algorithms are key 
+mechanisms that influence 
+knowledge intensive gig 
+workers behavioural and 
+emotional responses over 
+time
+Integrating the affordance 
+perspective shows the 
+importance of individual 
+interpretations of algorithmic scores
+How do prior experiences with clients 
+and personal 
+traits/attitudes 
+influence the affordance processes?
+How do workers’ 
+perceptions evolve 
+overtime and 
+affect behavioural 
+and emotional 
+responses?
+How do the specific 
+platforms or 
+organizational 
+settings influence 
+the identified 
+mechanisms?
+Faulconbridge 
+et al. (2023)
+How professional adapt to 
+artificial intelligence: the role 
+of intertwined 
+boundary work
+English accountants 
+and lawyers
+Professionals 
+respond to AI 
+threat through 
+intertwined boundary strategies: 
+defending; and 
+expanding the 
+boundaries of their 
+work; developing 
+new collaborations 
+with others on the 
+outside; reworking 
+insider/outsider 
+definitions; and 
+renegotiating internal boundaries
+Professionals’ 
+responses to the AI 
+threat suggest it is 
+unlikely that it will 
+cause a massive 
+loss of professional 
+jobs
+Professionals’ 
+responses produce 
+reconfigured 
+forms of professional activity, 
+jurisdiction, and 
+professional service 
+organizations
+This paper stands out in 
+the literature by focusing 
+on how professionals 
+defend their interests and 
+resources in the face of 
+AI threats
+When considering 
+how professionals 
+respond to the 
+threat of AI, how 
+might different 
+responses be intertwined and amplify 
+each other?
+When and why do 
+some organizations respond 
+more holistically 
+to the AI paradox 
+of leveraging AI 
+opportunities 
+while avoiding its 
+threats?
+How does AI change 
+the collaboration 
+and balance of 
+power between 
+and within 
+professions?
+(Continues)
+
+[[page 12]]
+11Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Authors Title Sample Key findings/argument Novel contributions
+Future directions and 
+questions
+Pemer and 
+Werr (2024)
+Defusing digital 
+disruption 
+through creative 
+accumulation: 
+Technology- 
+induced 
+innovation in 
+professional 
+service firms
+Large auditing 
+firms in 
+Sweden
+Auditing firms 
+adapted to digitalization through a 
+process of creative 
+accumulation, 
+which consists of 
+skill acquisition, 
+skill dissemination, and skill 
+integration
+Illustrates how professional 
+service firms adapt and 
+use technological advancements to shape their 
+future of work
+Creative accumulation 
+combines top down and 
+bottom- up innovation 
+initiatives
+Organizational innovation both enables and is 
+triggered by service and 
+process innovation
+How are the processes of creative 
+accumulation 
+different in professional service firms 
+located in less 
+resource abundant 
+context, such 
+as less digitally 
+mature countries, 
+less regulated 
+industries, and 
+small firms?
+Pakarinen and 
+Huising 
+(2024)
+Relational 
+expertise: What 
+machines don’t 
+know
+Theoretical 
+contribution 
+but focus on 
+professional 
+and expert 
+labour
+Advances a relational 
+understanding of 
+expertise
+Expertise is generated, applied, and 
+recognized within 
+a broad system of 
+interactions
+AI technologies 
+are embedded 
+in this network 
+of interactions 
+through which the 
+relational expertise 
+of the professions 
+is constituted
+Relational nature of expertise will buffer professions 
+from risk of being 
+augmented with, subordinated to, or dismantled by 
+AI technologies
+Occupations where expertise 
+is less relational are more 
+exposed to risks
+AI technologies will become 
+part of the web of interaction through which professions make new expertise, 
+use their expertise, and 
+authorize this expertise
+Professions (and not technologists) should assume 
+care for the non- human 
+elements in new systems 
+of expertise
+This will involve upskilling in 
+the form of the development of new professional 
+roles and competences
+What is the range of 
+practices and tactics through which 
+relational expertise 
+is produced?
+How does this process 
+vary across occupational and 
+organizational 
+settings?
+How do AI technologies come to be 
+integrated into the 
+webs of interaction 
+that constitute 
+professional work 
+and expertise?
+How can the professions ‘domesticate’ 
+new AI technologies to make sure 
+that their use is 
+compatible with 
+their professional 
+standards and ethical obligations?
+What new hybrid 
+roles and competences have to 
+be developed to 
+support the use of 
+AI in professional 
+contexts?
+Table I. (Continued)
+(Continues)
+
+[[page 13]]
+12 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Authors Title Sample Key findings/argument Novel contributions
+Future directions and 
+questions
+Scarbrough 
+et al. (2024)
+The AI of the 
+beholder: Intra- 
+professional 
+sense- making 
+of an epistemic 
+technology
+British radiologists and 
+radiographers
+Response to AI are 
+mediated by intra 
+professional sense- 
+making processes 
+based on different 
+role- identities (professional, manager 
+or leader)
+Shows the role of epistemic 
+technologies in altering 
+the boundaries and content of a profession’s work
+Connects cognition and 
+agency, by integrating 
+focus on sense- making 
+process with the identity 
+work of the sense- makers 
+themselves, when enacting 
+equivocal epistemic technologies such as AI
+Endorses a relational view 
+of expertise by showing 
+how this is embedded in 
+assemblages of actors, 
+practices and relationships 
+(including with non- 
+human actors)
+How does the 
+jurisdictional contestation produced 
+by AI vary across 
+professions?
+How does the equivocality of AI vary 
+across professions?
+How do organizational and 
+professional 
+contexts affect the 
+actorhood/ agency 
+of AI?
+How does AI enable/
+constrain professional agency?
+Weibel et al. 
+(2024)
+Smart tech is 
+all around 
+us – Bridging 
+employee 
+vulnerability 
+with organizational active 
+trust- building
+Theoretical 
+contribution
+Illustrates the role 
+of active trust 
+management in 
+preserving and 
+strengthening 
+employee’s trust
+Identifies vulnerability as an 
+underexplored, yet 
+central mechanism 
+of trust in the work 
+place
+Reframes the debate on the 
+advantages and disadvantages of the datafication 
+of work
+Advances understanding of 
+trust in the work place
+Further elaborates on trust as 
+an active process
+How can Future of 
+Work be understood in terms 
+of the relationship between the 
+employee and the 
+employer?
+How is employees’ 
+trust in the organization affected by 
+the acceptance of 
+datafication technology and how 
+trust influences 
+employee resistance and employee 
+inclination to 
+game datafication 
+technology?
+How is the role 
+of leaders in 
+technology- 
+permeated workplace changing 
+and how does it 
+influence trust?
+How can the use of 
+a wide range of 
+methodological 
+approaches help 
+to investigate 
+automatic trust 
+processes?
+Table I. (Continued)
+(Continues)
+
+[[page 14]]
+13Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Eventually, as they become more visible on the platform, they come to believe that 
+algorithmic rating systems afford them new opportunities. How they perceive rat -
+ings (threat or opportunity) affects their platform behaviours (e.g. from compliance to 
+gaming the system, to just living with it) and often impairs their emotional well- being. 
+Thus, how each worker interprets the change over time, including the role of learning 
+in these processes, emerges as a key mechanism in explaining variation in behavioural 
+and emotional reactions.
+While Bellesia et al.’s (2023) study of gig workers helps us understand how solo actors 
+respond to algorithmically powered platforms, Scarbrough et al.’s ( 2024) study of UK 
+radiologists working with the national health system replicates and expands this under -
+standing. Scarbrough and colleagues document how front- line professionals typically 
+perceive AI as a threat, while both managers of professional workers and institutional 
+leaders tend to perceive AI as affording opportunities. Scarbrough et al argue that or -
+ganizational actors’ role identities inform how they make sense of AI, as it permeates 
+their profession. This argument thus explains why managers of professional/front- line 
+workers perceive AI opportunities in terms of improved organizational efficiency, ser -
+vice provision and talent management, while institutional leaders sense opportunities 
+Authors Title Sample Key findings/argument Novel contributions
+Future directions and 
+questions
+Beane and 
+Leonardi 
+(2024)
+Pace layering as 
+a metaphor 
+for organizing 
+in the age of 
+intelligent 
+technologies: 
+Considering the 
+Future of Work 
+by theorizing 
+the future of 
+organizing
+Theoretical 
+contribution
+Future ways of 
+working will be 
+determined not 
+so much by new 
+technologies 
+themselves but by 
+the organizational 
+transformations 
+triggered by these 
+technologies
+Organizations as 
+hierarchies of 
+pace layers – 
+interdependent 
+organizational 
+processes that 
+evolve at different 
+timescales
+Introduction of new 
+AI solutions will 
+affect the rates at 
+which each layer 
+of the organization changes and 
+the degrees of 
+interdependence 
+among them
+This process will need 
+to be managed 
+via alignment and 
+synchronization 
+work
+Pace layering offers new 
+perspective on interaction 
+between agency and 
+structure
+Offers a new way to understand how change unfolds 
+within and between 
+organizations
+It offers a way to predict 
+where in an organization 
+AI is likely to make its biggest and quickest impact
+How can AI help us 
+to understand and 
+manage the legal 
+and regulatory 
+requirements 
+associated with a 
+particular field?
+What technologies 
+are particularly 
+suited to progressing strategic goals 
+in a particular 
+field?
+What new opportunities and risks 
+does AI offer in 
+developing and 
+managing the 
+symbolic content 
+of organizations?
+How can humans 
+best supervise 
+and interact with 
+the automation 
+capabilities offered 
+by AI?
+Table I. (Continued)
+
+[[page 15]]
+14 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+for change to the profession, opening new educational and training opportunities, new 
+standards and professional renewal. By showing how sense- making patterns differ across 
+intra- professional role segments and the related professional role identities, the authors 
+explain why and how different segments of a professional group can interpret and re -
+spond differently to technological change.
+Weibel et al. (2024) offer a useful conceptual framework that complements these field 
+studies on individual employees’ responses to AI. They point to workers’ perceived vul -
+nerability as an outcome of datafication technologies. Small, sporadic workplace disruptions caused by AI can increase employees’ feelings of vulnerability, they argue. These 
+feelings stem from disruptions in work expectations and perceived disrespect from em -
+ployers. In turn, this heightened sense of vulnerability increases employees’ active search 
+for and processing of organizational trust cues. Weibel et al. ( 2024) point to additional 
+outcomes from datafication technologies: The demand for organizations to develop their 
+trust- building strategies. Through the perspective of trust as an active process, the au -
+thors portray technology- permeated workplaces as being amenable to organizational 
+actions, in line with the perspective that organizational realities are shaped not only by 
+the external environment but also by the internal organizational processes. This helps to 
+explain more broadly why and how some organizations may continue to prosper under 
+the new realities of Future of Work while others fail to overcome socio- emotional and 
+socio- cultural employee problems.
+Reminding us that professionals are often embedded in service firms and in expertise 
+networks, several studies in the special issue show empirically how such collective entities 
+reorganize and reshape the boundaries of their professions and of professional firms, 
+and speculate conceptually about how the intertwined and multi- layered elements of 
+these processes.
+Pemer and Werr’s (2024) study of ‘Big 4’ accounting firms in Sweden details the many 
+complementary ways in which professionals in service firms engage in technology- based 
+innovation, both expanding their own expertise vis- à- vis digitalization as well as innovatively using technology to enhance their competence. These activities involve changes 
+within the firm boundaries (e.g. process and service innovations; new paths to manage -
+ment and advancement) as well as changes with external constituents (e.g. hiring spe -
+cialists; innovating with clients who are ahead). As such, these professional service firms’ 
+activities are both pushed down from the top and pushed up from the bottom. As firms 
+expand their competences, professionals find themselves negotiating boundaries – let -
+ting in a new class of professionals that was previously firmly considered on the outside. 
+Central to these processes is the combination of new digital skills with more traditional 
+auditing skills, which takes place through the sub- processes of skill acquisition, skill dis -
+semination, and skill integration.
+In their study of English accounting and law firms, Faulconbridge et al. ( 2023) have 
+much more to say about professional service firms’ boundary strategies in response to AI 
+threats. Professions have always defined and protected the work they do by drawing real 
+and symbolic boundaries, controlling access to resources. For example, professions create 
+professional distinctions or roles that carry varying status and differing access to specific 
+kinds of work in the profession. In the face of AI threats, Faulconbridge et al. ( 2023) 
+document how accountants and lawyers defend and expand the boundaries of their 
+
+[[page 16]]
+15Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+work; develop new collaborations with others on the outside; rework insider/outsider 
+definitions; and renegotiate internal boundaries. All these boundary strategies are inter -
+twined, meaning professionals simultaneously engage in multiple, interdependent modes 
+of boundary work that end up reconfiguring their professional activity and spheres of 
+authority and influence in order to achieve more positive outcomes.
+The notion of interdependence is at the heart of Beane and Leonardi’s (2024) conceptual 
+analysis of how technologies could reshape organizations over time. According to Beane 
+and Leonardi (2024), organizations can be conceived as hierarchal layers of organizational 
+processes. AI’s effect on organizations depends on the affected process layer. Because some 
+layers change more quickly than others, and because the layers are interdependent, there 
+is an entrainment effect, such that AI may have a stronger entrainment effect when it 
+affects process layers that are more interdependent, Beane and Leonardi ( 2024) predict. 
+Conceptualizing an organization as a system of pace layers implies the need for coordination mechanisms, which, the author suggests, revolve around alignment and synchronization work to facilitate the functioning of AI through interrelated layers.
+Pakarinen and Huising’s (2024) article also takes a conceptual approach. They evoke 
+the relational understanding of expertise, in which expertise is generated, applied, and 
+recognized within a broad web of social interactions – rather than merely a substance 
+that can be abstracted and separated from its context. In this relational understanding 
+of expertise, knowledge is created and exists in interaction. According to Pakarinen and 
+Huising (2024), this relational quality of knowledge both opens it up to AI challenges but 
+also protects it from AI threats. For AI to work effectively, it will need to be supplemented 
+by this relationally generated knowledge (e.g. translation of algorithmic recommenda -
+tions), which may create new tasks and work opportunities. Similarly, the need for AI 
+legal or regulatory accountability suggests the continued demand for relational expertise, 
+the authors predict. The way that professionals attend to and tend to AI plays a key role 
+in determining how AI is embedded in professional interactions and relational networks.
+DISCUSSION AND CONCLUSION
+Taken together, the studies in this special issue suggest that while the Future of Work will be 
+influenced and transformed by AI and other socio- technological forces, it is unlikely that AI 
+will cause a massive, net loss of professional jobs. Rather, professions – which have a long 
+history of protecting themselves in the wake of contextual shocks – will likely reconfigure 
+their capabilities, innovate to offset threats, and renegotiate the boundaries of their work to 
+expand and protect their competence. These shifts seem inevitable due to interdependen -
+cies: changes in any organizational process are likely to cause adaptation in other processes, 
+speeding up how firms address AI threats; the AI- powered use of abstract knowledge will 
+require more relational expertise; bottom- up demands on firms will need to be met through 
+top- down strategies of skill acquisition and training, and innovation, spurring changes in internal and external mobility trajectories. Whether and to what extent AI will fundamentally 
+shift power dynamics within organizations and displace expertise remains to be seen. But, 
+taken together, the articles in this special issue suggest professions and professionals seem 
+well- positioned to ride the threat of AI successfully and creatively.
+
+[[page 17]]
+16 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+This, of course, is not to suggest that there will not be any changes. Several of this SI’s contributors (Faulconbridge et al., 2023; Pakarinen and Huising, 2024; Scarbrough et al., 2024) 
+recognize how AI might unsettle existing professional jurisdictions as professions might lose 
+and gain some new roles and competences. Specifically, while our authors recognize how 
+AI may automate or shift particular tasks to new groups, professionals will also go through 
+a process of upskilling through the acquisition of new technological knowledge and capa -
+bilities. In particular, Pakarinen and Huising ( 2024) make the interesting prediction that 
+members of the professions will eventually wrestle (at least in their own jurisdictions) control 
+and responsibility for ‘AI technologies, attending to how they are designed, trained, implemented, minded, 
+and used – and by whom ’ from the technologists. This might create new hybrid roles blending 
+technological and professional competences, which in time might lead to new bodies of 
+knowledge, qualifications, and career pathways. Additionally, we will also see the emergence 
+of new occupational groups around the new technologies and their application to particular 
+professional tasks, but these are likely to work in increasingly dense patterns of relationships 
+with existing professions. So rather than a simple story where new groups replace old ones, 
+we have the creation of increasingly complex collaborative networks through which expert 
+services, in particular, are co- produced. But there might be consequences within the boundaries of individual organizations too. Faulconbridge et al. ( 2023) suggest that the growing 
+importance of AI for professional services firms will potentially unsettle existing power dy -
+namics within these firms by empowering those who have the skills to design and operate 
+these increasingly sophisticated systems. This is important since the governance arrange -
+ments of these firms have been traditionally organized around partnership structures with 
+key positions restricted to qualified members of their focal profession. The growing impor -
+tance of AI might place further strain on these arrangements, as firms will need to find ways 
+to revisit existing governance structures to reward and include technologists and new hybrid 
+professionals in senior leadership positions.
+Regarding the mechanisms and processes of AI- induced change, the articles included 
+in the special issue paint the picture of dynamic, differentiated and relational change. 
+Regarding dynamism, an important overarching discovery across the articles is that positive 
+outcomes are possible through the co- creation of organizations, actors and networks using 
+specific mechanisms, activities and processes, such as combination skills (Pemer and Werr, 
+2024) and boundary work (Faulconbridge et al., 2023). Socio- cultural factors, including vulnerability and trust (Weibel et al., 2024), play an important role in these change dynamics. 
+Also, temporality plays an important role in the AI- related dynamics. The responses, as 
+depicted in Bellesia et al. ( 2023), may vary from negative to positive as a function of time 
+due to adjustment and learning processes and depending on how well the respective organizations in which the professionals are embedded in support and empower positive responses. 
+Similarly, Pemer and Werr (2024) observed fundamentally different and non- linear dynamics within the temporal processes so that resistance first increased but later decreased. AI is 
+likely to accelerate the pace of change processes as predicted by Beane and Leonardi (2024), 
+but the change processes are likely to evolve differently at different levels, which is likely to 
+make the Future of Work even more challenging and unpredictable.
+From a broader theoretical perspective, this suggests that organizational theories applicable to dynamic environments, such as dynamic capabilities, evolutionary theory, ambidex -
+terity and ecosystems, process theories and sense- making, may increase in relevance through 
+
+[[page 18]]
+17Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+their ability to explain dynamism and temporality, while more static, traditional organiza -
+tional theories may need to be readjusted to include more dynamic components or they 
+may be in danger of becoming irrelevant in explaining the new realities of the Future of 
+Work. This special issue also illustrated the power of case study design in uncovering and explaining the AI- induced change processes. Concerning differentiated aspects of AI change 
+processes, the fractured nature of change processes described in the special issue articles is in 
+stark contrast to some of the earlier conceptualizations of change as a unified process. As illustrated by Scarbrough et al. (2024), sense- making patterns of professionals can differ based 
+on factors such as professional role identities that reflect the professional’s organizational 
+position. Similarly, Pemer and Werr ( 2024) identified different levels of change resistance 
+across the different levels of organizational hierarchy. Beane and Leonardi (2024) take these 
+insights even further by theorizing the future organization as a system of AI- enabled pace 
+layers that are both connected and separated with specific organizational mechanisms for 
+value creation. This points to the context specificity of AI- related change processes, within, 
+across, and beyond individuals, organizations and professions. A further collective insight 
+is the identification of the relational nature of AI- related change processes. Technological 
+change and expertise are embedded in relationships and networks so that traditional orga -
+nizational and functional boundaries may become further blurred (Scarbrough et al., 2024). 
+Expertise becomes an embedded part of a broad web of social interactions that is no longer 
+easily separable from the context, and accordingly, AI becomes deeply intertwined in pro -
+fessional interactions (Pakarinen and Huising, 2024). Taken together, these articles paint the 
+picture of the Future of Work as an evolving and dynamic, yet fractured process within and 
+across countries, organizations, professions and actors – humans and non- humans – as well 
+as the related relationships and the specific context in which the mechanisms and processes 
+take place.
+Future Research Directions
+This special issue paves the way for further research on the Future of Work. Given 
+the pervasive reach of AI within, between and across organizations, one overarching 
+consideration is whether and how some of our theories need to be revised to account 
+for AI and its disruptive effect on work and work relations. Further, by illustrating 
+important mechanisms and processes at different levels of analysis, the special issue 
+articles demonstrate the need for further research on understanding the mechanisms 
+and processes of change related to the Future of Work and how they mediate and 
+moderate the outcomes. The special issue articles paint an overall picture of AI as 
+offering both challenges and opportunities, where the active response of profession -
+als and organizations is a determinant for harnessing the positive effects of AI while 
+mitigating the negative effects. While some of the advantages of AI are clear, it is 
+important that future research avoids the pitfalls of technological determinism, and in 
+particular that we recognize how the new possibilities of AI will be mediated by ethical, cultural and political considerations. Already, there are increasing calls and plans 
+for regulation both at the national and supranational levels, as governments and other 
+institutional actors respond to public concerns ranging from the potential disappearance of once- solid middle- class jobs to the danger of delegating crucial judicial or 
+
+[[page 19]]
+18 R. M. Sarala et al.
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+medical decisions to non- human actors and all the way to the more extreme scenarios 
+of human extinction. As such, new research should also consider how AI and other 
+aspects of the Future of Work agenda are discussed in the broader political economy, 
+as opponents and proponents wrestle over how to best introduce, support and regulate 
+new technologies and address their potential consequences for a number of different 
+stakeholders.
+Also, future research on the Future of Work could examine the context specificity 
+and boundary conditions of the phenomena. Our special issue confirms existing as -
+sumptions (Susskind and Susskind, 2015) that professional and knowledge workers 
+are likely to be especially affected by AI, since these new tools offer the ability to 
+automate an increasing range of analytical and decision- making tasks, which had historically been the preserve of human discretion. Yet, the effects of AI are likely to be 
+felt throughout the entire economy. This raises some important additional questions. 
+How will AI affect semi- skilled and unskilled work? Might it, for instance, lead to a 
+revaluation of manual forms of labour (which are difficult to fully automate) vis–vis 
+knowledge- based ones (which are easier to fully automate)? Might AI even further 
+promote the resurgence of craft work, as consumers react to the impersonal feeling 
+of technology by seeking out more traditional and ‘authentic’ experiences (Kroezen 
+et al., 2021)? Also, while the articles in our special issue included primarily empirical 
+examinations within the context of developed Western nations, it would be important 
+to pay more attention to cross- country and within- country variations in the effects of 
+AI. As countries differ in their level of development related to AI and digitalization, 
+the processes may shape up differently depending on the broader macroenvironment, 
+such as technological, political and cultural aspects. In particular, as advocated else -
+where in our journal (Muzio, 2022; Wickert et al., 2024) we require more attention 
+to the non- western context in general and to developing countries in particular. Will 
+these countries follow developments originating from Western countries, or will they 
+forge a distinctive pathway to the Future of Work? Will future technologies increase 
+the distance between developed and developing countries, for instance, by acceler -
+ating on- shoring processes? Or might they present developing countries with new 
+opportunities, such as the possibility to develop new sectors without undertaking ex -
+pensive processes of industrialization?
+In addition, developing a comprehensive understanding of the Future of Work and the 
+role of AI in it requires bridging different levels of analysis in order to understand how 
+macrolevel technological changes trickle down to changes in organizations and in indi -
+vidual job descriptions. Similarly, future research is required to help us understand how 
+individual and organizational actions aggregate into more general trends and outcomes 
+around the more macro effects of AI. A major challenge is overcoming the disciplinary 
+separation to arrive at a holistic understanding of the Future of Work that transcends 
+levels of analyses and disciplinary boundaries within and beyond management studies.
+Finally, this special issue demonstrates the usefulness of case studies as a method for 
+examining the change processes in detail and over time, to showcase the temporal and 
+fragmented nature of the processes. However, it is also necessary to examine the factors 
+and mechanisms discovered on a broader scale to understand the more aggregate trends 
+
+[[page 20]]
+19Future of work
+© 2025 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+and effects across different contexts. Thus, there is a need for quantitative studies to further generalize these initial discoveries and insights.
+We hope that this special issue will contribute to the current discussions on the Future 
+of Work by highlighting the multifaceted changes that generative AI and related tech -
+nologies are bringing into the workplace and by inspiring further research to explore the 
+effects at multiple levels of analysis using a wide range of methods and theories.
+ACKNOWLEDGMENTS
+We would like to thank Paolo Aversa and Andreas Schotter for their helpful comments and John Prescott for 
+his editorial contributions.

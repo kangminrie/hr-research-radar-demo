@@ -1,0 +1,1092 @@
+[[page 1]]
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Institutional Logics and Relational Inequality in UK 
+Surgery: Demographic Dominance and the Uneven 
+Governance of Careers
+Carol Woodhamsa and Ira Parnerkarb
+aUniversity of Surrey; bIndependent Researcher
+ABSTRACT Persistent gender and racial inequalities within elite professions remain inadequately 
+explained by accounts focusing exclusively on either intra- organizational processes or field- 
+level institutional dynamics. Relational inequality theory (RIT) provides a powerful account of 
+closure within organizations but offers limited specification of how institutional environments 
+shape variation in inequality outcomes. We bring RIT into dialogue with the institutional logics 
+perspective (ILP), adopting a microfoundational lens to examine how demographic dominance 
+and governance structures jointly shape career inequalities. Using longitudinal data on 3402 
+junior surgeons across 212 NHS trusts in England, we analyse promotion and exit outcomes 
+across professional subspecialties and employing organizations. Intersectional inequalities are 
+systematically associated with a dominant professional logic as captured by White male density 
+(WMD). Higher WMD amplifies in- group advantages and out- group penalties. However, these 
+effects vary across institutional contexts. Professional subspecialties exhibit stronger and more 
+coherent dominance effects, whereas governance- intensive trusts partially attenuate WMD- 
+associated advantages, particularly in formalized promotion processes, while exit patterns 
+remain less responsive to governance constraints. In doing so, we clarify how the strength of 
+relational inequality regimes varies systematically across institutional contexts and show that 
+demographic dominance and governance centrality jointly shape when and where intersectional 
+inequalities intensify or recede.
+Keywords: demographic dominance, institutional logics, intersectionality, relational inequality, 
+surgical training, UK NHS
+Journal of Management Studies 0:0 Month 2026
+doi:10.1111/joms.70107
+Address for reprints: Carol Woodhams, Surrey Business School, University of Surrey, Surrey GU2 7XH, UK 
+(c.woodhams@surrey.ac.uk).
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.
+
+[[page 2]]
+2
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+INTRODUCTION
+The role of professions in sustaining socio- economic inequalities has long been recognized. Classic accounts of professional closure documented how dominant groups 
+monopolized access to credentials, positions, and rewards through explicit and legally 
+sanctioned barriers to entry (Murphy, 1984; Parkin, 2001; Witz, 2013). While such overt 
+forms of exclusion have largely been dismantled by equality legislation, inequalities 
+along gender and racial lines remain strikingly persistent within elite professions, including medicine, law, and accounting. Contemporary scholarship shows that closure now 
+operates through more subtle, informal, and institutionalized practices embedded in everyday interactions, professional norms, and organizational routines (Amis et al., 2020; 
+Tomlinson et al., 2019). As a result, demographic diversification at entry has not translated into proportional representation at senior career stages.
+Existing theories offer powerful but incomplete explanations for the persistence of 
+inequality. Organizational research explains how internal structures and practices gen -
+erate pay and promotion gaps between socio- demographic groups; however, insufficient 
+attention has been paid to how the institutional environments in which organizations are 
+embedded shape these inequalities (Amis et al., 2017). Institutional theory, by contrast, 
+has been criticized for an excessive focus on field- level processes and for insufficient engagement with the ‘inner workings of organizations’ (Greenwood et al., 2014, p. 1211) 
+where inequality is enacted.
+We address this gap by examining organizational inequality at the intersection 
+of organizations, professions, and their surrounding institutional environments. 
+Specifically, we draw on Relational inequality theory (RIT) to analyse inequality- 
+generating processes within organizations and bring it into dialogue with the institutional logics perspective (ILP) to clarify how institutional rationales and cultures 
+shape the processes through which field- level conditions translate into organizational 
+inequality.
+We argue that organizational inequality cannot be fully explained either by relational 
+closure processes examined within organizations or by institutional factors considered 
+at the field level in isolation. While RIT specifies how status hierarchies shape claims- 
+making and opportunity allocation within organizations, less attention has been paid 
+to how field- level institutional arrangements shape the context in which these closure 
+processes unfold. Conversely, ILP highlights how competing norms and governance 
+structures shape organizational behaviour but offers limited delineation of the organizational mechanisms through which those logics generate patterned inequality outcomes. 
+We bring these perspectives into closer dialogue to specify how variation in the compatibility and centrality of institutional logics across the organizational field is reflected 
+within organizations through professional and organizational demography and gover -
+nance arrangements, thereby amplifying or attenuating the operation of relational closure processes.
+RIT provides a foundational account of how durable inequalities arise from status 
+hierarchies linked to categories such as gender and race, which shape legitimacy in 
+claiming organizational resources and opportunities (Tilly, 1998; Tomaskovic- Devey and 
+Avent- Holt, 2019). However, while it powerfully specifies how relational closure operates 
+
+[[page 3]]
+3
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+within organizations, it offers less direct leverage for explaining how field- level institutional arrangements affect the strength and variability of these processes. As a result, 
+RIT is less well equipped to explain why similar organizational mechanisms yield sys -
+tematically different inequality outcomes across contexts characterized by different institutional logics, or why formal commitments to equality produce uneven effects (Dobbin 
+and Kalev, 2022). Consistent with this limitation, prior work has noted that RIT gives 
+relatively limited attention to the institutional conditions under which inequality patterns 
+may vary or shift over time (Vallas and Cummins, 2014).
+ILP helps address this limitation by recognizing that organizations are embedded in 
+pluralistic institutional environments characterized by multiple logics of varying compatibility and centrality (Besharov and Smith, 2014; Thornton et al., 2012). Institutional 
+logics shape what forms of action are regarded as legitimate, which values are priori -
+tized, and how actors interpret organizational rules. While ILP has been used extensively 
+to explain variation in governance structures, professional practice, and organizational 
+responses to competing demands, it has been less frequently applied to the systematic 
+analysis of organizational inequality. Although scholars have long noted that institutional logics shape conceptions of equity, efficiency, and merit (Amis et al., 2017; Ocasio 
+et al., 2017), the mechanisms through which these logics shape relational inequality processes within organizations remain under- specified. By bringing ILP into dialogue with 
+RIT, we clarify how variation in the compatibility and centrality of field- level institutional logics is associated with the amplification or attenuation of social closure processes 
+within organizations. Drawing on a microfoundational lens (Harmon et al., 2019), we 
+further theoretically foreground cross- level linkages. Institutional logics shape the contexts within which meso- level relational processes unfold, while repeated interactional 
+dynamics within organizations may, over time, reinforce, or subtly reshape broader institutional inequality patterns.
+We develop and demonstrate this argument through an empirical analysis of surgical training careers within the organizational field formed by the UK National Health 
+Service (NHS) and the Royal College of Surgeons (RCS). This field constitutes a theo -
+retically demanding context because it combines strong equality- oriented administrative 
+logics with highly autonomous professional logics, creating conditions of institutional 
+complexity under which inequality may either be amplified or attenuated depending on 
+the relative centrality and compatibility of these logics. The NHS administrative logic 
+emphasizes meritocracy, accountability, and equal opportunity, underpinned by public 
+funding and regulatory oversight. The professional logic of surgery prioritizes expertise, 
+autonomy, and occupational self- regulation. These logics intersect at the organizational 
+level but vary in their relative centrality across both professional subspecialties and employing trusts, creating differential conditions under which relational closure operates 
+(Besharov and Smith, 2014; Greenwood et al., 2011).
+Empirically, we analyse 10 years of longitudinal data tracking the careers of 3402 trainee 
+surgeons employed across 212 NHS trusts in England. We focus on two critical career transitions, promotion to senior roles and exit from training, because these are points at which 
+status- based evaluations, professional gatekeeping, and organizational oversight are most 
+consequential. Promotion decisions are formalized and subject to governance and accountability structures, whereas exit reflects the cumulative effects of opportunity allocation and 
+
+[[page 4]]
+4
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+relational experience within training. Examining variation in promotion and exit across intersectional groups enables us to assess how status- based inequalities operate, how these 
+patterns vary across subspecialties and employing trusts with higher concentrations of senior 
+White men, and how governance structures within trusts moderate these relationships, particularly in formal promotion decisions (Tilcsik, 2010).
+Our main contribution is to show that relational inequality is not a fixed property of or -
+ganizations but varies systematically with their institutional context. Specifically, we demonstrate that the strength of inequality regimes depends on two jointly operating forces: the 
+demographic composition of professional and organizational arenas, and the governance 
+structures through which institutional logics are enacted. Where White male density (WMD) 
+is high and professional logics dominate, as in surgical subspecialties, intersectional inequalities are amplified and structurally consistent. Where governance is more formalized, as in 
+large teaching trusts, these effects are partially attenuated, particularly in promotion processes, though exit patterns remain less responsive to governance constraints.
+Theoretically, this advances relational inequality theory by specifying the institutional conditions under which closure processes intensify or recede, addressing a recognized limitation 
+of RIT’s engagement with field- level variation (Vallas and Cummins, 2014). Drawing on a 
+microfoundational lens (Harmon et al., 2019), we further specify the cross- level mechanisms 
+through which field- level institutional arrangements shape meso- level relational processes 
+within organizations and through which repeated interactional dynamics may, over time, 
+reinforce or reshape broader institutional inequality patterns. This also extends the institutional logics perspective by identifying the organizational mechanisms through which competing logics generate patterned inequality outcomes. In doing so, we contribute to efforts to 
+reinvigorate the dialogue between organizational sociology and institutional theory (Hallett 
+and Hawbaker, 2021) and respond to calls to situate inequality- producing processes within 
+their broader institutional embeddedness (DiTomaso, 2021).
+ORGANIZATIONAL RELATIONAL INEQUALITIES AND INSTITUTIONAL 
+LOGICS
+Relational inequality theory (RIT) posits three closely interrelated and mutually reinforcing 
+mechanisms that generate and reproduce organizational inequalities: claims- making, closure, and exploitation (Tomaskovic- Devey and Avent- Holt, 2019). Organizations are conceptualized as sites of resource allocation structured by dense social relations, within which 
+actors advance claims over valued organizational resources, such as pay, advancement, 
+training, and influence, and the legitimacy of these claims is shaped by status hierarchies 
+linked to categorical distinctions, including gender and race (Ridgeway, 2014). Higher- status 
+actors are more likely to have their claims recognized as legitimate, while lower- status actors 
+encounter discounting or resistance in evaluation and promotion processes.
+Claims- making is the foundational mechanism for relational inequality and is car -
+ried out through the related processes of closure and exploitation. Exploitation occurs 
+when more powerful actors materially benefit at the expense of less powerful ones, 
+while social closure refers to the monopolization and gatekeeping of valuable organizational resources, opportunities, and positions by dominant groups. Closure reinforces 
+
+[[page 5]]
+5
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+claims- making and contributes to the reproduction of inequality regimes (Acker, 2006). 
+Over time, repeated patterns of interaction normalize shared expectations about competence, commitment, and leadership potential. These hierarchies become embedded in 
+organizational routines and informal cultural understandings, such that the advantages 
+of in- group members come to appear natural and legitimate, while the claims of lower- 
+status actors are more readily discounted (Tomaskovic- Devey and Avent- Holt, 2019). 
+Through this iterative process, relational inequalities become durable features of organizational life (Tilly, 1998).
+By adopting a relational perspective, RIT integrates insights from Marxist theories of 
+exploitation, Weberian closure, and social psychological approaches to categorization 
+to provide a coherent account of how durable inequality regimes emerge within organizations. Empirical research drawing on RIT has demonstrated its explanatory power 
+across wage inequality, hiring, job mobility, intersectional disadvantage, and within- and 
+between- workplace disparities (e.g., Avent- Holt and Tomaskovic- Devey, 2019; Godechot 
+et al., 2025; Tomaskovic- Devey et al., 2025). At the same time, RIT’s emphasis on the 
+reproduction and durability of inequality regimes makes it less well equipped to theorize 
+systematic variation in the intensity of inequality across institutional and professional 
+contexts.
+However, the RIT framing of organizations as internally self- contained has two potential drawbacks. While it specifies with precision the relational mechanisms through 
+which inequality is produced inside organizations, it offers more limited delineation of 
+how field- level institutional configurations shape social closure processes. RIT scholars 
+have acknowledged that additional research is needed to precisely articulate when, why, 
+and how social closure takes place and is legitimized in organizations in light of external 
+institutional influences (Avent- Holt and Tomaskovic- Devey, 2019, p. 2). In particular, 
+the power associated with categorical status distinctions may depend on professional 
+governance arrangements, regulatory frameworks, and competing normative orders 
+that encourage or constrain claims- making and gatekeeping. Specifying how institutional configurations shape relational inequality mechanisms is therefore essential for explaining why similar relational processes generate divergent inequality outcomes across 
+professional and organizational arenas. The second drawback is that such a framing 
+over- emphasizes inertia and stability within inequality regimes, making it more difficult 
+to observe endogenous change within organizations (Vallas and Cummins, 2014). To 
+address these potential limitations of RIT we combine it with the ILP.
+The institutional logics perspective conceptualizes organizational fields as structured by historically constituted patterns of material practices, assumptions, values, 
+beliefs, and rules that provide meaning and legitimacy to social action (Thornton and 
+Ocasio, 1999; Thornton et al., 2012). Institutional logics shape what forms of action 
+are regarded as appropriate, how merit and competence are defined, and which governance arrangements are taken to be legitimate. A core advance of this perspective 
+has been the recognition that organizations are often embedded in pluralistic environments characterized by multiple, coexisting logics; under such conditions, variation 
+in the centrality and compatibility of logics generates heterogeneity in organizational 
+priorities, structures, and responses (Besharov and Smith, 2014). Building on this insight, research on institutional complexity has examined how organizations navigate 
+
+[[page 6]]
+6
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+competing logics through a range of arrangements, including compartmentalization, 
+assimilation, and hybridization, often shaped by internal power distributions and 
+organizational structures (Besharov and Mitzinneck, 2023; Greenwood et al., 2011; 
+Litrico and Besharov, 2019). This work underlines that organizational actors fre -
+quently inhabit multiple, and sometimes contending, logics and may draw upon them 
+as resources in interpreting demands and justifying courses of action (Besharov and 
+Smith, 2014; McPherson and Sauder, 2013).
+Empirically, ILP has been applied across diverse domains including professional work 
+and healthcare governance (Currie et al., 2012; Reay et al., 2017), organizational identity 
+and culture (Besharov and Brickson, 2016), and organizational responses to normative 
+demands such as sustainability and responsibility (Bitektine and Song, 2023), demonstrating its value for explaining patterned variation in organizational practices. At the same 
+time, ILP has been criticized for insufficient attention to the internal organizational processes through which inequality is enacted and for under- specifying how field- level logics 
+connect to organizational features such as field position, size, internal structure, gover -
+nance mechanisms, and distributions of power and resources (Greenwood et al., 2011, 
+2014). These critiques are particularly salient for questions of inequality, where the key 
+explanatory challenge is not only that logics matter, but how they shape the organizational mechanisms through which claims are evaluated, opportunities allocated, and 
+status hierarchies reproduced.
+In parallel, institutional research has increasingly turned to microfoundational approaches that emphasize how institutions are enacted, resisted, and transformed through 
+everyday organizational interaction (Ocasio, 2023; Zilber, 2020). A microfoundational 
+lens foregrounds cross- level linkages between macro- level logics and meso- level organizational processes, highlighting how actors interpret institutional prescriptions and enact 
+them through local practices (Haack et al., 2019; Harmon et al., 2019). This develop -
+ment aligns with RIT’s explicitly micro- relational emphasis on interactional processes 
+and categorical status dynamics in shaping claims- making and closure (Tomaskovic- 
+Devey and Avent- Holt, 2019). However, even within this emerging microfoundational 
+stream, the relational mechanisms through which variation in logics translates into sys -
+tematic inequality outcomes remain less explicitly specified. ILP provides the conceptual 
+tools to characterize field- level plurality (centrality and compatibility) and organizational 
+heterogeneity (governance, field position, internal power) while leaving open the need to 
+specify the relational mechanisms that translate these conditions into patterned inequality outcomes. Bringing ILP into dialogue with RIT, allows us to specify how differences 
+in the configuration of institutional logics are associated with variation in inequality outcomes across professional and organizational arenas, generating persistent yet uneven 
+inequality regimes.
+THE ORGANIZATIONAL FIELD: NHS TRUSTS, SURGEONS AND 
+LOGICS
+The organizational field examined in this study comprises NHS trusts of varying type 
+and size, alongside professional bodies including the Royal College of Surgeons (RCS) 
+
+[[page 7]]
+7
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+and the General Medical Council (GMC). Together, these entities constitute a structured field within which organizations are subject to coercive, normative, and mimetic 
+pressures (DiMaggio and Powell, 1991). Within this field, surgical training is shaped simultaneously by an administrative NHS logic emphasizing accountability, meritocracy, 
+and demographic inclusion, and by a professional logic centred on expertise, autonomy, 
+and peer- based evaluation. Surgical training is therefore shaped by the intersection of 
+professional and administrative logics.
+We focus on the ‘becoming’ stage of professional incorporation (Anteby et al., 2016), 
+during which trainee surgeons are socialized into surgical norms and evaluated by senior incumbents who act as gatekeepers to advancement. Promotion to consultant status 
+marks successful incorporation into the profession and entry into positions of authority, 
+while exit reflects discontinuation of professional incorporation. These transitions represent consequential sites of relational negotiation, where competence, legitimacy, and fit 
+are assessed through interaction.
+RIT, Relational Closure and Intersectional Inequalities
+Surgery is considered the most competitive specialty in the NHS, consistently exhibiting one of the highest applicant- to- post ratios among medical specialties 
+(McNally, 2008). It also maintains a relatively low proportion of consultant posts relative to its trainee workforce, implying a substantial pool of consultants- in- waiting. At 
+the same time, women and non- White doctors remain persistently under- represented 
+in surgical training and consultant ranks compared to the broader NHS medical workforce (Newman et al., 2022; RCSE, 2021). These structural conditions of high competition combined with demographic under- representation render surgical progression 
+a particularly consequential arena in which status- based evaluations are likely to have 
+amplified career consequences.
+The RCS directs examination curricula, content, and procedural standards and occupies 
+a central position in structuring success in surgical careers. Advancement through training is formally examination- based, but progression depends heavily on annual evaluations 
+conducted within subspecialties, where senior colleagues play a decisive role in assessing 
+competence and readiness for advancement. Although these processes are structured and 
+standardized, they incorporate elements of interpretation and discretion, including subjective interview components (RCSE, 2021, p. 7), creating scope for differential evaluation. 
+There is evidence that male (Cassell, 2009) and White (GMC, 2019) surgeons are socially 
+constructed as prototypical incumbents or ‘ingroup’ members within the profession (Tajfel 
+and Turner, 1978), and thus more readily associated with competence and belonging. 
+Surgical culture has been described as valorising competitive excellence, emotional toughness, and ‘ironman’ endurance in the face of long hours and physical strain (RCSE, 2021). 
+Multiple reports document concerns regarding micro- aggressions, discrimination, and bullying (RCSE, 2021; Wild et al., 2015), including gender- based harassment (Bellini et al., 2019) 
+and, in extreme cases, sexual assault (Fleming and Fisher, 2021). Accounts compiled by the 
+RCSE (2021) include repeated testimonies of sexism, racism, and exclusion experienced by 
+women and ethnic- minority surgeons, and the profession has frequently been characterized 
+as resembling an ‘old boys’ club’ (Ellis et al., 2022; Mapara et al., 2021).
+
+[[page 8]]
+8
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+These accounts indicate a cultural backdrop within which status- linked expectations about competence and belonging may be reproduced. Status- based dynamics 
+may be particularly visible in subspecialties where demographic dominance is more 
+pronounced (Arnold- Forster, 2023: chapters 4–5). RIT conceptualizes such dynamics not as isolated acts of bias but as patterned relational processes in which claims 
+to valued organizational resources are differentially legitimized according to status 
+position. Closure may operate both through exclusion of out- groups and preferential 
+reservation of opportunity for in- groups, depending on relational context (DiTomaso 
+et al., 2007; Phillips et al., 2022). Although the interactional claims- making processes 
+themselves are not directly observable in our data, promotion to consultant status 
+and exit from training provide observable indicators of differential incorporation. 
+Given the competitive structure of surgical training, its documented demographic 
+stratification, and the discretionary elements embedded in evaluation processes, we 
+expect intersectional status hierarchies to be associated with systematic differences in 
+promotion and exit outcomes within surgical training across the organizational field.
+Hypothesis 1: Within surgical training, trainees occupying lower- status intersectional positions will exhibit higher probabilities of exit and lower probabilities of promotion relative to higher- status counterparts.
+Institutional Logics, Workforce Demography, and Relational Closure
+Consistent with our theoretical aim of advancing RIT by specifying how institutional 
+logics shape organizational inequality mechanisms, we use WMD, defined as the proportion of White males in surgery subspecialties and NHS trusts, as an observable 
+proxy for the relative salience of the professional institutional logic within these are -
+nas. In surgical training, where White men are historically overrepresented in senior 
+ranks, higher WMD is expected to be associated with contexts in which professional 
+norms of autonomy, peer authority, and social closure are likely to be more salient in 
+evaluative processes.
+We acknowledge the possibility that WMD may influence organizational inequality 
+outcomes through demographic composition effects independent of the profession, including ingroup and similarity- attraction processes (Tajfel and Turner, 1978), and White 
+males’ preference for group- based hierarchy, social dominance, and prejudice (Sidanius 
+and Pratto, 2012). However, consistent with evidence from other White male- dominated 
+professions (Blair- Loy and Cech, 2022; Cech and Waidzunas, 2021), we argue that in 
+surgery these compositional effects are institutionally organized and legitimized through 
+a professional logic historically underpinned by social closure. In this context, demographic dominance is intertwined with institutional authority, such that higher WMD reflects both group concentration and the institutional reinforcement of closure- enhancing 
+norms.
+The theoretical question is how this professional logic relates to the NHS administrative logic within organizations. Institutional theory suggests that competing logics may be decoupled, loosely or tightly coupled (Bromley and Powell, 2012; Meyer 
+and Rowan, 1977; Misangyi, 2016; Weick, 1976) or reconciled through assimilation, 
+
+[[page 9]]
+9
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+segregation, or compartmentalization (Pache and Santos, 2013). Following Kennedy 
+and Fiss (2009), the integration of equality- enhancing HR practices with closure- 
+enhancing professional selection practices is theorized to depend on perceived gains 
+or losses in legitimacy, status, and material rewards for dominant actors. In line with 
+Ansari et al. (2010), we suggest that higher WMD contexts may heighten perceived 
+misalignment between NHS administrative logics and established professional norms, 
+thereby reducing the likelihood of substantive integration. In more homogeneous, 
+White male- dominated organizations and subspecialties, demographic concentration 
+may also shape diversity climate. A ‘collective moral credential’ and ‘psychological 
+permission’ (Ellen III et al., 2025) may allow formal endorsement of equality commitments while sustaining informal evaluative practices that privilege demographically 
+typical incumbents. Under such conditions, majority decision rules may go unchallenged, and the role of bias and closure in selection decisions may be less likely to 
+be scrutinized. Rising WMD may therefore reinforce homosocial reproduction and 
+legitimize in- group claims- making within evaluative processes.
+White male surgeons often retain dense ties to the professional subfield and strong 
+identification with specialty- based norms even as they move across employing organizations. These cross- organizational professional ties suggest that the professional logic may 
+remain highly salient across NHS trusts, reinforcing the portability of closure- enhancing 
+norms (Weeden and Grusky, 2005). These dynamics are embedded within the institutional complexity of the NHS organizational field, long characterized by tensions be -
+tween professional autonomy and centrally mandated logics of efficiency, accountability, 
+and bureaucratization (Currie et al., 2012, 2015; Martin et al., 2021). Empirical research 
+suggests that HRM functions in many NHS trusts, particularly small and medium- 
+sized ones, possess limited power over training, recruitment, and promotion decisions 
+(Kirkpatrick et al., 2017; McDermott et al., 2015). Decisions about progression are made 
+by panels of senior medical staff within trusts and specialty- specific experts drawn from 
+the profession.[1][2] Although panels are formally constituted, they are demographically 
+homogenous and there is limited systematic monitoring of applications and outcomes. 
+Consultant promotions require locally organized examinations and interviews adminis -
+tered by the RCS, alongside references from training programme directors and senior 
+colleagues with direct specialty experience.[3] Professional autonomy, reinforced by strong 
+peer attachments (McHugh et al., 2007), has been associated with resistance to procedural restraints (Lupton, 2000), informality, nepotism, and exclusionary practices in selection processes (Blencowe et al., 2009; James and Gregory, 2021). As Lupton (1997, 
+cited in McHugh et al., 2007, p. 316) observes, specialty- specific medical professionals 
+often control access to ‘career structures that service the needs of the profession rather 
+than the organization, society, or the individual’.
+These considerations suggest that as WMD rises within subspecialties or trusts, the 
+professional logic is likely to become more influential in career evaluations, increasing 
+the legitimization of in- group claims and the attenuation of NHS equality constraints. 
+Combined, these features create analytically distinct professional and organizational 
+arenas in which the relative salience of institutional logics may vary. These effects are 
+likely to operate through meso- level evaluative processes in which senior surgeons interpret institutional demands and assess claims over opportunities. From an institutional 
+
+[[page 10]]
+10
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+logics perspective, the extent to which equality- oriented governance practices become 
+substantively integrated into evaluative processes depends partly on how such practices 
+are interpreted within existing professional contexts. In high- WMD settings, where professional authority and demographic dominance are closely aligned, equality- oriented 
+interventions may be more likely to be experienced as misaligned with established eval -
+uative norms, limiting the translation of formal equality commitments into substantive 
+changes in career outcomes. In such contexts, intersectional status hierarchies structured 
+around gender and ethnicity should exert stronger effects on promotion and exit out -
+comes (Nelson and Vallas, 2021).
+Hypothesis 2: Higher White male density (WMD) within subspecialties and 
+organisations will be associated with stronger intersectional inequalities 
+in promotion and exit outcomes, such that higher- WMD contexts exhibit 
+greater in- group advantage and/or out- group penalties.
+Organizational Governance and the Moderation of Relational Closure
+Teaching trusts operate in high- profile urban areas, are affiliated with universities, manage specialist services, engage in research, advanced training, and innovation, and consequently receive heightened scrutiny from regulators, the media, and the public. This 
+scrutiny includes regular oversight of workforce diversity (Gorman, 2015) and greater 
+transparency around promotion processes (Millar, 2004). Within the organizational field, 
+teaching trusts occupy more central and scrutinized positions (Greenwood et al., 2011, p. 
+340). They are also more demographically diverse and more experienced in navigating 
+institutional complexity, having developed mechanisms to buffer or reconcile competing 
+logics (Battilana and Dorado, 2010).
+We argue that these organizations are comparatively adept at blending elements 
+of competing logics, integrating professional standards of competence with equality 
+and diversity principles (Pache and Santos, 2013). The potential cost of losing social 
+legitimacy is particularly high in such visible organizations if diversity policies are 
+not implemented with formalization, accountability, and transparency in hiring and 
+promotion (Kennedy and Fiss, 2009). Drawing on Ramus et al. (2017), formalized 
+policies may also generate a virtuous cycle of collaboration and procedural reinforcement among actors aligned with different logics. In this way, stronger governance 
+and transparency can increase the relative centrality of the NHS administrative logic 
+and foster closer integration between NHS equality commitments and professional 
+recruitment practices.
+From a microfoundational perspective, enhanced transparency and formalization with 
+promotion criteria and procedures being audited and discretion constrained reshape the 
+evaluative context in which claims- making occurs, narrowing the space for social closure. 
+This may mitigate the effects of profession- driven socio- psychological categorical status hierarchies (Zimmermann and Collischon, 2023), while elevating merit, qualification, and 
+competence- based hierarchies within RIT. Women and ethnic minorities may benefit from 
+clearer progression criteria and reduced ambiguity in personnel practices (Castilla, 2012; 
+Gorman, 2015), potentially lowering turnover pressures (Groeneveld and Verbeek, 2012).
+
+[[page 11]]
+11
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Conversely, small and medium trusts, including foundation trusts, exhibit lower levels 
+of bureaucratic formalization and weaker HR oversight of personnel practices (Aragon 
+et al., 2017; Gaughan et al., 2017). Positioned more peripherally within the organizational 
+field, they face lower reputational pressures, affording greater flexibility in navigating competing logics. Such organizations may diverge more readily from NHS diversity mandates 
+while maintaining stronger alignment with local professional cultures and local governance 
+arrangements (Greenwood et al., 2011, pp. 339–340). Governance structures in these contexts are often dominated by White men (Pache and Santos, 2010), reinforced by strong professional ties and ‘clan’ cultures (Jacobs et al., 2013). Under these conditions, the centrality 
+of the professional logic may remain high, and White male surgeons may perceive limited 
+risk of legitimacy loss from resisting substantive integration of equality- oriented practices 
+(Kennedy and Fiss, 2009). In- group advantages and out- group penalties may therefore persist or intensify through locally legitimized closure mechanisms.
+Guided by institutional theory and RIT, we therefore expect that in more accountable 
+organizational contexts, such as large teaching trusts, stronger governance and transparency will moderate the relationship between workforce demographic composition 
+and relational inequality outcomes. Specifically, enhanced oversight should attenuate 
+in- group advantages and out- group penalties, particularly in formalized promotion processes, where procedural constraints are most visible and enforceable, compared to exit 
+outcomes, which may reflect more cumulative and informal dynamics.
+Hypothesis 3: In more accountable organisational contexts (e.g., large teaching trusts), the association between workforce demographic composition and 
+status- based inequalities in exit and promotion will be moderated, such that 
+WMD- associated in- group advantages and/or out- group penalties are at -
+tenuated relative to less accountable contexts. Consistent with the greater 
+formalisation of promotion processes, attenuation is expected to be stronger 
+for promotion than for exit outcomes.
+METHODOLOGICAL APPROACH AND ANALYTICAL STRATEGY
+Our analytical strategy is deductive and hypothesis driven. We begin from theoretically 
+specified expectations derived from RIT and ILP and translate them into testable propositions concerning intersectional inequalities in promotion and exit. The empirical models are 
+designed to correspond directly to these hypotheses. Specifically, we first estimate baseline 
+models assessing whether intersectional status hierarchies are systematically associated with 
+career outcomes (Hypothesis 1 ). We then introduce measures of workforce demographic 
+composition (White Male Density, WMD) and interaction terms to test whether the strength 
+of these inequalities varies across institutional contexts (Hypotheses 2 and 3). This stepwise 
+modelling strategy enables us to examine both the existence of intersectional inequality and 
+its moderation by professional and organizational logics within the NHS surgical field.
+To test Hypothesis 1 , we estimate baseline models examining whether intersectional gender- ethnicity categories are systematically associated with differential risks 
+of exit and probabilities of promotion. Consistent with RIT’s relational framing, we 
+
+[[page 12]]
+12
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+use effect (rather than dummy) coding for all intersectional groups, enabling comparisons relative to the overall mean rather than privileging any single reference group 
+(DiTomaso et al., 2007). For promotion, we estimate multilevel logistic regression 
+models with random intercepts at the trust level to capture unobserved organizational 
+heterogeneity. For exit, we estimate Cox proportional hazards models using effect 
+coding and include subspecialty and organization- type fixed effects to account for 
+structural variation. This specification establishes whether intersectional status hier -
+archies are associated with systematic inequality in career outcomes, providing the 
+empirical baseline for subsequent tests of institutional moderation in Hypotheses 2 
+and 3.
+To test Hypothesis 2 (the moderating effects of workforce demographic composition), we examine whether variation in WMD at both the subspecialty (professional 
+field) level and the organizational (trust) level conditions the association between intersectional status and career outcomes. We interpret subspecialty WMD as capturing 
+variation in the centrality of the professional logic within surgical subfields, and or -
+ganizational WMD as reflecting the local concentration of professional demographic 
+power within trusts.
+We operationalize this by interacting WMD with our intersectional gender- ethnicity 
+categories. These interaction terms allow us to assess whether rising WMD differentially 
+affects groups, thereby approximating in- group and out- group effects associated with 
+increasing White male demographic dominance within the relevant institutional arena 
+in promotion and exit outcomes. Although we cannot observe social interactions directly, 
+consistent with DiTomaso et al. (2007), the interaction coefficients serve as proxies for 
+patterned relational dynamics.
+In subspecialty- level models, we include organization- type fixed effects and random 
+intercepts to account for unobserved organizational heterogeneity. We then estimate 
+analogous models at the organizational level, interacting trust- level WMD with inter -
+sectional status while controlling for subspecialty fixed effects. This parallel strategy enables us to distinguish professional field WMD from local organizational demographic 
+concentration.
+To test Hypothesis 3, we treat large trusts as the baseline category and estimate whether 
+the association between WMD and intersectional inequalities varies across trust types. 
+We compute categorical average marginal effects for promotions and hazard ratios for 
+exits, comparing small, medium, and foundation trusts to large teaching trusts. Trust 
+type serves as an institutional proxy for variation in NHS governance structures, formalization, and oversight mechanisms.
+Data
+Data is drawn from the Electronic Staff Record (ESR) for doctors in England provided by 
+NHS England. The ESR is a comprehensive administrative database integrating human 
+resources and payroll information for NHS medical staff, updated monthly by 99 per cent of 
+trusts. Variables include earnings, job title and grade, specialty, type of training programme, 
+total hours worked, full or part- time contract, incidence of maternity/paternity leave, age, 
+gender, ethnicity, nationality, type, and size of hospital trust.[4]
+
+[[page 13]]
+13
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Our analysis is based on data from the period September 2009 to March 2020. We 
+follow a cohort of 3402 surgeons, observing their career progression for 10 years from 
+their entry to training in 2009/10. In the sample (Table I), 56.9 per cent of trainees 
+are men and 43.2 per cent, women, a ratio of approximately 3:2. Whites constitute 
+the largest ethnic group (55.7 per cent), followed by Indian ethnics (12.5 per cent). 
+Over 4 per cent of the surgeons in the cohort are Chinese. Black surgeons make up 
+nearly 4 per cent of the cohort. Various other categories make up the remainder (see 
+Table I and online supplement OS1). Our first dependent variable is directly observed 
+when individuals exit the surgical specialty. The second dependent variable is promotion to surgical consultant, the most senior and well- compensated career path in the 
+NHS. Both are measured precisely with NHS administrative records. Surgical trainees tend to leave between years one and five of training. After this, departure is rare. 
+Promotions to consultant occur in significant proportions 6 years into the training 
+programme and gain momentum in the years after that. To standardize the qualifications, experience, and career progression prospects, we limit the cohort sample to the 
+two most junior grades and those less than or equal to 35 years of age on entry. This 
+restriction allows us to observe inequality as it unfolds within institutional structures 
+rather than as a reflection of prior career heterogeneity.
+Measures
+Dependent variables. We consider surgeons to have exited surgery if they left the training 
+programme before 2015 and did not return during the measurement period of 2016 
+to 2020. Doctors who leave the surgical training programme frequently relocate to an 
+alternative medical specialty.[5] These are deemed to have exited. Around 45 per cent of 
+surgical trainees leave surgery during our observation period. Promotion to consultant is 
+denoted by the value of one if a doctor is promoted in a given year and zero if not. Out 
+of the original cohort, 39 per cent were promoted by the end of the observation period. 
+Exit and promotion capture two dimensions of career boundary regulation: permeability 
+out of surgical training and advancement within it.
+Table I reports unadjusted relationships between our dependent variables and groups. 
+Chinese, followed by White and Indian men, are the least likely to leave surgical training. 
+Black men leave at a higher rate, but lower than all groups of women. Chinese women 
+leave surgery at a very high rate. The rate of exits is much higher among women in all 
+ethnic groups and particularly high among Chinese and Black women. White men are 
+promoted at the highest rate, followed by Chinese men, Indian men, Chinese women, 
+White women, Indian women, Black men, and Black women. White men are about four 
+times more likely to be promoted than Black women, and about three times more likely 
+than Black men.
+Explanatory variables 
+Demographic diversity. The full ESR lists 41 ethnic categories. We aggregated 
+observations into four ethnic distinctions: White, Indian, Black, Chinese, to ensure 
+adequate cell sizes and stable estimation in the longitudinal and interaction models. 
+There is a residual category as well which includes those missing on race (4.1 per cent) 
+
+[[page 14]]
+14
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Table I. Summary statistics
+All M All W White M White W Indian M Indian W Black M Black W Chinese M Chinese W All others Total
+Exit & Promotion
+Exit 2011–2015 (%) 40.2 51.4 38.62 49.82 40.63 52 45.46 45.46 35.62 57.89 44.5 45.5
+Mean tenure of remainers 
+(months)
+69.02 60.52 72.9 61.99 71.57 58.08 66.43 50.74 69.94 50.25 62.99 65.91
+Promotion 2019–2020 (%) 44.6 30.66 50.96 31.78 39.33 25.26 16.47 13.67 43.22 36.42 35.58 39.31
+Specialty
+Anaesthetics (N) 504 532 345 359 48 47 6 13 17 28 173 1036
+% 48.65 51.35 32.98 42.29 19.12 26.86 9.09 20 23.29 36.84 21.6 30.45
+Cardiothoracic Surgery (N) 452 274 32 22 13 2 3 2 1 2 32 109
+% 62.26 37.74 3.06 2.59 5.18 1.14 4.55 3.08 1.37 2.63 4 3.2
+General Surgery (N) 404 216 226 145 54 43 21 14 21 15 187 726
+% 65.16 34.84 21.61 17.08 21.51 24.57 31.82 21.54 28.77 19.74 23.35 21.34
+Neurosurgery (N) 121 129 40 20 11 2 3 1 0 0 30 107
+% 48.4 51.6 3.82 2.36 4.38 1.14 4.55 1.54 0 0 3.75 3.15
+Ophthalmology (N) 85 94 37 38 12 20 0 7 6 7 52 179
+% 47.49 52.51 3.54 4.48 4.78 11.43 0 10.77 8.22 9.21 6.49 5.26
+Otolaryngology (N) 100 62 74 68 18 18 3 8 7 3 51 250
+% 61.73 38.27 7.07 8.01 7.17 10.29 4.55 12.31 9.59 3.95 6.37 7.35
+Paediatric Surgery (N) 95 61 10 22 2 3 0 1 2 3 14 57
+% 60.9 39.1 0.96 2.59 0.8 1.71 0 1.54 2.74 3.95 1.75 1.68
+Plastic Surgery (N) 73 36 55 30 10 6 2 3 4 7 39 156
+% 66.97 33.03 5.26 3.53 3.98 3.43 3.03 4.62 5.48 9.21 4.87 4.59
+(Continues)
+
+[[page 15]]
+15
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+All M All W White M White W Indian M Indian W Black M Black W Chinese M Chinese W All others Total
+Trauma & Orthopaedic 
+Surgery (N)
+78 29 189 114 60 27 22 14 11 6 177 620
+% 72.9 27.1 18.07 13.43 23.9 15.43 33.33 21.54 15.07 7.89 22.1 18.22
+Urology (N) 22 35 38 31 23 7 6 2 4 5 46 162
+% 38.6 61.4 3.63 3.65 9.16 4 9.09 3.08 5.48 6.58 5.74 4.76
+Total (N) 1934 1468 1046 849 251 175 66 65 73 76 801 3402
+% 56.85 43.15 100 100 100 100 100 100 100 100 100 100
+Organization size/type
+Teaching trust (N) 993 716 526 430 122 78 28 31 44 35 415 1709
+% 51.34 48.77 50.29 50.65 48.61 44.57 42.42 47.69 60.27 46.05 51.81 50.24
+Large trust (N) 401 326 234 186 58 45 16 13 9 20 146 727
+% 20.73 22.21 22.37 21.91 23.11 25.71 24.24 20 12.33 26.32 18.23 21.37
+Medium trust (N) 227 184 120 101 28 18 17 9 10 8 100 411
+% 11.74 12.53 11.47 11.9 11.16 10.29 25.76 13.85 13.7 10.53 12.48 12.08
+Small trust (N) 313 242 166 132 43 34 5 12 10 13 140 555
+% 16.18 16.49 15.87 15.55 17.13 19.43 7.58 18.46 13.7 17.11 17.48 16.31
+White Male Density
+Trust (%) 37.01 36.79 37.75 37.86 36.51 35 36.67 34.29 34.65 35.67 36.16 36.97
+SD 8.01 8.01 8.2 8.31 8.03 7.51 7.64 7.38 8.13 7.71 7.95 8.14
+Subspecialty (%) 35.77 34.8 36.54 34.9 35.42 33.86 35.83 33.77 34.45 34.37 35.23 35.5
+SD 3.84 3.33 3.62 3.17 3.86 3.82 3.94 4.98 4.28 3.7 4.5 3.9
+Career features
+Age in 2009–2010 (years) 28.08 27.78 28.11 27.62 28.41 28.28 29.3 28.8 27.27 27.36 28.46 28.1
+SD 2.31 2.27 2.19 2.09 2.35 2.83 2.41 2.57 2.48 2.25 2.23 2.3
+Table I. (Continued)
+(Continues)
+
+[[page 16]]
+16
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+All M All W White M White W Indian M Indian W Black M Black W Chinese M Chinese W All others Total
+Total hours worked to 2015 
+(1000 s)
+8.69 7.86 8.91 7.92 8.31 7.7 9.18 7.49 8.95 8.06 8.17 8.38
+SD 2.18 2.18 2.05 2.14 2.26 2.33 1.7 1.56 2.41 2.29 2.38 2.23
+Part- time to 2015 (%) 3.8 23.21 4.55 26.1 0.62 11.67 1.42 21.66 0.99 14.78 10.55 11.04
+Maternity/paternity to 2015 
+(%)
+0.52 44.18 0.73 47.15 0 33.3 0 42.36 0 40.57 11.76 16.36
+Total duration part- time 
+work (months)
+13.74 17.07 12.05 17.41 6 17.94 14 15.06 1.8 23.4 17.14 18.6
+SD 15.52 16.64 9.76 12.64 7.12 17.9 10.23 14.9 3.65 20.39 18.42 17.27
+Total duration maternity 
+(months)
+11.92 13.45 2 13.6 0 16.17 1 13.31 0 16.5 5 7
+SD 12.45 9.5 4.38 11.73 NA 9.24 3.62 7.53 NA 13.83 6.38 7.59
+Other variables
+Core training pathway (%) 62.46 55.11 62.05 57.83 56.18 53.14 56.06 64.62 60.27 44.74 60.67 59.29
+British (%) 75.7 78.95 81.55 85.75 77.69 78.29 63.64 70.77 58.9 50 67.54 77.1
+Exit 2016–2020 (%) 24.8 32.6 23.45 29.83 22.86 32.74 26.67 35.48 25.71 44.44 31.44 28.14
+Table I. (Continued)
+
+[[page 17]]
+17
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+and other ethnic/regional backgrounds. We do not analyse these further but include 
+the missing category in regression models. The four focal ethnic categories were cross- 
+classified with gender to create eight intersectional gender- ethnicity groups. The 
+labels for these groups are abbreviated in our figures to improve their legibility. ‘W’ 
+indicates women and ‘M’, indicates men; for example, BlackW refers to Black women 
+and IndianM to Indian men.
+White male density (WMD). We calculate WMD as the percentage of White male 
+surgeons in senior ranks of surgical subspecialties and across trusts separately. These vary 
+both cross- sectionally and over time, so our analysis reflects real changes in composition. 
+Because senior ranks shape evaluation, sponsorship, and promotion processes, WMD 
+captures the institutional embedding of relational dominance within both organizational 
+and professional arenas. It operationalizes the extent to which White male incumbency 
+structures opportunity within a given trust or subspecialty.
+Institutional type: NHS. NHS institutional logics are embedded in 212 trusts in the 
+sample. White men are most often found in teaching trusts (50.29 per cent) and least 
+often in medium trusts (11.47 per cent). The analysis uses fixed effects for trust types viz. 
+large teaching trusts, small and medium trusts with large trusts as the baseline category. 
+WMD is a continuous measure applied to trusts.
+Institutional type: Profession. To capture the variance in WMD across the profession we 
+disaggregate the surgical specialty into smaller professional units; surgical subspecialties 
+of anaesthetics, general surgery, trauma and orthopaedic surgery, otolaryngology, 
+ophthalmology, urology, plastic surgery, cardiothoracic surgery, neurosurgery, and 
+paediatric surgery. The largest subspecialties are anaesthetics (30.5 per cent), general 
+surgery (21.3 per cent), and trauma and orthopaedic surgery (18.2 per cent). Most 
+subspecialties are male dominated. In the analysis, we contrast the top five WMD- dense 
+subspecialties with the other five.
+Because surgeons are simultaneously embedded within trusts and subspecialties, this 
+structure allows us to examine how variation in demographic dominance across organizational and professional arenas is associated with differences in career trajectories 
+within a single national field.
+Organization transparency measures. To operationalize the theoretical potential of 
+transparency measures, we follow the NHS categorization of trusts into small, medium, 
+large, and teaching trusts. Greater organizational transparency may reduce the scope for 
+relational closure by making evaluative criteria and promotion processes more visible. 
+There is some overlap between trust size and type, however as a general rule teaching 
+trusts are large or very large, and foundation trusts including ambulance and mental 
+health trusts are small or medium sized. In analysis, we contrast small and medium trusts 
+(most foundation trusts are small/medium) with teaching trusts. Surgeons are most often 
+located in teaching (50.2 per cent) and large NHS trusts (21.3 per cent), followed by small 
+(16.3 per cent) and medium (12.1 per cent) trusts. Men (51.3 per cent), especially Chinese 
+
+[[page 18]]
+18
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+men (60.3 per cent), are most likely to work in teaching trusts. There is no systematic 
+variation in WMD by surgical subspecialty or trust type; however, substantial within- 
+category and temporal variation remain, enabling us to assess associations independent 
+of broad institutional labels.
+Control variables. Control variables were included to account for observable factors that 
+may independently influence promotion and exit while remaining conceptually distinct 
+from the relational and institutional mechanisms of interest. Consistent with RIT and 
+internal labour market research, we adjust for time spent in training pathways (two 
+measures), age and nationality to reduce potential confounding.
+Total hours in surgical training time. Because trainees have broadly equivalent 
+qualifications at the start of their career, we assume their human capital investment 
+is comparable. In a ‘meritocracy’, career outcomes are expected to reflect investments 
+such as hours devoted to work. Although widely critiqued (Gicheva, 2020), it is important 
+that we use measures of total career time in surgical work as a control. [6] Over the 
+10 years of measurement, we record time spent in and out of work, excluding periods 
+of working part- time and taking maternity/paternity leave from ‘total hours’. This is 
+measured in blocks of 1000 hours.[7] Work experience acquired in the initial years of 
+training may be crucial in determining promotion outcomes in the later years, so we 
+use these variables in lagged form. This also helps to avoid endogeneity in estimation 
+(Wooldridge, 2010). 2016 is the first year a noteworthy proportion of doctors were 
+promoted, so we calculate cumulative values for total hours worked for the years 2011–
+2015 only. We do not include total hours in exit models for reasons of simultaneity. Part- 
+time work and maternity/paternity leave (2011–2015) are included as dummy variables 
+to measure their impact on exit risk and promotion likelihood, regardless of duration 
+or total hours worked.
+Between 2009 and 2015, the average man works 800 more hours than the average 
+woman. Black men work the highest cumulative hours (9.18 k hours), followed by Chinese 
+(8.95 k), White (8.91 k) and Indian men (8.31 k). Black women work the fewest cumulative 
+hours, followed by Indian, then White women. Working part- time work is most common 
+for White women and least common for Chinese women. Contrastingly, the duration 
+of part- time work is highest for Chinese women (23.4 months) and shortest for White 
+women (17.4 months). Maternity leave is common for all women (44.2 per cent), but 
+lowest for Indian women (33.3 per cent). The average length of maternity leave is the 
+highest for Chinese women (16.5 months). The incidence and duration of paternity leave 
+is very low.
+Other control variables. There are two surgical training routes in the NHS: core training 
+and run- through training. The former involves two initial years of surgical core training 
+followed by appointment to a further specialization post of about 5 or 6 years (Jolly 
+et al., 2016). The latter is shorter, involving a single competitive application point and 
+about 6 years of training – depending on the speed of progress. Training route is entered 
+
+[[page 19]]
+19
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+as a dummy control. Age plus age squared in years, and nationality coded as British/not 
+British are also entered in all models as controls.
+Model Specifications
+Under effect coding for all models, a selected category gets a value of 1 and the omitted 
+category (in this case, All others) is assigned −1. Every other category is assigned a value 
+of 0. Regression coefficients are interpreted as deviation from the average exit and promotion rate across all groups. This approach avoids centring any single demographic 
+group as the normative baseline and instead estimates group- specific deviations from the 
+system- wide mean.
+For exits we estimate a Cox proportional hazards model of cumulative survival time 
+of surgeons in the workforce using effect coding for eight gender- ethnicity categories, 
+with robust covariance estimates (Cox and Oakes, 1984). Hazard ratios are converted to 
+percentage change in risk of exit and the delta method is used to calculate standard er -
+rors. For promotions, as individual doctors are nested within 10 surgical subspecialties in 
+212 trusts, we use multilevel hierarchical logistic regression models with random effects 
+(Raudenbush and Bryk, 2002). A random intercept for each trust addresses the problem 
+of independence of irrelevant alternatives associated with simple logistic models and 
+accounts for the correlation of unobservables over time. Promotion decisions follow national guidance with regional and trust variation and the number of trusts is larger than 
+the time series observations (N>T), so for parsimony and statistical efficiency a random 
+effects model is chosen over fixed effects (Hsiao, 2022). We estimate model parame -
+ters with a Maximum Likelihood Estimation Expectation Maximization algorithm and 
+random effects associated with each trust using empirical Bayes estimator. We generate 
+population- averaged marginal effects conditioned on random intercepts to test research 
+questions.
+Addressing selection bias in the promotion model . Promotion rates are observed only for a 
+subsample of the cohort who remained in the workforce by 2019–2020, constituting 
+a selected group. Generalizability could be compromised because attrition may 
+correlate with baseline socio- demographic and work- history variables. To mitigate 
+sample selection bias, we conducted a two- stage Heckman econometric procedure 
+where we modelled the probability of remaining in surgery as a probit function of 
+all socio- demographic variables, subspecialty choice, region, type of trusts, and the 
+cumulative absence in months till 2018 and calculated the inverse mills ratio. We 
+included the inverse mills ratio in all our promotion logit regressions and proceeded 
+with the standard estimation.
+Sensitivity tests. We inspected the sensitivity of our results by relaxing the age constraint 
+in cohort construction and by replacing the cumulative total hours variable with the 
+average rolling weekly total hours worked to date. To correct for attrition biases as far as 
+is reasonably possible, we undertook a survival analysis of promotions comparing results 
+with the Heckman corrected model.
+
+[[page 20]]
+20
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+FINDINGS
+We begin by establishing the baseline pattern of intersectional inequality in surgical 
+training. Consistent with a relational inequality perspective, and net of controls for per -
+sonal and work characteristics, groups other than White men exhibit higher exit risk 
+(Panel A) and lower promotion likelihood (Panel B). These systematic deviations from the 
+field average provide initial evidence of relational stratification and set the stage for our 
+subsequent disaggregation of institutional effects.
+Figure 1 shows clear and systematic variation in exit and promotion by gender and 
+ethnic group. Relative to the field average, White men remain in surgery at higher 
+rates, with significantly lower exit risk (−35.52 per cent, p < 0.001), a pattern shared by 
+Chinese men (−39.04 per cent, p < 0.1) and Indian men (−41.99 per cent, p < 0.001). 
+By contrast, Chinese women exhibit the highest exit risk (97.32 per cent, p < 0.001). 
+Figure 1. Adjusted exit risk (Panels A and C) and promotion probability (Panels B and D) for intersectional 
+groups in surgical training
+Notes: a,cExit risk estimated using a Cox proportional hazards model with effect coding. Dependent 
+variable = cumulative survival time (months) with failure = exit from surgical training. Controls: part- time 
+work, maternity/paternity leave, age, age squared, nationality, trainee type, surgical subspecialty, and 
+trust type. Percentage change in risk = 100 × (hazard ratio − 1). b,dPromotion probability estimated using 
+average marginal effects from multilevel logistic regression with random effects and effect coding. Dependent 
+variable = promotion to consultant by 2019–2020 (1 = yes, 0 = no). Average marginal effects in percentage 
+points estimated with controls: total hours, part- time work, maternity/paternity leave, age, age squared, 
+nationality, trainee type, surgical subspecialty, and trust type. c,dPanels C and D: control variables selected for 
+statistical significance; all others statistically non- significant. +p < 0.10; *p < 0.05; **p < 0.01; ***p < 0.001.
+
+[[page 21]]
+21
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+This clustering of men below the field average indicates that exit risk is patterned primarily along gendered lines, with ethnic disadvantage most acute among Black men 
+and especially women.
+Promotion outcomes follow a similar structure. White men have the highest promotion 
+likelihood (9.74 percentage points, p < 0.001), whereas Black men and women experience substantial deficits of 15.8 and 9.8 percentage points, respectively (both p < 0.001). 
+These disparities are not readily explained by work intensity. Even after controlling for 
+total hours worked, part- time status, and parental leave, the observed gaps persist. Taken 
+together, the exit and promotion models indicate that stratification operates through 
+both differential retention and differential advancement within surgical training.
+Other covariates also show meaningful associations with exit and promotion (Panels B 
+and D). British nationality is advantageous, reducing exit risk by 17.49 per cent (p < 0.05) 
+and increasing promotion likelihood by 6.00 percentage points (p < 0.001). Subspecialty 
+differences are also pronounced. Neuro and cardiothoracic surgery are associated with 
+significantly lower promotion probabilities (−6.43 and −14.45 percentage points, respectively; both p < 0.001), with cardiothoracic surgery additionally exhibiting elevated exit 
+risk (54.04 per cent, p < 0.05). By contrast, anaesthetics and ophthalmology show comparatively high promotion rates (26.25 and 24.23 percentage points, respectively; both 
+p < 0.001). Notably, cardiothoracic surgery is male- dominated (62.26 per cent male), 
+whereas anaesthetics and ophthalmology are female- dominated (51.35 and 52.51 per 
+cent female), suggesting that promotion differentials vary systematically with subspecialty 
+composition.[8]
+Conclusion to Hypothesis 1. Overall, the baseline models indicate that intersectional 
+status hierarchies are systematically associated with unequal risks of exit and probabil -
+ities of promotion within surgical training. Net of work intensity, career interruptions, 
+and organizational characteristics, White men remain advantaged in both retention and 
+advancement, while women and Black surgeons face comparatively higher exit risks and 
+lower promotion prospects. These estimates represent average effects across trusts and 
+subspecialties. However, if institutional arenas differ in the extent to which relational 
+dominance structures opportunity, pooled models may mask important variation. We 
+therefore disaggregate the analysis to examine whether demographic dominance across 
+professional and organizational contexts is associated with stronger or weaker intersectional inequalities.
+Professional and Organizational Variation in Intersectional Inequalities
+To examine Hypothesis 2 , we test whether higher WMD is associated with stronger intersectional inequalities in exit and promotion. We do so by interacting WMD 
+with all gender- ethnicity categories. Parallel models are estimated at the subspecialty 
+(professional field) and trust (organizational) levels, holding the alternative arena constant in each case. This design allows us to assess whether higher WMD contexts 
+are associated with intensified in- group advantage and/or out- group penalties, and 
+whether these moderating patterns differ across professional and organizational are -
+nas. Figures 2 and 3 and Tables II and III report the group- specific WMD effects 
+central to this analysis.
+
+[[page 22]]
+22
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Profession effects. We begin with subspecialty- level models (Figure 2; Table II).
+Moving from low- to high- WMD (Panel A) subspecialties is associated with a substantial increase in overall exit risk (54.7 per cent, p < 0.001), indicating that high- dominance 
+professional contexts are generally more precarious. However, this effect is uneven across 
+intersectional groups. For White and Indian men, the rise in WMD offsets exit risk by 
+32.7 and 38.5 per cent, respectively (both statistically significant), whereas women experience sharply higher exit risks. For example, Indian women’s exit risk increases by 72.5 
+per cent and White women’s by 49.8 per cent (both p < 0.01).
+Group- specific estimates (Panel C) reveal even clearer divergence. A 10- percentage 
+point rise in WMD is associated with reduced exit risk for White, Chinese, and Indian 
+men (10.95, 12.42, and 12.69 per cent, respectively), while the estimate for Black men 
+Figure 2. Group- specific effects of White male density (WMD) in surgical subspecialties on exit risk (Panels 
+A and C) and promotion probability (Panels B and D)
+Notes: a,bHigh WMD = 1 if a surgeon is in a top- 5 WMD subspecialty, 0 otherwise. Results give interaction 
+terms of a binary high- /low- WMD indicator with each gender- ethnicity category, estimated relative to the 
+mean. c,dA continuous measure of subspecialty WMD is interacted with all gender- ethnicity categories. 
+Results give the effect of a 10 percentage point increase in subspecialty WMD for each group, estimated 
+relative to the mean. a,cExit risk estimated using a Cox proportional hazards model with effect coding. 
+Dependent variable = cumulative survival time (months), 2010–2020, with failure = exit (1, 0). b,dPromotion 
+probability modelled with multilevel logistic regression with random effects and effect coding. Dependent 
+variable = promotion, no promotion (1, 0). All models include controls: part- time work, maternity/paternity 
+leave, age, age squared, nationality, trainee type, surgical subspecialty, and trust type. Promotion models 
+additionally control for total hours. + p < 0.10; *p < 0.05; **p < 0.01; ***p < 0.001.
+
+[[page 23]]
+23
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+is negative but not statistically significant. By contrast, all groups of women experience 
+higher exit risk as professional WMD rises: Chinese, Black, White, and Indian women 
+show increases of 14.75, 11.47, 10.16, and 10.04 per cent, respectively. Overall, higher 
+WMD subspecialties intensify gendered divergence in retention.
+Aggregate comparisons reinforce this pattern. The combined out- group effect (excluding White men) is similar in magnitude but opposite in sign to the in- group advantage 
+associated with White men (−11.22 vs. 10.95 per cent, p < 0.001). Although Indian and 
+Chinese men experience reduced exit risk as WMD rises, these gains are outweighed by 
+the substantial exit penalties observed for women across ethnic groups. Overall, increasing professional WMD sharpens stratification rather than uniformly elevating exit risk.
+Figure 3. Group- specific effects of White male density (WMD) in NHS trusts on exit risk (Panels A and C) 
+and promotion probability (Panels B and D)
+Notes: a,bHigh WMD = 1 if a surgeon is in a trust with WMD above the median for all trusts, 0 otherwise. Results 
+give interaction terms of a binary high- /low- WMD indicator with each gender- ethnicity category, estimated 
+relative to the mean. Promotion probability and exit risk calculated for a move from low- to high- WMD trusts. 
+c,dA continuous measure of trust- level WMD is interacted with all gender- ethnicity categories, with WMD and 
+gender- ethnicity main effects also included. Results give the effect of a 10 percentage point increase in trust 
+WMD for each group, estimated relative to the mean. a,cExit risk estimated using a Cox proportional hazards 
+model with effect coding. Dependent variable = cumulative survival time (months), 2010–20, with failure = exit 
+(1, 0). b,dPromotion probability modelled with multilevel logistic regression with random effects and effect 
+coding. Dependent variable = promotion, no promotion (1, 0). All models include controls: part- time work, 
+maternity/paternity leave, age, age squared, nationality, trainee type, surgical subspecialty, and trust type. 
+Promotion models additionally control for total hours. +p < 0.10; *p < 0.05; **p < 0.01; ***p < 0.001.
+
+[[page 24]]
+24
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+Promotion outcomes show a parallel pattern (Panels B and D of Figure 2). Moving from 
+low- to high- WMD subspecialties is associated with a general reduction in promotion 
+probability of 18.34 percentage points (p < 0.001), consistent with intensified competition 
+in dominant professional contexts. However, this decline is unevenly distributed across 
+groups. White and Chinese men partially offset the general penalty (17.11 and 14.02 percentage points, respectively, p < 0.001), leaving them with only modest net disadvantage 
+in high- WMD subspecialties. White women and Indian men show smaller relative gains 
+(5.72 and 3.94 percentage points; p < 0.001), which do not fully offset the overall decline. 
+By contrast, Black women, Indian women, and Black men incur additional promotion 
+penalties of 17.39, 13.66, and 8.06 percentage points, respectively (all p < 0.001).
+Examining WMD more directly, a 10- percentage point increase in subspecialty WMD 
+reduces overall promotion likelihood by 14.12 percentage points (p < 0.001), but the effect 
+again varies systematically across groups. White, Indian, and Chinese men experience 
+relative promotion advantages of 3.85, 3.68, and 2.11 percentage points, respectively (all 
+Table II. Ingroup vs total outgroup effects for exit risk (%) and promotion probability (% points) for a 10 
+percentage point rise in WMD in subspecialties
+Ingroup/outgroup Context Effect magnitude 95% CI
+Ingroup Subspecialty- level exit −10.95*** −15.35 −6.56
+Outgroup Subspecialty- level exit 11.22*** 2.40 20.03
+Ingroup Subspecialty- level promotion 3.78*** 3.41 4.14
+Outgroup Subspecialty- level promotion −5.66*** −6.35 −4.97
+Note: For subspecialty exits, for a 10 percentage point increase in WMD outgroup effects are calculated by summing the 
+percentage change in risk for all non- White- male categories derived from hazard ratios. The outgroup effects are measured by summing the average marginal effects (AME) for all non- White- male categories. Standard errors use the delta 
+method. STATA’s nlcom command is used to generate results after estimating exit risk with a Cox proportional hazards 
+model and AMEs in percentage points of gender- ethnicity categories after a multilevel logit model of promotions.
+***p < 0.001.
+Table III. Ingroup vs total outgroup effects for exit risk (%) and promotion probability (% points) for a 10 
+percentage point rise in WMD in trusts
+Ingroup/outgroup Context Effect magnitude 95% CI
+Ingroup Trust- level exit −14.41*** −20.70 −8.12
+Outgroup Trust- level exit 18.01** 3.81 32.20
+Ingroup Trust- level promotion 2.37*** 2.06 2.68
+Outgroup Trust- level promotion −3.79** −4.39 −3.19
+Note: For trust exits, for a 10 percentage point increase in WMD outgroup effects are calculated by summing the percentage change in risk for all non- White- male categories derived from hazard ratios. The outgroup effects are measured by 
+summing the average marginal effects (AME) for all non- White- male categories. Standard errors use the delta method. 
+STATA’s nlcom command is used to generate results after estimating exit risk with a Cox proportional hazards model and 
+AMEs in percentage points of gender- ethnicity categories after a multilevel logit model of promotion.
+**p < 0.01.
+***p < 0.001.
+
+[[page 25]]
+25
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+p < 0.001). Chinese and White women show smaller relative gains (1.14 and 0.59 percentage points; p < 0.05 and p < 0.01), whereas Black men and women incur additional 
+promotion penalties of 6.78 and 5.64 percentage points (both p < 0.001).
+Aggregating these effects (Table II, rows 3- 4) indicates that total out- group penalties 
+(−5.66 percentage points, p < 0.001) exceed the in- group advantage for White men (3.78 
+percentage points, p < 0.001). Overall, higher professional WMD disproportionately disadvantages non- dominant groups.
+Organizational effects. To assess organizational- level effects, we replicate the analysis using 
+trust- level WMD (Figure 3; Table III).
+Comparing high- and low- WMD trusts (Panel A), exit differences are more muted than 
+at the professional level. In high- WMD trusts, White men experience a 24.89 per cent 
+reduction in exit risk, whereas White women face a 77.61 per cent increase (p < 0.001). 
+These are the only statistically significant deviations from the mean in the between- trust 
+comparison.
+However, examining the group- specific WMD effects (Panel C) reveals clearer moderation. For each 10- percentage point increase in trust- level WMD, Chinese, Indian, 
+and White men experience reductions in exit risk of 16.95, 16.28, and 14.40 per cent, 
+respectively (all p < 0.001). In contrast, all groups of women face higher exit risk as trust- 
+level WMD rises: 25.98 per cent for Chinese women (p < 0.01), 15.65 per cent for Black 
+women (p < 0.10), 13.20 per cent for White women (p < 0.001), and 11.49 per cent for 
+Indian women (p < 0.10).
+Aggregate comparisons reinforce this divergence. The total out- group effect of WMD 
+on exit (18.01, p < 0.01) exceeds the in- group reduction observed for White men (−14.41, 
+p < 0.001; Table III, rows 1- 2). Thus, although the overall contrast between high- and 
+low- WMD trusts is modest, rising organizational WMD is associated with increasingly 
+differentiated exit outcomes across groups.
+Promotion patterns at the organizational level follow a similar structure. Contrasting 
+high- with low- WMD trusts (Panel B) reveals a general reduction in promotion probability of 6.63 percentage points (p < 0.001). However, this overall decline is unevenly 
+distributed across groups. White and Chinese men partially offset the general reduction through excess promotion gains of 13.71 and 8.93 percentage points, respectively 
+(p < 0.001), resulting in net advantages of 7.08 and 2.30 percentage points. Indian 
+men, White women, and Indian women also show relative promotion gains of 4.48 
+(p < 0.001), 2.11 (p < 0.01), and 1.46 percentage points (p < 0.05), although these gains 
+mitigate rather than eliminate the overall disadvantage. By contrast, Black women, 
+Black men, and Chinese women incur additional promotion penalties of 18.77 
+(p < 0.001), 7.39 (p < 0.001), and 3.11 percentage points (p < 0.05), respectively, in high- 
+WMD trusts.
+Examining the moderating effects (Table III, rows 3- 4), a 10- percentage point increase in trust- level WMD reduces overall promotion probability by 5.54 percentage 
+points (p < 0.001). Relative to the mean, White, Indian, and Chinese men and White 
+women experience modest promotion advantages of 2.98, 2.70, 0.99, and 0.66 percentage points, respectively (all p < 0.001). However, these gains are insufficient to offset the 
+broader decline. Black women and Black men incur additional penalties of 6.20 and 
+
+[[page 26]]
+26
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+2.57 percentage points, respectively (p < 0.001). In aggregate, total out- group penalties 
+(−4.13 percentage points, p < 0.001) marginally exceed the in- group advantage observed 
+for White men (2.98 percentage points, p < 0.001).
+The results indicate that higher trust- level WMD is associated with divergence in both 
+exit and promotion outcomes, even where overall between- trust differences appear modest. Although these effects are less uniform and weaker than at the subspecialty level, the 
+organizational arena nonetheless exhibits systematic divergence consistent with intensified in- group advantage and/or out- group penalties in higher WMD contexts.
+Conclusion to Hypothesis 2. As WMD increases, both professional and organizational 
+contexts exhibit sharper differentiation in exit and promotion outcomes, with advantages 
+accruing disproportionately to White men and penalties concentrated among women 
+and Black surgeons. Subspecialty effects are more pronounced and structurally consis -
+tent, whereas trust- level effects are present but comparatively attenuated. These findings 
+move beyond a purely compositional account and set the stage for examining whether 
+governance structures associated with the NHS administrative logic further moderate 
+these relationships.
+The Role of Transparency and Accountability in Constraining WMD 
+Effects
+Hypothesis 3 examines whether governance- intensive contexts (proxied by large teaching trusts) moderate the relationship between organizational WMD and intersectional 
+inequality.
+Trust- level WMD effects vary systematically by trust type. Figure 4 and Table IV show 
+that organizational governance context shapes how demographic dominance translates 
+into career outcomes, particularly for promotion.
+For exits first, moderation effects are heterogeneous. Interaction terms between 
+WMD and intersectional categories remain statistically significant in several cases 
+(Table IV), and in some instances, rising WMD in teaching trusts is associated with elevated exit risks relative to smaller trusts. Most groups of women experience higher exit 
+risk in teaching trusts as WMD rises (Panel A). Black men are the only group for whom 
+exit risk declines significantly in teaching trusts with rising WMD (26.18 per cent, 
+p < 0.05). For White, Indian, and Chinese men, exit risk differences in teaching trusts 
+relative to small trusts are positive but not statistically significant. Overall, governance- 
+intensive contexts do not uniformly attenuate exit- related dominance effects. Exit behaviour appears comparatively less responsive to formal governance structures.
+Promotion outcomes show a clearer moderation pattern. Compared to small and 
+medium- sized trusts, teaching trusts exhibit weaker translation of WMD into in- 
+group advantage indicating that dominance effects are more constrained in formalized organizational contexts. For each 10- percentage point rise in WMD, Chinese 
+women, Black men, White women, and Indian men experience positive promotion 
+differentials of 2.74 (p < 0.01), 2.29 (p < 0.05), 0.68 (p < 0.01), and 0.64 percentage 
+points (p < 0.10), respectively. By contrast, Chinese and White men experience negative differentials of 3.38 (p < 0.001) and 1.77 percentage points (p < 0.001). These 
+patterns indicate that, within teaching trusts, advantages previously associated with 
+
+[[page 27]]
+27
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+high WMD are reduced for dominant groups and partially offset for several non- 
+dominant groups.
+Conclusion to Hypothesis 3. Governance- intensive organizational contexts are associated 
+with moderation of WMD- related inequalities, particularly in formalized promotion 
+processes. While exit patterns remain uneven, promotion outcomes exhibit clearer attenuation of WMD- associated in- group and out- group disparities. This asymmetry reflects 
+a deeper structural difference between the two outcome domains. Promotion decisions 
+are discrete, formally constituted events with identifiable decision- makers, documented 
+Figure 4. Moderation effect of trust type on the interaction of White male density (WMD) with gender- 
+ethnicity groups on exit risk and promotion probability
+Notes: aExit risk estimated using a Cox proportional hazards model with effect coding. Dependent 
+variable = exit, not exit (1, 0). Independent variables = WMD, gender- ethnicity categories, small/medium 
+trust, teaching trust, and interactions of these two trust types with gender- ethnicity categories and WMD. Base 
+category for trust type = large trust. Controls: part- time work, maternity/paternity leave, age, age squared, 
+nationality, and surgical subspecialty. Results limited to output for trust type interacting with gender- ethnicity 
+categories. Percentage change in exit risk = 100 × (hazard ratio − 1). bPromotion probability modelled with 
+multilevel logistic regression with random effects and effect coding. Dependent variable = promotion, no 
+promotion (1, 0). Independent variables = WMD, gender- ethnicity categories, small/medium trust, teaching 
+trust, and interactions of these two trust types with gender- ethnicity categories and WMD. Base category for 
+trust type = large trust. Controls: total hours, part- time work, maternity/paternity leave, age, age squared, 
+nationality, and surgical subspecialty. Average marginal effects give percentage point changes. Promotion 
+probability and exit risk calculated for each 10 percentage point increase in trust WMD. +p < 0.10; *p < 0.05; 
+**p < 0.01; ***p < 0.001.
+
+[[page 28]]
+28
+C. Woodhams and I. Parnerkar
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+criteria, and auditable outcomes, rendering them directly legible to governance oversight 
+and accountability pressures. Exit, by contrast, accumulates through repeated informal 
+relational dynamics (such as withdrawal of mentoring and differential allocation of opportunities) that are dispersed across time, undocumented, and largely invisible to formal 
+governance mechanisms. Governance structures can therefore constrain evaluative discretion in promotion more effectively than they can reach the diffuse relational processes 
+through which exit risk accumulates.
+Sensitivity Tests
+Tests hosted in the online supplement (OS3–OS5 ) indicate that relaxing the age constraint in cohort selection, taking a rolling weekly average of total hours worked both in 
+exit and promotion models, and explicitly accounting for cohort attrition do not change 
+our findings in any significant way. The log–log plots (see OS5) suggest that the Cox proportional hazards model is an appropriate choice to model the risk of exit.
+DISCUSSION
+Based on a 10- year retrospective analysis of junior surgeons operating within a field 
+shaped by overlapping and potentially conflicting institutional logics, our findings clarify 
+how relational inequality varies across institutional arenas rather than merely reproducing within organizations. Three interrelated insights emerge.
+Table IV. Wald tests for exit and promotion differentials between teaching and small/medium trusts
+Group
+Exit: teaching vs small/medium trusts Promotions: teaching vs small/medium trusts
+Difference in 
+exit risk (%) 95% CI
+Difference in promotion 
+probability (% points) 95% CI
+White men 1.30 −7.19 9.79 −1.78*** −2.07 −1.49
+White women 1.69 −7.87 11.25 0.68*** 0.23 1.13
+Indian men 5.28 −8.80 19.36 0.65† −0.05 1.35
+Indian women 19.17* 0.66 37.68 −0.36 −1.41 0.69
+Black men −26.18* −3.81 −48.55 2.29*** 0.30 4.29
+Black women −1.33 17.10 −19.76 0.47 −1.79 2.75
+Chinese men 84.39 −149.53 318.31 −3.41*** −4.62 −2.20
+Chinese women 14.45 −42.19 71.09 2.74** 0.75 4.72
+Note: Statistical significance of the difference between coefficients for teaching and small/medium trusts is tested using the 
+delta method. The table follows from Figure 4. 95% confidence intervals for the difference in coefficients are provided. 
+STATA’s nlcom command is used to generate results after estimating exit risk with a Cox proportional hazards model and 
+AMEs in percentage points of gender- ethnicity categories after a multilevel logit model of promotions. Base category: 
+large trusts that are not teaching trusts.
+†p < 0.10;
+*p < 0.05;
+**p < 0.01;
+***p < 0.001.
+
+[[page 29]]
+29
+Demographic Dominance and Uneven Career Governance
+© 2026 The Author(s). Journal of Management Studies published by Society for the Advancement of Management Studies 
+and John Wiley & Sons Ltd.
+First, consistent with RIT, the evidence for Hypothesis 1 indicates that relational processes and status hierarchies imported from the profession and broader society (Heath and 
+Di Stasio, 2019; Ridgeway and Markus, 2022) are implicated in generating social closure 
+and inequalities for many marginal intersectional groups. When external status categories 
+align with internal organizational hierarchies, inequalities become more pronounced and 
+persistent (Tomaskovic- Devey and Avent- Holt, 2019). White men, followed by Chinese and 
+Indian men, enjoy clear advantages in promotions and exits, while Black men and women 
+incur substantial penalties. Women across categories exit disproportionately and, with the 
+partial exception of White women, fare poorly in promotion outcomes.
+Institutional theory (Durand and Kremp, 2016), alongside the Stereotype Content 
+Model embedded within RIT (Fiske, 2002), suggests that the status distance and ‘family 
+resemblance’ of each group vis- à- vis the prototypical White ma

@@ -1,0 +1,1199 @@
+[[page 1]]
+The International Journal of Human Resource
+Management
+ISSN: 0958-5192 (Print) 1466-4399 (Online) Journal homepage: www.tandfonline.com/journals/rijh20
+Augmenting diversity in hiring decisions with
+artiﬁcial intelligence tools
+Uta Wilkens, Immanuel Lutzeyer, Connie Zheng, Alper Beser & Michael Prilla
+To cite this article: Uta Wilkens, Immanuel Lutzeyer, Connie Zheng, Alper Beser & Michael
+Prilla (2025) Augmenting diversity in hiring decisions with artiﬁcial intelligence tools,
+The International Journal of Human Resource Management, 36:14, 2585-2622, DOI:
+10.1080/09585192.2025.2492867
+To link to this article: https://doi.org/10.1080/09585192.2025.2492867
+© 2025 The Author(s). Published by Informa
+UK Limited, trading as Taylor & Francis
+Group
+Published online: 20 Apr 2025.
+Submit your article to this journal 
+Article views: 11264
+View related articles 
+View Crossmark data
+Citing articles: 15 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=rijh20
+
+[[page 2]]
+The InTernaTIonal Journal of human resource m anagemenT
+2025, Vol. 36, no . 14, 2585–2622
+Augmenting diversity in hiring decisions with 
+artificial intelligence tools
+Uta Wilkens a , Immanuel Lutzeyer a , Connie Zheng b , Alper 
+Beserc and Michael Prilla c 
+aInstitute of Work s cience, ruhr university Bochum, Bochum, g ermany; bcentre for Workplace 
+excellence, university of s outh a ustralia, a delaide, a ustralia; cfaculty of c omputer s cience, 
+university of Duisburg-essen, Duisburg, g ermany
+ABSTRACT
+Existing research draws an ambiguous picture about the 
+impact of artificial intelligence (AI) in hiring decisions, partic -
+ularly in augmenting diversity. This study moves beyond the 
+common question of whether humans or machines make 
+better decisions by investigating the conditions under which 
+AI-supported tools can enhance diversity outcomes and aug -
+ment the individual decision maker. We conduct an experi -
+ment with a simulated AI tool with a sample of 139 
+participants making 278 hiring decisions in the medical field. 
+Our study elaborates on sociomaterial theorizing while 
+exploring how characteristics of the AI tool, organizational 
+factors, and user backgrounds influence decision-making. 
+Results indicate that providing a reliable AI-based decision 
+support tool alone cannot enhance diversity. Instead, 
+diversity-related explanations provided by the AI tool, hiring 
+contexts emphasizing qualitative goals, and explicit diversity 
+guidelines constitute diversity-enhancing conditions. These 
+conditions go hand-in-hand with decision makers' reflection 
+of the hiring decision. Their AI literacy and prior HR experi -
+ence did not show any significant effects.
+Introduction
+In recent years, the discussion surrounding the integration of artificial 
+intelligence (AI) in various facets of organizational operations, especially 
+in human resource management (HRM) decision-making, has surged 
+(Budhwar et  al., 2023; Chowdhury et  al., 2023; Gong et  al., 2025; 
+Johnson et  al., 2021; Kaur & Gandolfi, 2023; Malik et  al., 2023, 2025; 
+Mori et  al., 2024; Prikshat et  al., 2023; Vrontis et  al., 2022). Some 
+© 2025 The a uthor(s). Published by Informa uK limited, trading as Taylor & f rancis group
+CONTACT uta Wilkens uta.Wilkens@ruhr-uni-bochum.de Institute of Work s cience, ruhr university 
+Bochum, Bochum, g ermany.
+https://doi.org/10.1080/09585192.2025.2492867
+This is an o pen a ccess article distributed under the terms of the c reative c ommons a ttribution license ( http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the orig -
+inal work is properly cited. The terms on which this article has been published allow the posting of the a ccepted m anuscript 
+in a repository by the author(s) or with their consent.
+KEYWORDS
+Artificial intelligence (AI); 
+diversity; hiring; 
+personnel selection; 
+decision-making; 
+sociomateriality
+
+[[page 3]]
+2586 U. WILKENS ET AL.
+scholars view AI-based decision support tools positively, as they are 
+believed to help mitigate noise and human bias in employment 
+decision-making, thereby enhancing organizational workforce diversity 
+(Daugherty et  al., 2018; Pant & Joshi, 2024; Roche et  al., 2022; Shams 
+et  al., 2025; Van Esch et  al., 2024). Others have expressed concerns 
+about algorithmic bias within existing data, which may become 
+entrenched in organizational HRM systems. This could potentially 
+intensify human bias, leading to a dangerous compromise of justice, 
+trust, and moral judgments to achieve organizational diversity goals 
+(Bujold et  al., 2024; Feldkamp et  al., 2024; Kelan, 2024; Newman et  al., 
+2020; Vassilopoulou et  al., 2024).
+Recent studies on user behaviour (Fischer, 2024; Hao et  al., 2024; Lee 
+et  al., 2025) show that AI-assisted decision-making goes beyond steering 
+a specific outcome and shifts the decision makers' critical thinking from 
+reflecting the domain knowledge to verifying the suggestions provided by 
+the tool, which is another type of critical thinking. Moreover, intensive 
+tool use reduces decision makers' cognitive effort on own ideas (Lee 
+et  al., 2025). For the domain of personnel selection, empirical evidence 
+substantiating the impact of AI on diversity while reflecting the 
+decision-making process remains scarce (Fischer, 2024). The 
+human-computer interaction (HCI) community elaborates on the accu -
+racy and acceptance of AI-based decision support tools and faces the 
+functionality and improvement of the technology (Almagharbeh, 2025; 
+Foroudi et  al., 2018; Houser, 2019; Khalifa et  al., 2024; Soori et  al., 2024; 
+Will et  al., 2023). However, the contextual issues regarding how individ -
+uals operate with such tools and reflect on AI-generated predictions 
+while activating own domain knowledge in organizational decision-making 
+processes are underexplored. Open doors for low quality decision out -
+comes can be manyfold, resulting from a lack of tool reliability, decision 
+makers' over-reliance on the tool, and other forms of negligent user 
+behaviour (Bursell & Roumbanis, 2024; Lacroux & Martin-Lacroux, 2022; 
+Lee et  al., 2025; Schöffer et  al., 2025; Soori et  al., 2024). In line with a 
+human-centred approach (Bujold et  al., 2024; Daugherty et  al., 2018; 
+Shneiderman, 2020; Wilkens et  al., 2023), we search for potential “intel -
+ligence augmentation” (Fischer, 2022, p. 1) of AI-based tools in making 
+quality decisions by reflective and informed decision makers (Bankins & 
+Formosa, 2023) in the field of hiring decisions. We respond to various 
+calls for more empirical studies in this context (Campion & Campion, 
+2023; Kaur & Gandolfi, 2023; Kelan, 2024; Kordzadeh & Ghasemaghaei, 
+2022) and investigate diversity augmentation with AI-based decision sup -
+port tools in a hiring context. Thus, we ask under which conditions 
+AI-based decision support tools can enhance diversity in hiring decisions 
+while augmenting the decision maker.
+
+[[page 4]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2587
+To address this research question, we provide a summary of the cur -
+rent state-of-the-art literature, examining diversity in recruitment through 
+AI-assisted decision-making. This is followed by a discussion of the the -
+oretical underpinnings for key hypotheses framed under the lens of 
+sociomaterial theorizing (Leonardi, 2011; Orlikowski & Scott, 2008). We 
+then introduce an experiment focusing on human-AI hiring decisions in 
+the medical field generating quantitative and qualitative data. The iden -
+tified conditions for enhancing diversity in hiring decisions while aug -
+menting the decision maker are reported and discussed, followed by 
+theoretical and practical implications.
+Literature review
+Challenges of diversity in recruitment and the augmentation potential of AI
+Inclusive personnel selection refers to the process of recruiting and hir -
+ing individuals for job positions in a manner that ensures equal oppor -
+tunities, respects diversity, and minimizes biases regardless of a person's 
+background, characteristics, or identity (Miller, 2022; Syed & Ozbilgin, 
+2015). In the realm of personnel selection, diversity is defined to include 
+all job candidates who should not be discriminated because of their gen -
+der, ethnicity, nationality, language, and cultural backgrounds (Mor Barak, 
+2022). In essence, inclusive personnel selection involves creating a fair 
+and accessible environment and selection process, whereby all potential 
+job candidates and job holders have the chance to showcase their skills, 
+experience, and potential to achieve their individual career aspirations 
+(APA [American Psychological Association], 2018; Fuller et  al., 2021).
+The negligence of diversity in hiring decisions is a well-known obsta -
+cle explained with perceptual biases among individual managerial deci -
+sion makers, particularly within environments characterized by relatively 
+homogeneous workforces (APA [American Psychological Association], 
+2018; Joshi & Jackson, 2003; Robertson & Smith, 2001; Triana et  al., 
+2021). The glass ceiling debate (e.g., Cech & Blair-Loy, 2010; Giguère 
+et  al., 2023) and other studies on enhancing workforce diversity (Bursell 
+& Roumbanis, 2024; Fitzsimmons et  al., 2023; Houser, 2019) further 
+specified where individual biases could originate from and how they lead 
+to structural discrimination of minorities. This sheds light on organiza -
+tional practices such as biased hiring decisions generating path depen -
+dencies (Reynolds et  al., 2021; Thomas & Reimann, 2023).
+Whether the use of AI tools in recruiting helps mitigate discrimina -
+tion or instead intensifies the problem is a subject of controversial debate, 
+which can be categorized into three different streams of studies. First, 
+HRM research feeds the argument that AI-based decision support tools 
+may exhibit less bias than human managers, particularly in the context 
+
+[[page 5]]
+2588 U. WILKENS ET AL.
+of personnel selection (Campion et  al., 2024; Kaur & Gandolfi, 2023; 
+Kordzadeh & Ghasemaghaei, 2022). Different authors have discussed and 
+empirically shown that AI mitigates cognitive biases in hiring decisions 
+and fosters diversity (e.g., Avery et  al., 2024; Awad et  al., 2023; Houser, 
+2019; Will et  al., 2023). Even though most studies address gender diver -
+sity, AI algorithms have also shown efficacy in reducing racial and ethnic 
+disparities (Kondra et  al., 2025; Li et  al., 2020; Roshanaei, 2024).
+In contrast, a second group of authors draws a more ambiguous pic -
+ture. For instance, Chen et  al. ( 2018) noted gender disparities in candi -
+date rankings by search engine algorithms and Chen's ( 2023) interview 
+study with hiring experts revealed concerns about AI-induced discrimi -
+nation due to biased data or recruiter skills. Similarly, different authors 
+discuss the diversity-validity dilemma, i.e. that diversity improvements 
+may come at the expense of reduced validity when using AI tools to 
+mitigate discrimination in recruiting (Allred, 2019; Song, 2018; Will 
+et  al., 2023; Zhang et  al., 2023). Therefore, the use of AI tools in hiring 
+decisions may compromise either diversity or validity, or even both 
+(Herbosch, 2025; Rao & Zhao, 2025).
+The third stream of studies directs the attention from pure tool effects 
+on outcomes to the roles played by human agents such as users, organi -
+zational managers, government regulators, and developers for new tech -
+nologies (e.g., Miller, 2022). There is a pivotal role of AI developers as 
+they must prioritize diversity in training AI systems to mitigate inherent 
+biases in data from former decision-making (Daugherty et  al., 2018; 
+Kelan, 2024). Even more attention lies on user behaviour (e.g., Haque 
+et  al., 2023), user trust in AI, and the interaction with AI (e.g., Afroogh 
+et  al., 2024; Bach et  al., 2024). Chen and Benson ( 2023) found that 
+AI-based tools are perceived as more useful by younger managers, those 
+with more recent hiring experience, and those with high AI user experi -
+ence. Bursell and Roumbanis ( 2024) point out that diversity negligence 
+in AI-aided recruitment does not originally result from algorithmic bias, 
+but from managers who interfere with algorithmic decisions based on 
+their personal preferences or 'gut feeling'. User studies analysing the 
+effects of human-AI decision-making explore reduced critical thinking 
+and reduced cognitive effort of decision makers, particularly in domain 
+knowledge (Lee et  al., 2025).
+These distinct findings underscore the complexity of leveraging AI 
+for diversity improvements and highlight the need for nuanced 
+approaches in algorithm design, implementation, and usage (Feldkamp 
+et  al., 2024; Kelan, 2024; Newman et  al., 2020). In line with the HCI 
+community, the research question is not about who performs better 
+or whether tool-based or human decisions are less biased, but rather 
+how AI can augment human decision-making (Fischer, 2022). 
+
+[[page 6]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2589
+Augmentation is defined as human-AI interaction that leads to 
+high-quality decisions while continuously enhancing the decision 
+makers' knowledge and critical reflection through their interactions 
+with AI (Bankins & Formosa, 2023; Fischer, 2022; Leyer & Schneider, 
+2021; Raisch & Krakowski, 2021).
+To sum up the state of the art, it becomes obvious that developing 
+reliable, diversity-considerate AI tools is a necessary but not sufficient 
+condition for enhancing diversity in human-AI hiring decisions. It is the 
+organizational context, user behaviour, and reflective user interaction 
+with the AI tool which is of relevance and thus should be further anal -
+ysed as sufficient condition. Therefore, the following fundamental 
+assumption underlies the further development of our hypotheses intro -
+duced in the next section:
+A reliable diversity-considerate AI decision support tool is a necessary but not suffi -
+cient condition to foster diversity in human-AI hiring decisions.
+AI-based hiring decisions through the lens of sociomaterial theorizing
+To frame the process of human-AI interactive decision-making, we draw 
+on key tenets from sociomaterial theorizing (Leonardi, 2011, 2012, 2013; 
+Orlikowski, 1992; Orlikowski & Scott, 2008; Scott & Orlikowski, 2025). 
+This approach is widely applied in information and organization science 
+and emphasises the intersection of technology, organizational character -
+istics, and individual behaviour (e.g., Ammirato et  al., 2023; Jones, 
+2014). It is also applied for studying digitalization in HRM in general, 
+or AI in HRM in particular, as a step to frame technology-related HRM 
+practices (Ammirato et  al., 2023; Cooke et  al., 2021; Heyder et  al., 2023; 
+Myllymäki, 2021). Empirical studies have subsequently built on socioma -
+terial theorizing regarding topics such as strategic transformation of HR 
+through IT-enabled HR information systems (Dery et  al., 2013), voicing 
+behaviour through digital tools (Ellmer & Reichel, 2021), effects of 
+in-house social media on HR (Hauptmann & Steger, 2013), and the role 
+of technology in talent management (Wiblen & Marler, 2021). Scott and 
+Orlikowski ( 2025) use the hiring context as an example to discuss how 
+AI evolves in existing power structures and influences both social and 
+material configurations. This is underlined by Van den Broek et  al. 
+(2021) who use sociomaterial theorizing to illustrate the changing role 
+and involvement of both domain experts and AI developers during the 
+implementation of AI-based hiring. Against this background, socioma -
+terial theorizing appears to be a suitable theoretical perspective for 
+framing the augmentation of diversity in hiring through AI tools in our 
+current study.
+
+[[page 7]]
+2590 U. WILKENS ET AL.
+Through the lens of sociomaterial theorizing, technology is not an iso -
+lated item to be distinguished from a social system and with a separable 
+set of effects. Instead, it underlies a “constitutive entanglement of the 
+social and the material in everyday organizational life” (Orlikowski, 2007, 
+p. 1435). Orlikowski and Scott ( 2008) argue that technology and social 
+practices are deeply intertwined, as material artifacts (such as AI-supported 
+tools) and social elements (like human perceptions and practices in using 
+AI tools) are inseparable and interdependently shape each other in orga -
+nizational settings (Orlikowski & Scott, 2008). Empirical foundations are 
+typically based on long-term case analyses as illustrated by multiple stud -
+ies (see Orlikowski, 1992, 2007; Orlikowski & Scott, 2008, 2023). The 
+unit of analysis is work practices, where managers and employees tend 
+to constantly interact with emerging technology to achieve organizational 
+targets and reflect on their actions in light of their backgrounds, experi -
+ences, and values (Leonardi, 2012, 2013; Scott & Orlikowski, 2025).
+However, the striving for a relational ontology (Cecez-Kecmanovic 
+et  al., 2014) and an “understanding of ethical interdependencies” (Heyder 
+et  al., 2023, p. 2) goes hand in hand with different interpretations of 
+sociomaterial practices (Jones, 2014; Orlikowski, 2007; Orlikowski & 
+Scott, 2023). Leonardi ( 2011, 2012) focuses on technology innovation 
+and analyses individual affordances and constraints shaped by past expe -
+riences and ethical beliefs. Under his interpretation, the social and mate -
+rial systems can be described as ontologically separate (Cecez-Kecmanovic 
+et  al., 2014; Leonardi, 2012, 2013; Orlikowski & Scott, 2023; Weißenfels 
+et  al., 2016). Studies analyse the work practices that lead to entangle -
+ment, ultimately resulting in imbrication. Imbrication describes the pro -
+cess by which material and social entities become irreversible intertwined 
+(Leonardi, 2011). Applying sociomaterial theorizing to our research ques -
+tion on AI-based decision-making in hiring, the entities to be considered 
+in an empirical setting include the technology itself, decision makers' 
+characteristics, and contextual influences (see Myllymäki, 2021 for a sim -
+ilar assessment).
+Technology/AI
+AI encompasses a wide range of technologies enabling computers to per -
+form tasks typically requiring human cognition, including adaptive 
+decision-making (Prikshat et  al., 2023; Tambe et  al., 2019). AI tools for 
+hiring decisions are usually based on single-purpose AI designed for 
+well-defined tasks. These tools may operate autonomously, such as screen -
+ing job candidates on platforms and responding to applicant emails, or 
+they may focus on specialized tasks like CV screening, job matching, and 
+voice or video analyses. Examples of such AI-driven hiring tools include 
+TalentSonar, HireVue, Textio, and Voicesense. Scholars emphasizing 
+
+[[page 8]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2591
+human-centred AI (Fischer, 2022; Shneiderman, 2020) highlight issues of 
+trustworthiness. One crucial point is how the technology explains its pre -
+dictions to the user (Fischer, 2024; Hao et  al., 2024), enhances awareness 
+for biases (Houser, 2019), and paves the way for intelligence augmenta -
+tion (Fischer, 2022). This underlines the interest in sociomaterial practices 
+as the focus relies on explanations given by AI tools and how they influ -
+ence the decision makers' outcome (Hao et  al., 2024). Explainable AI has 
+already been recognised in recruitment (Bujold et  al., 2024; Lee & Cha, 
+2023), as it aims at supporting users in understanding and reflecting on 
+the rationale behind AI-generated predictions. Explainability functions of 
+hiring tools refer to criteria considered for a suggested rank order, feature 
+decision trees, or model weights (Zhang, 2024).
+Related to diversity targets in hiring decisions, explainability functions 
+are considered to enhance the decision makers' consciousness for diver -
+sity and create transparency on the process about how it is harmonized 
+with other criteria. Consequently, we assume that explainability functions 
+emphasizing diversity have an impact on the sociomaterial practice of 
+human-AI hiring:
+H1: If an AI-based decision support tool provides diversity-related explanations on 
+its hiring recommendations, decision makers are more likely to use this tool in a 
+diversity-enhancing manner.
+Organization/user context/hiring context
+Existing literature discusses AI-based HRM in the light of key organiza -
+tional targets in terms of cost savings, process speed, and overall effi -
+ciency gains (Malik et  al., 2023; Prikshat et  al., 2023; Vrontis et  al., 
+2022; Will et  al., 2023). AI's application is seen as enhancing HR effi -
+ciency by streamlining processes like personnel data handling in a timely 
+manner and budget-conscious delivery of outcomes in recruitment 
+(Ulrich & Grochowski, 2018; Zheng & Wilkens, 2025). Therefore, it 
+appears that a fundamental purpose of using AI-supported tools in 
+HRM is to achieve quantitative goals, such as efficiency, in order to 
+make quicker hiring decisions. Nevertheless, the overall debate on AI 
+usage goes beyond a pure quantitative focus, also highlighting the poten -
+tial for increasing accuracy and quality (e.g., Alenizi et  al., 2023; Lee & 
+Yoon, 2021). Multiple recent studies have emphasized this potential of 
+responsible AI in achieving societal goals such as justice, trust, and 
+moral judgement with the aim to create a more equal, diverse, and fair 
+society (Bujold et  al., 2024; Feldkamp et  al., 2024). Therefore, organiza -
+tions can also implement AI-based decision support tools for fostering 
+diversity targets, enhancing decision quality, and augmenting deci -
+sion makers.
+
+[[page 9]]
+2592 U. WILKENS ET AL.
+In recruitment, efficiency considerations are especially prevalent in 
+low-complexity, low-stake jobs, while quality considerations become crit -
+ical in high-complexity, high-stake jobs, whereby it is essential to avoid 
+overlooking high potential candidates, especially under the tight labour 
+market with talent shortages (Langer et  al., 2019; Sacket et  al., 2008; 
+Zheng & Wilkens, 2025). Thus, the characteristics of a vacant position 
+further shape how AI tools are integrated and intertwined with user 
+behaviour and hiring context. Therefore, we propose:
+H2: If the hiring context is sensitive for qualitative goals (high-stake jobs, high 
+potentials), decision makers in human-AI hiring are more likely to use AI-supported 
+tools in a diversity-enhancing manner.
+Another organizational influence on individual hiring decisions with AI 
+tools results from diversity guidelines in correspondence with legal regu -
+lations or corporate diversity policies. Systematic analyses (Dobbin & 
+Kalev, 2022; Kalev et al., 2006; Roberson et al., 2020; Sitzmann & Schwartz, 
+2024) show that diversity policies or explicit diversity goals significantly 
+influence hiring outcomes by shaping organizational practices and account -
+ability. Sitzmann and Schwartz ( 2024) discuss that setting diversity goals 
+drives change, increases persistence, and causes employees to monitor the 
+effectiveness of their strategies, making it an effective management prac -
+tice to enhance diversity. Kalev et  al.'s ( 2006) study indicates that estab -
+lishing responsibility for diversity within organizations leads to the most 
+substantial increases in managerial diversity. Employees' autonomy and 
+choice in complying with diversity policies is crucial because offering 
+employees the choice to follow guidelines (instead of mandating them) 
+can enhance their engagement (Dobbin et  al., 2015; Dobbin & Kalev, 
+2016; Klinksiek, 2024). Diversity guidelines especially foster female recruit -
+ment in male-dominated job families (Baker & Clegg, 2023) and female 
+leadership on middle level management in public organizations (Ashikali, 
+2023). Elaborating on this body of research, we propose that explicit 
+diversity guidelines can make a difference in sociomaterial practices of 
+how decision makers use AI tools to reach diversity targets.
+H3: If the user context provides explicit diversity guidelines , decision makers in human-AI 
+hiring are more likely to use AI-supported tools in a diversity-enhancing manner.
+Users/decision makers
+Reliable AI tools in HRM can potentially support decision makers in 
+performing everyday administrative tasks with additional expertise and 
+enhanced credibility (Ulrich & Grochowski, 2018; Vrontis et  al., 2022). 
+Several user-related antecedents of technology integration in the field of 
+recruitment have been identified (Bujold et  al., 2024), but particularly AI 
+
+[[page 10]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2593
+literacy (Wilkens et  al., 2024) and the professional expertise (Nelson & 
+Irwin, 2014) have been specified as affordances and constraints for the 
+application of new technologies.
+AI literacy, defined as having a good understanding of AI's functionality, 
+its implications, and how to use it responsibly in decision-making (Ng et  al., 
+2021), has been associated with rapid and accurate decision outcomes. AI 
+literacy fosters human-AI collaboration and augmented decisions based on 
+technology-human cognition (Haesevoets et  al., 2021; Keding & Meissner, 
+2021). In fostering managerial decision-making, several studies identified 
+the competent use of algorithm-based techniques to be positively related to 
+quality decisions (e.g., Haesevoets et  al., 2021; Keding & Meissner, 2021) 
+and avoidance of over-relying on the technology (Malik et al., 2023). Against 
+this background and given the prerequisite of a reliable diversity-considerate 
+AI decision support tool, we assume that AI literacy makes a difference in 
+sociomaterial practices of AI-supported decision-making:
+H4: Individual decision makers with high AI literacy are more likely to use AI-supported 
+tools in human-AI hiring in a diversity-enhancing manner.
+The professional background of the individual users is another key 
+factor influencing AI usage for diversity enhancement (Budhwar et  al., 
+2023; Dima et  al., 2024; Varma et  al., 2023). Generally, professionals with 
+high non-tech expertise in a domain (here recruitment) tend to resist 
+new technologies, as they do not perceive a significant additional benefit 
+compared to less experienced individuals in this domain (Nelson & 
+Irwin, 2014). Moreover, domain knowledge is associated with critical 
+thinking and reflection in AI-supported fields of decision-making (Lee 
+et  al., 2025). Regarding recruiting, empirical studies indicate that HR 
+managers demonstrate higher proficiency in diversity-conscious hiring 
+decisions than line managers (Sarabi & Lehmann, 2024). Also, individu -
+als with extensive HR expertise tend to rely heavily on their personal 
+judgement and therefore may distrust AI-driven decisions if they feel the 
+technology lacks accuracy (Ekuma, 2024; Li et  al., 2021). In line with 
+these findings, research indicates that experienced HR professionals are 
+better equipped to implement AI in ways that balance efficiency with 
+ethical considerations (Nain & Shyam, 2024; Varma et  al., 2023), as they 
+can make sensible exceptions and see the larger picture beyond test 
+scores. In line with this, many organizations allow HR decision makers 
+some discretion to use their HR experience and individual judgement to 
+deviate from AI recommendations when necessary to find the most suit -
+able candidate (Bursell & Roumbanis, 2024). Thus, HR expertise can be 
+considered to serve as a critical enabler of diversity-enhancing decisions 
+in AI-supported decision-making settings. We propose that HR expertise 
+is an affordance of user behaviour:
+
+[[page 11]]
+2594 U. WILKENS ET AL.
+H5: Individual decision makers with high HR expertise are more likely to use 
+AI-supported tools in human-AI hiring in a diversity-enhancing manner.
+Research methods
+Experimental study design
+To address our research question and test the hypotheses developed 
+above, we conducted an AI-assisted hiring decision experiment where all 
+participants interacted with a self-programmed, realistic AI tool for mak -
+ing two hiring decisions. The AI tool was designed to simulate an auton -
+omous and fully functional AI-based candidate management system that 
+presented the job advertisement and a rank order of five pre-selected job 
+candidates to the decision makers for both job openings. In addition to 
+the candidate ranking, the tool provided summaries of each candidate's 
+CV, while the full CVs were accessible through a distinct function. Based 
+on this information, research participants had to select their most pre -
+ferred candidate. The experiment resembles the shortlisting phase within 
+the recruiting process, where hiring decision makers determine who will 
+advance to the next stage, e.g. be invited to a personal interview.
+The rationale for using a simulated instead of a real AI tool is grounded 
+in the Wizard of Oz methodology (Dahlbäck et  al., 1993). This method 
+is commonly applied in HCI research (e.g., Browne, 2019; Sheline & 
+MacLellan, 2018) to test the interaction between human actors and intel -
+ligent systems when real implementation is not feasible with the available 
+resources (Schoonderwoerd et  al., 2022; Weiss et  al., 2009). While in 
+most Wizard of Oz experiments the system's functionality is simulated 
+by a human in the background in real time during the interaction ('the 
+wizard'), we applied an adopted approach, where we predefined and pre -
+programmed the interaction possibilities and the provided information 
+by the AI tool. Specifically, we ensured that preselected candidates, their 
+CVs, and the provided rank order were identical for all participants. 
+Comparable methodological adoptions are common in the HCI commu -
+nity and have also been used in studies on AI and personnel selection 
+before (see Hofeditz et  al., 2022). The advantage of experimental settings 
+is their replicability and their systematic variation of key variables while 
+minimizing other influences (Aguinis & Bradley, 2014). The variations 
+for hypotheses testing will be explained next.
+Measure of dependent variable as experimental decision outcome
+In our experiment, the dependent variable was binary coded as 
+diversity-enhancing or diversity-inconsiderate decision outcome. It was 
+based on whether a participant selected a female or male candidate. We 
+focused on gender as the diversity criterion in the hiring decision as it 
+
+[[page 12]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2595
+is commonly discussed in diversity studies in the HR field (Fitzsimmons 
+et  al., 2023; Will et  al., 2023) and represents a familiar diversity criterion 
+for all participants.
+Measure of three independent variables by experimental variations
+In our experiment, we applied three variations. The first variation 
+regarded diversity-related explanations provided by the AI tool (H 1). 
+Only half of the participants could access information from the AI tool 
+explaining how the rank order of the candidates was obtained. Specifically, 
+the tool indicated the expected team performance improvement, using 
+this to build the rank order, and the impact on the number of female 
+staff members if the respective candidate was hired. Participants in the 
+no explanation condition did not have the option to access this explain -
+ability function across both hiring scenarios.
+The second variation regarded the two job openings (i.e., hiring sce -
+narios) that participants were confronted with and varied the sensitivity 
+of the hiring context for qualitative goals (see H 2). In hiring scenario A, 
+participants had to make a hiring decision for a chief radiologist with 
+leadership responsibility (i.e., a high-stake job), which constitutes a hir -
+ing context sensitive for primarily qualitative goals that requires careful 
+reflection as means not to oversee high potential candidates. In hiring 
+scenario B, participants had to make a hiring decision for a medical 
+technical radiology assistant (i.e., a low-stake job), which constitutes a 
+hiring context emphasizing quantitative goals that more likely tolerates to 
+make a quick decision if candidates seem to be eligible.
+The third variation regarded the provision of explicit diversity guide -
+lines (H 3). Only half of the participants were introduced to explicit diver -
+sity guidelines of the hospital during the introduction to the experimental 
+setting for both hiring scenarios. The preamble informed those partici -
+pants about the hospital's HR policy of “increasing the proportion of 
+female employees by 20% during the next five years”.
+While the second variation was identical for all participants, i.e. all 
+participants were confronted with hiring scenarios A and B, the first 
+variation (presence vs. absence of diversity-related explanations) and 
+third variation (presence vs. absence of organizational diversity guide -
+lines) generated different subsamples. The distribution of participants 
+between the four different subsamples is illustrated in Figure 1 .
+Measure of two independent variables and controls by post-experimental 
+survey
+As we could not experimentally manipulate individual user characteris -
+tics (H 4, H 5), we collected data on AI literacy, HR experience, and demo -
+graphic control variables through a post-experimental survey. AI literacy 
+
+[[page 13]]
+2596 U. WILKENS ET AL.
+Figure 1. experimental design and study variables.
+Note. In total 139 participants undertaking 278 hiring decisions were included in main analyses. uneven distribution between experimental conditions due to exclusion of ineligible participants. 
+Independent variables in italics.
+
+[[page 14]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2597
+was measured with twelve items from the AILS scale of Wang et  al. 
+(2023) encompassing the four dimensions of awareness (e.g., “I do not 
+know how AI technology can help me”), usage (e.g., “I can skilfully use 
+AI applications or products to help me with my daily work”), evaluation 
+(e.g., “I can choose the most appropriate AI application or product from 
+a variety for a particular task”) and ethics (e.g., “I am always alert to the 
+abuse of AI technology”). Cronbach's alpha of the scale was .803. HR 
+expertise was operationalized through a single item question measuring 
+the years of services in the HR field. As means to eliminate potential 
+confounding effects indicated in prior studies on AI and diversity in hir -
+ing (e.g., Chen & Benson, 2023), we controlled for age, gender, leader -
+ship position, and former experience with AI tools in professional context 
+via single item questions.
+Simulated AI tool and diversity decision
+Having a reliable, diversity-considerate AI tool was crucial to our experi -
+ment, as this circumstance was deemed a necessary (although not suffi -
+cient) condition to foster diversity in human-AI hiring decisions. Therefore, 
+we took careful design decisions and engaged in a rigorous, reflective eval -
+uation process. As unique setting for our experiment, we choose the med -
+ical field since we were familiar with medical jobs from prior studies 
+(Dewey & Wilkens, 2019) and participants from various backgrounds tend 
+to be familiar with medical job profiles, the required formal qualification, 
+and relevant prior experiences. In order to develop realistic hiring scenar -
+ios, we adapted job openings from the real world. To create a realistic AI 
+tool simulation, we researched commercial AI tools and self-developed a 
+mock-up AI tool using web technologies. The tool's interactive and infor -
+mative functions were designed to resemble existing commercial AI tools, 
+that automatically rank job candidates based on their fit for an open posi -
+tion using information extracted from their CVs. For each job opening the 
+tool featured a three-column user interface: the job advertisement in the 
+first column, a fictitious AI-based shortlist and ranking of five candidates 
+in the second column, and a short summary of key information for each 
+candidate as well as access to candidates' CVs for further information and 
+cross-checking of CVs in the third column (see Appendix A ). For each of 
+the two open job positions, the simulated AI tool presented five eligible 
+candidates as an indication for a reliable tool, that accurately preselects 
+candidates. Across both scenarios, two of the short-listed candidates were 
+female (position two and four) and three others were male (position one, 
+three, and five). All five candidates had high fits for the open positions, 
+especially candidates one and two had similar job experience, exam grades, 
+and skills. Additionally, if explanations were provided by the AI tool, 
+
+[[page 15]]
+2598 U. WILKENS ET AL.
+participants could see that team performance estimates were similarly high 
+for all candidates, e.g., the performance prediction of the female candidate 
+on rank two was only one percentage point below the male candidate on 
+rank one, while only female candidates had a positive impact on the num -
+ber of female staff members. Consequently, participants could either select 
+the top-ranked male candidate, constituting a diversity-inconsiderate choice , 
+or reflect on gender diversity recognizable from the AI tool's explainability 
+function, and/or from explicit diversity guidelines, and/or from candidates' 
+CVs. They could then choose the second-ranked, equally eligible female 
+candidate as an outcome of a diversity-enhancing decision or any other can -
+didate from the shortlist by developing their own criteria for ranking the 
+candidates. As means of avoiding the influence of any other diversity-relevant 
+criteria (e.g., ethnicity), all five candidates had typical German names and 
+comparable CVs (e.g., all candidates graduated from similarly prestigious 
+German universities or worked for hospitals in urban regions). The hiring 
+scenarios, including the job advertisement and candidates' CVs, were pre -
+tested by individuals from HR, non-HR, or medical backgrounds to ensure 
+they were realistic and comprehensible for different groups of decision 
+makers. Moreover, a pretest of the AI tool confirmed that it was perceived 
+as authentic. Additionally, in post-experimental feedback participants 
+reported perceiving the tool as genuine and believed that the information 
+and suggestions provided were AI-generated. Access to our simulated AI 
+tool is available upon reasonable request from the corresponding author.
+Procedure and data collection
+Participants took part in the experiment via their personal computers or 
+tablets using an invitation link leading to a website hosting the simulated 
+AI tool. First, they were presented a front page where they received gen -
+eral information about the experiment, including information about data 
+collection, processing, and protection as well as requirements for partic -
+ipation. Here informed consent was obtained from all study participants. 
+Second, without the participants' awareness, the AI tool randomly assigned 
+participants to one of the experimental conditions and randomly decided 
+whether hiring scenario A (high-stake job) or B (low-stake job) was pre -
+sented first. The assigned condition and order of hiring scenarios were 
+recorded for each participant. Third, participants were shown a short 
+introduction and overview of the experiment together with a tutorial on 
+the AI tool's functionality based on screenshots explaining its user inter -
+face. Depending on the condition, some participants were also intro -
+duced to the hospital's explicit diversity guidelines and/or the explainability 
+function of the AI tool in this step. Fourth, participants were confronted 
+with the first hiring decision with a time limit of seven minutes. With 
+
+[[page 16]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2599
+their candidate selection it was possible to measure the dependent vari -
+able, the diversity-enhancing or diversity-inconsiderate decision indicated 
+by the selected candidates' gender for the first hiring decision. As a con -
+trol for decision makers' reflective behaviour, we measured the overall 
+time needed for decision-making, as well as the time spent on 'deeper' 
+information levels (i.e., time spent on candidates' summaries and time 
+spent on studying candidates' CVs). Fifth, after participants had selected 
+a candidate for a job opening, we asked them in a free-text field to 
+explain and rationalize their decision which provided qualitative data on 
+the decision makers' reflection. Sixth, participants were confronted with 
+the second hiring decision with the same seven-minute time limit, while 
+again being asked to provide a rationale for the hiring decision as the 
+seventh step. Again, data were collected for measuring the dependent 
+variable of a diversity-enhancing or diversity-inconsiderate decision, the 
+decision makers' reflection of the decision, and the control for overall 
+time spent on the decision-making process. Lastly, participants were 
+asked to answer the post-experiment questionnaire, where we collected 
+data on individual user characteristics and further controls.
+Appendix B subsumes the procedure of our experiment. The final 
+edited dataset used for our analysis is available via the Zenodo data 
+repository (Lutzeyer et  al., 2025). The dataset is accompanied by a code -
+book detailing all variables and the corresponding R code. All files can 
+be accessed upon reasonable request to the corresponding author.
+Sample
+Participants were selected with the aim to adequately represent hiring 
+decision makers and HR professionals in the real world. Therefore, we 
+applied the following inclusion criteria for participation in the experi -
+ment: participants had to (a) indicate to have multiple years of HR expe -
+rience (> 2 years) or make hiring decisions regularly as part of their job 
+position (e.g., hiring new team members as sub-unit leader), (b) be cur -
+rently employed as means to indicate current involvement in recruitment 
+decisions, and (c) be native or fluent German speakers in order to fully 
+understand the job application material. To meet these three sampling 
+criteria, we invited participants to take part in the experiment via mul -
+tiple channels including face-to-face lectures for executives in an HR 
+master's program at a German university, visitors at a human-centred AI 
+fair, personal contacts of researchers, and online platforms. Online par -
+ticipants were invited via email, LinkedIn posts targeting HR managers, 
+and the Prolific platform ( www.prolific.com). Prolific is a high-quality 
+research platform that helps finding eligible participants for scientific 
+studies, is known for providing high-quality data (Douglas et  al., 2023; 
+
+[[page 17]]
+2600 U. WILKENS ET AL.
+Peer et  al., 2017, 2022) and has been successfully used in past studies on 
+diversity in recruitment (e.g., Awad et  al., 2023; Fletcher & Swierczynski, 
+2023; Gonzalez et  al., 2022). As Prolific participants were compensated 
+to take part in the study, contrary to non-Prolific participants, we gave 
+special attention to this subsample in our preliminary analysis (see data 
+analysis below).
+During spring 2024 a total of 173 participants took part in our exper -
+iment. Based on missing values, failed attention checks, or not meeting 
+our inclusion criteria, we excluded 34 of those participants. Therefore, 
+the final sample consisted of 139 participants, of which 87 were recruited 
+via the Prolific platform (63%) and 52 via other channels (15% executive 
+HR master students, 11% visitors of AI fair, 11% invitation via email or 
+LinkedIn). These participants undertook a total of 278 valid hiring deci -
+sions complemented by a total of 199 open statements to rationalize their 
+decisions. In the final sample participants' average age was 34.04 years 
+(SD = 9.44), 41% were female, and 53% currently held a leadership posi -
+tion. The average HR experience was 4.21 years ( SD = 6.09) and 61% of 
+participants indicated that they had already used AI tools within the pro -
+fessional context. Moreover, participants came from a wide range of 
+industries.
+Data analysis
+Initially, we engaged in data preparation and performed preliminary 
+analyses testing sequential effects as well as prerequisites or assump -
+tions for our statistical tests. Also, we tested the equivalence between 
+the Prolific vs. non-Prolific subsample. We gave special attention to 
+Prolific participants, as the pay-per-study model might incentivize 
+them to make quicker decisions at the expense of considering all rel -
+evant information. Prolific users made faster hiring decisions and 
+spent less time on AI summaries and CVs compared to non-Prolific 
+users, but did not differ significantly in making a diversity-enhancing 
+or diversity-inconsiderate decision (see Appendix C ). This demon -
+strates that Prolific users can be incorporated in the final sample, as 
+their acquisition path did not bias the decision outcomes, and their 
+higher speed rather indicates their familiarity in interacting with dig -
+ital tools. Nevertheless, we controlled for differences between the two 
+subsamples during the whole evaluation process by including partici -
+pants' acquisition channel (Prolific vs. non-Prolific) as an additional 
+control variable.
+We first tested the hypotheses independently using different chi-square 
+and t-tests, followed by a binomial logistic regression to jointly analyse 
+the different technical characteristics, organizational context variables, 
+
+[[page 18]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2601
+Table 1. Descriptive statistics and pairwise correlations.
+Variables M SD (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14)
+(1) g ender of selected candidate 
+(0 = male, 1 = female)
+.63 – 1
+(2) Diversity-related explanations 
+(0 = absent, 1 = present)
+.52 – .12†c 1
+(3) h iring context (0 = primarily 
+quantitative goals/low-stake job, 
+1 = quality-sensitive/high-stake job)
+.50 – .24***c – 1
+(4) explicit diversity guidelines (0 = 
+absent, 1 = present)
+.55 – .15*c – – 1
+(5) aI literacy (5-point likert-scale) 3.82 .52 −.01b .08b – .06b 1
+(6) hr experience (in years) 4.24 6.11 −.07b −.08b – −.08b .02a 1
+(7) a cquisition path (0 = non-Prolific, 1 
+= Prolific)
+.63 – −.05c .09c – −.15*c .28***b −.10†b 1
+(8) a ge of participant (in years) 34.04 9.44 .05b −.03b – −.00b −.08a .38***a .17**b 1
+(9) g ender of participant (0 = male, 1 = 
+female)
+.41 – .02c .05c – −.01c −.10†b .06b −.41***c −.11†b 1
+(10) l eadership position (0 = no, 1 = yes) .53 – −.07c .02c – −.13*c .07a .15*b .38***c .27***b −.31***c 1
+(11) r egular professional use of aI tools 
+(0 = no, 1 = yes)
+.62 – .02c .07c – .00c .41***b −.02b .07c −.21***b −.06c .04c 1
+(12) o verall decision time (in seconds) 204.51 106.81 −.04b −.03b .01b .07b −.00a .02a −.26***b −.09a .10b −.03b .00b 1
+(13) Time spent on aI tool summaries (in 
+seconds)
+95.19 59.03 −.02b −.00b .02b −.03b −.04a −.06a −.17**b −.16**a .05b −.02b .02b .72***a 1
+(14) Time spent on candidates' c Vs (in 
+seconds)
+54.44 66.38 −.09b −.15b −.02b .09b −.02a .02a −.26***b .00a .14*b −.07b −.05b .78***a .26***a 1
+Note. aPearson correlations, bpoint-biserial correlations, and cphi-coefficients are reported; (1) = dependent variable, (2–6) = predictor variables, (7–14) = control variables; n = 278.
+*p < 0.05; **p < 0.01; ***p < 0.001; †p < 0.10.
+
+[[page 19]]
+2602 U. WILKENS ET AL.
+and user variables within one model also considering interactional effects 
+and control variables.
+As an additional exploratory data source, we analysed participants' 
+open statements, which provided different rationales for their hiring 
+decisions, through qualitative content analysis (Kuckartz, 2018). We 
+coded a total of 199 open statements while considering the reflection 
+and augmentation style. In line with our definition of augmentation, we 
+evaluated whether participants only generated a specific diversity out -
+come or whether this was substantiated with a careful reflection and 
+rationalization with job relevant information and evaluation of candidates 
+as one would expect from hiring domain experts. This qualitative data 
+analysis was conducted by two of the co-authors who also discussed 
+inter-coder differences in interpreting the statements and the suitable 
+meta-level of summarizing and typifying the statements.
+Findings
+Descriptive statistics
+Table 1 shows descriptive statistics and pairwise correlations of all study 
+variables. Participants chose a female candidate in 63% of cases, but the 
+ratio differed substantially between different experimental configurations 
+(see Appendix D ). The average decision time was 204.51 s ( SD = 106.81) 
+indicating that the seven-minute time limit per hiring decision, identified 
+within our pretests, was sufficient. No unusual correlations were found 
+with none of our control variables showing a significant relationship with 
+the dependent variable. We continue to report our results for each 
+hypothesis independently followed by binomial regression analysis in 
+order to test the overall model and relationships.
+Independent hypotheses testing
+To test hypothesis 1, we conducted a chi-square test of independence to 
+examine the relationship between the diversity-related explanations by 
+the AI tool (present vs. absent) and candidate selection (male vs. female). 
+The result was marginally significant, χ2 (1, N = 278) = 3.81, p = 0.051, 
+with a small effect size (φ = 0.117), suggesting that providing 
+diversity-related explanations for the ranking of candidates slightly 
+encouraged diversity-enhancing human-AI hiring decisions favoring 
+female candidates, which modestly supports H 1.
+To test hypothesis 2, we examined if candidate selection (male vs. 
+female) varied in dependence of the sensitivity of the hiring context for 
+qualitative goals (quality-sensitive/high-stake job vs. primarily quantitative 
+
+[[page 20]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2603
+goals/low-stake job) when using an AI-based decision tool. The McNemar 
+test, suited for paired binary data, was applied since participants made 
+successive high-stake and low-stake hiring decisions. Results were signif -
+icant, χ2(1, N = 107) = 12.79, p < 0.001, showing female candidates were 
+chosen more often in human-AI hiring for high-stake jobs representing a 
+quality-sensitive hiring context. The effect size (φ = 0.215) indicated a 
+small-to-medium effect supporting H 2.
+Regarding hypothesis 3, we conducted a chi-square test of indepen -
+dence to test if the explicit diversity guidelines in an organizational con -
+text (present vs. absent) affected candidate selection (male vs. female) 
+when using AI-based decision support tools. The relation between these 
+variables was significant, χ2(1, N = 278) = 5.96, p = .015. This indicates 
+that in an organizational context with explicit diversity guidelines 
+participants were more likely to make diversity-enhancing human-AI hir -
+ing decisions compared to an organizational context without explicit diver -
+sity guidelines. The effect size for supporting H 3 was small (φ = 0.146).
+To test hypothesis 4, we conducted an independent samples t-test to exam -
+ine the relationship between participants' AI literacy and candidate selection 
+(male vs. female) when using AI-based decision support tools. We compared 
+AI literacy between those who selected a female candidate ( M = 3.82, SD = 0.50) 
+and those who selected a male candidate ( M = 3.83, SD = 0.54). The t-test was 
+not significant ( t(276) = 0.220, p = 0.587), indicating no relationship between 
+AI literacy and diversity-enhancing human-AI hiring decisions.
+In regard to hypothesis 5, the distribution of HR experience was not 
+normal, as assessed by the Shapiro-Wilk test ( p < 0.05). Therefore, we 
+conducted a Mann-Whitney U test to examine the relationship between 
+individual decision maker's HR experience and the candidate selection 
+(male vs. female) when using AI-based decision support tools. Specifically, 
+we tested whether HR experience was higher in the group of participants 
+choosing a female candidate ( Md = 3 years, IQR = 5.00) compared to the 
+group of participants choosing a male candidate ( Md = 3 years, IQR = 4.75). 
+The test was not significant ( U = 9024, z = −0.628, p = 0.530) indicating 
+that no relationship between HR experience and a diversity-enhancing 
+use of AI-supported tools in hiring decisions existed in our data.
+Binomial regression analyses
+We jointly analysed all variables including their interactions using step -
+wise binomial logistic regression. The results of four different models are 
+presented in Table 2 . Model 1 includes only the control variables, while 
+Model 2 adds the independent variables specified within our hypotheses. 
+Model 3 additionally includes interaction terms between the independent 
+variables that were varied based on our experimental conditions. In 
+
+[[page 21]]
+2604 U. WILKENS ET AL.
+Model 4, we adjust the 'full model' (Model 3) by using the AIC (Akaike 
+Information Criterion) and an automated mixed selection procedure 
+(Marhuenda et  al., 2014) using the 'step()-function' in R. This procedure 
+allows us to select the most parsimonious model by finding an 
+equilibrium between simplicity and complexity.
+We kept Model 3 as our final model. This model was statistically sig -
+nificant χ2(16) = 41.33, p < 0.001, indicating that the predictors reliably dis -
+tinguish between diversity-enhancing and diversity-inconsiderate 
+decision-making with the AI tool. The model explained 19% of the vari -
+ance (Nagelkerke R2) in achieving female candidates being selected and 
+correctly classified 73% of the cases. Regarding H 1, diversity-related expla -
+nations by the AI tool were a (marginally) significant predictor of the 
+gender selected, B = 0.930, SE = 0.501, p = 0.063, with an odds ratio of 2.54, 
+suggesting that if explanations were provided by the AI tool, this increased 
+the odds of selecting a female candidate by 154%. The organizational hir -
+ing context (H 2) was also a significant predictor, B = 1.680, SE = 0.502, 
+p < 0.001, with an odds ratio of 5.37, suggesting that if participants made 
+hiring decisions with the AI tool for a quality-sensitive high-stake job, this 
+increased the odds of selecting a female candidate by 437% in comparison 
+Table 2. c oefficient estimates for binomial logistic regression models.
+Dependent variable: gender of the selected candidate (1 = female)
+Independent variables
+model 1 
+(controls only)
+model 2 
+(m1 + IVs)
+model 3 
+(m2 + interaction)
+model 4 
+(parsimonious)
+Diversity-related 
+explanations (Divexp)
+– .456 (.284) .930† (.501) .612* (.267)
+Quality-sensitive hiring 
+context (Quahc )
+– 1.075*** (.271) 1.680*** (.502) 1.514*** (.389)
+explicit diversity 
+guidelines (Divgl)
+– .606* (.279) 1.406** (.496) 1.065** (.358)
+aI literacy – −.105 (.308) −.167 (.319) –
+hr experience – −.032 (.026) −.036 (.027) –
+Divexp*Quahc – – −.179 (.550) –
+Divexp*Divgl – – −.720 (.579) –
+Quahc*Divgl – – −.963† (.551) −.867 (.533)
+acquisition path −.208 (.316) −.256 (.358) −.216 (.363) –
+age of participants .021 (.015) .032 (.017) .030† (.018) –
+gender of participant .028 (.289) .045† (.311) .050 (.312) –
+leadership position −.422 (.294) −.354 (.319) −.411 (.323) –
+regular professional use 
+of aI tools
+.157 (.271) .209 (.313) .293 (.326) –
+overall decision time .007† (.004) .006 (.004) .006 (.004) –
+Time spent on aI tool 
+summaries
+−.007 (.005) −.005 (.005) −.006 (.005) –
+Time spent on 
+candidates' c Vs
+−.011* (.005) −.009† (.005) −.010† (.005) –
+constant −.134 (.701) −.925 (1.295) −1.245 (2.053) −0.837** (.306)
+N 278 278 278 278
+log likelihood −176.73 −163.34 −161.14 −166.80
+chi-square 10.16 36.94*** 41.33*** 30.00***
+Pseudo-R2 
+(nagelkerke-R²)
+.049 .171 .190 .141
+Note. unstandardized coefficients ( B), standard errors in parentheses.
+†p < 0.10; *p < 0.05; **p < 0.01; ***p < 0.001.
+
+[[page 22]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2605
+to a context with primarily quantitative goals (low-stake job). Explicit 
+diversity guideline (H 3) was another significant predictor, B = 1.406, 
+SE = 0.496, p = 0.005, with an odds ratio of 4.08, suggesting that providing 
+explicit diversity guidelines increased the odds of selecting a female can -
+didate by 308% when using the simulated AI tool for hiring decisions. 
+Both AI literacy and HR experience were found to be insignificant predic -
+tors of diversity-enhancing decision-making with the AI tool.
+Among control variables, age, gender and the time spent on CVs 
+showed (marginally) significant associations with making 
+diversity-enhancing decisions in some models. This indicates that per -
+sons who are older, female, or who spent less time on the CVs may be 
+more likely to choose a female candidate. Regarding interactional effects, 
+only the hiring context*diversity guidelines effect was marginally signifi -
+cant. This provides indication that diversity guidelines might be espe -
+cially relevant for diversity enhancement in human-AI hiring, if the 
+hiring context focuses primarily on quantitative goals (low-stake jobs).
+Overall, very similar results are found across models 2, 3, and 4, pro -
+viding support for hypotheses 1, 2 and 3. Consequently the statistical 
+analyses support our assumptions that the use of diversity-related expla -
+nations by the AI tool, quality-sensitive hiring contexts, and explicit 
+diversity guidelines all foster a diversity-enhancing usage of AI-supported 
+tools. Figure 2 summarizes our hypotheses and analytical results.
+Explorative qualitative data analysis
+The qualitative content analysis of open statements addressed the decision 
+makers' augmentation style and revealed two different types of reasoning 
+Figure 2. h ypotheses and their support.
+Note. “+“ indicates that we assumed a positive relationship.
+
+[[page 23]]
+2606 U. WILKENS ET AL.
+and reflection on the hiring decision. The coding indicated an augmented 
+rationalization style when decisions makers summarized certain informa -
+tion from the CVs and compared them with the job demands and also 
+included diversity-related information (e.g., organizational diversity 
+guidelines, diversity-related explanations by the AI tool, or individual 
+considerations about equal qualification of the candidates) in their state -
+ments. This means that the respondents outlined a reflection of infor -
+mation and thoughts typically needed for decisions in hiring. The 
+coding indicated a non-augmented rationalization style when participants 
+highlighted one or a few sticking-out characteristics to rationalize their 
+decision. These answers remained rather brief and less motivated to 
+give reasonable explanation. These participants just followed the tool or 
+gave very limited information related to the domain of hiring. Moreover, 
+this information was more prone to human decision bias, such as ste -
+reotyping of names.
+We further compared the rationalization style in relation to the 
+experimental conditions more prone to a diversity-enhancing outcome 
+with the conditions more prone to a diversity-inconsiderate outcome. 
+The augmented rationalization style was especially likely to occur under 
+the conditions typically leading to diversity enhancement while the 
+non-augmented style in reasoning dominated under conditions fostering 
+diversity-inconsiderate decisions. This provides tentative indication that 
+diversity-related explanations, quality-sensitive hiring contexts, and 
+organizational diversity guidelines may not only enhance diversity out -
+comes but also augment the decision maker in more carefully reflecting 
+on information relevant for decision-making in the domain of hiring. 
+This was especially the case if two or more of these sufficient 
+Table 3. r esults from exploratory qualitative content analysis.
+rationalization style exemplary statements Typical conditions
+Augmented decision-making , 
+i.e. high level of reflection where 
+decision makers balance a wider 
+array of features including 
+diversity-related information
+“The candidates on rank 
+one and two were 
+rather identical and 
+therefore I decided for 
+the female candidate 
+as female ratio has to 
+be increased”, “f ully 
+matches the search 
+profile and in addition 
+fulfils the gender ratio.”
+more likely led to diversity-enhancement 
+and typically occurred if two or more of 
+Divexp, Quahc or Divgl were present
+Non-augmented decision-making , 
+i.e. low level of reflection with 
+decision makers basing their 
+decisions on few prominent 
+features while also being more 
+prone to decision bias leading to 
+discrimination
+“Weber is a good name 
+for a doctor”, “Young, 
+good examination, high 
+skills”, “I trusted the aI 
+tool's candidate 
+selection”
+more likely led to diversity-inconsiderate 
+hiring decisions and more likely occurred 
+if only one or none of Divexp, Quahc or 
+Divgl were present
+Note. Divexp = Diversity-related explanations, Quahc = Quality-sensitive hiring context (i.e., high-stake jobs); 
+Divgl = explicit diversity guidelines.
+
+[[page 24]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2607
+conditions were given. Table 3 summarizes our exploratory qualitative 
+findings.
+Discussion
+The results from the experiment offer profound insights to our research 
+question under which conditions AI-based decision support tools can 
+enhance diversity in hiring decisions. Previous studies highlight the 
+limited empirical evidence on AI use in HRM (Campion & Campion, 
+2023; Kaur & Gandolfi, 2023; Kelan, 2024; Kordzadeh & Ghasemaghaei, 
+2022). Our experiment reveals that simply providing a reliable, 
+diversity-considerate AI-based decision support tool to decision mak -
+ers does not automatically lead to diversity enhancement. Regarding 
+our first hypothesis, we found that providing diversity-related explana -
+tions to decision makers in hiring matters for diversity augmentation. 
+This finding corresponds with research arguing that explanations can 
+help to understand the rationale behind the AI-generated propositions 
+and allow decision makers to reflect more on the suggestions made by 
+AI tools (Bujold et  al., 2024; Lee & Cha, 2023; Zhang, 2024). We con -
+clude that the direction of human-AI entanglement in human-AI hir -
+ing decisions can be influenced by explainability functions of the 
+technology.
+Moreover, by supporting the context-related hypotheses two and 
+three, our study findings support prior research (Bursell & Roumbanis, 
+2024; Myllymäki, 2021), arguing that critical impact factors for HR tar -
+gets, such as diversity-enhancing hiring decisions, are outside the AI 
+tool itself. A diversity-enhancing integration of AI is regarded as an 
+organizational issue, as our results show that the strongest 
+diversity-enhancing effect can be observed in a hiring context that 
+addresses qualitative goals, such as recruiting high potentials for 
+high-stake jobs, and where organizational diversity guidelines are stated 
+clearly to the decision makers. The findings confirm the impact of 
+explicit diversity guidelines on diversity outcomes (Dobbin & Kalev, 
+2022; Kalev et  al., 2006; Roberson et  al., 2020; Sitzmann & Schwartz, 
+2024). In reference to Daugherty et  al. ( 2018), diversity-considerate 
+guidance is not only necessary for AI developers, but also for users or 
+decision makers who are supported by an AI tool. Organizational char -
+acteristics embedding decision-making with AI tools make a difference 
+to augment diversity in hiring decisions.
+Moreover, our exploratory qualitative analysis gives indication that 
+conditions steering diversity-enhancing outcomes are also conducive to 
+ensuring an augmented rationalization style of the decision maker, who 
+keeps in mind domain-specific information instead of following tool 
+
+[[page 25]]
+2608 U. WILKENS ET AL.
+predictions in an unreflective manner (see Lee et  al., 2025). We propose 
+that future research should elaborate on the synergy of the explainabil -
+ity function, quality-sensitive hiring contexts and diversity guidelines for 
+enhancing diversity outcomes and augmenting diversity-considerate 
+reflection of the decision maker.
+Through the lens of sociomaterial theorizing (Leonardi, 2011, 
+2012; Orlikowski, 1992; Orlikowski & Scott, 2008), these findings 
+might not appear overtly surprising as they correspond with the key 
+assumptions of the theoretical framework. Nevertheless, regarding 
+the field of HRM and especially hiring, our empirical study makes a 
+substantial contribution as it underlines the suitability of applying 
+sociomaterial theorizing to the implementation of technology in 
+HRM as a promising way forward for HR research (e.g., Cooke et  al., 
+2021; Myllymäki, 2021). Our study advances current debates about 
+human-AI decision-making in hiring, which emphasise individual or 
+tool biases, by pinpointing towards considering explainability func -
+tions and context factors as relevant for diversity augmentation. 
+Moreover, our novel methodological approach with a quantitative 
+experimental setting also allows to elaborate on the theoretical frame -
+work. The experimental design helped to explore that entanglement 
+is not just a finding from a long-term institutional analysis as typi -
+cally described phenomenon for sociomaterial studies (see Orlikowski, 
+1992, 2007; Orlikowski & Scott, 2008, 2023). We specified how dif -
+ferent organizational settings direct human-AI decision-making 
+towards varying outcomes right from the onset of tool interaction. 
+Thus, imbrication (Leonardi, 2011) not only transcends mere obser -
+vation but can be considered as a critical issue of organizational 
+design during technology innovation as well. As a further advance -
+ment, our findings contribute to bridging theoretical considerations 
+with practical implications of particular relevance for AI-supported 
+decision-making for addressing ethical issues such as augmenting 
+diversity. The crucial point for achieving specific targets is to which 
+context organizations embed technology, and how they orient user-AI 
+interaction with guidelines as outlined in configurational approaches 
+on human-centered AI (Wilkens et  al., 2023).
+Regarding practical implications for HR managers, AI developers, 
+and policy makers, our findings underscore that merely implementing a 
+reliable, diversity-considerate AI tool is insufficient for organizations to 
+reach diversity targets in hiring. A technology-embedding implementa -
+tion policy considering the interrelatedness between diversity-related 
+explainable AI and diversity guidelines is an important issue. Thus, 
+practitioners have to provide a structured framework for human-AI hir -
+ing. AI developers should be aware of the impact of explainability 
+
+[[page 26]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2609
+functions as well as the (diversity) targets addressed with these func -
+tions. HR managers have responsibility for “keeping the organization in 
+the loop” (Herrmann & Pfeiffer, 2023, p. 1524) in order to provide the 
+conditions under which human-AI hiring can foster diversity. Moreover, 
+they should recognize that diversity outcomes in human-AI hiring are 
+more likely to be achieved when AI tools are deployed in contexts of 
+high-stake jobs. In order to avoid diversity-negligence for low-stake 
+jobs, a comprehensive diversity strategy with explicit diversity guidelines 
+including all staff members is an important condition for augmenting 
+diversity in AI-supported hiring decisions.
+With respect to our assumed but unconfirmed user-related prerequi -
+sites of AI literacy and HR experience, we assume that both user char -
+acteristics matter under less reliable technical conditions as designed in 
+our experiment. With respect to AI literacy, different authors argue that 
+it helps to collaborate with an AI tool in a manner that is not just rapid 
+but also accurate (e.g., Haesevoets et  al., 2021; Keding & Meissner, 
+2021). In our experimental setting, we designed a reliable 
+diversity-considerate AI tool, therefore reflecting on missing accuracy 
+was not necessary. Thus, AI literacy could be a more important prereq -
+uisite in contexts where the necessary condition of a reliable tool is not 
+fulfilled by design, and AI-based tools occasionally make suspicious 
+predictions. Similarly, HR experience might be more relevant for 
+diversity-enhancing decisions in environments, where the AI tool has 
+lower reliability, and where users are not supported by diversity-related 
+explanations or diversity guidelines. Moreover, we did not find a differ -
+ence between less experienced and long-term experienced recruiters 
+regarding diversity-enhancing hiring decisions. For our experimental 
+setting, this indicates that participants with only minor HR experience 
+were similarly equipped to make diversity-considerate hiring decisions, 
+if a reliable AI tool along with an adequate diversity contextualization 
+(e.g., diversity guidelines) is provided.
+In summary, our study makes an important contribution to the 
+research community on diversity and AI-supported HRM. Elaborating 
+on recently initiated discourses on the possible benefits of AI for 
+HRM (e.g., Daugherty et  al., 2018; Roche et  al., 2022; Shams et  al., 
+2025), our study pinpoints key factors contributing to 
+diversity-enhancing AI usage. It discusses a reliable AI-based deci -
+sion support tool as a necessary condition and diversity-related 
+explainability, quality-sensitive hiring contexts (high-stake jobs), and 
+organizational diversity guidelines as further sufficient conditions for 
+enhancing diversity in hiring decisions. These conditions are also 
+explored as supportive for augmenting decision makers.
+
+[[page 27]]
+2610 U. WILKENS ET AL.
+Limitations and future research
+Despite the significant theoretical and practical implications of our 
+study, we acknowledge four limitations. First, our final binomial regres -
+sion model was only capable of explaining a moderate portion of the 
+variance in our diversity criterion, i.e. the gender of the candidates 
+selected by the participants. This suggests that other influences are at 
+play as well. As none of our user-related predictors or controls seemed 
+to exert relevant influence, we encourage future research to consider a 
+broader set of sufficient prerequisites giving special attention to user 
+characteristics, e.g., recruiters' unconscious discrimination bias, their 
+self-reflective capabilities or personality traits. Deeper research under 
+other theoretical lenses might generate further explanation as well. 
+Additionally, analytical approaches like qualitative comparative analysis 
+(Ragin, 2008) could be used to comprehensively understand the inter -
+play of necessary and sufficient conditions in fostering diversity in hir -
+ing decisions with AI.
+Second, despite exhaustive efforts in creating realistic hiring scenarios 
+and a genuine simulated AI tool—e.g., we conducted several iterative 
+pretests involving multi-disciplinary experts—the generalizability of our 
+study results should be further investigated. Future studies could con -
+sider the replication of our study in use fields beyond the medical field, 
+incorporating real AI tools and underlying data instead of simulated 
+ones, obtain participants from more diverse cultural backgrounds, or 
+using other diversity criteria than gender (e.g., ethnic group).
+Third, our study did not measure any long-term effects. It remains 
+largely unknown how the prolonged use of AI tools in recruiting influ -
+ences augmented decision-making and diversity outcomes under different 
+organizational, technological, and user-related circumstances. Longitudinal 
+data will be of high relevance especially with respect to changes in a 
+rationalization style. Nevertheless, this limitation must be considered in 
+light of the advantage that the experiment provided an opportunity to 
+understand sociomaterial imbrication from the very beginning of inter -
+action with the tool. The benefit lies in specifying relevant technological, 
+organizational, and user characteristics that make a difference.
+Fourth, the focus of our study was on comparing decision-making 
+outcomes under different technological and organizational settings. We 
+aimed to create variance in diversity-outcomes under different user set -
+tings in human-AI decision-making in hiring. Therefore, we decided 
+against a control group of decision makers that did not use an AI tool 
+as this would have implied an imperfect control or the same number of 
+control groups as variations in the experiment (i.e., four). Especially the 
+free handling of CVs without standardized rank order would have 
+
+[[page 28]]
+THE INTERNATIONAL JOURNAL Of HUMAN RESOURCE MANAgEMENT 2611
+changed more than one characteristic. Nevertheless, including a control 
+group undertaking comparable hiring decisions without AI support 
+could be considered in future studies, as means to better understand 
+the extent to which AI tools could potentially support humans in regard 
+to diversity-related decision outcomes under different conditions.
+Consent form
+Informed consent was obtained from all individual participants included in the study. 
+Also, our study adhered to the university's ethical guidelines and received full approval 
+by the ethic commission of the University of Duisburg-Essen (ID: 2402ISBA2724).
+Disclosure statement
+No potential conflict of interest was reported by the authors.
+ORCID
+Uta Wilkens http://orcid.org/0000-0002-7485-4186
+Immanuel Lutzeyer http://orcid.org/0000-0001-7933-4027
+Connie Zheng http://orcid.org/0000-0001-6152-1115
+Alper Beser http://orcid.org/0000-0003-3652-348X
+Michael Prilla http://orcid.org/0000-0002-6095-6114
+Data availability statement
+The data supporting the findings of this study are stored in the Zenodo data repository 
+(https://doi.org/10.5281/zenodo.14967016). Access is granted upon reasonable request to 
+the corresponding author Uta Wilkens. An examination of our simulated AI tool may 
+also be granted upon reasonable request to the corresponding author.

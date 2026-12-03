@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Research Radar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="brand">
+      <img class="logo" src="img/we-ax-logo.svg" alt="WE-AX" width="96" height="36">
+      <div>
+        <h1>HR Research Radar</h1>
+        <p class="sub" id="hdr-sub">HR 연구 트렌드 대시보드</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="화면 선택">
+      <!-- 넓은 화면은 긴 이름(.tl), 휴대폰은 짧은 이름(.ts) -->
+      <!-- 시안: 홈 + 실무 묶음(상담·추천 논문) + 연구 묶음(동향·관계도·탐색) -->
+      <button role="tab" data-tab="home" aria-label="홈"><span class="tl">홈</span><span class="ts" aria-hidden="true">홈</span></button>
+      <!-- 로고 색과 연결: X(파랑) = 실무자, A(남색) = 연구자 -->
+      <span class="tgrp p" aria-hidden="true">실무</span>
+      <button role="tab" data-tab="ask" data-grp="p" aria-label="HR 고민 상담 (실무)"><span class="tl">고민 상담</span><span class="ts" aria-hidden="true">상담</span></button>
+      <button role="tab" data-tab="top10" data-grp="p" aria-label="직무별 추천 논문 (실무)"><span class="tl">직무별 추천 논문</span><span class="ts" aria-hidden="true">추천</span></button>
+      <span class="tgrp r" aria-hidden="true">연구</span>
+      <button role="tab" data-tab="overview" data-grp="r" aria-label="연구 동향 (연구)"><span class="tl">연구 동향</span><span class="ts" aria-hidden="true">동향</span></button>
+      <button role="tab" data-tab="network" data-grp="r" aria-label="주제 관계도 (연구)"><span class="tl">주제 관계도</span><span class="ts" aria-hidden="true">관계도</span></button>
+      <button role="tab" data-tab="explore" data-grp="r" aria-label="논문 탐색 (연구)"><span class="tl">논문 탐색</span><span class="ts" aria-hidden="true">탐색</span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="filters" id="filters">
+  <div class="filters-in">
+    <label>학술지 <select id="f-journal"></select></label>
+    <label>게재 기간 <select id="f-from"></select></label>
+    <span class="dash">~</span>
+    <label class="sr-label"><span class="sr">기간 끝</span><select id="f-to"></select></label>
+    <button type="button" id="f-reset" class="ghost">초기화</button>
+    <span class="fnote" id="f-note"></span>
+  </div>
+</div>
+
+<div class="banner" id="banner"><div class="banner-in">의견 수렴을 위한 <b>검토용 시안</b>입니다. 논문 요약·인포그래픽·HR 직무 매핑은 AI(Claude)가 원문을 읽고 쓴 초안이며, 원문은 각 논문의 출판사 링크(DOI)로 확인할 수 있습니다.</div></div>
+<main id="app">
+  <section id="tab-home" class="tab" hidden></section>
+  <section id="tab-overview" class="tab" hidden></section>
+  <section id="tab-ask" class="tab" hidden></section>
+  <section id="tab-top10" class="tab" hidden></section>
+  <section id="tab-network" class="tab" hidden></section>
+  <section id="tab-explore" class="tab" hidden></section>
+</main>
+
+<footer class="ftr" id="ftr"></footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<dialog id="detail" class="detail" aria-labelledby="d-title"></dialog>
+
+<script src="data/data.js" charset="utf-8"></script>
+<script src="data/assets.js" charset="utf-8"></script>
+<script src="data/ctx.js" charset="utf-8"></script>
+<script src="data/figs.js" charset="utf-8"></script>
+<script src="app.js" charset="utf-8"></script>
+</body>
+</html>

@@ -1,0 +1,1612 @@
+[[page 1]]
+Journal of Organizational Behavior, 2026; 47:237–260
+https://doi.org/10.1002/job.2876
+237
+Journal of Organizational Behavior
+REVIEW ARTICLE OPEN ACCESS
+Mapping the Mistreatment Landscape: An 
+Integrative Review and Reconciliation of Workplace 
+Mistreatment Constructs
+Lindsay Y. Dhanani1 | Sean M. Bogart2
+1School of Management and Labor Relations, Rutgers University, Piscataway, New Jersey, USA | 2Psychology Department, Ohio University, Athens, 
+Ohio, USA
+Correspondence: Lindsay Y. Dhanani (ld733@smlr.rutgers.edu)
+Received: 10 December 2022 | Revised: 11 February 2025 | Accepted: 23 February 2025
+Funding: The authors received no specific funding for this work.
+Keywords: construct clarity | measurement | systematic review | workplace mistreatment
+ABSTRACT
+As the literature on workplace mistreatment has grown, so too have the number of constructs proposed to represent distinctive 
+forms of mistreatment. However, considerable disagreement exists surrounding whether these proposed constructs represent 
+unique manifestations of workplace mistreatment or represent a single underlying phenomenon. This paper therefore offers an 
+integrative review of the workplace mistreatment literature with the goal of aiding in construct reconciliation. More specifically, 
+this review summarizes the underlying theories, motives, behavioral expressions, and correlates of extant workplace mistreat -
+ment constructs to critically examine their similarities and differences. We then leverage that review to propose a taxonomy of 
+mistreatment that advances four key dimensions along which mistreatment behaviors may vary: motives, contact, harm, and 
+prohibition. Finally, the review concludes with a roadmap to direct future research toward unanswered questions that must be 
+addressed before the similarities and differences among existing mistreatment constructs can truly be understood. The goal is 
+to encourage mistreatment scholars to reconsider the current boundaries erected around mistreatment constructs and whether 
+they best represent the meaningful ways in which discrete manifestations of mistreatment vary. This paper also aims to guide 
+researchers toward ways mistreatment constructs can be repackaged to yield novel insights into how mistreatment operates.
+Workplace mistreatment has quickly blossomed as a research 
+topic in the organizational sciences and as the literature has 
+grown, so too has the number of proposed mistreatment con -
+structs. Although this growth has fostered fruitful conceptual 
+and empirical advances, the rapid proliferation of constructs 
+has outpaced the field's ability to conceptually reconcile the 
+unique and overlapping characteristics of each form of work -
+place mistreatment. As a result, there is significant frag -
+mentation among studies such that the body of knowledge 
+surrounding individual forms of workplace mistreatment 
+has developed relatively independently. Moreover, scholars 
+have offered competing characterizations of the relationships 
+between or among mistreatment constructs (e.g., a recent 
+meta- analysis proposed that ostracism was a form of incivil -
+ity [Howard, Cogswell, and Smith  2020], whereas others have 
+viewed them as separate constructs [Yao et  al. 2022 ]), and 
+there is substantive disagreement regarding whether these 
+constructs should be considered separately or as indicators 
+of the same phenomenon (e.g., meta- analyses and qualitative 
+reviews sometimes separately examine individual mistreat -
+ment constructs [Dhanani, Beus, and Joseph  2018; Mackey 
+et  al. 2017; Yao et  al. 2022 ], whereas others combine studies 
+across all forms of mistreatment [Bowling and Beehr  2006; 
+Hershcovis et al. 2007]).
+This is an open access article under the terms of the Creative Commons Attribution- NonCommercial- NoDerivs License, which permits use and distribution in any medium, provided the original 
+work is properly cited, the use is non- commercial and no modifications or adaptations are made.
+© 2025 The Author(s). Journal of Organizational Behavior published by John Wiley & Sons Ltd.
+
+[[page 2]]
+238 Journal of Organizational Behavior, 2026
+This fractionation has been the subject of other reviews. Indeed, 
+the lack of construct clarity in the mistreatment literature was 
+recognized in two seminal papers published in the Journal of 
+Organizational Behavior over a decade ago (Hershcovis  2011; 
+Tepper and Henle 2011). These papers attempted to chart the 
+semantic jungle produced by the construct proliferation in the 
+mistreatment literature but arrived at divergent conclusions 
+(Hershcovis 2011; Tepper and Henle 2011). Hershcovis' (2011) 
+review illustrated substantive overlap in the construct defi -
+nitions, measurement, and consequences of the various 
+mistreatment constructs, whereas Tepper and Henle  ( 2011) 
+advocated for recognizing the distinctive features of each 
+construct. Although these papers advanced several critical insights, they primarily focused on measurement issues, which 
+offers an important but incomplete view of the limitations in 
+the mistreatment literature; and, by arriving at differing con -
+clusions, the debate within the literature remains unsettled, 
+producing an unclear path forward for researchers. Moreover, 
+studies on workplace mistreatment have continued to grow 
+exponentially (indeed, there were three times as many studies 
+published on mistreatment between 2012 and 2021 than be -
+fore 2011), some mistreatment constructs were notably absent 
+from these initial reviews (e.g., discrimination, aggression, 
+and ostracism), and the conceptual issues and fragmentation 
+that dominate the mistreatment literature remain largely un -
+addressed. We thus propose that it is again time to take stock 
+of the mistreatment literature, particularly in light of its rapid 
+expansion over the last decade, and chart a course for future 
+construct clarity.
+The goal of the current paper is correspondingly to provide 
+an integrative review of the workplace mistreatment literature 
+that offers a critical evaluation of the current conceptualiza -
+tions of each form of mistreatment as well as the relationships 
+among those constructs. Departing from most previous re -
+views of this kind which exclusively consider mistreatment 
+from the target's perspective (cf. Hershcovis and Reich  2013), 
+the current review focuses on a range of perspectives, includ -
+ing the perspective of the actor, the target, and bystanders, as 
+we posit adopting varied vantage points better enables us to 
+identify the theoretical differences that undergird mistreat -
+ment constructs. The specific goals of this review are to (1) 
+summarize the theories, motives, expressions, and correlates 
+for each mistreatment construct; (2) critically evaluate the 
+similarities and dissimilarities among forms of mistreatment; 
+(3) develop a taxonomy of workplace mistreatment that clas -
+sifies mistreatment constructs according to their shared and 
+unique underpinnings; (4) propose a path forward for con -
+struct reconciliation; and (5) advance a roadmap for future 
+scholarship which illuminates the gaps in our knowledge that 
+prevent us from building more integrated theories.
+1 | Defining Workplace Mistreatment
+Workplace mistreatment appears under a host of construct la -
+bels (Bowling and Beehr  2006). The current paper adopts a 
+broad definition of workplace mistreatment that includes all 
+forms of interpersonal behaviors that employees can engage 
+in or experience that are negative or harmful to the target 
+(Bowling and Beehr  2006). The constructs that are subsumed 
+in this definition are summarized in Table  1 and include abu -
+sive supervision, aggression, bullying, counterproductive work 
+behavior (CWB), deviance, discrimination, general harassment, 
+incivility, interpersonal conflict, ostracism/exclusion, retalia -
+tion, revenge, sexual harassment, undermining, and violence. 
+As noted above, we review literature that has examined each of 
+these constructs from the perspective of the actor, target, and/
+or bystanders. However, not all constructs are commonly stud -
+ied from the actor's or bystanders' perspectives, and the review 
+will correspondingly highlight areas where future research is 
+needed to better understand certain forms of mistreatment from 
+these perspectives.
+2 | Methodology
+We begin by providing an integrative review of the extant literature on workplace mistreatment. To do so, we conducted a meta- 
+review (also called an umbrella review), or a systematic review 
+that includes all previous qualitative or quantitative reviews of 
+the workplace mistreatment literature (Smith et al.  2011). It is 
+argued this approach is most appropriate because previous re -
+views offer more rigorous investigations of the theories, motives, 
+and correlates of each form of workplace mistreatment. That is, 
+reviews provide more robust evidence of these relationships by 
+considering the cumulative evidence, making it less likely that 
+spurious conclusions will be drawn. We also note that there 
+may be limitations to such an approach because we cannot capture all the nuance provided by individual empirical studies. 
+However, we argue that this approach is still appropriate given 
+the large volume of primary studies on workplace mistreatment 
+and that we are interested in construct- level issues (e.g., the way 
+the construct is defined, measured, and theorized about).
+We conducted the systematic meta- review by identifying pre -
+vious qualitative and/or quantitative reviews on any form of 
+workplace mistreatment. A bullion search was used that paired 
+relevant mistreatment search terms (i.e., abusive supervision, 
+aggression, assault, bullying, interpersonal conflict, CWB, de -
+viance, discrimination, exclusion, harassment, incivility, mis -
+treatment, mobbing, ostracism, retaliation, revenge, tyranny, 
+undermining, and violence) with the terms workplace and re -
+view or meta- analysis. These terms parallel those used in other 
+similar reviews (e.g., Bowling and Beehr  2006; Hershcovis 
+et  al.  2007). The search was conducted in PsycINFO and 
+Business Source Premier, and search hits were limited by methodology to systematic reviews and meta- analyses.
+The search yielded a total of 171 initial hits, which were dou -
+ble screened by the study authors to determine if they met our 
+inclusion criteria (i.e., the paper had to be a systematic review 
+or meta- analysis that examined one or more workplace mis -
+treatment construct and summarized its construct definitions, 
+correlates, measures, and/or theories). We then conducted sup -
+plemental searches in journals that publish review papers (e.g., 
+Journal of Management and Journal of Organizational Behavior) 
+to identify any additional relevant work. This process resulted in 
+74 papers that were eligible for inclusion in our meta- review and 
+Figure 1 details the reasons for exclusion for all other papers. A 
+summary of the included studies is available in the online ap -
+pendix. We also note that, for some portions of the review, we 
+
+[[page 3]]
+Journal of Organizational Behavior, 2026 239
+TABLE 1 | Definitions for included mistreatment constructs.
+Mistreatment construct Definition Citation
+Abusive supervision “The extent to which supervisors engage in the 
+sustained display of hostile verbal and nonverbal 
+behaviors, excluding physical contact”
+Tepper (2000) p. 178
+Bullying “Situations where a person repeatedly and 
+over a period of time is exposed to negative 
+acts (i.e., constant abuse, offensive remarks or 
+teasing, ridicule or social exclusion) on the part 
+of co- workers, supervisors or subordinates”
+Einarsen (2000) pp. 383–384
+Counterproductive work behavior “Serious and minor deviance directed at 
+organizational and personal targets”
+Fox and Spector (1999) p. 915
+Deviance “Voluntary behavior that violates 
+significant organizational norms and in 
+so doing threatens the well- being of an 
+organization, its members, or both”
+Robinson and Bennett (1995) p. 556
+Discrimination “When persons in a ‘social category’ … are 
+put at a disadvantage in the workplace 
+relative to other groups with comparable 
+potential or proven success”
+Dipboye and Halverson (2004) p. 131
+Exclusion/Ostracism “The perception that one is being 
+ignored or excluded”
+Ferris et al. (2008) p. 1348
+General harassment “Such interpersonally hostile interactions 
+as being yelled at, sworn at, or subjected to 
+humiliating or demeaning behavior without 
+explicit reference to gender or other legally 
+protected social status characteristics”
+Rospenda (2002) p. 141
+Incivility “Low- intensity deviant behavior with ambiguous 
+intent to harm the target, in violation of 
+workplace norms for mutual respect”
+Andersson and Pearson (1999) p. 457
+Interpersonal conflict “An organizational stressor involving 
+disagreement between employees”
+Hershcovis (2011) p. 504
+Psychological aggression “Behavior that is characterized by a verbal 
+or symbolic act, the typical immediate 
+effect of which is psychological harm”
+Schat and Frone (2011) p. 24
+Retaliation “Behaviors used to punish the 
+organization and its representatives in 
+response to perceived unfairness”
+Skarlicki and Folger (1997), p. 435
+Revenge “An effort by the victim of harm to inflict 
+damage, injury, discomfort, or punishment on the 
+party judged responsible for causing the harm”
+Aquino, Tripp, and Bies (2006) p. 654
+Sexual harassment “Unwelcome sexual advances, requests 
+for sexual favors and other verbal or 
+physical harassment of a sexual nature”
+Equal Employment Opportunities 
+Commission (2015)
+Undermining “Behavior intended to hinder, over time, a 
+worker's ability to establish and maintain 
+positive interpersonal relationships, work- 
+related success, and favorable reputation”
+Duffy et al. (2006) p. 105
+Violence “Instances of aggression that involve direct 
+physical harm or threat of physical harm”
+Barclay and Aquino (2011) p. 616
+
+[[page 4]]
+240 Journal of Organizational Behavior, 2026
+supplement the identified review papers with primary studies 
+that provide richer detail about the potential ways in which 
+forms of mistreatment diverge from one another.
+3 | Similarities and Differences Among 
+Mistreatment Constructs
+We now turn our attention to reviewing the literature on work -
+place mistreatment to determine the similarities and differences 
+among the various mistreatment constructs that have been 
+proposed. The review centers around the theories, motives, be -
+havioral expressions, and correlates associated with each mis -
+treatment construct because they allow us to assess whether the 
+reasons for engaging in, behavioral manifestations of, and associated consequences of mistreatment meaningfully vary across 
+constructs.
+3.1 | Theories Used to Explain Workplace 
+Mistreatment
+We begin by first reviewing the theories used to explain work -
+place mistreatment. Theories were identified by examining each 
+of the reviews included in our meta- review, which typically 
+summarize the most common theoretical perspectives used in 
+the underlying primary studies within a particular construct 
+domain. Table  2 classifies the theories according to whether 
+they are predominantly used to explain instigated, experienced, 
+or witnessed mistreatment, though these categories are not 
+mutually exclusive, and some theories apply across domains. 
+Theories on enacted mistreatment propose that employees en -
+gage in mistreatment because they experience mistreatment 
+from others or learn those behaviors from their environment; 
+experience resource depletion and therefore cannot control negative behaviors; experience strain or frustration that increases 
+aggressive impulses; or appraise their workplace experiences 
+negatively. Employees may additionally engage in mistreatment 
+because they experience interpersonal threats, because of their 
+appraisals of a particular target, or because they prioritize self- 
+interest over the interests of others. The remaining theories seek 
+to explain why exposure to mistreatment causes harm to tar -
+gets and/or bystanders, or why employees might perceive that 
+they have been mistreated. These theories maintain that mis -
+treatment causes harm because it is a stressor, prompts negative 
+emotions and cognitive appraisals, violates positive norms of 
+social relationships, communicates negative social standing in a 
+group, threatens one's need to belong, or signals that one's social 
+identity is devalued relative to others.
+As can be seen in Table  2, the proliferation of theories does not 
+necessarily derive from different theories being used to explain 
+each mistreatment construct. Instead, a large number of theories 
+are used within a single construct domain, and, across domains, 
+there is considerable theoretical overlap. Take for example abusive 
+supervision. Research has variably applied social learning the -
+ory, conservation of resources theory, the elaboration likelihood 
+model, fairness theory, the social interactionist theory of aggres -
+sion, the multimotive model of reactions to interpersonal threat, 
+and the victim precipitation model to explain the causes of abusive 
+supervision. Moreover, many theories invoked in the mistreat -
+ment literature specify broad conditions that give rise to anger 
+or aggression, or the general reactions employees might have to 
+being victimized, and thus can be used to explain any number of 
+forms of mistreatment. Examples of these theories include social 
+learning theory, which states that employees will mimic negative 
+behaviors they see; stressor- strain models, which argue that mis -
+treatment is a stressor and therefore precipitates a variety of strain 
+reactions; and social exchange theory, which posits that mistreat -
+ment violates the norms on which social exchange relationships 
+are based and will correspondingly elicit negative interpersonal 
+consequences.
+One resulting conclusion that can be drawn from the review of 
+mistreatment theories is that many forms of mistreatment are 
+conceptually expected to occur under the same conditions and/
+or lead to the same outcomes. Indeed, it is rare that theories 
+specify a unique characteristic of a given mistreatment construct 
+that would be necessary for the theory to hold, though there 
+are some exceptions. Notably, need- threat/need- fortification 
+theory and belongingness theory are predominantly used to 
+explain the outcomes of ostracism given that these theories are 
+specific to experiencing exclusion from a group. Other theories 
+(e.g., social categorization theory, social identity theory, social 
+power theories, and stigma consciousness theory) are specific 
+to mistreatment of minoritized employees, though they are not 
+only used to explain discrimination. Finally, some models have 
+been developed for an individual form of mistreatment (e.g., the 
+emotional process theory of abusive supervision), but the tenets 
+could apply to mistreatment more broadly.
+That the theories predominantly do not propose that the mis -
+treatment behavior is of a particular severity, ambiguity, fre -
+quency, or kind is important because it demonstrates that theory 
+selection does not necessarily follow from some unique under -
+pinning of the form of mistreatment being studied. Aside from 
+contributing to the empirical similarities among mistreatment 
+constructs, this also represents a missed opportunity to uncover 
+ways that mistreatment constructs may diverge from one an -
+other. For example, a key defining feature of incivility is that 
+the behaviors may have an ambiguous intent to harm. There are 
+social psychological (e.g., attributional ambiguity; Crocker and 
+FIGURE 1 | A flowchart of the article screening process.
+
+[[page 5]]
+Journal of Organizational Behavior, 2026 241
+TABLE 2 | A summary of the theories used to explain workplace mistreatment.
+Theory Description Exemplar mistreatment construct(s)
+Instigated mistreatment
+Social learning theory (Bandura 1977) Employees replicate the mistreatment behaviors 
+they observe others engage in.
+Abusive supervision, CWB, deviance, incivility, 
+psychological aggression, mistreatment
+Conservation of resources theory 
+(Hobfoll 1989)
+The depletion of general and/or self- regulatory resources 
+reduces employees' ability to control negative behaviors.
+Abusive supervision, CWB, deviance
+General strain theory (Agnew 1992) Experiencing strains produces negative emotions which 
+in turn can prompt criminal/aggressive behavior.
+Violence
+Elaboration likelihood model of workplace 
+aggression (Douglas et al. 2008)
+Trigger events can be processed through three routes 
+that are more or less deliberate, with more emotional 
+processing routes leading to aggression.
+Abusive supervision, aggression
+Dollard- Miller model of aggression (Dollard 
+et al. 1939)
+Frustration leads to aggression and this linkage is 
+stronger for people with certain personality traits 
+(e.g., low agreeableness and high neuroticism).
+Incivility, mistreatment
+Fairness theory (Folger and Cropanzano 2001) Employees make subjective cognitive comparisons to determine if 
+injustice has occurred. Perceptions of injustice elicit mistreatment.
+Abusive supervision
+Social interactionist theory of aggression 
+(Tedeschi and Felson 1994)
+Employees who experience a threat to their desired social 
+identity engage in hostile behaviors as a reparative strategy.
+Abusive supervision
+Multi- motive model of reactions to 
+interpersonal threat (Simon et al. 2015)
+Interpersonal threats hamper one's sense of relational 
+value and therefore elicit anger and aggression.
+Abusive supervision
+Theory of threatened egotism and aggression 
+(Penney and Spector 2002)
+Employees who are sensitive to threats to their high 
+self- esteem experience increased negative emotions 
+following threats, leading to aggressive outbursts.
+CWB
+Perpetrator- predation paradigm (Cortina 2017) Instigators selectively target employees who others 
+may feel unsympathetically toward.
+Abusive supervision, incivility, mistreatment
+Victim precipitation theory (Aquino and 
+Lamertz 2004)
+Certain employee characteristics elicit mistreatment by 
+making them submissive or provocative victims.
+Abusive supervision, bullying, incivility, ostracism
+Selective incivility (Cortina 2008) Mistreatment may disproportionately target minoritized 
+employees as it can be a modern manifestation of bias.
+Incivility
+Personality theories (e.g., Paulhus and 
+Williams 2002)
+Personality traits (e.g., Machiavellianism) predispose 
+employees to engage in mistreatment.
+Abusive supervision, bullying, CWB, deviance, 
+incivility, mistreatment, ostracism
+Spirals theory (Andersson and Pearson 1999) Experiencing mistreatment causes employees to 
+reciprocate and escalate mistreatment.
+Incivility, mistreatment
+(Continues)
+
+[[page 6]]
+242 Journal of Organizational Behavior, 2026
+Theory Description Exemplar mistreatment construct(s)
+Equity theory (Adams 1963) Employees who experience will reciprocate that 
+behavior but will engage in behaviors that are 
+similar in severity to what they experienced.
+Incivility, mistreatment
+Popcorn model of aggression (Skarlicki and 
+Folger 1997)
+Experienced mistreatment will elicit enacted mistreatment, and 
+mistreatment behaviors will become more severe over time.
+Incivility, mistreatment, retaliation
+Experienced mistreatment
+Stressor- strain model (Beehr 1995) Exposure to stressors, such as mistreatment, 
+causes strain for the target.
+Incivility, discrimination, broad 
+aggression, psychological aggression
+Conservation of resources theory 
+(Hobfoll 1989)
+Mistreatment depletes resources, leaving fewer resources 
+available for task- related efforts and causing fatigue.
+Abusive supervision, bullying, CWB, 
+ostracism, psychological aggression
+Cognitive activation theory of stress (Ursin 
+and Eriksen 2004)
+Mistreatment can trigger chronic cognitive activation, 
+such as rumination, which can impair health.
+Bullying
+Transactional theory of stress (Lazarus and 
+Folkman 1984)
+Reactions to a stressor are a product of characteristics of the event 
+itself as well as individual appraisal and coping processes.
+Deviance, bullying, incivility
+Affective events theory (Weiss and 
+Cropanzano 1996)
+Mistreatment affects attitudinal and behavioral 
+outcomes through emotional responses.
+Deviance, abusive supervision, bullying, mistreatment
+Theory of shattered assumptions 
+(Janoff- Bluman 1992)
+Prolonged exposure to mistreatment shatters the target's 
+cognitive schemas about other people and themselves.
+Bullying
+Emotional process theory of abusive 
+supervision (Oh and Farh 2017)
+Unique combinations of appraisals and attributions elicit 
+discrete emotions that in turn prompt behavioral responses.
+Abusive supervision
+Emotion- centered model of work behavior 
+(Spector and Fox 2002)
+Negative emotions mediate the relationship between 
+mistreatment and performance outcomes.
+Incivility
+Cognitive- motivational- relational theory 
+(Lazarus 1991)
+After experiencing mistreatment, employees cognitively appraise 
+the event and experience discrete emotional reactions, both of 
+which help determine the negative outcomes of mistreatment.
+Incivility
+Social functional view of emotions (Yu and 
+Duffy 2021)
+Emotions have distinct social functions and produce different 
+behavioral reactions. Appraisals of mistreatment may vary and 
+elicit different emotions, therefore causing different responses.
+Abusive supervision
+Social exchange theory (Blau 1964) Mistreatment violates norms for respectful treatment and 
+therefore breaches social exchange relationships.
+Abusive supervision, CWB, discrimination, 
+incivility, mistreatment, ostracism
+(Continues)
+TABLE 2 | (Continued)
+
+[[page 7]]
+Journal of Organizational Behavior, 2026 243
+Theory Description Exemplar mistreatment construct(s)
+Self- verification theory (Swann 1987) Experiencing mistreatment conveys negative 
+feedback about one's sense of self, which will trigger 
+disengagement from the source of mistreatment.
+Mistreatment
+Group- value theory (Lind and Lissak 1985) Experiencing mistreatment signals how valued one is by the group. CWB, mistreatment
+Spillover theory (Demsky et al. 2019) Experiences in the work or nonwork domain 
+can spill over to the other domain.
+Abusive supervision, incivility, mistreatment
+Social categorization theory (Turner 
+et al. 1987)
+Mistreatment targeting a social identity makes that identity 
+salient and targets may attribute the mistreatment to their 
+broader identity rather than to their personal characteristics.
+General harassment, sexual harassment
+Social identity theory (Tajfel and Turner 1979) People categorize others into in- group and out- group members 
+and tend to treat in- group members more favorably.
+Bullying, discrimination, incivility
+Relative deprivation theory (Crosby 1976) Feeling that one is deprived of opportunities afforded to 
+others results in negative individual consequences.
+Discrimination
+Social power theories (Miner- Rubino and 
+Cortina 2004)
+Employees with lower social power are at an 
+increased risk of experiencing mistreatment.
+Discrimination, incivility
+Group identity lens model (Major, Quinton, 
+and Schmader 2003)
+Employees with a stronger group identity are more likely to 
+view their experiences through the lens of that identity.
+Discrimination, incivility
+Stigma consciousness theory (Pinel 1999) Minoritized employees have heightened expectations 
+for mistreatment and may therefore be more 
+vigilant to signals of mistreatment.
+Discrimination, mistreatment
+Need- threat/need fortification theory 
+(Williams 1997)
+When there is a threat to one's need for belongingness, they will 
+respond by engaging in behaviors to gain inclusion into the group.
+Ostracism
+Belongingness theory (Baumeister and 
+Leary 1995)
+Ostracism violates our fundamental need to 
+belong, causing negative outcomes.
+Ostracism
+Witnessed mistreatment
+Deontic theory (Folger 2001) Mistreatment is a violation of moral norms that causes third parties 
+to engage in behavioral responses that correct for the wrongdoing.
+Incivility, mistreatment
+TABLE 2 | (Continued)
+
+[[page 8]]
+244 Journal of Organizational Behavior, 2026
+Major 1989) and stress (e.g., Hancock and Mattick  2019) frameworks that emphasize the role of ambiguity in determining the 
+outcomes of stressors that could be leveraged to argue and test 
+for the distinctiveness of incivility. Thus, in addition to a need for 
+a theory pruning (see Future Research Agenda), there is also a 
+need to identify areas in which theories could be better matched 
+to the conceptual underpinnings of mistreatment constructs to 
+allow for more rigorous tests of their distinctions.
+3.2 | Actor Motivations for Workplace 
+Mistreatment
+An important component of addressing the degree to which 
+there are conceptual differences among mistreatment con -
+structs is scrutinizing the underlying motivations that propel 
+actors to engage in mistreatment. As such, we next review the 
+underlying motives that explain why employees engage in mis -
+treatment and the degree to which motives overlap or diverge 
+across mistreatment constructs. We do so by drawing on the 
+construct definitions for each form of mistreatment as well as 
+reviews of the theories and antecedents that specify why an 
+employee might engage in mistreatment. Table  3 summarizes 
+the primary motivations proposed to actuate mistreatment and 
+example mistreatment constructs to which those motives have 
+been theoretically or empirically applied. It is noted that the 
+included motives are not mutually exclusive, and mistreatment 
+may be enacted for multiple reasons in a given situation. The 
+following discussion will first provide a brief summary of the 
+motives that appear to broadly apply to mistreatment, regardless 
+of its specific manifestation. Then, we will transition to discussing motives that have been applied to one or a small number of 
+mistreatment constructs in more depth, as these motives have 
+the most potential to help identify distinctions among mistreat -
+ment constructs that should be retained.
+As can be seen in Table  3, there are many nonspecific moti -
+vations that could spur any number of forms of mistreatment. 
+Indeed, ego depletion theory, social cognitive theory, and other 
+self- regulatory perspectives; organizational justice theory; so -
+cial exchange perspectives; and various stress theories (e.g., the 
+stressor- emotion model; Zhang et al. 2019) are all commonly invoked to explain why actors might engage in mistreatment of 
+any kind. These theories suggest that mistreatment might arise 
+due to the experience of negative emotions (Zhang et al. 2019 ), 
+resource or ego depletion (Rosen et al.  2016), moral disengage -
+ment (e.g., Eissa and Lester 2022), exposure to stressors (Zhang 
+et al. 2019), a violation of the social exchange relationship (Scott, 
+Restubog, and Zagenczyk 2013), or exposure to unjust or unfair 
+treatment (Hoobler and Hu  2013). Moreover, there are a num -
+ber of forms of mistreatment that have diffuse motivations that 
+remain largely unspecified in the literature. Take for example 
+incivility, which is defined as having ambiguous intent to cause 
+harm to the target (Cortina et al.  2001). Employees may know -
+ingly engage in incivility because they want to humiliate a co -
+worker in a public setting or because they want to get back at 
+someone. Employees may alternatively unwittingly engage in 
+incivility because they are tired, depleted, or unobservant. This 
+suggests that incivility, and other forms of mistreatment that 
+share in these diffuse motives, can occur in a number of circumstances and for a number of reasons.
+Yet, despite the numerous nonspecific motives, there are 
+some motives that have been proposed to be unique to indi -
+vidual mistreatment constructs. The first such motive is group 
+membership, and this captures forms of mistreatment that are 
+perpetrated against members of specific demographic groups. 
+Group membership has been proposed to motivate discrimi -
+nation, sexual harassment, and incivility. Several theories 
+align with this motive (i.e., social categorization theory, social 
+identity theory, social power theories, and selective incivility), 
+and across these theories, the underlying assumption is that 
+prejudice is the key antecedent to these forms of mistreatment, 
+though prejudice is rarely empirically considered outside of 
+studies which examine bias in employment decisions made 
+in response to fictitious employee profiles (Jones et al.  2017). 
+Nevertheless, evidence supports this underlying motive, docu -
+menting that employees with minoritized identities do indeed 
+experience more discrimination and harassment than others 
+(McCord et al.  2018) and are also disproportionately targeted 
+by incivility (Cortina  2008; Yao et  al. 2022 ). Moreover, these 
+group differences do not appear to hold for other forms of mistreatment (McCord et al. 2018), suggesting that this motive can 
+be useful in distinguishing among mistreatment constructs 
+and that retaining discrimination and sexual harassment may 
+be advantageous.
+A second potentially unique motive proposed in the literature is 
+the attempt to do reputational harm to the target. This motive is 
+specific to, and perhaps the most distinguishing feature of, un -
+dermining (Duffy et al.  2012). That is, employees are thought to 
+engage in undermining to weaken the target's relationships with 
+others at work and/or impair their work success, both of which ultimately harm the person's favorable reputation (Duffy et al. 2012). 
+Although this motive does appear to be unique to undermining, it 
+is important to note that direct empirical investigations of this motive are sparse. However, studies show that undermining occurs 
+under theoretically relevant conditions, such as when coworkers 
+are in competition (Reh, Troster, and Van Quaquebeke  2018), the 
+target is highly skilled (Sun 2022), an employee envies a coworker 
+(Reh, Troster, and Van Quaquebeke  2018; Tai et al.  2023), or employees have a bottom- line mentality (Greenbaum, Mawritz, and 
+Eissa  2012). Another limitation is that there are scant empirical 
+investigations examining whether other forms of mistreatment, 
+such as engaging in incivility during a work meeting or in another 
+public forum, can be similarly motivated by desires to harm someone's social standing. The evidence that does exist demonstrates 
+that the theoretically relevant antecedents described above also 
+predict other forms of mistreatment. For example, envy has been 
+linked to abusive supervision, CWB, ostracism, and incivility, in 
+addition to undermining (Li et al. 2023 ). As such, more empirical 
+work is needed to better assess this particular motive.
+A final and related motive is the impairment of goals or per -
+formance. This motive has been applied to undermining given 
+that undermining is conceptualized to impair the target's 
+performance success (Duffy et al. 2012) and to some forms of 
+CWB, such as sabotaging or destroying work property or in -
+tentionally performing poorly, as these behaviors are intended 
+to harm the organization by removing resources needed for 
+goal attainment (Spector et  al.  2006). However, there are a 
+number of CWBs that may simply result from depletion or 
+exhaustion, such as poor attendance (e.g., Bolton et al.  2011), 
+
+[[page 9]]
+Journal of Organizational Behavior, 2026 245
+TABLE 3 | A summary of actor motivations for engaging in forms of workplace mistreatment.
+Actor motivations Definition Mistreatment constructs
+Group membership Mistreatment that is motivated by a demographic 
+characteristic or social identity of the target
+Discrimination, incivility, 
+sexual harassment
+Reputational harm Mistreatment that is motivated by harming the 
+reputation or social standing of the target
+Undermining
+Goal impairment Mistreatment that is motivated by impairing 
+the goals or performance of the target
+Organizational CWB, 
+undermining
+Reciprocal mistreatment Mistreatment that is motivated by prior 
+experiences of harm or that is bidirectional
+Abusive supervision, bullying, 
+CWB, exclusion, incivility, 
+interpersonal conflict, 
+psychological aggression, 
+retaliation, revenge
+Repair threats to identity/standing Mistreatment that is enacted to increase someone's 
+social standing or repair their threatened social identity
+Abusive supervision, CWB, 
+discrimination, psychological 
+aggression, sexual 
+harassment, undermining
+Dislike of the target Mistreatment that is enacted because the 
+perpetrator dislikes characteristics of the target
+Abusive supervision, 
+bullying, exclusion, 
+incivility, interpersonal 
+conflict, psychological 
+aggression, undermining
+Predisposition Mistreatment that results from behavioral 
+tendencies or traits of the perpetrator
+Abusive supervision, bullying, 
+CWB, deviance, exclusion, 
+incivility, interpersonal 
+conflict, psychological 
+aggression, retaliation, 
+revenge, undermining
+Negative feelings Mistreatment that is enacted in 
+response to negative emotions
+Abusive supervision, bullying, 
+CWB, deviance, exclusion, 
+incivility, interpersonal 
+conflict, psychological 
+aggression, retaliation, 
+revenge, undermining
+Depletion Mistreatment that is enacted due to regulation 
+failures caused by resource or ego depletion
+Abusive supervision, 
+CWB, exclusion, incivility, 
+psychological aggression
+Social exchange breaches Mistreatment that is motivated by breaches in social 
+exchange relationships or psychological contracts
+Abusive supervision, bullying, 
+CWB, exclusion, incivility, 
+psychological aggression
+Goal frustration Mistreatment that is enacted in response to 
+impediments to the perpetrator's goal attainment
+Abusive supervision, 
+CWB, deviance, exclusion, 
+incivility, psychological 
+aggression, violence
+Social norms Mistreatment that is enacted because the 
+environment encourages or permits it
+Abusive supervision, 
+bullying, CWB, deviance, 
+discrimination, exclusion, 
+incivility, interpersonal 
+conflict, psychological 
+aggression, sexual harassment, 
+undermining, violence
+(Continues)
+
+[[page 10]]
+246 Journal of Organizational Behavior, 2026
+making it difficult to categorize CWB as a construct under -
+neath this motive.
+As a final point, there are also motives that are inherent in some 
+construct definitions but that have been empirically upheld for 
+other forms of mistreatment that have diffuse or unspecified 
+motives. Primarily, revenge and retaliation are defined as being 
+motivated by the reciprocation of experienced mistreatment, yet 
+the empirical connection between experiencing and enacting 
+mistreatment has been found for a wide array of mistreatment 
+constructs (Greco et al. 2019). This demonstrates a need to better 
+empirically scrutinize motives assumed to be unique to specific 
+mistreatment constructs.
+Taken together, an examination of the actor's motives for mis -
+treatment suggests that they predominantly broadly apply to 
+many or all manifestations of mistreatment and there are few 
+motivations that might apply to specific constructs. We next further consider ways to potentially distinguish among mistreat -
+ment constructs by reviewing their behavioral expressions.
+3.3 | Behavioral Expressions of Workplace 
+Mistreatment
+The behavioral expressions of workplace mistreatment are principal to their conceptual development and measurement and 
+have also been at the center of previous discussions about the 
+similarities and differences among mistreatment constructs. 
+Given that this topic has been well covered elsewhere, we focus 
+on summarizing that work and offering a critique of the ways 
+mistreatment constructs are currently formulated. The most notable review of the behavioral manifestations of mistreatment 
+was offered by Hershcovis (2011), who proposed that constructs 
+vary in perceived intent, intensity, frequency, (in)visibility, and 
+the relationship between the perpetrator and the target. Intent 
+differentiates behaviors that clearly intend to cause harm to the 
+target from those that are more ambiguous; intensity captures 
+the severity of harm done by the mistreatment; frequency re -
+fers to whether the behavior is repeated over time; (in)visibility 
+captures the observability of the behavior; and the relationship 
+between the perpetrator and the target recognizes that mistreatment differs in terms of the power differential between parties.
+Hershcovis (2011) then summarized a noncomprehensive set 
+of mistreatment constructs according to these dimensions. For 
+example, a defining feature of bullying is that it occurs repeatedly and persists across long periods of time (Einarsen  2000), 
+thus making bullying high in frequency. Incivility is defined 
+as having ambiguous intent to harm and is characterized 
+by behaviors that are seemingly innocuous (Andersson and 
+Pearson 1999; Cortina et al.  2001) and was thus classified as 
+low on both perceived intent and intensity. Violence, alterna -
+tively, was categorized as high in both intensity and perceived 
+intent due to its unambiguous nature and potential to cause 
+physical harm. Undermining was similarly classified as hav -
+ing clear intent given that undermining is intentionally used 
+to harm the reputation of the target. Finally, abusive supervi -
+sion is different from other mistreatment constructs because 
+it is limited to expressions of mistreatment that are enacted 
+by an actor with formal power over the target (Tepper 2000).
+Here, we echo Hershcovis'  ( 2011) conclusions and underscore 
+that the differences among mistreatment constructs can poten -
+tially be found in the way they are manifested. Where this gets 
+complicated, though, is that there are several constructs that 
+have fuzzy boundaries that make them difficult to classify ac -
+cording to these dimensions. As one example, although abusive 
+supervision is the only construct that is limited to mistreatment 
+enacted by supervisors toward their subordinates, supervisors 
+can engage in any number of forms of mistreatment when in -
+teracting with their followers, which blurs the lines between 
+abusive supervision and other constructs. As another example, 
+frequency is proposed to separate constructs from one another 
+with bullying requiring that the mistreatment be experienced 
+repeatedly across time, but virtually all forms of mistreatment 
+are measured using response scales that capture the frequency 
+of the behavior. Furthermore, the behaviors associated with 
+some forms of mistreatment can vary in terms of their intensity, 
+frequency, and visibility. Take for example racial discrimination 
+or harassment. One way racial discrimination could be enacted 
+is through using racial slurs or other openly hostile language 
+when talking to a minoritized employee. Conversely, another 
+employee might experience subtle microaggressions such as 
+backhanded compliments. For both of these experiences, they 
+could happen in a single interaction or occur daily.
+There are also areas of significant misalignment between the 
+proposed dimensions that underlie the behavioral manifesta -
+tions of various forms of mistreatment and their correspond -
+ing measurement that further obfuscate these differences. In 
+particular, mistreatment measures have been criticized for 
+containing behaviors that do not comport with their construct 
+definitions and that show considerable overlap across mea -
+sures (Hershcovis  2011). For example, measures of undermin -
+ing (Duffy et al.  2012), incivility (Cortina et al.  2001), bullying 
+(Einarsen 2000), abusive supervision (Tepper  2000), racial ha -
+rassment (Schneider, Hitlan, and Radhakrishnan  2000), and 
+generalized workplace harassment (Rospenda 2002) all contain 
+items asking about experiences of being talked down to, belit -
+tled, or ridiculed. Perhaps more importantly, some measures 
+also contain items that vary in their intensity, ambiguity, and 
+visibility, sometimes in ways that violate the underlying con -
+struct definition. As one illustration, incivility is defined as 
+Actor motivations Definition Mistreatment constructs
+Unjust or unfair treatment Mistreatment that is motivated by experiencing 
+unjust or unfair treatment from the organization
+Abusive supervision, 
+CWB, deviance, incivility, 
+psychological aggression, 
+retaliation, revenge
+TABLE 3 | (Continued)
+
+[[page 11]]
+Journal of Organizational Behavior, 2026 247
+low- intensity behaviors with an ambiguous intent to harm 
+(Andersson and Pearson  1999), but the most commonly used 
+measure of incivility contains items such as “Made demeaning 
+or derogatory remarks about you” and “put you down or was 
+condescending to you” (Cortina et  al.  2001). These behaviors 
+conceptually represent verbal aggression and may very well not 
+be low in intensity or particularly ambiguous. These issues support Hershcovis' (2011) conclusion that properties such as intent 
+and intensity are assumed in construct definitions but are not 
+always replicated in measurement approaches.
+We thus conclude that although discrete behaviors (e.g., physi -
+cally hitting someone vs. not making eye contact with someone) 
+can be classified in meaningful ways, the way that behaviors 
+are currently bundled into mistreatment constructs may fail to 
+retain these important differences. We return to this point in 
+more detail when developing our taxonomy of workplace mis -
+treatment constructs.
+3.4 | Correlates of Workplace Mistreatment
+Another way in which mistreatment constructs can be assessed 
+for similarity is through examining their correlates. We sum -
+marize the previous literature in three areas to address this 
+question: reviews that examine the correlates of mistreatment 
+from the target's perspective, reviews from the actor's perspec -
+tive, and reviews taking the perspective of bystanders. However, 
+we first note that some mistreatment constructs have tended to 
+dominate the literature, producing unequal empirical evidence 
+for each mistreatment construct. An inspection of the k's for the 
+reviews included in this study demonstrates that the reviews included an average of 91 studies. Yet, the largest review of abu -
+sive supervision contained 427 studies, or 4.7 times the average 
+number of studies. The largest reviews of incivility and deviance 
+similarly exceeded the average at 253 and 235 studies, respec -
+tively. It is thus important to keep in mind that some forms of 
+mistreatment have had an outsized impact on our cumulative 
+knowledge.
+3.4.1 | Experienced Mistreatment
+There exist a relatively large number of quantitative and qualitative reviews that summarize the correlates of experiencing different forms of workplace mistreatment. To ease interpretation, we 
+categorize the findings according to demographic, contextual, 
+well- being, attitudinal, and behavioral correlates. Beginning 
+with demographic correlates, empirical evidence has linked a 
+number of forms of mistreatment to personal characteristics of 
+the target. Indeed, reviews of bullying, ostracism, incivility, and 
+aggression support that each form of mistreatment is associated 
+with trait negative affectivity, rank or position, and Big Five personality traits (Aquino and Thau 2009; Bedi 2021; Gupta, Gupta, 
+and Wadhwa 2020; Howard, Cogswell, and Smith 2020; Moayed 
+et al. 2006; Samsudin, Isahak, and Rampal  2018; Serafin, Sak- 
+Dankosky, and Czarkowska- Pączek  2020; Yao et  al. 2022). 
+However, across the available meta- analyses, evidence upholds 
+that factors such as gender and age are weakly related to each 
+form of mistreatment, with the exception of gender- and sex- 
+based mistreatment (Han et  al. 2022 ; Howard, Cogswell, and 
+Smith  2020; Mackey et  al.  2017; McCord et  al.  2018). Further, 
+though considered in a smaller number of reviews, employees 
+are also more likely to experience bullying and violence in organizational contexts that are characterized by higher demands, 
+such as higher workload and work hours, lower job control, and 
+greater role stressors (Guay, Goncalves, and Jarvis  2014; Guay, 
+Goncalves, and Jarvis 2015; Hogh and Viitasara 2005; Nowrouzi- 
+Kia et al. 2019; Piquero et al. 2013; Pompeii et al. 2013; Van den 
+Brande et al. 2016). Finally, one meta- analysis adopted a broad 
+approach to operationalizing workplace mistreatment and con -
+sidered whether these demographic and contextual correlates 
+differed across individual forms of mistreatment (Dhanani, 
+Main, and Pueschel  2020). Results indicated that each form of 
+mistreatment (i.e., incivility, bullying, abusive supervision, and 
+aggression) was associated with a common set of correlates and 
+that the magnitudes of the relationships were relatively consis -
+tent across each form of mistreatment.
+Shifting attention to the well- being, attitudinal, and behavioral 
+correlates of experienced mistreatment, we again see consid -
+erable overlap in the empirical findings across mistreatment 
+constructs (e.g., Bedi 2021; Boudrias, Trépanier, and Salin 2021; 
+Dhanani, Beus, and Joseph  2018; Han et  al.  2022; Howard, 
+Cogswell, and Smith 2020; Mento et al. 2020; Pacheco et al. 2021; 
+Shorey and Wong  2021; Willness, Steel, and Lee  2007; Zhang 
+et al. 2019). Reviews on incivility, ostracism, psychological ag -
+gression, violence, bullying, abusive supervision, sexual harassment, and discrimination all uphold that each is associated with 
+a host of psychological and physical health outcomes, including 
+physical and psychological health symptoms and sleep distur -
+bances. Moreover, each construct is also associated with job attitudes, withdrawal and/or turnover, and performance outcomes.
+There are, however, a small number of consequences that have 
+only been studied in specific domains. As a notable example, 
+experiencing discrimination is associated with increased 
+identity management work, or efforts undertaken to alter the 
+presentation of one's social identity to be more positive (Shih, 
+Young, and Bucher 2013). Other forms of mistreatment that do 
+not specifically target or denigrate one's identity are unlikely 
+to trigger this specific behavioral response. Additionally, as 
+noted previously, social undermining may result in the unique 
+outcome of tarnishing one's reputation at work, but empirical 
+evidence is needed to confirm this assumption.
+Six of the identified reviews offered some comparisons of the nomological networks of different forms of mistreatment. Findings 
+generally converge on the conclusion that different forms of mistreatment are related to a similar set of outcomes and those relationships are of a similar magnitude. Bowling and Beehr (2006) 
+compared interpersonal conflict to all other forms of mistreat -
+ment and found that the relationships were largely similar in 
+magnitude and direction. Han et al. ( 2022) similarly compared 
+the magnitudes of the relationships between incivility and em -
+ployee outcomes to the magnitudes of the relationships for bul -
+lying, abusive supervision, and sexual harassment, finding that 
+the relationships were similar across forms of mistreatment. In 
+her seminal paper, Hershcovis  ( 2011) also meta- analyzed the 
+relationships between incivility, abusive supervision, bullying, 
+and interpersonal conflict and a common set of outcomes and 
+
+[[page 12]]
+248 Journal of Organizational Behavior, 2026
+concluded that the outcomes did not predictably differ across 
+mistreatment constructs.
+In contrast to the previous findings, two studies compared the 
+magnitude of harm associated with experiencing general harassment as compared to sexual harassment and found that general 
+harassment was more strongly related to a number of negative 
+employee outcomes (Hershcovis and Barling  2010a; Lapierre, 
+Spector, and Leck  2005). Hershcovis and Barling  ( 2010b) also 
+provided a meta- analysis that compared the magnitude of harm 
+of experiencing mistreatment from a variety of sources (i.e., su -
+pervisors, coworkers, and organizational outsiders). They found 
+that supervisor- perpetrated mistreatment had the strongest re -
+lationships with attitudinal and behavioral outcomes and that 
+coworker- perpetrated mistreatment was also more strongly 
+linked to these outcomes than mistreatment perpetrated by or -
+ganizational outsiders. This finding aligns with the proposition 
+that power dynamics between the perpetrator and target can affect the outcomes of mistreatment (Hershcovis 2011).
+Finally, we constructed a table (see Supporting Information ) in 
+which we report the meta- analytic effect sizes and confidence 
+intervals for a common set of correlates across mistreatment 
+constructs. The information was drawn from the largest meta- 
+analysis available for each mistreatment construct and was limited to correlates that were reported for at least two constructs. 
+We also only reported effect sizes when they were corrected for 
+unreliability and sampling error to enable direct comparisons. 
+An examination of the table shows that the confidence inter -
+vals overlap across mistreatment constructs for most compari -
+sons, suggesting that the relationships are generally similar in 
+magnitude. In line with previous findings, though (Hershcovis 
+and Barling  2010a; Lapierre, Spector, and Leck  2005), there do 
+appear to be differences between discrimination and sexual 
+harassment and other mistreatment constructs such that the 
+relationships for discrimination and harassment were weaker 
+for several correlates (i.e., job satisfaction, physical health, 
+and OCB).
+3.4.2 | Instigated Mistreatment
+We identified 16 previous reviews that examined the correlates 
+of engaging in workplace mistreatment. Across these reviews, 
+the correlates of instigating different forms of mistreatment ap -
+pear to be largely the same, though these reviews span across a 
+smaller number of constructs than those reviewed for experi -
+enced mistreatment. Reviews of instigated incivility found that 
+incivility was related to psychological and physical health, job 
+attitudes, job demands, experiencing and witnessing incivility at 
+work, dispositional factors (e.g., the Big Five, self- control, anger, 
+and narcissism), organizational climate, passive leadership, and 
+burnout (Cortina et al. 2017; Park and Martinez 2022; Schilpzand, 
+Pater, and Erez  2016). Meta- analyses of CWB similarly iden -
+tified Big Five personality traits, justice, demographic charac -
+teristics (e.g., sex and age), exposure to mistreatment, burnout, 
+job attitudes, leadership styles, work–family conflict, and per -
+formance as correlates of engaging in CWB (Berry, Ones, and 
+Sackett 2007; Götz, Bollmann, and O'Boyle  2019; Grijalva and 
+Newman 2015; Liao, Wang, and Zhang 2021; Mackey et al. 2021; 
+Pletzer et al. 2019; Pletzer et al. 2020). Finally, one meta- analysis 
+operationalized mistreatment broadly (Hershcovis et  al.  2007) 
+and found that engaging in mistreatment was related to trait 
+anger, sex, job dissatisfaction, situational constraints, justice, 
+and interpersonal conflict. The authors distinguished between 
+interpersonal and organizational forms of mistreatment, finding 
+that each had some unique relationships.
+3.4.3 | Witnessed Mistreatment
+Finally, there were only three reviews that synthesized lit -
+erature on the correlates of witnessing or being vicariously 
+exposed to workplace mistreatment. First, Schilpzand, Pater, 
+and Erez (2016) reviewed a small number of witnessed incivility studies (k = 4) that linked witnessing incivility to state negative affect, task performance, creative performance, helping 
+behavior, emotional exhaustion, withdrawal, and health sat -
+isfaction. Second, Dhanani, Beus, and Joseph’s  ( 2018) meta- 
+analysis indicated that witnessing discrimination was related 
+to job stress, job satisfaction, affective commitment, turnover 
+intentions, and mental health symptoms. The final review 
+provided a systematic examination of witnessing all forms 
+of mistreatment (Dhanani and LaPalme  2019). Witnessing 
+mistreatment was associated with a range of contextual cor -
+relates, such as permissive climates, passive and destructive 
+leadership styles, and organizational constraints, as well as 
+dispositional factors (e.g., trait negative affectivity). Other correlates of witnessing mistreatment included psychological and 
+physical health outcomes, reduced job attitudes, weakened organizational trust and identification, more dysfunctional per -
+formance behaviors, and a tendency to punish the perpetrator 
+and support the target. The authors also concluded that these 
+correlates appear to be relatively similar across different mis -
+treatment constructs.
+4 | A Taxonomy of Workplace Mistreatment 
+Constructs
+Drawing on the above review, we now turn our attention to the 
+development of a taxonomy of workplace mistreatment con -
+structs, the goal of which is to identify dimensions that can be 
+used to meaningfully categorize forms of mistreatment into 
+distinctive constructs. As summarized above, the conditions 
+that actuate instigated mistreatment and the consequences that 
+follow from experiencing or witnessing mistreatment appear 
+to be largely consistent across constructs, with few distinctive 
+correlates or differences in the magnitude of the relationships 
+emerging. There are, however, some unique motives, expres -
+sions, and correlates proposed for individual manifestations of 
+mistreatment. Yet, they currently offer limited utility for distin -
+guishing among mistreatment constructs because extant em -
+pirical evidence either challenges these assumptions or is too 
+sparse to confirm that these motives, expressions, and correlates 
+are indeed related to some forms of mistreatment but not others.
+In this section, we thus offer a framework to better capture the 
+distinguishing features of mistreatment constructs that should 
+be considered when working toward an integrated view of 
+workplace mistreatment. More specifically, we propose there 
+are four key dimensions along which mistreatment constructs 
+
+[[page 13]]
+Journal of Organizational Behavior, 2026 249
+vary that may allow us to determine whether these constructs 
+reflect different phenomena or whether they should be col -
+lapsed into a smaller set of constructs. Those dimensions are 
+(1) the motivation for engaging in the mistreatment behavior, 
+(2) the presence or absence of interpersonal contact between 
+the perpetrator and target in the behavioral manifestation of 
+the mistreatment, (3) the magnitude of the harm done by the 
+behavior, and (4) the degree to which the behavior is prohibited. 
+Importantly, many of these dimensions are not well captured in 
+the current conceptualizations and measures of mistreatment 
+constructs and we likely need to significantly reformulate the 
+way we distinguish among forms of mistreatment if we aim 
+to create a set of constructs that vary along these dimensions. 
+We thus first elaborate on each of these dimensions and their 
+importance below and then offer a discussion of how the field 
+might reconceptualize mistreatment constructs to better cap -
+ture these dimensions.
+4.1 | The Actor's Motivation
+The first proposed dimension is the actor's motivation for engaging in mistreatment. Although there are important limitations 
+in the currently available empirical evidence related to motives, 
+we assert that the reasons that propel actors to engage in mis -
+treatment are conceptually meaningful. Namely, understanding 
+and measuring motivations for mistreatment can help illumi -
+nate the potential unique situations that give rise to mistreat -
+ment as well as the manifestations of mistreatment that are most 
+likely to occur under those conditions. Indeed, if we interrogate 
+the possible motives for engaging in mistreatment further, it can 
+yield novel insight into how to best formulate mistreatment constructs and what theories are most relevant for explaining dis -
+crete manifestations of mistreatment. For example, engaging in 
+mistreatment due to being stressed and therefore experiencing a 
+failure in self- regulation may be more likely to lead to uninten -
+tional slights and breaches of interactional norms than it is to 
+result in intentionally harmful or particularly severe behaviors. 
+Conversely, high- intensity behaviors may be more likely to be 
+motivated by reciprocity or anger toward the target, or other motives that are more personal. Further, being in competition with 
+someone or having a reward system that compares employee 
+performance seems particularly likely to beget undermining, 
+sabotage, and other behaviors aimed at harming one's perfor -
+mance or social standing.
+Moreover, understanding the underlying motives that engender 
+mistreatment would also help inform what types of interven -
+tions are needed to quell mistreatment. An organization with a 
+high prevalence of mistreatment motivated by group member -
+ship, for example, would most benefit from a diversity, equity, 
+and inclusion intervention such as a diversity training program. 
+Alternatively, an organization experiencing high levels of mis -
+treatment motivated by competition or a desire to harm others' 
+reputations might need to restructure its reward system. Finally, 
+organizations plagued by mistreatment due to self- regulation 
+failures should likely focus on interventions to reduce demands 
+on employees' resources. As such, it is argued that differentiat -
+ing mistreatment based on its underlying motive has both theo -
+retical and practical utility, and we urge scholars to propose and 
+test motivations outside of those in Table 3.
+4.2 | Degree of Interpersonal Contact
+The second proposed dimension centers on the degree of in -
+terpersonal contact between the perpetrator and the target. To 
+elaborate, here we draw on our review of the behavioral mani -
+festations of mistreatment to advocate for differentiating forms 
+of mistreatment that involve contact with the target, which we 
+term acts of commission, from those that intentionally prevent 
+or minimize contact between the perpetrator and target, which 
+we term acts of omission. This distinction in many ways par -
+allels that drawn between approach- oriented and avoidance- 
+oriented CWBs (Ferris et al. 2016) or that drawn between active 
+and passive CWBs (Evans et al. 2023 ), as the former in each of 
+these distinctions reflects actions that directly engage with the 
+target, whereas the latter includes behaviors such as ignoring 
+or refusing to speak with the target. Prior research using these 
+categorizations of CWBs has found evidence for discriminant 
+validity and unique patterns of relationships with correlates 
+(Evans et al. 2023; Ferris et al. 2016 ; Greco et al.  2019), bolstering our proposition that the degree of interpersonal contact ne -
+cessitated by a form of mistreatment is a meaningful distinction 
+that should be retained.
+Most mistreatment constructs align with acts of commission as 
+they are defined as negative behaviors that occur in interactions 
+between perpetrators and targets. Prime examples include vi -
+olence, which requires direct physical contact with the target; 
+psychological aggression, which requires conversation between 
+the perpetrator and target; and sexual harassment, which in -
+volves making unwanted comments or advances toward the 
+target. Then, the primary example of mistreatment that aims 
+to prevent or reduce contact between parties is exclusion or os -
+tracism, though we recognize that items assessing exclusion are 
+included in measures of other constructs (e.g., incivility; Cortina 
+et al. 2001). Although employees may be motivated to ostracize 
+a coworker for many reasons, the behavioral manifestation is 
+an absence of social contact, which clearly demarcates exclu -
+sion from most other manifestations of mistreatment. Indeed, 
+as O'Reilly et  al.  ( 2015) summarize, ostracism is unique from 
+other forms of mistreatment because it represents the absence of 
+wanted behavior rather than the presence of unwanted behav -
+ior. Finally, some mistreatment constructs could conceptually 
+include both acts of omission and acts of commission, such as 
+discrimination that can involve negative contact (e.g., someone 
+using racial slurs toward someone else) or exclusion (Schneider, 
+Hitlan, and Radhakrishnan 2000), and CWBs, as noted above.
+This distinction is important because behaviors that minimize or 
+eliminate contact with someone are likely to operate differently 
+from behaviors that require contact between the perpetrator 
+and target in ways that are theoretically and practically signifi -
+cant. From the actor's perspective, exclusion may be associated 
+with unique emotional or cognitive states. For example, it is 
+possible that moral disgust, an other- condemning emotion that 
+motivates avoidance (Haidt  2003), may be particularly likely to 
+engender exclusionary behaviors, which may explain previous 
+findings suggesting that moral disgust is unrelated or negatively 
+related to forms of mistreatment that require interpersonal contact (e.g., Miranda and Welbourne 2023 ). From the target's per -
+spective, research has documented that experiencing ostracism 
+diverges from experiencing other forms of mistreatment in that 
+
+[[page 14]]
+250 Journal of Organizational Behavior, 2026
+targets incur particularly acute harm (O'Reilly et al. 2015). This 
+may be because people have a fundamental need for belonging -
+ness (Baumeister and Leary 1995), and being ignored is a greater 
+threat to that need than receiving negative attention (O'Reilly 
+et al. 2015). Taken together, this suggests that acts of mistreat -
+ment that center around avoidance rather than negative inter -
+personal contact may have unique predictors and consequences 
+and should be considered a distinct form of mistreatment.
+4.3 | Magnitude of Target Harm
+The third dimension that can help build a taxonomy of work -
+place mistreatment is the magnitude of harm done to targets and 
+bystanders who experience the mistreatment. Here, we build on 
+the empirical evidence related to the magnitude of the relation -
+ships between mistreatment constructs and common correlates 
+to propose that mistreatment constructs that produce more 
+acute negative consequences should be considered separate 
+from those with a lower impact. We posit that the magnitude 
+of harm that results from a mistreatment event is an important 
+conceptual dimension of mistreatment because some manifes -
+tations of mistreatment represent a greater threat to organiza -
+tional and employee functioning. As previously summarized, 
+empirical evidence upholds that some forms of mistreatment do 
+indeed seem to actuate greater harm for targets. Mistreatment 
+perpetrated by supervisors is more harmful than mistreat -
+ment perpetrated by coworkers and outsiders (Hershcovis and 
+Barling 2010b); general harassment is more harmful than sexual 
+harassment (Hershcovis and Barling  2010a; Lapierre, Spector, 
+and Leck  2005); and ostracism is more harmful than general 
+harassment (O'Reilly et al. 2015). Although not yet well consid -
+ered, it is also possible that witnessing certain forms of mistreatment accrues greater negative outcomes for bystanders.
+As such, classifying mistreatment behaviors according to their 
+harm is conceptually important for informing predictions about 
+expected relationships with employee and organizational out -
+comes. Being able to conceptually capture this dimension also 
+has practical importance in that it would enable organizations to 
+diagnose the behaviors that are most pernicious and take ame -
+liorative efforts to reduce such behaviors. Understanding what 
+mistreatment behaviors produce the most pronounced harm can 
+similarly guide organizational policy by directing attention to 
+the behaviors that most need to be monitored and restricted.
+It is therefore argued that a successful taxonomy of mistreat -
+ment must identify and retain mistreatment behaviors that 
+vary in their harmfulness. Notably, though, and in contrast to 
+the findings summarized above, Hershcovis' ( 2011) review and 
+meta- analysis found no evidence that the assumed intensity of 
+mistreatment constructs predicted the magnitude of the rela -
+tionships between each construct and relevant employee out -
+comes. For example, bullying, a construct assumed to be high 
+in intensity, was not more strongly related to negative conse -
+quences such as psychological well- being and job satisfaction 
+than incivility, a construct defined as being comprised of low- 
+intensity behaviors. This again may be because the way current 
+mistreatment constructs have been assembled and measured 
+obfuscates potential differences, and we return to this point in a 
+subsequent section.
+4.4 | Degree to Which the Behavior Is Prohibited
+The final proposed dimension is the degree to which the mis -
+treatment behavior is prohibited. Extending our review on 
+the behavioral manifestations of mistreatment, the differing 
+nature and expressions of various forms of mistreatment may 
+affect the likelihood that the behavior will be punished or 
+formally sanctioned by organizations, and we argue that this 
+is an important distinguishing feature of mistreatment. That 
+is, employee experiences of, and organizational responses to, 
+mistreatment will vary depending on whether the behavior is 
+formally prohibited or not. Take for example a form of mistreatment that is prohibited by law, such as racial discrimination or 
+sexual harassment. Employees who have been targeted by such 
+behavior have clearly laid out paths through which to seek re -
+course. That is, employees can file a formal complaint through 
+their organization's mandatory reporting channels and/or reg -
+ister a complaint with the Equal Employment Opportunity 
+Commission  (2015). Organizations learning of such a com -
+plaint can also take specific actions that are codified into law 
+to correct the behavior, such as sanctioning the perpetrator or 
+even terminating their employment, if the behavior were severe 
+enough.
+If we compare this to a form of mistreatment that is not ex -
+pressly prohibited by law (e.g., verbal aggression), there would 
+be more ambiguity regarding the options available to employ -
+ees and organizations. For example, organizations may fear 
+responding too strongly out of concerns over the perpetrator 
+taking legal action (e.g., filing a wrongful termination suit). The 
+difficulty of reporting becomes even more pronounced when we 
+consider forms of mistreatment that are not prohibited by law 
+and that likely fall outside of formal organizational policy, such 
+as behaviors typically associated with incivility or ostracism. 
+In these cases, employees may be reluctant to report because of 
+the ambiguous nature of the behavior and, even if the harm of 
+the behaviors can be documented, organizations may have little 
+ability to police such behavior.
+The availability of prohibitions and their impact on subsequent 
+options for correcting the behavior are likely to impact employ -
+ees in meaningful ways. Indeed, research suggests that employees who experience mistreatment often state they want to be able 
+to report the behavior and have action taken against the perpe -
+trator (Salin et al.  2014). When employees do report, they also 
+experience benefits such as more positive attitudinal outcomes, 
+at least when they are satisfied with the reporting procedures 
+(Bergman et al.  2002). Further, the course of action employees 
+can or do take may result in unique psychological outcomes following exposure to mistreatment. For example, reporting mis -
+treatment may be accompanied by fears of retaliation for doing 
+so (Bergman et al.  2002), whereas not reporting may be associ -
+ated with greater regret or rumination about that decision (Salin 
+et al. 2014). Finally, successful organizational intervention can 
+reduce the recurrence of mistreatment and can signal that the 
+organization does not tolerate such behavior, which is also a critical predictor of mistreatment (Fitzgerald et al. 1997). Yet, organizational intervention is often predicated upon having a formal 
+policy that forbids the behavior so as to enable the organization 
+to take action. Drawing from these findings, we conclude that 
+the degree to which a behavior is prohibited can meaningfully 
+
+[[page 15]]
+Journal of Organizational Behavior, 2026 251
+impact employee experiences of mistreatment and should be 
+considered when differentiating constructs.
+However, before turning to our construct reconciliation, it is 
+also important to recognize that the degree to which forms of 
+mistreatment are prohibited is influenced by cultural context. 
+First, the legal landscape varies across countries or even states 
+or regions within a country, and prohibitions for a given form 
+of mistreatment may be more or less codified into law as a re -
+sult. Second, the cultural context in which an organization op -
+erates may also exert influence on its willingness to adopt more 
+stringent protections than those afforded by law. Third, cultural 
+contexts vary in the extent to which laws are strictly enforced, 
+which will influence the degree of organizational compliance. 
+Research seeking to classify mistreatment constructs according 
+to this dimension will thus need to consider the broader cul -
+tural context and ensure that assumptions about prohibitions 
+are generalizable to the context at hand. Moreover, more local 
+norms and climates can also determine the degree to which mistreatment is accepted in a particular environment. Research on 
+climate can contribute to construct reconciliation by examin -
+ing if workgroups form climates that encourage individual ex -
+pressions of mistreatment or if climates that are permissive or 
+encouraging of some forms of mistreatment tend to be broadly 
+permissive of all forms of mistreatment.
+4.5 | Construct Reconciliation
+We now leverage the dimensions above to propose a path for -
+ward for construct reconciliation. Namely, we encourage mis -
+treatment scholars to scrutinize these dimensions to formulate 
+a smaller set of mistreatment constructs that are more orthogo -
+nal to one another and that allow us to better develop tailored 
+predictions about the circumstances in which each form will 
+occur and the most likely outcomes. In many ways, doing so 
+will require developing new measurement approaches (which 
+we will discuss in more detail in the Future Research Agenda), 
+but it also requires repackaging mistreatment constructs to 
+narrow the field. To aid in this discussion, Table  4 categorizes 
+mistreatment constructs according to the proposed dimensions 
+and Table 5 summarizes a proposed structure for combining like 
+constructs. Importantly, we note that the information provided 
+in these tables is based on our meta- review and thus may not 
+capture the full nuance of every primary study and also can -
+not overcome the gaps in our current empirical understanding 
+of workplace mistreatment summarized throughout this man -
+uscript. Therefore, our classifications are susceptible to limita -
+tions in the extant literature and may also need to be adjusted 
+to account for the local context (e.g., legal prohibitions for mis -
+treatment vary across countries). The goal is therefore to present 
+a preliminary organizational framework intended to advance 
+the conversation surrounding mistreatment construct reconciliation rather than resolutely resolve the ongoing debate.
+As can be seen, some forms of workplace mistreatment lack 
+any distinctive features that help separate them from other 
+mistreatment constructs. Incivility, for example, has no spec -
+ified motive and can therefore occur under many different 
+circumstances; is comprised of negative acts of commission, 
+like many other forms of mistreatment; and has been shown to 
+TABLE 4 | A classification of mistreatment constructs along 
+dimensions proposed in the taxonomy.
+Mistreatment construct
+Categorization 
+based on proposed 
+dimensions
+Abusive supervision Motive(s): nonspecific
+Contact: commission
+Harm: supervisor 
+enacted behaviors 
+are more harmful 
+than others
+Prohibition: variable
+Bullying Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: likely to 
+be prohibited because 
+of the sustained nature
+Counterproductive work behavior Motive(s): nonspecific, 
+goal impairment
+Contact: commission 
+and omission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: likely to 
+have repercussions 
+in performance 
+reviews; other 
+behaviors explicitly 
+prohibited (e.g., 
+theft and sabotage)
+Deviance Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: likely to 
+have repercussions in 
+performance reviews
+Discrimination Motive(s): prejudice, 
+group membership
+Contact: commission 
+and omission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: 
+prohibited by law 
+in many countries
+Exclusion/ostracism Motive(s): nonspecific
+Contact: omission
+Harm: more harmful 
+than other forms
+Prohibition: unlikely 
+to be prohibited
+(Continues)
+
+[[page 16]]
+252 Journal of Organizational Behavior, 2026
+have relationships with employee outcomes that are similar in 
+magnitude to a number of other mistreatment constructs (Han 
+et  al.  2022; Hershcovis  2011). The only feature that may be 
+unique about incivility is that some behaviors embedded within 
+this construct are particularly unlikely to be prohibited by or -
+ganizational or legal policy, which may make them uniquely 
+difficult to address. However, as currently conceptualized, in -
+civility contains a variety of behaviors that may range in the 
+degree to which they are prohibited. General harassment, in -
+terpersonal conflict, and psychological aggression similarly 
+have no unique distinguishing features pertaining to the four 
+proposed dimensions. We argue that these forms of mistreat -
+ment may thus benefit from being collapsed into a smaller set of 
+constructs, such as two constructs that capture high- and low- 
+severity behaviors.
+Other forms, however, contain distinctive features and thus 
+warrant retention. Ostracism is a clear example; it represents 
+behaviors enacted through an absence of interpersonal contact 
+and produces consequences that are acutely damaging for tar -
+gets (O'Reilly et al.  2015; Robinson, O'Reilly, and Wang  2013). 
+These behaviors are also perhaps the most challenging to pro -
+tect against because of the difficulty of sanctioning the absence 
+of behavior. Table  4 also demonstrates that discrimination and 
+sexual harassment are distinct forms of mistreatment in that 
+they have a unique motivation that differentiates them from 
+other forms of mistreatment and are among the only forms of 
+mistreatment that are sanctioned by law. Moreover, CWB and 
+deviance differ from other forms of mistreatment because they 
+are comprised of behaviors that fall within the performance domain and are thus likely to have repercussions, at least in per -
+formance reviews. Some CWBs, such as theft and sabotage, are 
+also expressly prohibited by legal and organizational policies. 
+Finally, the physical nature of violence sets it apart from other 
+mistreatment constructs both because of the unique potential 
+to cause physical injury and because it is legally prohibited. 
+These constructs thus warrant retention, though they may still 
+require some reformulation to better align with their proposed 
+dimensions.
+Mistreatment scholars can thus draw on the above dis -
+cussion to begin to classify different manifestations of 
+mistreatment under broader categories that share the same underlying dimensions. One category that could emerge from the 
+Mistreatment construct
+Categorization 
+based on proposed 
+dimensions
+General harassment Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+Incivility Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: 
+variable, subtle 
+behaviors unlikely 
+to be prohibited
+Interpersonal conflict Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+Psychological aggression Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+Retaliation Motive(s): reciprocity
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+Revenge Motive(s): reciprocity
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+Sexual harassment Motive(s): prejudice, 
+group membership
+Contact: commission
+Harm: less harmful 
+than general forms 
+of mistreatment
+Prohibition: 
+prohibited by law 
+in many countries
+Undermining Motive(s): reputational 
+harm to target
+Contact: commission
+Harm: similar to other 
+forms of mistreatment
+Prohibition: variable
+(Continues)
+TABLE 4 | (Continued)
+Mistreatment construct
+Categorization 
+based on proposed 
+dimensions
+Violence Motive(s): nonspecific
+Contact: commission
+Harm: similar to other 
+forms of mistreatment, 
+except the likelihood 
+of injury
+Prohibition: prohibited 
+by law and policy 
+in many countries 
+and organizations
+TABLE 4 | (Continued)
+
+[[page 17]]
+Journal of Organizational Behavior, 2026 253
+classifications offered in Table 4 is forms of mistreatment that 
+have general motives, are comprised of acts of commission, are 
+generally legally permitted, and cause moderate harm. That 
+category would subsume incivility, psychological aggression, 
+general harassment, abusive supervision, and interpersonal 
+conflict. A second category could contain acts of commission 
+with general motives but that are legally prohibited and/or 
+cause more severe harm, such as physical violence and bul -
+lying. Forms of mistreatment that are specifically motivated 
+by group membership (i.e., discrimination and sexual harass -
+ment) would also be retained given that it is conceptually and 
+practically important to consider the unique manifestations of 
+mistreatment that are animated by prejudice and/or social hi -
+erarchies. Undermining might similarly be retained because 
+of its unique motive of harming the reputation of the target. 
+A final category that might emerge is forms of mistreatment 
+that are comprised of acts of omission. Though this category 
+may seem straightforward given that ostracism is the only mistreatment construct conceptualized to exclusively include such 
+acts, several other constructs include items that assess exclu -
+sionary behavior. Conceptual work would therefore be needed 
+to determine if these behaviors are appropriately aligned with 
+these constructs or if measurement revisions are necessary.
+This is simply a starting point—the proposed categories are not 
+intended to be exhaustive and more theoretical, conceptual, 
+and empirical work is needed to refine the classification of individual constructs. It is also possible that the tendency for some 
+mistreatment constructs to dominate the literature (e.g., abusive 
+supervision dominates the literature on destructive leadership, 
+and incivility dominates the literature on general forms of mis -
+treatment) has shrouded some of the meaningful differences 
+among constructs in a given area. Future work should thus 
+work toward reducing the total number of mistreatment con -
+structs but ensure that substantive differences are not lost in the 
+process.
+Before transitioning to the future research agenda, we want to 
+make a few important notes about the proposed taxonomy of 
+workplace mistreatment. First, we do not maintain that these 
+are the only important features of mistreatment events of inter -
+est to researchers and organizations. There are certainly other 
+characteristics that can and should be measured, such as the 
+frequency of the behavior and the source/target of the mistreat -
+ment. However, we argue that these features do not in and of 
+themselves help differentiate among mistreatment constructs as 
+they can apply to all manifestations of mistreatment. Second, 
+and relatedly, we do not view the proposed dimensions as in -
+consistent with those proposed by Hershcovis  ( 2011). Instead, 
+as Hershcovis stated, the dimensions she posed are best thought 
+of as features of mistreatment that may moderate its impact on 
+targets. As such, features such as intensity, intent, and power 
+are subsumed under the dimension of magnitude of harm done 
+by mistreatment. Finally, to be clear, we are not arguing that 
+individual behaviors associated with current mistreatment constructs are not worth retaining as unique expressions of mis -
+treatment. Rather, we believe that these behaviors may need to 
+be repackaged into a different set of constructs that better en -
+capsulate the underlying uniqueness of the behaviors, a point to 
+which we return in the next section.
+TABLE 5 | A summary of proposed mistreatment constructs after reconciliation.
+Proposed Construct #1: Lower severity negative treatment
+Features Acts of commission with nonspecific motives and 
+that tend to lead to moderate levels of harm
+Mistreatment construct Abusive supervision, general harassment, incivility, 
+interpersonal conflict, psychological aggression
+Proposed Construct #2: Higher severity negative treatment
+Features Acts of commission with nonspecific motives and 
+that tend to lead to more severe harm
+Mistreatment constructs Bullying, violence
+Proposed Construct #3: Identity- based mistreatment
+Features Mistreatment motivated by the social identities held by the target
+Mistreatment constructs Discrimination, sexual harassment
+Proposed Construct #4: Attacks on reputation
+Features Mistreatment motivated by wanting to damage the reputation of the target
+Mistreatment constructs Undermining
+Proposed Construct #5: Mistreatment by omission
+Features Mistreatment that is primarily enacted through acts of omission
+Mistreatment constructs Exclusion/ostracism
+Note: The suggestions here are based on the current conceptualization of mistreatment constructs and would require revisions to existing measures of some constructs 
+to enhance alignment with the proposed features.
+
+[[page 18]]
+254 Journal of Organizational Behavior, 2026
+5 | Future Research Agenda
+The review concludes by advancing an agenda for future re -
+search on workplace mistreatment that identifies areas in need 
+of investigation before the various mistreatment constructs 
+can truly be reconciled. The agenda is divided into concep -
+tual recommendations and measurement and methodological 
+recommendations.
+5.1 | Conceptual Recommendations
+We primarily encourage mistreatment scholars to directly test 
+the assumptions and propositions advanced in the taxonomy of 
+workplace mistreatment. That is, there are current gaps in our 
+knowledge that limit the proposed model's ability to reconcile 
+constructs, and empirical evidence is needed to fill those gaps before decisions can be made about which constructs to collapse and 
+which to retain. First, motivation is one of the key dimensions of 
+the proposed taxonomy, but there is currently a dearth of empirical evidence confirming that specific motives give rise to distinct 
+manifestations of mistreatment. Empirical studies should thus 
+be designed to test whether individual forms of mistreatment are 
+indeed motivated by conceptually specified factors. These studies 
+would also need to establish that other forms of mistreatment that 
+are not theoretically linked to a particular motive do not occur for 
+the same reasons. Rigorous testing of the underlying motives for 
+mistreatment will likely require experimental designs in which 
+researchers manipulate the circumstances thought to give rise to 
+specific manifestations of mistreatment and observe behavioral 
+reactions. If empirical evidence does not uphold that there are 
+distinct motives for discrete forms of mistreatment, this would 
+argue in favor of further collapsing forms of mistreatment be -
+yond what is currently proposed.
+Second, additional empirical evidence is similarly needed to 
+help classify forms of mistreatment according to the other pro -
+posed dimensions. Though some dimensions clearly map onto 
+specific behaviors (e.g., ostracizing behaviors clearly represent 
+acts of omission, whereas most other manifestations of mis -
+treatment represent acts of commission), others may need ad -
+ditional scrutiny. For example, there exists insufficient evidence 
+to classify specific manifestations of mistreatment according 
+to their degree of harm. Further, although initial evidence sug -
+gests that group- based mistreatment may be less harmful than 
+general harassment and that ostracism may be more harmful 
+than general harassment, subsequent work is needed to bolster 
+these conclusions. This work is needed because, without further 
+empirical guidance, the progress we can make toward categorizing and therefore reconciling mistreatment constructs remains 
+limited. Stated differently, mistreatment scholars will be unable 
+to combine mistreatment constructs if they are unsure if those 
+constructs do indeed share the same underlying characteristics.
+Achieving this goal will also require increased empirical atten -
+tion being devoted to understanding workplace mistreatment 
+from the actor's and bystander's perspectives. These perspectives 
+have received comparatively less attention than the target's perspective, and a comprehensive understanding of the similarities 
+and differences among mistreatment constructs requires identifying whether there are distinguishing factors when considered 
+from any perspective. As one example, we have little evidence 
+regarding whether witnessing some forms of mistreatment is 
+more harmful than witnessing others. Additionally, there are assumptions that some mistreatment constructs may have unique 
+consequences, but that require additional empirical evidence 
+outside of the target's perspective. Namely, reputational 

@@ -1,0 +1,1173 @@
+[[page 1]]
+Administrative Science Quarterly
+2026, Vol. 71(3)692–736
+/C211 The Author(s) 2026
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/00018392261457399
+journals.sagepub.com/home/asq
+‘‘Work Optional’’: The
+Adoption and Enactment
+of a New Work Ideal in
+the Financial Independence
+Retire Early Community
+Laura Sonday1
+Abstract
+This study examines how people change their relationship with work through
+the adoption and enactment of a new work ideal: a novel aspiration for what
+constitutes an optimal work life. Drawing on two years of ethnographic observation of the Financial Independence Retire Early (FIRE) community, two
+rounds of interviews with 55 informants, and analysis of archival materials, I
+identify four community tactics that informants used to promote a new ‘‘work
+optional’’ ideal rooted in financial freedom. I then show how the transformational capacity of this ideal hinged on individual perceptions of its appeal and
+attainability, which evolved via an interplay of group influence and individual
+sensemaking. Enactment of the new work ideal ranged from radical recalibration to marginal modification of working life. This study explains not only how
+people are persuaded to adopt a new ideal for work but also why that ideal varies in its transformative impact. I discuss the implications for research on the
+ideal worker norm, the meaning of work, and ideological conversion.
+Keywords: meaning of work, ideal worker norm, sensemaking, work ideal, work
+orientation, meaningful work, work–life ideology, work–life balance, socialization,
+social movements, identity transformation organizations, conversion, ethnography,
+qualitative research, financial independence, money
+What prompts people to adopt and enact a new ideal for work? This question
+bears particular relevance in the United States, where many white-collar workers struggle to uphold the ‘‘ideal worker norm,’’ a culturally valorized expectation that the best workers prioritize work above all else, maintain constant
+1 The University of North Carolina at Chapel Hill
+Corresponding author:
+Laura Sonday, The University of North Carolina at Chapel Hill, 300 Kenan Center Drive, Chapel Hill,
+NC 27599
+Email: Laura_Sonday@kenan-flagler.unc.edu
+
+[[page 2]]
+availability to their employers, and demonstrate unwavering commitment to
+their careers (Acker, 1990; Blair-Loy, 2003; Dumas & Sanchez-Burks, 2015;
+Reid, 2015; Williams, 2001). Increasingly, this norm includes not only the
+expectation that workers perform well but also that they love their work and
+make it central to their identity (Cech, 2021; Derfler-Rozin & Pitesa, 2020;
+Jachimowicz & Weisman, 2022; Kwon & Sonday, 2026; Tokumitsu, 2015).
+While compliance can bring professional reward (Cho & Jiang, 2022; DerflerRozin & Pitesa, 2020; Perlow, 1998; Reid, 2015), it often comes at a steep personal cost, prompting people to sacrifice health, relationships, and leisure to
+devote more time and energy to work (Heaphy & Trefalt, 2024; Michel, 2011;
+Schinoff et al., 2026; Schor, 2008). Against this backdrop of strain, the question
+of how people imagine and forge a new relationship with work takes on greater
+significance.
+Although scholarship has long recognized that a person’s relationship with
+work can change, it has primarily focused on how people reinterpret the meaning of their job, career, or occupational identity (Ashforth & Kreiner, 1999;
+Carton, 2018; Jiang, 2021; Jiang & Wrzesniewski, 2023; Nelson & Irwin, 2014;
+Pratt et al., 2006; Schabram & Maitlis, 2017; Wrzesniewski & Dutton, 2001).
+This research illuminates how people reframe present work—often in response
+to challenges or changes—but offers less insight into how adults reimagine
+working life more fundamentally by questioning how work ought to fit within a
+life well lived. Understanding this process is increasingly important amid evidence that the social contract with work is fraying (Bidwell, 2013; Cappelli,
+1999; Davis, 2016; Hacker, 2006; Kalleberg, 2011; Uchitelle, 2007). Changes in
+the employee–employer relationship, along with the Great Recession (2007–
+2009) and the COVID-19 pandemic (beginning in 2020), have exacerbated workers’ discontent (Cooper, 2014, p. 6; Leiter & Cooper, 2022), yet existing theory
+offers limited insight into how people transform their work lives. We do not
+fully understand, for example, what makes a new approach to working life imaginable and compelling or what enables some people to act on new visions for
+work, while others hesitate or remain wedded to old ones.
+This study examines how people change their relationship with work not
+through role reinterpretation (e.g., Carton, 2018; Wrzesniewski & Dutton, 2001)
+or job redesign (Hackman & Oldham, 1976) but through the adoption and enactment of a new work ideal: a novel aspiration for what constitutes an optimal
+work life. Here, ‘‘work life’’ refers to the totality of a person’s relationship with
+the domain of labor, including its content, meaning, structure, and centrality. I
+ask, how are people persuaded to adopt a new work ideal, and why does individual enactment of that ideal vary? I explore this question inductively through
+a two-year ethnography of Financial Independence Retire Early (FIRE), an ideological community whose followers pursue ‘‘work optional’’ lives in which they
+are financially free from work. My theorizing draws on 141 hours of field observations and multiple interviews with 55 followers.
+FIRE offers a compelling case study for two reasons. First, its followers collectively challenge dominant assumptions about the role of work in life, articulating and advocating a fundamentally different vision than the one they have
+been socialized to uphold. Against their own cultural conditioning, they have
+rejected and replaced the ideal worker norm with a new aspiration, which is a
+somewhat uncommon achievement. Understanding why and how they moved
+away from the ideal worker norm is worthy of study, particularly because this
+Sonday 693
+
+[[page 3]]
+norm is often portrayed as ‘‘pervasive and powerful’’ (Kelly et al., 2010, p. 281).
+Second, although community followers converge around a common work ideal,
+they differ in how they enact it: Some radically restructure their work lives,
+while others make only modest or symbolic changes. This variation is puzzling;
+how is it that people socialized to uphold the same ideal enact it in such distinct
+ways? Exploring this variance can offer new insight into socialization and conversion (Greil & Rudy, 1984a; Van Maanen & Schein, 1979) by diagnosing why
+collectives do not always successfully inspire meaningful change among all
+their members. Studying this community thus reveals not only how people are
+persuaded to embrace a new work ideal but also why that ideal is not equally
+transformative.
+By shifting focus from retrospective sensemaking of one’s current job and
+toward the generative work of imagining and striving for a better work life, my
+research opens up two new theoretical vistas. First, it highlights how work
+meaning is intertwined with broader beliefs about what it means to live well—
+beliefs that, when reimagined, can spur future-oriented constructions of a better work life that transcend specific tasks, roles, or careers. Second, this study
+foregrounds the role of community-level sensegiving in scaffolding those
+aspirations, showing how collective persuasion shapes not only what people
+desire from work but also what they come to believe is possible. In so doing, it
+deepens current understanding of how a person’s work life can evolve and why
+it may stagnate.
+WORK DEVOTION, THE IDEAL WORKER NORM, AND CONTEMPORARY
+STRAIN
+Several decades of research suggest that workers in modern organizations face
+rising pressure to commit themselves fully to work. This trend is particularly
+true in the United States, where a work devotion schema (Blair-Loy, 2001,
+2003) prevails. This cultural model is rooted in the seventeenth-century
+Protestant work ethic, which cast diligent labor as evidence of divine favor
+(Weber, 1930; Williams et al., 2013). The model took further shape in the midtwentieth century, when postwar prosperity and the rise of large bureaucratic
+corporations cemented the ideal of the loyal, career-committed employee
+(Kanter, 1977; Whyte, 1956).
+The work devotion schema provides the cultural underpinning of the ideal
+worker norm, the institutionalized expectation that good workers prioritize their
+jobs above all else and remain constantly available to employers’ needs (Acker,
+1990; Reid, 2015; Williams, 2001). This norm often operates as a form of unobtrusive control, transforming work into a moral act and prompting people to
+define themselves by their deep investment in their jobs (Williams et al., 2016,
+p. 527). Workers under the influence of this norm will often choose to work
+long hours even when given the freedom to set their own schedules
+(Mazmanian et al., 2013; Michel, 2011; Perlow, 1998; Reid, 2015). They do this
+not only to avoid professional penalties (Heaphy & Trefalt, 2024; Padavic et al.,
+2020; Perlow, 1998; Reid, 2015) but also to assure themselves and others of
+their virtue.
+In the past, many U.S. workers felt that sacrificing nonwork priorities was
+an acceptable exchange for the benefits they received from their employer.
+Whyte (1956, p. 129) noted that the guiding premise of the postwar
+694 Administrative Science Quarterly 71 (2026)
+
+[[page 4]]
+employment relationship was to ‘‘[be] loyal to the company and the company
+will be loyal to you.’’ This exchange was tenable in part because the workforce
+was dominated by married men with wives who managed the unpaid labor of
+homemaking and caregiving (Acker, 1990; Hochschild & Machung, 1989;
+Williams, 2001). However, as more women entered the paid workforce in the
+latter half of the twentieth century, the invisible labor they performed had to be
+redistributed, outsourced, or compressed into evenings and weekends, often
+without a corresponding reduction in expectations at work (Goldin, 2006;
+Hochschild & Machung, 1989). This change made compliance with the ideal
+worker norm more difficult.
+At the same time, the social contract with work has eroded such that
+worker loyalty no longer offers the same benefits. Over the past several
+decades, changes in the U.S. economy and labor practices have led to significant declines in long-term employment (Bidwell, 2013; Cappelli, 1999), job quality (Kalleberg, 2011), and financial security (Cooper, 2014; Hacker, 2006). Most
+employers may now terminate workers without notice, without reason, and
+with little regard for their past sacrifice (Hacker, 2006; Uchitelle, 2007). An
+increasingly common sentiment toward work is that ‘‘You can’t count on your
+employer . . . You can only count on yourself’’ (Cooper, 2014, p. 6). Modern
+workers are thus caught between a cultural ideal that demands complete devotion to work and an economic reality that offers diminishing returns on that
+investment.
+Despite this growing tension, scholars have noted that within U.S. culture,
+the ideal worker remains ‘‘largely unchallenged as [a] cultural norm’’ (Davies &
+Frink, 2014, p. 34). While some workers attempt to resist it, their methods tend
+to be covert. For example, workers may limit unnecessary interaction with colleagues (Conzon & Huising, 2024), strategically select projects that are less
+time-consuming (Heaphy & Trefalt, 2024; Reid, 2015), or privately adopt flexible
+work arrangements (Lupu et al., 2022; Reid, 2015) to subvert the demands of
+the ideal worker norm without directly opposing it. Even when workers dare to
+make work less central (Heaphy & Trefalt, 2024) or question its merit altogether
+(Scruggs, 2024), their deviance often gains traction only through hidden, informal networks and is rarely sanctioned by formal workplace culture. The tendency toward covert resistance reflects both the professional risks of openly
+challenging the ideal worker norm (Padavic et al., 2020; Perlow, 1998; Reid,
+2015) and its continued influence as a pervasive mechanism of control.
+My study builds on this body of research by shifting focus from how workers navigate within the confines of the ideal worker norm to how they attempt
+to escape it altogether. It explores a nonwork context in which people openly
+criticize the basic tenets of the ideal worker norm and try to upend it with a
+new ideal that offers a fundamentally different relationship with work. It further
+examines the outcomes of orienting one’s life around this new ideal, investigating why some people successfully reshape their work lives in its image while
+others remain tethered to the status quo.
+SENSEMAKING A NEW WORK LIFE
+This study is also informed by research on the meaning of work (Rosso et al.,
+2010), which has long shown that the way people think about work varies and
+shifts over time (Bellah et al., 2007; Brief & Nord, 1990; Budd, 2011; Dobrow,
+Sonday 695
+
+[[page 5]]
+2013; Schabram et al., 2023; Terkel, 1974; Wrzesniewski et al., 1997). Scholars
+in this domain frequently draw on the processes of sensemaking, sensegiving,
+and sensebreaking to explain how meaning is created, given, or destroyed
+(Gioia & Chittipeddi, 1991; Maitlis & Christianson, 2014; Pratt, 2000b; Weick,
+1995; Wrzesniewski et al., 2003). Within this paradigm, action and interpretation are reciprocally related (Weick, 1988; Weick et al., 2005), a dynamic often
+referred to as enacted sensemaking (Schabram & Maitlis, 2017).
+Building on this paradigm, my study explores how people make sense of
+and come to enact a new work life. Leslie and colleagues (2019) argued that
+people hold relatively stable ideologies about how work and life relate that are
+shaped by chronic contextual primes. Yet, it remains unclear whether and how
+these ideologies are reshaped or reimagined in adulthood. Research on the
+meaning of work has shown that a person’s interpretation of their work can
+shift in response to changes in tasks, titles, or occupational rhetoric (Ashforth
+& Kreiner, 1999; Fine, 1996; Grant et al., 2014; Pratt et al., 2006), pressing challenges (Jiang, 2021; Jiang & Wrzesniewski, 2023; Schabram & Maitlis, 2017),
+and/or social influence (Beer et al., 2022; Carton, 2018; Lips-Wiersma & Morris,
+2009; Pratt & Hedden, 2023; Wrzesniewski et al., 2003), which may be relevant to how more-foundational beliefs about the role of work in life can change.
+Wrzesniewski (2002, p. 233), for example, found that the 9/11 terrorist attacks
+against the United States in 2001 spurred some people to re-examine their
+work lives and seek careers that were more prosocial. My study also explores
+how people introspect and act on emerging visions of future work, but it shifts
+the focus from individual sensemaking of a particular career path to the social
+construction of an optimal work life.
+Several studies illuminate how social construction may facilitate new work
+lives. Pratt (2000a), for example, illustrated how one organization, Amway,
+used dream-building techniques to encourage distributors to develop new
+aspirational visions for themselves (e.g., owning a luxury car) that were connected to their sales goals. Like informants in my study, many Amway distributors dreamed of financial independence or being their own boss, and those
+dreams were circulated and popularized within the organization. However, that
+study emphasized how dreams were co-opted to sustain organizational identification and to extract labor for profit. This study, in contrast, examines how
+dream building facilitates ideological transformation and what happens when
+people attempt to live out their dreams.
+Weisman’s (2021) study of career pivots also offers insight by showing how
+people enact radical, unconventional changes in their work lives. Her findings
+show that people construct self-narratives that help them to shift toward work
+they see as a calling, often despite loss of status, identity, or security.
+However, her study focused on the psychological rather than social dynamics
+that are involved in this process, and it only examines cases of people who had
+a calling and successfully pivoted toward it. Several questions remain unanswered: How do people come to want a radically different relationship with
+work in the first place? What social mechanisms help people feel that a previously unthinkable path is now possible or even preferable? And why are some
+people able to make radical changes in their work lives, while others remain
+stagnant? This study takes up these questions by exploring how one community disseminated a new ideal that reshaped what people wanted from work.
+Studying this process extends prior research by showing not only how people
+696 Administrative Science Quarterly 71 (2026)
+
+[[page 6]]
+collectively envision a new work life but also why they sometimes fail to bring
+it to life.
+CONVERSION COMMUNITIES
+A final area of literature that informs this study is research on socialization
+(Ashforth et al., 2007; Van Maanen & Schein, 1979) and conversion (Greil &
+Rudy, 1984a; Kilbourne & Richardson, 1989; Lofland & Stark, 1965). Since
+broader beliefs that shape work are culturally entrenched (Bellah et al., 2007;
+Boova et al., 2019; Brief & Nord, 1990; Budd, 2011; Weber, 1930), fundamental
+shifts in how a person relates to this domain may require not just individual
+introspection but socialization into new norms, values, and vocabularies.
+Literature on ideological conversion is particularly relevant to this case. Defined
+as ‘‘a radical reorganization of identity, meaning, and life’’ (Travisano, 1970,
+p. 600), conversion is understood as a particular type of socialization that is
+centered on self-change in religious or quasi-religious settings (Kilbourne &
+Richardson, 1989, p. 15; see also Long & Hadden, 1983; Snow & Machalek,
+1984). Identity transformation organizations (ITOs; Greil & Rudy, 1984b) aim to
+bring about this kind of change and include not only religious movements
+(Hine, 1970), utopian societies (Kanter, 1968, 1972), and cults (Balch & Taylor,
+1977) but also groups centered on fitness (Dawson, 2017) and recovery (Greil
+& Rudy, 1983). Much like the context of my study, these communities rely on
+collective practices to persuade people to abandon old ideals and lifestyles in
+favor of new ones.
+As mentioned, one puzzle of my research stems from the observation that,
+despite being socialized to uphold the same ideal, informants varied in their
+enactment of it. To some degree, scholars have long observed that not all
+members of ITOs experience equally profound transformations (Snow &
+Machalek, 1984). For instance, Nock (1933, p. 6–7) and Shepherd (1979) contrasted ‘‘conversion,’’ defined as a complete and radical shift in worldview, with
+‘‘adhesion,’’ a more superficial or partial incorporation of new beliefs (see also
+conversion versus alternation; Greil & Rudy, 1984a; Pilarzyk, 1978; Travisano,
+1970, p. 598). Among other factors, the nature and degree of contact between
+members and nonmembers (Greil & Rudy, 1984a, 1984b; Lofland, 1977; Pratt,
+2000a), as well as internal features of the group such as continuance (personal
+investment), cohesion (affective bonds), and control (disciplinary tactics)
+(Kanter, 1968, 1972), help to explain variance in commitment. However, these
+distinctions were traditionally used to compare and contrast across ITOs rather
+than to examine individual differences within the same group.
+Understanding why people within the same community exposed to similar
+socialization practices might experience different degrees of transformation
+requires a closer look at within-group variation. One early effort in this direction
+comes from Lofland and Stark (1965), who distinguished verbal and total converts in a millenarian cult. Verbal converts ‘‘professed belief’’ but differed from
+total converts, who ‘‘exhibited their commitment through deeds as well as
+words’’ (p. 864; see also psychological versus structural conversion, Austin,
+1977 and different forms of identity conversion, Gordon, 1974). The authors
+found that depth of conversion was linked to the intensity of social contact and
+that co-residence with other members inspired more profound transformation.
+While this research introduced the possibility of internal variation, it assumes a
+Sonday 697
+
+[[page 7]]
+fairly encapsulated group context (Greil & Rudy, 1984b; Pratt, 2000a) and cannot explain within-group variance in my research setting, in which members do
+not cohabitate and are best described as loosely affiliated acquaintances.
+Pratt’s (2000a) research on Amway distributors again provides a helpful
+point of departure; although he did not study ideological conversion per se, he
+documented how people exposed to the same socialization processes came to
+identify with the organization in different ways (positively, negatively, or
+ambivalently). These differences were shaped by the success or failure of organizational sensebreaking and sensegiving efforts, as well as differences in individual sensemaking with members, nonmembers, or both. My study builds on
+this insight but shifts the focus from variation in identification to variation in
+conversion and enactment trajectories. Rather than exploring discrete categories of organizational identification, I trace how people move along a continuum of enactment, sometimes deepening their commitment to a new work
+ideal and sometimes retreating from it. Many of the dynamics I identify, including disillusionment with the status quo (Hoffer, 2011; Lofland & Stark, 1965),
+dream building (Pratt, 2000b), and experimental action (Kanter, 1972), have
+deep roots in extant literature. What is new here is an explanation of how
+these elements interact with individual sensemaking to instill two key perceptions that enable transformation, and of what unfolds when they fall short.
+METHOD
+Research Approach and Context
+This study is based on a two-year ethnographic investigation of Financial
+Independence Retire Early, an ideological community that advocates financial
+freedom from work. Followers realize this goal by reducing living costs, maximizing earnings, and investing in passive income sources like index funds and
+real estate. As I explain in my findings section, followers primarily seek greater
+choice over how to spend their time. Their plans for what they will do after
+they reach FI vary: Some desire an early retirement and a life of leisure; some
+aim to shift careers or pursue other endeavors currently deemed too risky or
+low paying; and some intend to remain in their current job but enjoy a greater
+sense of security or flexibility.
+Although FIRE lacks a formal hierarchy, early adopters and evangelizers
+serve as informal leaders. Followers vary widely in their involvement, ranging
+from passively lurking in online forums to actively participating in events and
+content creation. FIRE’s origin traces back to the 1990s when the book Your
+Money or Your Life (Dominguez & Robin, 1992) was first published, which
+established both a philosophy for work and a financial strategy that became
+popular in online forums. It was further galvanized by the Great Recession
+(2007–2009), which made economic insecurity more salient. The effects of this
+downturn were particularly acute in the United States, where high household
+debt (Mian & Sufi, 2015), limited social protections (Hacker, 2006), and broad
+exposure to housing and credit markets (Gorton & Metrick, 2012) left people
+especially vulnerable to financial hardship. Although followers of FIRE reside
+primarily in the United States, it is part of a broader financial self-help movement that has increasing global appeal (Fridman, 2016).
+698 Administrative Science Quarterly 71 (2026)
+
+[[page 8]]
+Interest in FIRE has grown significantly in recent years. Global subscriptions
+to its most popular online forum grew from around 550,000 in February 2019
+to over 2.3 million by June 2025. Most followers are college-educated working
+professionals. Although 32 percent of interviewees reported growing up lower
+or lower-middle class, as adults nearly all belonged to the middle or upper
+class. Ninety-four percent of informants had at least a four-year college degree,
+93 percent were White, and their median household income was between
+$90,000 and $99,000 USD.1 Informants therefore represent a relatively privileged sector of society, though they would not be considered members of the
+1 percent or billionaire class. Table 1 offers further demographic information.
+Sampling
+I initially engaged in purposeful sampling (Patton, 2005), recruiting anyone who
+self-identified as a FIRE follower. At public FIRE events and in online forums, I
+introduced myself as a researcher and provided information about how to sign
+up to be interviewed. Initial informants varied considerably in their circumstances. Some were still in debt and had just learned of FIRE, while others
+were retired millionaires. During the first wave of data collection, I gradually
+shifted to theoretical sampling (Corbin & Strauss, 2015; Eisenhardt, 1989),
+selecting new informants based on emerging theory, including their post-FI
+plans and level of frugality.
+Data Sources
+I collected data from three sources. The first source was 141 hours of nonparticipant observation, conducted in multiple settings. I attended a monthly
+meet-up group (MonthlyFI) for 24 months starting in April 2019. MonthlyFI was
+based in a midsized Midwestern city and comprised approximately 30 members, who had discovered the group primarily through word of mouth.
+Members gathered in coffeehouses, parks, and followers’ homes to discuss
+topics related to financial independence. Additionally, I attended several onetime events, including a documentary screening, webinars, and FIRE Camps—
+multi-day retreats with talks, breakout sessions, and socializing that involved 55
+to 85 attendees. Throughout my fieldwork, I took detailed notes during or
+immediately after observations. Although informants were aware of my role as
+an outsider and researcher, I engaged in commitment acts (Feldman et al.,
+2003, p. 36) to build trust and establish rapport. For example, I carpooled with
+informants, participated in group activities, and joined group meals.
+The second data source was interviews. I conducted a first round of semistructured interviews with 55 FIRE followers between March 2019 and
+October 2020. Each interview took place either in person or via videoconference and lasted 60 minutes on average. Of these informants, 35 were pursuing
+FI, while 20 had already achieved it. I asked questions about their views on
+money, life, and work (see Online Appendix A for the interview protocol). At
+1 These numbers correspond with findings from a larger survey of 1,611 followers conducted on
+Reddit in 2018. Among U.S. respondents of that survey, 91.3 percent had at least a four-year college degree, 79.7 percent were White, and median gross household income was $109,402. Public
+survey results are available here: https://www.reddit.com/r/financialindependence/comments/
+m1q8ia/official_2020_fi_survey_re
+Sonday 699
+
+[[page 9]]
+the end of the interview, informants completed a brief survey detailing their net
+worth, background, and savings goals. I anonymized all data. Most initial interviews occurred before the onset of the 2020 COVID-19 pandemic, so between
+October 2020 and March 2021, I invited all informants for follow-up interviews
+to explore whether the pandemic or the brief 2020 stock market crash had
+affected their views on money and work. I also asked them to share any
+changes in their perspectives or circumstances since we had last spoken.
+Forty-two informants (76 percent) agreed to a second interview, which lasted,
+on average, 46 minutes (see Online Appendix B for the protocol). These
+second-round interviews were crucial for understanding shifts in enactment
+patterns, as I explain in my findings section.
+Table 1. Summary of Sample•
+Range Median
+Current age 24–54 40
+Target net worth (among those who
+have not yet reached FI)
+$500,000 to $10.5 MM USD $1 MM–$1.5 MM
+Net worth attained (among
+those who already reached FI)
+< $100,000 to $6 MM USD $1.5 MM–$2 MM USD
+Household income $30,000-$250,000+ USD $90,000–$99,000 USD
+Target retirement age 35–80 45
+Occupational background The sample included individuals who worked in technology, engineering,
+and technical infrastructure (e.g., IT systems administrator, software engineer,
+nuclear power engineer); finance, insurance, and accounting (e.g., auditor,
+underwriter of financial plans, associate vice president of finance); sales,
+business development, and customer relations (e.g., sales representative,
+national account manager, senior account executive); operations and
+administration (e.g., supply chain manager, contract and grant specialist);
+health care and wellness (e.g., registered nurse, hospitalist, physician,
+yoga instructor, nutritional therapy practitioner); education, writing, media,
+and creative work (e.g., teacher, romance novelist, freelance writer, public
+radio broadcaster); government, legal, and social services (e.g., highway
+patrol sergeant, lawyer, peer support specialist for veterans); and
+entrepreneurship. The sample also included retirees from various prior
+occupations and stay-at-home parents.
+Percentage of Sample
+Financially independent 36%
+Retired/C192 18%
+Female 43%
+Four-year college degree
+or higher
+94%
+Percentage that ever
+had student loans
+42%
+• Current age, target net worth, net worth attained, household income, target retirement age, and percentage of
+informants who had student loans are based on a brief post-interview survey that not all informants opted to fill out or
+which they filled out only partially. Most of these data are based on 30–40 respondents. All other percentages are based
+on all 55 informants and were calculated based on information shared in the interview itself.
+/C192 As I learned during data collection, ‘‘retirement’’ is an ambiguous term. Thirty-five of my interview informants still work
+in a traditional capacity, and 20 are financially independent. Among the 20 who are financially independent, 10 receive W-2
+forms; I count them as employed, but many are part-time workers. The remaining 10 I count as retired, yet several of
+them are involved in projects that some might consider employment. One is now a missionary, for example, and does not
+earn a paycheck yet works six days per week.
+700 Administrative Science Quarterly 71 (2026)
+
+[[page 10]]
+Lastly, I analyzed foundational texts and archival data to supplement my primary sources and to develop a more nuanced view of the community. Many
+informants had discovered FIRE online or through mass media. I studied materials that informants mentioned frequently, which included three books, three
+podcasts, a blog, and an online forum. I also reviewed online news articles and
+blog posts that were critical of FIRE, to better understand the social disapproval
+that informants reported and why a person might grow disillusioned with a new
+work ideal or the community that endorses it. See Table 2 for a summary of
+collected data.
+Data Analysis
+I analyzed my data using an inductive, constructivist grounded theory approach
+(Charmaz, 2014). The goal of my analysis was to develop a theoretical model
+that was anchored in the data yet could also deepen understanding of similar
+processes in other settings (Feldman, 1994, p. 2). Data collection and analysis
+occurred simultaneously; I iterated between extant literature and the data to
+develop new theoretical insights.
+Two observations significantly shaped the trajectory of my analysis. The first
+was the realization that informants consistently articulated the same ideal for
+work regardless of their background and their future life plans. I was struck by
+the consistency of their language when describing the overarching relationship
+they sought with work (i.e., ‘‘work optional’’) and why it was worthwhile; a
+common refrain in the field was, ‘‘You can always get more money, but you
+can never buy more time.’’ This uniformity suggested that some degree of
+socialization had taken place, and I immersed myself in observational data and
+foundational texts to understand the specific indoctrination informants had
+received that persuaded them to adopt this new ideal, which seemed so contrary to the ideal worker norm. The second observation that shaped the trajectory of my analysis was that, despite adopting a common ideal for work,
+informants exhibited significant variation in how they lived out that ideal. In particular, I noted that the extent to which this ideal transformed informants’ work
+lives varied substantially. Some informants drastically altered their career trajectories after becoming involved with FIRE, while others remained in the same
+roles and maintained nearly identical lifestyles to those they had before joining.
+Thus, the second puzzle I sought to understand was variance in individual sensemaking that resulted in diverse enactments of the shared work ideal.
+I employed several common inductive analysis techniques to understand
+these observations. Throughout the life of the project, I engaged in memowriting to identify and probe tentative lines of inquiry (Charmaz, 2014). I regularly shared my memos with colleagues to ask for their perspective and to
+maintain theoretical openness while I was in the field. I also carefully coded my
+observational and interview data in batches while I was still in the field. I did initial coding (Charmaz, 2014), during which I coded small thought units ranging
+from a few words to a paragraph (Locke, 2001; Pratt, 2023). During this stage
+of coding, I remained close to the original text and the in vivo wording of my
+informants. Some examples of initial codes include ‘‘FatFIRE,’’ ‘‘checking net
+worth weekly,’’ and ‘‘questioning everything.’’ As I began to identify patterns in
+the data, I transitioned to focused coding (Charmaz, 2014), in which I moved
+forward with initial codes that held the most potential for new theoretical
+Sonday 701
+
+[[page 11]]
+Table 2. Summary of Data Collection
+Data Source Description
+Interview data 69 hours
+First-round interviews
+March 2019–October 2020
+55 informants (11 couples and 33 individuals)
+Average interview length: 60 minutes
+Second-round interviews
+November 2020–July 2021
+42 informants (9 couples and 24 individuals)
+Average interview length: 46 minutes
+Nonparticipant observational data 141 hours
+‘‘MonthlyFI’’
+April 2019–March 2021
+A meet-up group that met every 4 weeks
+Duration of observation: 24 months
+‘‘FIRE Camp’’
+Camp M: Aug/Sept 2019
+Camp G: January 2020
+Camp P (virtual): May 2020
+Three standalone retreats for members of the FIRE movement that were put
+on by two different organizers. 50–80 attendees were at each retreat. Two
+retreats (in-person) lasted 4 days. One retreat (virtual because of COVID-19)
+lasted 1 day.
+‘‘Midwest Meetup’’
+3/7/2019
+I attended one FIRE meet-up in a midwestern city before I was introduced to
+MonthlyFI.
+Playing with FIRE documentary
+screening 7/16/19
+Screening of the Playing with FIRE documentary, which included a live Q&A
+with its star and creator
+‘‘FIRE Misconceptions’’
+12/13/2020
+Live webinar organized by members of the FIRE movement
+‘‘Planning for healthcare costs
+while pursuing FI’’ 2/20/21
+Live webinar organized by members of the FIRE movement
+Foundational texts
+Books Your Money or Your Life by Joe Dominguez and Vicki Robin (1992), and a 2018
+edition coauthored by Vicki Robin and Monique Tilford
+Work Optional by Tanja Hester (2019)
+The Simple Path to Wealth by J. L. Collins (2016)
+Blog Mr. Money Mustache (https://www.mrmoneymustache.com/)
+Archival material•
+Podcasts ChooseFI Podcast (https://choosefi.com/listen)
+Mad Fientist (https://www.madfientist.com/)
+Afford Anything (https://affordanything.com/podcast/)
+Forum Reddit Financial Independence Forum (https://www.reddit.com/r/
+financialindependence/)
+Online material critical of the
+movement (from non-members)
+‘‘9 Things that are Wrong With FIRE’’ by The Poor Swiss (https://
+thepoorswiss.com/things-wrong-with-fire/)
+‘‘CFP: 4% Rule for Early Retirement is a ‘Terrible Idea’’’ by Ryan Ermey at
+CNBC (https://cnb.cx/3UzrYlQ)
+‘‘The FIRE Movement Is the Dumbest Money Trend in History’’ by Tim
+Denning (https://timdenning.com/fire-movement/)
+‘‘The FIRE Movement Sucks, Here’s Why’’ by Sad NoCoiner (https://
+dividendsforever.medium.com/the-fire-movement-sucks-heres-whyd85dbd0099f6)
+‘‘The Problem with Financial Independence Retire Early’’ by Wealthy Corner
+‘‘The Problem with the FIRE movement’’ by Mark Hulbert at MarketWatch
+(https://www.marketwatch.com/story/the-problem-with-the-fire-movement2019-02-07)
+‘‘The FIRE Movement is One of the Saddest Things on the Internet’’ by Aure’s
+Notes (https://auresnotes.com/fire-movement/)
+‘‘Why I Hate the FIRE Movement, Says Suze Orman,’’ Afford Anything
+podcast (https://affordanything.com/153-hate-fire-movement-suze-orman/)
+• The archival materials listed represent thousands of pages of content. I therefore did not code it exhaustively as I did
+with my primary data but, instead, used it to triangulate my findings. I listened to and read the content, paying close
+attention to anything that contradicted or corroborated what informants told me. I sampled archival data based on what
+informants brought up in interviews, as well as top results in Google search engine for critical opinions of FIRE.
+702 Administrative Science Quarterly 71 (2026)
+
+[[page 12]]
+insights, i.e., those that could help explain the two previously mentioned observations or which otherwise related to sources of surprise and variance in the
+data. I abandoned codes that simply reaffirmed past research findings, did not
+suggest or explain any meaningful variance, or dealt with a process that was
+too far removed from my interests as an organizational scholar. I coded the
+data several times, merging, splitting, and dropping codes as I made sense of
+it (Grodal et al., 2021). I then began to develop abstracted codes that had
+broader transferability. Examples of the resulting codes include ‘‘anti-work
+rhetoric’’ and ‘‘radical recalibration.’’
+During one part of my data analysis, I adopted a narrative approach
+(Baumeister & Newman, 1994; Bruner, 1987) so that I could better understand
+differences in enactment of the FIRE ideal. This approach is particularly useful
+for understanding how people make sense of personal experiences
+(Baumeister & Newman, 1994; Boudens, 2005). During this phase, I analyzed
+the narrative arc of each interview informant, the story they told me about their
+FIRE journey, and how it evolved between the first and second round of interviewing. I noted where their story began, key turning points, emotional tone,
+hardships, career plans, ongoing challenges, and self-reported change, and
+then compared it with those of other informants. I paid close attention to how
+much informants changed (or planned to change) their work lives. Their
+changes ranged from radical to modest. I identified two individual perceptions
+that seemed to account for these differences. Lastly, I examined evidence of
+people shifting along the enactment continuum at the time of their second
+interview or within their retrospective accounts of their FIRE journey, which
+helped to verify the mechanisms that move a person toward or away from radical enactment.
+Toward the end of my analysis, I sought to merge the different pieces of
+my model into a unified explanation of both the group processes that prompt
+different people to adopt the same ideal for work and the distinct individual
+sensemaking dynamics that lead to different enactments of that ideal. I noted
+several reciprocal relationships within my data in which individual perceptions
+and group-level tactics were mutually enhancing. I used a software program
+(NVivo), spreadsheets, and diagrams (Draw.io) to help me visualize how the
+data fit together. I collected data until I had a model that adequately explained
+how a new work ideal was adopted and variably enacted in the FIRE community and which further data failed to improve (see theoretical saturation, Glaser
+and Strauss, [1967] 2009). I engaged in member-checking with several members of MonthlyFI to verify my understanding of the data (Lincoln & Guba,
+1985). My analysis eventually yielded a model that was accurate to my context
+yet also informative of other group settings in which people adopt and enact a
+new ideal for work.
+FINDINGS
+My data indicate that ideological communities like FIRE can meaningfully
+reshape how people relate to work by promoting a new ideal that reorients personal priorities. Yet, individual transformation is not guaranteed. As I will show,
+FIRE inspired some informants to dramatically reconfigure their working lives,
+while others remained relatively unchanged. Community sensebreaking and
+sensegiving tactics aimed to bring about radical transformation; I first present
+Sonday 703
+
+[[page 13]]
+the tactics in their most effective form: how they functioned when they operated as intended. I then examine variation in enactment, showing how differences in sensemaking and personal circumstances help to explain why
+community tactics do not always produce their intended effects. Together,
+these findings shed light on what drives the adoption of a new work ideal and
+why that ideal is not universally transformative. Supporting data come from
+field observations (O), foundational texts (FT), interviews (I), and archival materials (A).
+A New Work Ideal: ‘‘Work Optional’’
+FIRE was organized around a new work ideal—a novel aspiration of what constitutes an optimal work life. This ideal was not a work orientation or professional goal; rather, it was a future-oriented vision of how work ought to fit into
+the broader context of life. It was normative and forward-looking but untethered
+to a particular occupation or industry. However, because the ideal was infused
+with prescriptive ideas about how to live well, it had the capacity to alter the
+content, centrality, structure, and meaning of the work that informants pursued.
+As I observed it, the new work ideal resided at both the collective level and the
+individual level; it was evangelized and reinforced by the FIRE community, but
+it was also internalized and variably enacted by individual informants.
+Community followers referred to this new work ideal as ‘‘work optional’’
+(popularized by Hester, 2019), ‘‘FI’’ (shorthand for financial independence), or
+‘‘time freedom.’’ Though it went by several names, the core principle remained
+the same: The ideal relationship to work was one in which work was a choice
+rather than a financial necessity. This ideal was vividly described in foundational
+texts: ‘‘[Work optional is about] reclaiming your life from our nonstop work culture so that you decide what role work will play in your life, instead of society
+deciding for you’’ (FT–Hester, 2019, p. xv–xvi). Other FIRE authors defined it as
+being ‘‘free to work for fun, for giving back . . . [or] whatever you choose . . .
+It’s about the choice of where you direct your most precious resources: Your
+time, your attention, and your life’’ (FT–Robin and Dominguez, 2018, p. 274).
+Informants’ language reflected a shared understanding of this ideal: ‘‘Financial
+independence is having the option to work or not’’ (I–3a2); ‘‘To me, [FIRE]
+meansIcanchoosetowork...I[can]choose what I want to do with my time
+. . . It’s really just about not having that reliance on a paycheck [where] somebody else gets to decide [for me]’’ (I–4a) (see additional quotes in Table 3). As
+these quotes illustrate, the work optional ideal directly challenged the ideal
+worker norm by encouraging people to regain control over time that had been
+surrendered to organizational demands: ‘‘Our current environment towards
+work is so focused on putting in hours and hours and hours. That’s not necessarily the best life that people might choose to live, but they don’t feel [like]
+they have a choice a lot of times, or don’t even think about it because that’s
+just what everyone does’’ (I–11a).
+FIRE sought to not only convince followers of the merit of the work optional
+ideal but also to transform how they structured and understood their work lives.
+Whether the community inspired significant change depended on how
+2 All interview informants were assigned a numerical pseudonym (I–#). The letter at the end of the
+pseudonym indicates whether the quote originates from their first (a) or second (b) interview.
+704 Administrative Science Quarterly 71 (2026)
+
+[[page 14]]
+successfully it cultivated two key perceptions: appeal and attainability. Without
+sufficient appeal, the new work ideal lacked emotional traction. Without a
+sense of attainability, it was regarded as little more than wishful thinking. As
+such, community persuasion tactics aimed to enhance these perceptions in
+tandem.
+Community Tactics to Enhance the Perceived Appeal of the New Work
+Ideal
+Cultivation of an anti-work rhetoric: ‘‘Slave to a paycheck.’’ One way
+in which FIRE enhanced the appeal of the new ideal was via the cultivation
+of an anti-work rhetoric: sensebreaking language that portrayed the standard
+work relationship as violating. Notably, FIRE was not against all work, but it
+decried economically coerced work. Foundational texts used hyperbole to
+frame reliance on a paycheck as a form of enslavement: ‘‘Those who live
+paycheck to paycheck are slaves. Those who carry debt are slaves with even
+stouter shackles. Don’t think for a moment that their masters aren’t aware of it’’
+(FT–Collins, 2016, p. 32).
+This rhetoric was also employed at in-person gatherings through dramatized
+testimonials, where followers recounted their journeys toward FI in terms of
+liberating themselves from the bondage of financial dependence. One speaker
+at FIRE Camp M, for example, recalled a family vacation cut short by work obligations. He explained how, every year, his family would visit a fishmonger on
+the last day of their trip. One year, as they were enjoying that final meal of
+vacation—steamed shrimp—his kids begged him to let them stay longer. He
+refused because he needed to return to work. With tears in his eyes, he told
+the audience,
+The food tasted so good, and we were having such a good time . . . [On the way
+home,] I looked in the rearview mirror at my kids in the backseat of our minivan and
+saw them resigned to their fate. I felt small. I was not free. I had to find a way out. I
+drove white-knuckled back [home] ...[Onthat day,] I promised myself that I would
+never have to ask permission from work to spend time with my family again.
+Table 3. Adoption of a Common ‘‘Work Optional’’ Ideal
+‘‘[To me, FIRE means] we have the ability to retire and not work again. But, to think that I’ll live the rest of my days and
+never work another day, that’s not gonna happen. I’ll probably have some interests, and maybe I’ll get paid for some of
+them. Or, maybe I’ll volunteer . . . It gives us freedom.’’ (I–13)
+‘‘For me, [FIRE is about] creating options. It doesn’t mean you have to retire. It doesn’t mean that you do all of the things
+that other people do. But for me, working in the corporate world, it just creates options. In any job, but in my particular
+situation with my job, anything could change at any time. So, my boss could leave. I could get a new boss that I hate.
+There might be an acquisition, changes to culture . . . or even something simple as my headquarters is moving in two
+years, and it’s going to add another 10 minutes to my commute. [FI] creates options . . . For me, it’s all about options.’’
+(I–50)
+‘‘It means having the flexibility to do what you want, whether that’s working or volunteering or traveling, just having the
+freedom to make your own choices and not have to worry about bringing in money all the time.’’ (I–43)
+Sonday 705
+
+[[page 15]]
+Instead, I was going to ask my family for permission to spend time with other people. (O–Field notes FIRE Camp M, Day 3)
+Several attendees, moved by the familiar and regrettable experience of sacrificing time with family for the sake of work, had tears streaming down their
+faces at the conclusion of the talk.
+The community’s anti-work rhetoric and individual work disillusionment were
+reciprocal and mutually reinforcing. For some informants, disillusionment with
+work predated their involvement in FIRE and contributed to their desire to join:
+I graduated in 2010 ...Itwasanawfuleconomy, jobs were tough, and I was in and
+out of contract work for about three and a half years . . . During that time period, I
+wasfeelingvulnerable,andjustavictim[of]thejobmarket...Ididn’t know where
+my next paycheck was going to come from, didn’t know where I was going to be living, could I afford rent, could I afford a car payment if I needed a new car? . . . [I had]
+no benefits, no health insurance, no 401k matches, no HSA matches. (I–29a)
+In such cases, the anti-work rhetoric held immediate resonance, and when
+informants shared their own experiences of work disillusionment with other followers, it reinforced that rhetoric, offering new fodder for the shared claim that
+financial dependence on work was problematic. In other cases, informants did
+not initially harbor strong work disillusionment but developed it after joining the
+community. One community member noted, ‘‘[After finding FIRE] I suddenly
+started to dread going into the office and sitting under those fluorescent
+lights—something that never bothered me before’’ (A–‘‘Why we ditched the
+FIRE movement’’). Another shared, ‘‘If I didn’t know about FIRE, my job would
+be more enjoyable . . . The more that I got immersed, [the more] I was like,
+‘this sucks’’’ (I–49b). These quotes suggest that the community’s anti-work
+rhetoric not only reinforced pre-existing work disillusionment but also stoked it
+among individuals who were not previously aggrieved. It convinced followers
+that changing their relationship with work was necessary and urgent to forgo
+further violation:
+I really hated the idea that somebody else controlled 10 hours of my day to the point
+where I really saw it as a form of indentured servitude or slavery. I just really did not
+like [the idea that] somebody else has that kind of power over me. [I realized that]
+I’ve only got one life to live. I need to make the most of it. (I–51a)
+While the ‘‘slave to a paycheck’’ rhetoric likely seemed overblown or historically
+insensitive to outsiders, its function within FIRE was to problematize the status
+quo and to stoke disillusionment.
+Directed dream building: ‘‘Why for FI.’’ A second group tactic that
+enhanced the appeal of the new work ideal was dream building (Pratt, 2000b).
+Community leaders directed followers to imagine what their lives might look
+like if they no longer needed to work for money, an activity sometimes referred
+to as stating their ‘‘why for FI’’ (see also Barrett & Mendonsa, 2017):
+706 Administrative Science Quarterly 71 (2026)
+
+[[page 16]]
+Today one of the facilitators led a group breakout session called ‘‘Life after FI.’’ . . .
+He asked each participant to share their ‘‘why for FI’’: their motivation for reaching
+FI, which generally involves a career or lifestyle change that a person feels they cannot make until they have greater financial security. The first woman to speak said
+that once she reaches FI and leaves her current job, she wants to use her background in genetics to help police departments solve cold cases. Another woman, a
+pharmacist, recently left her job to pursue a career in standup comedy. A photographer shared her dream of traveling full-time with her husband. A man who works for
+a CPG company shared that he wants to become a full-time community organizer.
+(O–Field notes FIRE Camp M Day 3)
+Facilitators acted like life coaches, pushing followers to be ambitious in their
+aspirations. One speaker at FIRE Camp G said, ‘‘If your dreams aren’t scaring
+the heck out of you, you aren’t dreaming big enough’’ (O–Field notes FIRE
+Camp G Day 3).
+For some informants, participation in FIRE helped them to surface and
+articulate long-standing dreams they already held. One informant at FIRE Camp
+G, for example, noted, ‘‘I always knew I wanted to deliver babies’’ even though
+she worked in the Navy. Her FIRE journey thus became oriented toward reaching FI and becoming a doula. In other cases, however, informants had never
+considered the possibility of not working or being able to switch careers:
+‘‘Before [joining FIRE], there was no concept in my head of a day before 65 or
+70 where you’re not working, where a job isn’t part of your life. I just had never
+even considered it’’ (I–9a). For these informants, dream building offered a
+means of constructing a new vision for themselves from the ground up. One
+informant noted, ‘‘As we learn others’ stories, our circle of what is possible for
+our own lives expands’’ (O–Field notes FIRE Camp G Day 3).
+Dream building promoted aspirational longing: the desire for a future that was
+meaningfully different from the present. While individual work disillusionment
+(stoked by the anti-work rhetoric) provided the emotional push toward the new
+work ideal, aspirational longing supplied the emotional pull.3 Longing was most
+intense among informants who had developed a vision of the future that was
+both specific and distinct from their present. Informants who found the new work
+ideal most compelling, for example, included a sales operations manager who
+dreamed of volunteering with a wildfire rescue nonprofit and an auditor who
+aspired to become a teacher. These possible selves (Markus & Nurius, 1986) had
+been overlooked or dismissed in the past because they did not offer the financial
+stability that informants believed they needed. Releasing themselves from the
+assumption that they would always rely on a paycheck allowed informants to
+imagine new possibilities that deepened their commitment to the new work ideal
+by revealing its potential to improve their lives. Specifically, dream building helped
+informants to construct a vision of a life in which meaningfulness, rather than
+money, would be the central driver behind their life choices.
+3 Followers often distinguished between these two forms of motivation by referring to them as
+‘‘retiring from’’ versus ‘‘retiring to’’ (i.e., escaping work versus running toward a dream). While both
+were motivating, community leaders frequently stressed that the latter was particularly important
+for long-term happiness.
+Sonday 707
+
+[[page 17]]
+Community Tactics to Enhance the Perceived Attainability of the New
+Work Ideal
+Evangelization of a new financial strategy: The ‘‘simple math of early
+retirement.’’ FIRE aimed to enhance not only the appeal of the new work
+ideal but also its perceived attainability. One way it did this was by evangelizing
+a new financial strategy. The aim of evangelizing a new financial strategy was
+to promote material feasibility: the individual perception that a new work ideal
+could be realistically achieved given one’s resources, circumstances, and
+constraints.
+The new financial strategy that was promoted by FIRE centered on personal
+finance and the ‘‘shockingly simple math behind early retirement’’ (FT, Adeney,
+2012). Followers were told to front-load their savings at the beginning of their
+career and to invest in low-cost index funds or exchange-traded funds4 to maximize compound interest: ‘‘As soon as you start saving and investing your
+money, it starts earning money all by itself. Then the earnings on those earnings start earning their own money. It can quickly become a runaway exponential snowball of income’’ (FT–Mr. Money Mustache Blog, Adeney, 2012). Unlike
+mainstream advice that encourages workers to save 15–20 percent of their
+income over a lifetime (Young, 2025), FIRE endorsed a much higher savings
+rate: ‘‘Increase your savings rate ...to20,30,40,50percent.Weknow people
+that are saving 85 percent of their paychecks’’ (A–Barrett & Mendonsa, 2017).
+To achieve this level of savings, followers were instructed to live below their
+means: ‘‘[B]uy only what you can prudently afford . . . avoid debt unless you
+have an assurance that you will be able to repay it promptly, and always have
+something put away for a rainy day’’ (FT–Robin & Dominguez, 2018, p. 172).
+Community leaders emphasized the importance of limiting material desires:
+‘‘To have a good and meaningful life, you need to overcome your insatiability . . .
+learn to want the things you already have, rather than wanting other things’’
+(FT–Adeney, 2011). Followers were encouraged to track ‘‘every cent that comes
+into or goes out of your life’’ (FT–Robin & Dominguez, 2018, p. 70–71) and to
+adhere to a disciplined budget.
+By saving and investing early, followers benefited from a longer period of
+compounding interest, which enabled them to reach FI and retirement sooner:
+‘‘Forget a 40-year work career. If you can save 50 percent of your income, your
+path to FI charts itself in 10 to 15 years’’ (A–Barrett & Mendonsa, 2018). While
+mainstream society viewed working years and financial needs as somewhat
+indeterminate, FIRE posited that they were finite, calculable, and dependent on
+the 4 percent rule. This rule of thumb was based on a seminal study on retirement savings (Bengen, 1994) that found that 4 percent was a safe withdrawal
+rate to avoid outliving one’s investments.5 According to this rule, someone
+who is comfortable living on no more than $80,000 per year in retirement, for
+example, would need to accumulate two million dollars of invested savings.
+The 4 percent rule provided clarity on how much money was enough to live on,
+4 Such as Vanguard’s Total Stock Market exchange-traded fund (VTI)
+5 Some critics have suggested adjustments to the 4 percent rule due to changes in market conditions and longevity. Because of this, some followers of FIRE have advocated a more conservative
+withdrawal rate of 2–3 percent. An appropriate safe withdrawal rate varies depending on factors
+like market performance, life expectancy, inflation, and portfolio mix, but 4 percent is a common
+rule of thumb for financial planners.
+708 Administrative Science Quarterly 71 (2026)
+
+[[page 18]]
+which prevented informants from embarking on an interminable quest for more
+money. It also gave the impression that anyone could reach FI, since it framed
+early retirement as a function of annual spending rather than earnings, which
+was viewed as more controllable: ‘‘You almost get to choose the price of how
+much it costs for your freedom’’ (I–23a). Once an informant reached their ‘‘FI
+number,’’6 they were considered financially independent, and the work optional
+ideal was realized.7
+Crucially, the resonance of this strategy hinged on informants’ identification
+of a relatable exemplar: someone like them (i.e., similar in age, occupation,
+number of kids, lifestyle, risk tolerance, etc.) who had followed the strategy
+and experienced success. Online content and in-person testimonials frequently
+emphasized that anyone—or nearly anyone—could reach FI if they set their
+mind to it. FIRE retreats, for instance, showcased people who had reached FI
+or accomplished notable financial milestones despite challenges. For example,
+at FIRE Camp M, one man described having paid off thousands of dollars in
+student loan debt in just two-and-a-half years. In a webinar on ‘‘Myths about
+FIRE,’’ the hosts asserted that the strategy ‘‘isn’t just for privileged people’’
+and then shared the story of a couple who went bankrupt at age 50 but still
+retired within ten years by following the FIRE strategy.
+Relatable exemplars enhanced perceptions of attainability by convincing
+informants that the new work ideal was materially feasible for someone like
+themselves:
+Generally, it takes hearing somebody’s story that you can envision yourself being in
+[to inspire change]. [People] hear ...astory that they can relate to . . . Then, once
+that clicks, they feel like, ‘‘Oh, this is actually an option.’’ Then they start talking about
+all the changes they’ve made in their [lives.] (I–48a)
+Once informants cultivated a sense of material feasibility toward the new work
+ideal, they began to experiment with lifestyle changes. Informants worked to
+reduce expenses related to transportation, housing, and other costs. For example, they noted, ‘‘Bike commuting was the biggest thing [that we changed] . . .
+We eventually went down to one car’’ (I–15a), ‘‘We moved in with an older
+adult in [our city] through a home share program ...Wedon’tpayanything,
+we just live there, and, in exchange, we provide a sense of security and help
+with [chores]’’ (I–39a), and ‘‘I started making my own laundry detergent and
+face wash’’ (I–26a). They also sought to increase their income through promotions and side hustles. For example, one MonthlyFI member boosted his earnings by reselling warranty-return mattresses out of his garage, while another
+rented out a spare bedroom in his home. All these changes were in service of
+reaching FI.
+6 Calculated savings goal, usually based on the 4 percent rule.
+7 Subgroups formed within the community around different spending/savings targets. Common
+variants include LeanFI, in which people support a relatively low-cost retirement via minimalism and
+aggressive cost reduction; FatFI, in which people strive for a more luxurious retirement with less
+restricted spend; CoastFI, in which people save only until their investments are projected to grow
+sufficiently to fund retirement at a traditional age, allowing them to work jobs in pre-retirement that
+only cover their current expenses; and BaristaFI, which combines partial savings (typically aligned
+with the 4 percent rule) with part-time or lower-wage employment.
+Sonday 709
+
+[[page 19]]
+As informants made changes to their lives, they shared their successes and
+failures with the broader community, which created a feedback loop in which
+individual experimentation informed and refined the group’s financial strategy:
+‘‘You don’t have to go at this alone. That’s the beauty of the FIRE movement . . .
+there are a whole bunch of smart people out there who have already thought
+about the questions that I’m pondering right now . . . [You can] go [to] the group
+and say, ‘Here’s the dilemma I’m in’’’ (I–7a). At MonthlyFI, attendees played a
+game called ‘‘Money Talk,’’ which involved a deck of cards with conversation starters related to FI, including, ‘‘What is a financial tool that is worth the cost?’’ and
+‘‘What is one frugal thing you do every day?’’ Informants discussed their answers
+to these questions in ways that facilitated mutual learning. In a similar spirit, attendees at Midwest Meetup were invited to ‘‘share your biggest financial challenge
+or struggle right now’’:
+For nearly a half hour, the group engaged with [Tess] and [Joe] about their financial
+issue. They have three kids and bought a 4,000 square foot home before learning
+about FIRE. They now feel that their mortgage is getting in the way of reaching financial independence: ‘‘We [want] a duplex [where] we could rent out one side of it and
+have the other side magically fit all 5 of us.’’ Attendees brainstormed other options
+that the couple could explore, since finding a duplex that would fit their whole family
+would be difficult. (O–Field notes from Midwest Meetup)
+These interactions illustrate how FIRE followers actively co-created a new
+financial strategy and offered mutual assistance in ways that enhanced perceptions of material feasibility.
+Cultivation of a shared nonconformist identity: Frugal weirdos. While
+the evangelization of a new financial strategy made the new work ideal seem
+materially attainable, cultivating a shared nonconformist identity made it seem
+socially attainable. Many informants noted that adopting lifestyle changes carried social costs. Deviating from mainstream norms regarding money, work,
+and consumerism prompted ridicule or rejection from community outsiders.
+Not owning a car to save money, for example, triggered judgments of poverty
+or cheapness; early retirement was often seen as lazy. Some informants were
+relatively impervious to these judgments: ‘‘My family jokes about the way I
+dress. [They’ll say]...‘youlooklikeahobo,’butIdon’tcare’’(I–52a). Other
+informants were highly sensitive:
+[T]he investing side of the whole thing isn’t challenging, [but] dealing with the emotional, and mental, and societal pressure was extremely challenging . . . Having
+grown up poor, I was very sensitive to people thinking I was poor ...Itwasareally
+easy trigger for me. But we weren’t high income earners ...sowereally had to
+choose: Either I’m going to grow wealth, or I’m going to look wealthy, but I can’t do
+both. That was hard. Like, when coworkers make fun of your car, [or] make fun of
+the fact that you always pack your lunch, or that you go camping for vacation. Not
+having the praise, and approval from your peers, even though we felt good about our
+choices. We didn’t mind eating lunch from home. Neither of us are fast food people,
+so it shouldn’t have felt like a sacrifice for us, except that a lot of people looked
+down on it and pointed it out to us. (I–20a)
+710 Administrative Science Quarterly 71 (2026)
+
+[[page 20]]
+Lifestyle deviations thus carried interpersonal costs that could make the new
+work ideal feel socially unattainable even when it was materially feasible.
+The perceived social cost of the new work ideal involved two forms of risk.
+The first was relational. Several informants described strained relationships
+with friends and family while pursuing FI, especially if they belonged to circles
+in which socializing centered on spending. One informant, for example, became
+estranged from her friend group as she embraced a more frugal lifestyle: ‘‘[Our
+friends] liked stuff. They liked to socialize. Instead of being at home and making
+food . . . they’d order pizza or go get bubble tea . . . They stopped inviting [me
+and my husband] to outings because we just never went, or we were the
+cheapest people at the table’’ (I–16a). Another informant noted that lifestyle
+changes had strained his marriage: ‘‘My wife grew up in a family where they
+took fancy trips every year . . . We’ve had blowups [over money] . . . [She] has
+said, ‘If this is the way we’re going to live to get to FI, I don’t want it. You go
+your way, [and] I’ll go my way’’’ (I–33a).
+A second aspect of social cost was reputational risk, which involved concerns about status loss. This risk was most acute for informants who were high
+earners embedded in elite or upwardly mobile social circles in which occupational prestige, deep investment in work, and conspicuous consumption were
+the norm (e.g., doctors, lawyers, etc.). Their high salary enhanced their ability to
+reach FI from a material standpoint, yet their esteemed positions bound them
+to stronger social expectations related to lifestyle standards:
+I definitely feel jealous of [our friends who are also doctors] that they can leave off
+the boat anytime . . . I think of what it means to be a wife of a doctor, [and I feel] like
+I’m supposed to be having these things. That’s how people think of you. [They think,]
+‘‘Wow,youmakeatonofmoney.’’...Evenmydad, he’ll still say to me, ‘‘Why
+aren’t you guys living it?’’ (I–55a)
+It was also less acceptable for these informants to leave work, which drove
+some of them to engage in ‘‘stealth followership’’: concealing their pursuit of
+FI, adopting only inconspicuous lifestyle changes, and hiding their early retirement. One informant, for example, retired early from her role as the vice president of a mortgage company. She noted, ‘‘I didn’t use the ‘retired’ word ...[I
+just said] I was taking time off, I was taking a sabbatical . . . I didn’t say that I
+was leaving my job or that I was retired because I felt like people [wouldn’t]
+understand it’’ (I–42a).
+These two risks show that those who were best positioned to enact FI
+materially were often in the worst position to enact it socially. To mitigate
+the social cost of enacting the new work ideal, FIRE constructed a shared
+nonconformist identity—sometimes described as being a ‘‘frugal weirdo’’—
+emphasizing the idea that followers could embrace being different, together.
+FIRE cultivated this identity by redefining traits and behaviors that might
+be ridiculed by mainstream society as valid and admirable. At a screening
+of the documentary Playing with FIRE, for example, facilitators organized an
+icebreaker in which frugality was applauded:
+The facilitator said, ‘‘I want anyone who has a car with over 100,000 miles on it to put
+your hand in the air.’’ Many hands went up. He started to increase the mileage by
+50,000-mile increments (‘‘Keep your hand in the air if your car has at least 150,000
+Sonday 711
+
+[[page 21]]
+miles,’’ etc.). Eventually only one hand was left in the air. He asked the man how
+many miles were on his car. The man proudly proclaimed that there were about
+270,000 miles on his car, and the audience gave him a long round of applause.
+(O–Field Notes, Playing with FIRE)
+What might be seen as shameful elsewhere—driving a very old car—was
+instead celebrated as worthy of praise. Organizers at the same event distributed stickers that read ‘‘Frugal Friends Unite!’’ which attendees proudly displayed on their jackets and bags. These efforts made the new work ideal seem
+more attainable by offering a sense of belonging even as informants engaged
+in stigmatized, counter-normative behavior: ‘‘[FIRE gives me] a sense of belonging to something—knowing that there are others out there that care about this
+and it’s okay to not feel a part of the mainstream culture’’ (I–36a).
+Personalized Enactment of a New Work Ideal
+Although FIRE sought to inspire sweeping life changes in its followers (see
+Table 4 for further evidence), not everyone enacted the work optional ideal in
+the same way. Some informants drastically altered their work lives (a pattern I
+refer to as ‘‘radical recalibration’’), while others made only nominal changes (a
+pattern I refer to as ‘‘marginal modification’’), and many fell between these two
+extremes. This variation reflected informants’ subjective assessment of how
+appealing and attainable the new work ideal felt in their own lives. To illustrate
+this subjectivity, I present the stories of three informants—similar in age, gender, and income—whose enactments of the work optional ideal varied significantly according to their unique understanding of its relevance to their lives.
+When perceived appeal and attainability are high: Radical
+recalibration. Owen (I–2) is in his late 40s and married with four adult children. He spent most of his career as a market researcher. He was highly
+skilled, respected, and well compensated, yet his account of work was marked
+by a strong sense of violation. In his first interview, he noted, ‘‘My wife and I
+joke that I have PTSD from work. I don’t, but it’s this idea [that], in some
+respects, it was a traumatic experience.’’ He hated the politics and competition
+at work as well as ‘‘the constant underlying stress that comes with management responsibility.’’ He likened work to a ‘‘prison camp.’’
+A turning point came when a close friend died of cancer: ‘‘His wife was left
+destitute.[Itwas]terriblysad.Fromthatmomenton...Iadmittedtomyself
+[that] I am a financial ignoramus and I’ve got to educate myself.’’ Owen began
+reading books and listening to podcasts on personal finance to help secure his
+family’s financial future. Eventually, his interest in personal finance led him to
+FIRE. The new work ideal held immediate appeal: ‘‘I remember listening to the
+ChooseFIpodcast...theytalkedabout how money is about buying freedom.
+My head exploded ...[Itwas]justlike,wow.Thatisthemostrevolutionary
+thing I think I’ve ever heard.’’
+FIRE offered catharsis and further stoked Owen’s pre-existing disillusionment with work; he mirrored the community’s anti-work rhetoric when describing what the work optional ideal meant to him: ‘‘It means the freedom to do
+what I want with the time that I have and that I’m not a slave to having to work
+for a paycheck. I can work if I want to [but] I don’t have to . . . This idea [that]
+712 Administrative Science Quarterly 71 (2026)
+
+[[page 22]]
+Table 4. Group Sensegiving and Sensebreaking Tactics
+Cultivation of an antiwork rhetoric—‘‘Slave
+to a paycheck’’
+‘‘The need for money is forcing us to set alarm clocks and drive to other cities every morning,
+give up on the chance of raising our own kids, and sign up for terms of voluntary slavery
+that can extend 45 years or longer.’’ (FT–Adeney, 2012, ‘‘Is it Convenient? Would I Enjoy it?
+Wrong Question.’’)
+‘‘Think about it. How many people have you seen who are more alive at the end of the
+workday than they were at the beginning? Do we come home from our ‘making a living’
+activity with more life? . . . For many of us, isn’t the truth of it closer to ‘making a dying’?
+Aren’t we killing ourselves—our health, our relationships, our sense of joy and wonder—for
+our jobs? We are sacrificing our lives for money, but it’s happening so slowly that we barely
+notice.’’ (FT–Robin & Dominguez, 2018, p. 5)
+Directed dream
+building—‘‘Why for FI’’
+[Trent] gives a talk entitled, ‘‘What’s your why, and what are your values?’’ He encourages
+the audience to think about why they want to reach FI, rather than only paying attention to
+the finances: ‘‘What if we start with WHY instead of the 4% rule?’’ He says, ‘‘Ask yourself:
+what does your life look like post FI? What’s different about today than your post-FI life?
+Why?’’ (O–FIRE Camp G, Day 3)
+[Katherine] asks the group, ‘‘What are you all planning to do when you retire?’’ She notes, ‘‘I
+know a lot of people who put a lot of thought into the how of financial independence, but
+I’m curious to hear what people plan on doing with their time after retirement.’’...[Beth]
+then interjects, ‘‘FIRE can look different for everyone. Maybe some people want their kids
+in the picture when they retire early, others are fine with waiting. We all get to decide our
+own path.’’ [Danielle] said, ‘‘I would do 3 things: travel, woodworking, yoga and . . . oops,
+4! Reading!’’ . . . [Katherine] emphasized to the group, ‘‘I just think it’s so important to think
+about what you are going to do after you retire.’’ [Beth] agreed with her and said, ‘‘Yes, I
+totally agree with this . . . You need to have a plan for what to do with your time, and a lot
+of other FIRE people have blogged about how important this is.’’ (O–Midwest Meetup)
+Evangelization of a new
+financial strategy—
+‘‘The simple math of
+early retirement’’
+[Josh] and [Alex], hosts of a FIRE podcast, co-present a talk titled ‘‘What We’ve Learned
+from 75+ episodes of hosting [FIRE podcast].’’ One of the lessons they highlight is
+‘‘Adversity is fuel.’’ They bring up the stories of several people who reached FI despite
+difficult obstacles, including the stories of [Winston Pearce], whose father was murdered at
+age 4 and his mom had substance abuse issues. He started working at the post office and
+investing in real estate rentals. He reached FI at age 27. They bring up [Hannah Martin], who
+divorced at 27, struggled with addiction until 36, and had 6 figures of debt. She took control
+of her finances, booked an overseas mission trip, and now helps other women take control
+of their finances. They then bring up [the story of a man] who was denied U.S. citizenship
+and wasn’t legally allowed to work, so he sold study guides to make money while he went
+to school. He was [granted legal residence through] the DREAM program, and now owns
+more than 20+ rental properties. (O–FIRE Camp G Day 3)
+Before lunch we returned to the meeting area upstairs in the retreat center, and a woman
+who writes anonymously for [a FIRE blog] presented her FIRE story. She once had $45,000
+in student loans and paid it off in only 14 months. She saved for a down payment of the
+same amount in the same amount of time, and then she ‘‘bought an ugly house’’ and fixed
+it up in 14 months. She is now about halfway to financial independence. (O–FIRE Camp M
+Day 2)
+Construction of a shared
+nonconformist
+identity—‘‘frugal
+weirdos’’
+(During a round of MoneyTalk Card game), [Peter] selected a card. His question was, ‘‘What
+is one frugal thing you do every day?’’ He turned to the group and said, ‘‘I almost never
+spend money, so I guess everything I do is frugal.’’ ...Hetold the group that he only buys
+clothing on clearance or at thrift shops. He said he finally broke down and bought a
+Patagonia fleece for himself, which he always wanted, because he hadn’t bought a jacket in
+10 years. Someone in the room asked, ‘‘New?’’ and he said, ‘‘Yeah!’’ and someone said (as
+a joke), ‘‘Get outta here!’’ The room erupted in laughter. (O–MonthlyFI Meet-up, April 2019
+field notes)
+‘‘You’re selling hours of your life for money. And it introduces the question: Is the trade
+worth my time? I’m trading a portion of my life for these things—this coffee, this dress,
+etc. Once you get that [you see that] frugality isn’t something imposed on you, it’s not
+deprivation, it’s something you get from being smart.’’ (O–Speaker at FIRE Camp P, Day 1)
+Sonday 713
+
+[[page 23]]
+I’m buying my freedom is very, very motivating for me.’’ FIRE also helped
+Owen surface new dreams for himself that would not be possible without FI;
+he and his wife developed plans to serve as overseas missionaries. This dream
+was both specific and divergent from his life as a market researcher, and it elicited strong aspirational longing: ‘‘It [was] psychologically so fulfilling to think
+about escaping from work.’’
+FIRE also successfully convinced Owen that the new work ideal was highly
+attainable. He developed a strong sense of material feasibility toward FI after
+finding a relatable exemplar: ‘‘I liked the White Coat Investor podcast, which is
+done by a doctor. [Like him], I had a high income.’’ He concluded that, ‘‘If you
+have a college degree, I think you have a good chance of [reaching FI] if you
+start early enough and are focused.’’ Owen’s confidence in the material feasibility of FI motivated him to make lifestyle changes. He became particularly
+savvy at investing: ‘‘I saved a lot of money [and] put in place investments . . . I
+did everything I could to educate myself so [that] I could [reach FI].’’ Although
+his high salary enabled him to continue to spend lavishly in many areas of life,
+he cut back on some discretionary spending: ‘‘We’ve driven the same car for
+10 years.’’ Owen also perceived low social cost in pursuing the work optional
+ideal; his wife was largely supportive: ‘‘My wife has always been more frugal
+than me . . . she was on board.’’ Moreover, he was not attached to his work
+identity—‘‘I’ve always felt like my life is bigger than my work’’—nor keen on
+impressing his peers—‘‘I was always a pretty private person at work. I never
+had a massive social investment in my work colleagues.’’
+Because the new work ideal seemed both highly appealing and highly attainable, Owen’s enactment of it involved a dramatic transformation of working
+life: a pattern I refer to as radical recalibration. He remained in market research
+for several years, saving aggressively, but then retired in his late forties. At the
+time of his second interview, he was already stationed overseas as an unpaid
+religious missionary. Like his prior job, the work was demanding and sometimes stressful, but its content, structure, and meaning were fundamentally
+different:
+It can be stressful in times of emergency. We had an appendectomy that needed to
+be done [the other day] at the local hospital with one of the missionaries, and that
+wasreallyscary...So,yes,there’sstress...butit’sveryrewarding and no, it’s not
+the same type of stress [as before], because when you really love what you do, you
+can take it. And I certainly love doing this a lot more than I had loved my [last] job.
+Owen noted that his underlying motivation for work had changed:
+[Before], my loyalty was to the paycheck. Just to be really Machiavellian about it. I
+enjoyed my colleagues, but if there wasn’t a paycheck, I wouldn’t be going there.
+My job was a means to an end, which was FI ...Butthedifferenceherenowismy
+motivation is completely different. It’s not about money, it’s about the love of the
+service that we’re giving and the love of the people here, and so it’s just nice to be
+giving and not taking. I guess that’s the big difference, right? When you’re in an
+employment contract, it’s about, ‘‘What am I getting out of this? How can I get paid
+more?’’ And now it’s more about ‘‘What can I give? Can I give more—more than I’m
+even giving to it at the moment?’’
+714 Administrative Science Quarterly 71 (2026)
+
+[[page 24]]
+Owen’s enactment pattern exemplifies the radical recalibration of working life
+that is possible when ideological communities are particularly successful at persuading followers to believe in both the appeal and the attainability of a new
+work ideal. After his exposure to FIRE, Owen drastically renegotiated his relationship with work. He not only changed his work orientation, shifting from a
+job to a calling, but also restructured his entire career trajectory.
+When perceived appeal and attainability are low: Marginal
+modification. Richard (I–31) is single and in his early 50s, with no children. He
+has worked in the biomedical field for several years and was introduced to
+FIRE by a friend. He immediately understood its conceptual value: ‘‘It gives you
+freedom. Which means you don’t have to work for your living. Which means
+you can leave a job you don’t like, for example.’’ Yet, in practice, he loved his
+work: ‘‘It gives me purpose and meaning, and a reason to get up in the morning . . . and a way to contribute to society.’’ This deep appreciation of work
+inoculated him against the community’s anti-work rhetoric. He rejected the idea
+that he was a ‘‘slave to a paycheck’’: ‘‘I think [people] discount the value and
+the meaning that work can provide ...Ilikeworking...So,Iwanttochange
+[the community’s name] to Financial Independence Retire Never—FIRN.’’ His
+stance demonstrates the limits of collective persuasion; although FIRE successfully stoked work disillusionment among informants with negative, ambivalent, or even mildly pleasing views of work, it had far less sway over those, like
+Richard, who found their work deeply meaningful. Richard’s love of work also
+curbed the effectiveness of dream building. Despite hearing a range of testimonials from other community members who had left their jobs for greener pastures, he noted, ‘‘I don’t even know what else I would do all day [if I retired
+early]. Maybe I would figure out what [else] to do, but I like working.’’ Because
+he found work so fulfilling, Richard had difficulty imagining something better
+that might take its place. Taken together, FIRE failed to instill either disillusionment toward work or aspirational longing, which limited the appeal of the new
+work ideal, even prompting Richard to amend it (to FIRN) and to discard early
+retirement as a goal.
+In addition to its low appeal, Richard also viewed the work optional ideal as
+somewhat unattainable, not because he lacked financial resources (like Owen,
+he was a high earner) but because he questioned whether FI was truly achievable for anyone other than the ultra-wealthy:
+We live in a highly volatile world. I don’t think my current level of net worth puts me
+in a position where I don’t have to worry about anything financially . . . [Maybe] if
+somebody has $10 million dollars, then they don’t have to worry about finances anymore, but below that [amount], I feel like [it’s a mistake for people to] think they don’t
+have to worry about finances, or [that] they’re independent. At the end of the day,
+what does independence mean? I mean, if the markets go down or there’s [bad]
+inflation, if the dollar collapses, they’re not insulated from that.
+Richard’s skepticism toward community estimations of risk impeded him from
+developing a strong sense of material feasibility toward FI. In particular, he was
+not convinced that the 4 percent rule was a reliable benchmark for financial
+independence; he had ongoing concerns about looming existential threats
+(financial and ecological) that were fundamentally beyond the level of protection
+Sonday 715
+
+[[page 25]]
+that a few million dollars could provide. As such, he viewed FI as an elusive
+goal.
+Despite his skepticism toward the material feasibility of FI, the community
+successfully persuaded Richard to embrace a ‘‘frugal weirdo’’ identity and significantly curb his spending: ‘‘I follow [a famous FIRE blogger], and he’s so frugal. I really think that consumerism is just out of control . . . It’s just not
+sustainable. It’s just what a lot of people think is normal. It’s just not good.’’
+Over time, he came to view frugality as a kind of ethical commitment and
+made significant lifestyle changes to increase his savings rate; he sold his car,
+saved 70 percent of his income, biked everywhere, and avoided restaurants.
+However, he made those changes with the understanding that they would provide greater financial resilience, not financial independence:
+Some people in the FIRE movement have come up with the term financial resilience.
+It’s probably a better description [of what is achievable]. Again, I do believe that the
+[ultra] rich don’t have to worry about anything, like whatever happens. I’m not at that
+level and probably never [will be], but I don’t depend on the monthly paycheck either.
+Would you call that financial independence? No, probably not.
+Notably, Richard’s embrace of frugality offers strong evidence of community
+influence. He shared that, growing up, ‘‘We had cars. The house was huge.
+Seven TVs. Things like that. So, we did not [live] frugally, my family.’’ FIRE
+helped to undo this prior socialization toward materialism. Thus, while other elements of the community’s persuasive repertoire—the anti-work rhetoric, dream
+building, and the promise of an early retirement—left Richard unconvinced, the
+‘‘frugal weirdo’’ social identity was deeply persuasive and kept him engaged:
+‘‘I’ve really gotten a lot out of being part of the community. While I don’t subscribe to a major part of it . . . I still feel like I will continue to be friends with
+people in the movement and continue to share a lot of values.’’
+Richard’s case illustrates what happens when community tactics are less
+persuasive. He expressed no interest in early retirement, asserting in one interview that ‘‘I want to work until I’m 80.’’ His enactment thus reflects a pattern I
+refer to as marginal modification: Only nominal changes were made to the content, structure, centrality, and meaning of work, shaped by relatively weak perceptions of the appeal and attainability of the new work ideal.
+When perceived appeal and attainability are middling or mixed:
+Tempered enactment. Between the extremes of radical recalibration and
+marginal modification were informants who held middling or mixed perceptions
+of the appeal and attainability of the work optional ideal. These informants displayed a tempered enactment. Jason (I–32) illustrates this pattern. Jason is a
+physician in his mid-40s who is married with two children. Unlike Owen, Jason
+did not view his work as deeply violating, nor did he describe himself as
+trapped or exploited. Instead, he spoke of his career with appreciation and
+pride: ‘‘I don’t regret what I did. [Being a physician] was an amazing profession
+that allowed me to do something important every day of my life ...Iwasthere
+for deaths, I got to see humanity so up close and personal . . . I can never
+regret that.’’ At the same time, Jason felt constrained by the demands of his
+work; long hours practicing medicine left little room for a long-standing creative
+side: ‘‘There was an expressive side to myself that kept on pushing itself to
+716 Administrative Science Quarterly 71 (2026)
+
+[[page 26]]
+come to fruition . . . When I was a new attending, I started an art business . . .
+Throughout my career I’ve written poetry and short stories, and so I knew that
+there was this creative side that wasn’t being met by being a doctor.’’ After
+Jason learned about FIRE, dream-building practices prompted his aspirational
+longing for a future in which creative pursuits took precedence over professional status: ‘‘The one thing that changed [the most] after I learned about
+[FIRE] is [that] I came to the conclusion that being a doctor was probably more
+secondary to this other [creative] stuff, whereas [before] I had always thought
+that other stuff was secondary to being a physician.’’ As Jason was caught
+between an appreciation for his work as a doctor and the allure of more time
+for creative pursuits, the new work ideal held middling appeal to him.
+Jason also had middling perceptions of the attainability of the new work
+ideal. His sense of material feasibility was high; he first learned of FIRE through
+a personal finance book written by a fellow physician, an easily relatable exemplar, and quickly realized that he had effortlessly and unknowingly reached FI: ‘‘I
+had probably been financially independent for years before [finding FIRE]. I just
+didn’t have the vocabulary and the math and the calculators to truly understand
+it.’’ However, Jason perceived more social cost in adopting the new work ideal
+than either Owen or Richard did. His father had been a physician, and he felt
+significant pressure to carry on a family legacy by continuing to practice medicine. In addition, most people in his social world held a much higher standard
+for what constituted sufficient reserves to slow down or retire: ‘‘People in my
+life [had said,] ‘When you have $10 million in the bank, [then] you can slow
+down.’’’ Expectations to keep working, accumulate wealth, and center his identity around his work as a doctor were thus particularly strong. As a result, the
+thought of potentially leaving his job felt destabilizing rather than freeing:
+If you take someone like me, who’s so identified with being a doctor [and] then al

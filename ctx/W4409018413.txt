@@ -1,0 +1,1370 @@
+[[page 1]]
+Human Resource Management, 2025; 64:1161–1178
+https://doi.org/10.1002/hrm.22303
+1161
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+Exploring Cultural Differences in AI- Based Interviews: 
+Innovativeness and Justice Perceptions Among Job 
+Applicants in the United States and South Korea
+Jiyoung Park1 | Yeseul Jung2
+1Department of Psychology, Duksung Women's University, Seoul, South Korea | 2Department of Psychology and Psychotherapy, Dankook University, 
+Cheonan, South Korea
+Correspondence: Yeseul Jung (ysjung@dankook.ac.kr)
+Received: 6 March 2025 | Revised: 8 March 2025 | Accepted: 19 March 2025
+Funding: The authors received no specific funding for this work.
+Keywords: AI- based interview | America | artificial intelligence | cross- cultural study | job applicant | South Korea
+ABSTRACT
+Artificial intelligence (AI) technology is rapidly integrated into the recruiting process across cultures. However, the extent to 
+which job applicants' responses to AI- based recruitment vary across cultures remains unexplored. To address this gap, we con -
+ducted a cross- cultural examination on job applicants' perceptions of justice and innovativeness of AI- based interviews, focusing 
+on American and South Korean cultures. Using scenario experiments, we found that Americans generally perceived AI- based 
+interviews as less fair than human- based interviews regarding job relatedness, chance to perform, and two- way communication. 
+In contrast, Koreans showed little difference in justice perceptions between AI- based and human- based interviews, and they 
+even perceived AI- based interviews as fairer in certain justice dimensions, such as the chance to perform. Both American and 
+Korean participants regarded AI- based interviews as more innovative than human- based interviews. Additionally, we found that 
+Americans' lower perceptions of justice, such as job relatedness and two- way communication, accounted for the negative impact 
+of AI- based interviews on organizational attractiveness. However, Koreans' higher perceptions of the chance to perform and 
+innovativeness led to higher organizational attractiveness in AI- based interviews compared to that in human- based interviews. 
+Our findings underscore the pivotal role of culture in understanding job applicants' responses toward AI- based interviews. Based 
+on these findings, we discuss implications, limitations, and future suggestions.
+Many organizations are rapidly incorporating artificial in -
+telligence (AI) technology into their recruiting and selection 
+processes across cultures (Hausknecht et  al.  2004; McCarthy 
+et al. 2017). AI technology has been widely utilized for tasks like 
+screening resumes, analyzing accomplishment records, and in -
+terviewing job applicants (Campion et al.  2018). This adoption 
+enables organizations to gather and analyze a wider range of 
+information about job applicants, including personality factors 
+(Hickman et al. 2022), nonverbal behaviors (Monaro et al. 2022), 
+and work history (Sajjadiani et  al.  2019). Additionally, AI- 
+based recruitment has been found to be efficient, improving 
+time- to- hire rates and reducing administrative costs such as 
+travel expenses (Lukacik et al. 2022). Due to its cost- effectiveness 
+and broad applicability, organizations around the world are in -
+creasingly adopting AI- based recruitment methods.
+Despite the global trend in AI- based recruitment, the generalizability of job applicants' reactions in this field remains un -
+explored. Culture influences job applicants' attitudes toward 
+technology and selection methods (Fell et  al.  2016; Hoang 
+et  al.  2012; Steiner and Gilliland  2001), as individuals con -
+form to cultural norms and values. These cultural norms and 
+This is an open access article under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs License, which permits use and distribution in any medium, provided the original 
+work is properly cited, the use is non-commercial and no modifications or adaptations are made.
+© 2025 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 2]]
+1162 Human Resource Management, 2025
+values shape perceptions, emotional reactions, and interpre -
+tations of technology adoption (Leidner and Kayworth  2006; 
+Yam et  al.  2023). Most research on job applicants' attitudes 
+toward AI- based recruitment has been conducted in Western 
+countries such as the US and Germany (Acikgoz et al.  2020; 
+Bedemariam and Wessel  2023; Folger et  al.  2022; Köchling 
+et al. 2023). These studies reveal that job applicants perceive 
+AI as unfair, and this negative perception often extends to 
+the hiring organization (Acikgoz et  al.  2020; Bedemariam 
+and Wessel  2023; Folger et  al.  2022; Köchling et  al.  2023). 
+However, the cross- cultural variance or invariance of these 
+findings has yet to be examined.
+Recent studies on AI and autonomous agents have highlighted 
+cultural differences in attitudes toward AI (Awad et al. 2018; Folk 
+et al. 2023; Mantello et al. 2023). In particular, individuals tend to 
+respond more negatively to AI in interview stages than in other 
+selection stages, such as screening, and diverse types of justice 
+perceptions are found to explain individuals' attitudes toward 
+AI- based interviews (Acikgoz et  al.  2020; Folger et  al.  2022). 
+Justice perceptions of AI- based interviews can be culturally in -
+fluenced, as culture shapes individuals' perceptions of new technology and subjective norms (Leidner and Kayworth 2006; Yam 
+et  al.  2023). For example, culture affects one's sense of self in 
+relation to others (Triandis and Gelfand 1998) and the desire for 
+personal control (Yamaguchi et al.  2005). In a cultural context 
+where personal control is less valued and social interaction with 
+interviewers is less emphasized, job applicants may not perceive 
+AI- based interviews as unjust. Studies have found that cultural 
+differences exist in social interaction with AI (Folk et al.  2023) 
+and job applicants' preferences for interviews and justice per -
+ceptions related to interviews (Alley and Cortina  2023; Hoang 
+et al. 2012). Despite the significant role of culture in understanding job applicants' attitudes toward AI- based interviews, cross- 
+cultural examinations of these interviews are limited. This 
+research addresses this gap.
+The primary goal of this study is to explore the influence of cultures on attitudes toward AI- based interviews. By contrasting 
+potential job applicants in American and South Korean cultures, 
+we aim to compare their reactions to AI- based interviews versus 
+human- based interviews. The second goal is to investigate the 
+underlying mechanisms shaping job applicants' responses to AI- 
+based interviews across the two cultures. Drawing upon justice 
+heuristic theory (Lind  2001) and signaling theory (Bangerter 
+et  al.  2012), we examined various dimensions of justice per -
+ceptions and innovativeness perceptions and investigated the 
+process in which AI- based interviews (versus face- to- face interviews) affected organizational attractiveness in both cultures. 
+Comparing specific mechanisms would clarify why cultural 
+differences and similarities occur. Our findings enhance the 
+understanding of a cross- cultural perspective on AI- based interviews, providing practical implications for multinational orga -
+nizations in designing, implementing, and marketing AI- based 
+interviews across cultures.
+1 | Theoretical Background
+AI is defined as a system's ability to interpret data, learn from 
+it, and achieve goals based on adaptive learning (Kaplan and 
+Haenlein 2019), and AI- based recruitment refers to using AI to 
+assist organizations in the recruitment and selection procedure 
+(Hunkenschroer and Luetge  2022). In examining the effects of 
+technology, researchers have suggested identifying the specific 
+design features of a technology rather than conceptualizing it as 
+monolithic (Landers and Marin  2021). Given that AI- based recruitment can take various forms and can be categorized by de -
+signs and recruitment stages (Hunkenschroer and Luetge  2022; 
+Kaplan and Haenlein 2019; Landers and Marin 2021), this study 
+focuses on AI- based interviews, in which AI technology is 
+used to interview applicants and evaluate their responses. We 
+compared AI- based interviews with human- based interviews, 
+where a human manager progresses the recruitment process, a 
+supervisor undertakes face- to- face interviews, and the ultimate 
+decision- making authority lies with humans.
+The adoption of AI- based interviews as a novel selection method 
+is recognized as a crucial signal to job applicants, impacting their 
+attitudes toward the hiring organization (Acikgoz et  al.  2020; 
+Folger et  al.  2022). In the recruitment and selection process, 
+applicants gather various information and attribute symbolic 
+meanings. Signaling theory (Bangerter et al. 2012) suggests that 
+information from sources such as websites, recruiters, and organizational corporate social responsibility activities sends signals 
+to applicants, shaping their attitudes toward the organization. 
+The characteristics of the selection tools used in the recruitment 
+and selection process serve as significant signals that attribute 
+symbolic meanings and influence organizational attractiveness 
+(Lievens and Highhouse 2003).
+The interpretation of AI- based interviews is influenced by various 
+economic and cultural factors. High economic and educational 
+levels tend to positively shape attitudes toward AI technology 
+through familiarity and efficacy beliefs in using new technology 
+(Awad et  al.  2018; Vu and Lim  2022). Economically, both the 
+US and South Korea are highly industrialized and innovative, as 
+evidenced by their GDP per capita (The World Bank  2023) and 
+Global Innovation Index rankings (Dutta et al.  2023). However, 
+substantial cultural differences exist between the two countries, 
+which provide a useful context for examining how culture af -
+fects attitudes toward AI- based interviews.
+In terms of Hofstede's  ( 2011) cultural values, South Korea 
+is characterized by a high degree of collectivism, uncer -
+tainty avoidance, and power distance compared to the US. 
+Additionally, South Korea scores moderately low in mascu -
+linity1, whereas the US scores moderately high. These cul -
+tural differences influence perspectives on self, others, and 
+society, causing differences in attitudes toward autonomous 
+agents and AI (Awad et al.  2018; Yam et al.  2023) and justice 
+perceptions in selection methods (Steiner and Gilliland 2001). 
+For instance, East Asians tend to tolerate contradictory ideas 
+more (Spencer- Rodgers et al.  2009) and perceive AI as more 
+human- like than Americans (Folk et al.  2023). They are also 
+more likely to adhere to social norms, fostering positive atti -
+tudes toward new technology (Leidner and Kayworth  2006) 
+when it becomes prevalent. Cultural values also affect justice 
+perceptions. A meta- analytic study (Shao et  al.  2013) found 
+that cultural dimensions such as individualism–collectiv -
+ism, power distance, uncertainty avoidance, and motivation 
+toward achievement and success moderated the effects of 
+
+[[page 3]]
+1163
+organizational justice on job outcomes. The differences be -
+tween the US and South Korea, rooted in these cultural val -
+ues, likely contribute to attitudes toward AI- based interviews. 
+Specifically, we expect that differences between the two cul -
+tures will impact two types of perceptions toward AI- based 
+interviews—perceived justice and perceived innovativeness of 
+a selection process—and organizational attractiveness.
+1.1 | Culture and Procedural Justice Perception 
+of AI- Based Interviews
+Procedural justice perception refers to the justice perception in 
+the methods used for organizational decision- making (Folger 
+and Greenberg  1985). This perception has been found to pre -
+cede organizational attractiveness and various outcomes, such 
+as the intention to recommend an organization and job perfor -
+mance after being hired (Bauer et al. 1998; Chapman et al. 2003; 
+Hausknecht et al. 2004). While individuals consider diverse in -
+formation when forming their justice perceptions, they develop 
+a general level of justice perception and use fairness judgments 
+to determine the trustworthiness of other parties or social in -
+volvement (Lind  2001). Novel and accessible information has a 
+primacy effect on the formation of fairness heuristic judgments 
+(Lind 2001). Given the relatively novel and controversial nature 
+of AI- based interviews (Hunkenschroer and Luetge  2022), it is 
+recognized as a critical factor that impacts job applicants' justice 
+perceptions (Acikgoz et al. 2020; Folger et al. 2022).
+Procedural justice perception encompasses various dimen -
+sions (Bauer et  al.  2001). Existing research has indicated that 
+job applicants perceive AI- based interviews as less fair than 
+face- to- face interviews (Acikgoz et al.  2020; Folger et al.  2022), 
+aligning with the theory that recruitment processes that lack 
+human interaction and restrict information lead to negative 
+fairness evaluations (Chapman et  al.  2003). However, some 
+studies have suggested that certain justice dimensions, such as 
+consistency, yield different results. The ability of AI technology 
+to administer the selection process more consistently than hu -
+mans may result in divergent perceptions among job applicants 
+in such dimensions (Acikgoz et  al.  2020). Based on prior re -
+search demonstrating significant differences between AI- based 
+and face- to- face interviews (Acikgoz et al.  2020) and showing 
+cross- cultural differences in job applicants' justice perceptions 
+(Steiner and Gilliland 2001), we focused on four types of justice 
+dimensions: job relatedness—predictive (hereafter referred to as 
+job relatedness), chance to perform, consistency, and two- way 
+communication.
+Job relatedness refers to the degree to which a test measures content that is relevant to a job situation (Bauer et al.  2001). When 
+a selection procedure is based on appropriate information, it is 
+rated high on the job relatedness dimension and face validity 
+(Gilliland 1993). Job relatedness perception is higher when the 
+selection method closely represents a job with higher fidelity. 
+Interviews without human interaction serve as a heuristic fair -
+ness perception; thus, AI- based interviews are viewed as less 
+job- related than human- based ones (Acikgoz et al.  2020). This 
+is because job applicants believe that human recruiters better 
+understand and assess job applicants' job relevant information 
+(Acikgoz et al. 2020).
+We hypothesize that the negative effects of AI- based inter -
+views on job relatedness are less pronounced among Koreans 
+than among Americans. Trust in the interviewer's expertise and 
+competence would enhance this fairness perception. Americans 
+exhibit lower confidence and trust in algorithmic decisions and 
+knowledge compared to humans (Dietvorst et al. 2015). In particular, their discomfort is higher when robots perform emotional 
+tasks rather than cognitive tasks (Waytz and Norton  2014). A 
+meta- analytic study of job interviews found that the most fre -
+quently rated constructs during employment interviews were 
+psychosocial constructs such as personality traits and social 
+skills (Huffcutt et  al.  2001). Americans would perceive that 
+AI lacks the capability to conduct job interviews and evaluate 
+these psychosocial constructs, resulting in lower job relatedness 
+in AI- based interviews. However, Koreans tend to show more 
+trust in AI and AI- generated decisions in professional domains 
+and believe in its expertise. For instance, Korean job applicants 
+have even reported more confidence and trust in AI recruiters' 
+decisions than in those of human recruiters (Min et  al.  2018), 
+and their trust in humanoid AI doctors surpasses that of human 
+doctors (Kim and Kim 2022). These tendencies would lead them 
+to positively evaluate AI capabilities in generating appropriate 
+interview questions and managing the interview processes, re -
+sulting in a less negative perception of job relatedness. Thus, 
+we expect that the difference in perceived job relatedness be -
+tween AI and human interviews will be more pronounced for 
+Americans than for Koreans.
+Hypothesis 1a. The negative effect of AI- based interviews 
+(versus human- based interviews) on job relatedness is stronger 
+among Americans than South Koreans.
+Chance to perform is defined as job applicants who perceive 
+that they have adequate opportunities to demonstrate their 
+knowledge, skills, and abilities (Bauer et al.  2001). It has been 
+identified as a primary driver of procedural justice perceptions 
+that impact job applicants' recruiting outcomes in the AI- based 
+recruitment context (Acikgoz et al.  2020; Köchling et al.  2023). 
+This dimension reflects the extent to which individuals have a 
+higher possibility of exerting control over a selection situation 
+(Gilliland 1993). Fairness perception is higher when interview -
+ees have the opportunity to offer input during the selection process (Bauer et al. 2001; Gilliland 1993). Compared to face- to- face 
+interviews, individuals perceived less chance to perform in AI- 
+powered interviews due to restricted interaction with humans 
+and limited opportunities to exert control (Acikgoz et al.  2020; 
+Langer et al. 2020).
+Koreans would show fewer differences between AI and human 
+conditions than Americans. Americans place a higher value on 
+autonomy, and support for autonomy yields more positive effects 
+on Americans' psychological states than on East Asians' (Deci 
+et al. 2001; Gelfand et al.  2007). The desirability of a sense of 
+control varies depending on cultures (Deci et al. 2001). Personal 
+control, where individuals attempt to manage a situation with 
+personal efforts, is critical in individualist cultures such as the 
+US, while collective control, which involves the perceived effectiveness of a group in exerting control, has more positive effects 
+on outcomes than personal control in collectivist cultures such 
+as South Korea (Yamaguchi et al. 2005). Although personal control is desirable, Americans perceive it as more critical, and a 
+
+[[page 4]]
+1164 Human Resource Management, 2025
+lack of personal control would have a more negative influence 
+on Americans than on Koreans. Due to the potential restriction 
+of personal control in AI- based interviews, its negative effects 
+on chance to perform would be stronger among Americans than 
+Koreans.
+Hypothesis 1b. The negative effect of AI- based interviews 
+(versus human- based interviews) on chance to perform is stronger 
+among Americans than South Koreans.
+Consistency refers to the extent to which the selection proce -
+dure is consistent and fair across people and over time (Bauer 
+et al. 2001; Gilliland  1993). Consistency pertains to uniformity 
+in interview administration and consistency in the content of 
+the selection system, such as scoring and the interpretation 
+of scores. Since consistency evaluations rely on comparisons 
+with other job candidates or prior experiences, human inter -
+viewers are more likely to be influenced by their stereotypes, 
+preferences, and self- regulatory failures (Danziger et  al.  2011; 
+Sajjadiani et  al.  2019). Digital selection methods, such as AI- 
+based selection, have fewer weaknesses and are generally per -
+ceived as more consistent compared to face- to- face selection 
+methods or pen- and- pencil tests scored by humans (Acikgoz 
+et  al.  2020; Gilliland  1993). In a study that compared diverse 
+dimensions of justice perception between human- based inter -
+views and AI- based interviews, consistency was the only dimension rated higher in AI- based interviews than in face- to- face 
+interviews (Acikgoz et al. 2020).
+While we expected participants in both cultures to perceive 
+higher consistency in AI- based interviews than in human- 
+based interviews, the differences would be more pronounced for 
+Koreans than for Americans. Cultures with high uncertainty 
+avoidance, such as Korea, are likely to favor selection methods 
+without human involvement due to the greater variability in 
+humans' self- regulatory resource management and behaviors 
+(Danziger et  al.  2011). This would lead to more positive atti -
+tudes toward the consistency dimension in AI- based interviews. 
+Additionally, Asians tend to accept variability in human behav -
+iors as natural, leading to embracing greater flexibility in their 
+behavior and perceptions in daily life than Americans (Petrova 
+et al. 2007). In a selection context where consistency is crucial, 
+the positive effects of consistency in AI- based interviews would 
+be more pronounced than those of human interviewers, whom 
+Koreans think are relatively flexible. Thus, the difference in 
+consistency between AI- based and human- based interviews 
+would be stronger among Koreans than Americans.
+Hypothesis 1c. The positive effect of AI- based interviews 
+(versus human- based interviews) on consistency is less strong 
+among Americans than South Koreans.
+Two- way communication refers to the opportunity for applicants 
+to express their opinions or input during the selection procedure 
+(Bauer et al. 2001), representing a social aspect of justice perception. In individualist cultures, people tend to view themselves as 
+unique, whereas those in collectivist cultures define themselves 
+in terms of the collective and view themselves as interdependent 
+(Markus and Kitayama  1991). The belief in human uniqueness 
+suggests that selection methods without human interaction 
+may not fully assess individual uniqueness, and Americans 
+believe that interactive communication during the selection 
+process is critical for demonstrating their competencies (Hoang 
+et al. 2012). Consequently, they may perceive limited opportu -
+nities to engage in social interaction during selection processes 
+using AI (Köchling et al. 2023). Conversely, those in collectivistic cultures, who prefer selection methods lacking human con -
+tact over interviews (Hoang et al. 2012), may be less affected by 
+the absence of interaction with human recruiters.
+Americans and Koreans also differ in their communication 
+patterns and how they retain information from others. In 
+Korea, where communication and information processes are 
+contextual, people infer information from context (Oyserman 
+et al. 2002). Collectivists tend to believe that humans are contextualized and that their evaluations are more likely to be affected 
+by the situation than those in individualistic cultures (Oyserman 
+et  al.  2002). However, Americans prefer explicit communica -
+tion with communication partners and do not prefer inferring 
+additional meaning from contexts (Steiner and Gilliland  2001). 
+American job applicants are more likely than Koreans to favor 
+a two- way interaction by actively acquiring information from 
+the interviewer. However, this need may be weaker for Koreans; 
+thus, the negative effects of AI- based interviews may be less pronounced for them.
+Furthermore, East Asians exhibit a less distinct boundary be -
+tween humans and nature (Yam et al.  2023) and are more in -
+clined than Americans to anthropomorphize autonomous 
+agents such as social chatbots (Folk et  al.  2023). Higher per -
+ceived human- likeness tends to foster more positive attitudes 
+toward technology and AI (Folk et  al.  2023). A cross- cultural 
+study found that Americans' justice perceptions have positive 
+associations with selection methods involving direct human 
+engagement, such as interviews and personal contact (Hoang 
+et al. 2012). However, the Vietnamese justice perception toward 
+human- involved selection methods was not different from that 
+of other selection methods without human interaction (Hoang 
+et al. 2012). Based on these findings, we expect that the negative 
+effect of AI- based interviews on two- way communication would 
+be more pronounced among Americans than among Koreans.
+Hypothesis 1d. The negative effect of AI- based interviews 
+(versus human- based interviews) on two- way communication is 
+stronger among Americans than South Koreans.
+1.2 | Culture and Innovativeness Perception 
+Toward AI- Based Interviews
+Along with justice dimensions, the perceived innovativeness of 
+a selection process has been identified as a crucial factor shap -
+ing job applicants' responses toward AI- based recruitment. 
+According to signaling theory (Bangerter et  al.  2012), the 
+adoption of new technologies, such as AI, signals an orga -
+nization's readiness to embrace change, which is associated 
+with perceptions of the innovativeness of a selection process 
+(Folger et al.  2022). Applicants attribute symbolic significance 
+to innovativeness and novelty for organizations implementing 
+cutting- edge technologies like AI (Folger et al.  2022; Van Esch 
+et al. 2019). Studies have found that the adoption of new tech -
+nology increases perceived innovativeness toward selection 
+
+[[page 5]]
+1165
+procedures and hiring organizations (Folger et  al.  2022; Tsai 
+and Yang  2010). Based on these findings, we expect that both 
+Americans and Koreans will view AI- based interviews as more 
+innovative than human- based interviews.
+We further explored the moderating effects of culture on the 
+innovativeness perception of a selection process, expecting the 
+difference between AI- based and human- based interviews to be 
+stronger among Koreans than Americans. The adoption of new 
+technology signifies organizational resourcefulness and adapt -
+ability, suggesting high competence and reputation (Van Esch 
+et al. 2019). In collectivist cultures, individuals tend to identify 
+closely with their groups and value working for prestigious or -
+ganizations (Caligiuri et  al.  2010), and organizational repu -
+tation and resources are of significant importance (Caligiuri 
+et  al.  2010). Therefore, Koreans may interpret AI adoption as 
+an indicator of organizational status and evaluate such signals 
+more favorably. Thus, when AI technology is integrated into 
+the recruiting process, Koreans would be more attentive to the 
+cues and perceive the selection process as more innovative than 
+Americans.
+Hypothesis 2. The positive effect of AI- based interviews (versus human- based interviews) on perceived innovativeness of the 
+selection process is less strong among Americans than Koreans.
+1.3 | Pathways From AI- Based Interviews 
+and Organizational Attractiveness
+The application of new technologies such as AI is known to 
+impact organizational attractiveness through the reactions 
+and perceptions of job applicants (Folger et al.  2022; McCarthy 
+et al. 2017). Job applicants shape their image and attitudes toward 
+an organization during the selection procedure, and these im -
+ages and perceptions significantly affect organizational attrac -
+tiveness (Chapman et al. 2005; Lievens and Highhouse 2003). A 
+critical mechanism that explains the effects of AI- based interviews on organizational attractiveness is perceived procedural 
+justice. When job applicants perceive high procedural justice 
+in the selection process, they believe that they will be treated 
+fairly and rewarded even after joining the organization, thereby 
+enhancing organizational attractiveness (Bauer et  al.  2001; 
+Chapman et al. 2005). A body of research has revealed that procedural justice is a key mechanism that affects job applicants' 
+perceptions of organizational attractiveness (Bauer et al.  2001). 
+In the field of AI- based recruitment and digital selection meth -
+ods, lower levels of procedural justice perceptions decreased the 
+attractiveness toward hiring organizations (Acikgoz et al. 2020; 
+Folger et al. 2022).
+The use of new technologies during recruitment influ -
+ences the innovativeness perception of the selection process, 
+thereby promoting organizational attractiveness (Lievens and 
+Highhouse 2003). Considering that AI technology is currently 
+regarded as both new and innovative, its application during the 
+selection process signals innovativeness. The perception of in -
+novativeness implies that an organization has the capability to 
+adopt new technology, and ample resources to apply new tech -
+nology could enhance organizational attractiveness (Jung and 
+Park 2023; Van Esch et al. 2019). Empirical research conducted 
+in various European countries has demonstrated that highly 
+digitalized recruitment enhances job applicants' perceptions 
+of organizational attractiveness, which is partly mediated by 
+perceived innovativeness toward a selection procedure (Folger 
+et  al.  2022). Similarly, in studies using Korean job applicants, 
+their perceptions of innovativeness were found to mediate the 
+effects of AI- driven interviews on organizational attractiveness 
+(Jung and Park  2023). Based on these findings, we expect that 
+perceptions of procedural justice and innovativeness in the se -
+lection process will mediate the effects of AI- based interviews 
+on organizational attractiveness for both American and Korean 
+job applicants.
+Hypothesis 3. The effect of AI- based interviews (versus 
+human- based interviews) on organizational attractiveness is me -
+diated by justice perception dimensions—job relatedness (H3a), 
+chance to perform (H3b), consistency (H3c), two- way commu -
+nication (H3d) —and innovativeness perception (H3e) for both 
+Americans and Koreans.
+2 | Methods
+2.1 | Participants
+We recruited 250 job seekers from both the US and South Korea. 
+We aimed to recruit participants aged between 20 and 40 who 
+were interested in job seeking. American participants were re -
+cruited via Prolific, which was limited to individuals residing 
+in the US. Data from 24 individuals who neither completed 
+the survey nor passed two attention check items (e.g., “Answer 
+Strongly Disagree for this question”) were removed, resulting in 
+a total sample size of 226 participants. Participants were com -
+pensated with £1.90 (about $2.40) for completing the survey, 
+based on Prolific's recommended wage of £9 (about $11.40) per 
+hour, as we estimated the survey requires around 13 min. The 
+actual average completion time was approximately 10 min. The 
+mean age of American participants was 30.32 years (SD = 5.54), 
+ranging from 20 to 40. The majority of them (55.80%) identified 
+as European American, followed by 13.7% African American, 
+13.3% Hispanic American, 13.3% Asian American, and 4% identifying as other racial minorities. 63.72% of them identified as 
+male, 33.19% as female, and 3.10% as other.
+Korean participants were recruited through a Korean online 
+survey agency and they were compensated with 3,000 Won 
+(about $2.30) for completing the survey. We used the same two 
+attention check items as in the American study, and 278 par -
+ticipants were initially recruited. Data from 250 participants 
+who correctly responded to the attention check items were 
+used. Korean participants were on average 30.89 years of age 
+(SD = 5.16), ranging from 20 to 39, female (54.40%), and all of 
+them were South Koreans.
+We assessed whether the two samples were comparable in terms 
+of demographics and prior experience with AI- based interviews. 
+The age of American participants did not differ from that of 
+Koreans, t(474) = 1.15, p = 0.250, but American participants 
+included more males than Korean participants, χ 2(2) = 26.98, 
+p < 0.001. Regarding participants' experience with AI- based interviews, we asked a single question: “Have you ever experienced 
+
+[[page 6]]
+1166 Human Resource Management, 2025
+an AI interview?”. Responses were categorized as either “yes” 
+or “no.” Among Americans, 7.52% ( n = 17) reported experiencing an AI- based interview, while 12.80% of Koreans ( n = 32) 
+reported experiencing an AI- based interview. However, the difference was not statistically significant, χ2(1) = 3.58, p = 0.058.
+2.2 | Measures
+For the American study, the measures were all validated. For 
+the Korean study, some measures (e.g., innovativeness) have 
+yet to be translated, and we employed a back- translation pro -
+cedure (Brislin  1970) to translate the measures. An industrial- 
+organizational psychologist translated the items into Korean, 
+and another researcher checked the items with the original 
+version of the measure. After translating them, the two authors 
+compared the translated version with the original version and 
+resolved the discrepancies. All scales showed good reliability 
+(Table 1).
+2.2.1 | AI/Human- Based Interviews
+The scenarios describing AI- based and human- based interviews 
+were adapted from Acikgoz et al. (2020) and have been validated 
+among Korean adults (Jung and Park  2023). In the AI- based 
+interview condition, the scenario described that AI conducted 
+the job interview and made hiring decisions. In contrast, in 
+the human- based interview condition, a human recruiter con -
+ducted the job interview and made hiring decisions without any 
+involvement of AI technology (see Appendix A for details of the 
+scenario). Participants were randomly assigned to either the AI- 
+based or human- based interview condition.
+2.2.2 | Procedural Justice Perception
+Procedural justice perception was measured with Selection 
+Procedural Justice Perception scale (Bauer et al.  2001). Among 
+its subdimensions, we measured job relatedness using two items, 
+consistency using three items, chance to perform using four 
+items, and two- way communication using five items. Sample 
+items include, “Doing well on this interview means a person can 
+do this job well.” (Job relatedness). “There would be no differ -
+ences in the way the interview is administered to different applicants.” (Consistency), “I could really show my skills and abilities 
+through this interview.” (Chance to perform), “There would be 
+enough communication during the interview process.” (Two- 
+way communication). The items were rated on a 7- point Likert 
+scale (1 = Strongly disagree, 7 = Strongly agree), and Cronbach's 
+αs of the subscales ranged from 0.88 to 0.97 for American participants, and from 0.80 to 0.93 for Korean participants.
+2.2.3 | Innovativeness Perception 
+of the Selection Process
+The perception of the innovativeness of the selection procedure 
+was measured with three items (Folger et al. 2022), and the items 
+were rated on a 7- point Likert scale. A sample item includes: 
+“The recruiting procedure of X Corporation is very innovative.” 
+Cronbach's αs for this scale were 0.91 for Americans and 0.95 
+for Koreans.
+2.2.4 | Organizational Attractiveness
+The perception of organizational attractiveness was measured 
+with four items (Highhouse et al.  2003) and they were rated on 
+a 7- point Likert scale. A sample item includes: “This company is 
+very appealing to me.” Cronbach's αs for this scale were 0.97 for 
+Americans and 0.91 for Koreans.
+2.2.5 | Controls
+Based on prior research (Tsai and Yang  2010) and gender ratio 
+differences between the two cultures, we included gender and 
+age as control variables in the analyses. Gender was dummy- 
+coded with female = 0 and male = 1, and age was entered as the 
+number of years.
+2.3 | Analysis
+First, we examined the descriptive statistics and bivariate cor -
+relations among the study variables. Second, we conducted a 
+multi- group confirmatory factor analysis (CFA) to assess mea -
+surement invariance across the two cultural groups. Third, we 
+performed an analysis of covariance (ANCOVA) to examine the 
+effectiveness of the manipulation and to explore the effects of 
+AI- based interviews (versus human- based interviews) on job applicants' attitudes such as perceptions of justice, innovativeness, 
+and organizational attractiveness. Fourth, two- way ANCOVA 
+tests were conducted to examine the cultural differences in job 
+applicants' attitudes across the two conditions. Lastly, to test the 
+mediating effects of perceived procedural justice and innova -
+tiveness in the relationship between AI- based interviews and organizational attractiveness, we used the SPSS macro PROCESS 
+(Model 4) (Hayes 2013), which examines dual mediating mech -
+anisms. To examine the significance of the indirect effects of 
+perceived procedural justice and innovativeness of the selection 
+process, we conducted bootstrapping procedures with 10,000 resamples. All statistical analyses were performed using SPSS 21.
+3 | Results
+3.1 | Differences Between AI- Based 
+and Human- Based Interviews
+Prior to testing the hypotheses, we conducted several prelimi -
+nary analyses. First, we analyzed the descriptive statistics and 
+correlations among the study variables, and the results are 
+shown in Table 1. Second, we conducted manipulation checks to 
+ensure the effectiveness of AI- based interviews (versus human- 
+based interviews) manipulation. To assess the effectiveness of 
+the scenario, two manipulation items were used, such as “I think 
+that AI technology is widely applied to the recruiting procedures 
+of X Corporation.” The Spearman–Brown reliability coefficients 
+of the two items indicated good reliability for both Americans 
+(r = 0.95) and Koreans ( r = 0.87). The results of the ANCOVA 
+
+[[page 7]]
+1167
+TABLE 1 | Descriptive statistics and bivariate correlations.
+Variables M SD 1 2 3 4 5 6 7 8 9 10
+American
+1. Gender 0.73 0.62 —
+2. Age 30.32 5.54 −0.04 —
+3. Prior experience with AI- 
+based interviews
+0.93 0.26 −0.10 0.03 —
+4. Selection method 0.51 0.50 0.00 −0.07 0.02 (0.95)
+5. Job relatedness 4.27 1.49 −0.07 0.06 0.07 −0.26*** (0.91)
+6. Consistency 4.67 1.38 −0.04 0.11 0.01 0.02 0.31*** (0.88)
+7. Chance to perform 3.87 1.61 −0.05 0.00 −0.05 −0.32*** 0.66*** 0.20** (0.97)
+8. Two- way communication 4.01 1.48 −0.01 0.02 −0.01 −0.55*** 0.60*** 0.25*** 0.71*** (0.92)
+9. Innovativeness 3.82 1.77 −0.02 −0.05 0.05 0.52*** 0.22** 0.30*** 0.09 −0.12 (0.91)
+10. Organizational 
+attractiveness
+4.31 1.62 −0.07 0.07 0.06 −0.32*** 0.66*** 0.29*** 0.64*** 0.74*** 0.12 (0.97)
+Korean
+1. Gender 0.46 0.50 —
+2. Age 30.89 5.16 0.03 —
+3. Prior experience with AI- 
+based interviews
+0.87 0.33 0.01 0.07 —
+4. Selection method 0.49 0.50 0.13* −0.07 −0.01 (0.87)
+5. Job relatedness 3.99 1.24 0.03 −0.02 −0.07 0.09 (0.80)
+6. Consistency 5.17 1.10 0.00 −0.02 0.07 0.15* −0.04 (0.80)
+7. Chance to perform 3.99 1.31 0.04 −0.02 0.05 0.16* 0.50*** 0.05 (0.93)
+8. Two- way communication 3.81 1.26 −0.03 −0.13* −0.01 0.02 0.45*** 0.09 0.65*** (0.90)
+9. Innovativeness 3.88 1.81 0.07 0.04 0.10 0.76*** 0.22** 0.21** 0.31*** 0.16* (0.95)
+10. Organizational 
+attractiveness
+4.48 1.12 −0.08 −0.15* −0.02 0.18** 0.30*** 0.11 0.35*** 0.36*** 0.28*** (0.91)
+Note: Cronbach's alpha and Spearman—Brown reliability coefficients are on the diagonal in parentheses. Selection method was coded as human- based interviews = 0 and AI- based interviews = 1. Gender was coded as female = 0 
+and male = 1. Prior experience with AI- based interviews was coded as Yes = 0 and No = 1.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001.
+
+[[page 8]]
+1168 Human Resource Management, 2025
+(Table 3) showed that both American and Korean participants 
+in the AI- based interview condition perceived a higher level of 
+AI technology application than those in the human- based in -
+terview condition. These results indicate that the scenario was 
+effective in both cultures.
+Third, we performed a multi- group CFA to assess the measure -
+ment invariance of the six scales—innovativeness perception, 
+the four subdimensions of justice perception, and organizational 
+attractiveness. Given that the Chi- square test is highly sensitive 
+to sample size (Cheung and Rensvold  2002), we focused on 
+changes in CFI and RMSEA between nested models to evaluate 
+invariance. Invariance was confirmed when the Δ CFI was less 
+than 0.010 and the ΔRMSEA was under 0.015 between the con -
+strained and non- constrained models (Chen  2007; Cheung and 
+Rensvold 2002). As shown in Table  2, we tested three levels of 
+invariance: configural, metric, and scalar. The results demon -
+strated full support for both configural and metric invariance, 
+while partial scalar invariance was achieved. Specifically, we 
+found it necessary to free the equality constraint on the inter -
+cept of one item from the job relatedness justice (“A person who 
+scored well on this interview will be a good worker”). We as -
+sumed that the broad term, “a good worker,” might cause this 
+difference. Without this adjustment, the scalar model would 
+have led to a CFI drop exceeding 0.01 (Δ.012). As noted by re -
+searchers (Byrne et al. 1989; Schmitt and Kuljanin 2008), small 
+deviations from full scalar invariance, especially concerning 
+single items, are common in psychological assessments and still 
+allow for meaningful comparisons between groups. Thus, con -
+figural, metric, and partial scalar measurement invariance were 
+supported across the two cultures.
+Next, we performed ANCOVA tests to check whether justice 
+perceptions, innovativeness perceptions of the selection process, 
+and organizational attractiveness differed depending on the two 
+conditions after controlling for gender and age (Table 3). Among 
+Americans, significant differences between the two conditions 
+were observed. Americans in the AI- based interview condition 
+perceived lower levels of job relatedness, chance to perform, 
+and two- way communication compared to those in the human- 
+based interview condition. However, Americans' perception of 
+consistency did not differ between the two conditions. Although 
+Americans generally perceived human- based interviews as 
+fairer than AI- based interviews in terms of job relatedness, 
+chance to perform, and two- way communication, they viewed 
+AI- based interviews as more innovative than human- based interviews. Additionally, Americans reported lower levels of or -
+ganizational attractiveness in the AI- based interview condition 
+than in the human- based interview condition.
+Koreans also showed differences between the two conditions, although the patterns differed from those of Americans. 
+Koreans perceived higher levels of justice in terms of consis -
+tency and chance to perform in AI- based interviews compared 
+TABLE 2 | Model fit indices of the multi- group CFA across cultural groups.
+Model χ2 df CFI TLI RMSEA Model comparison 𝚫 CFI 𝚫 RMSEA
+1. Configural invariance 781.186*** 348 0.952 0.942 0.051 — — —
+2. Metric invariance 835.384*** 363 0.948 0.940 0.052 1 vs. 2 0.004 0.001
+3. Scalar invariance 966.592*** 384 0.936 0.930 0.057 2 vs. 3 0.012 0.005
+4. Partial scalar invariance 933.31*** 383 0.939 0.934 0.055 2 vs. 4 0.009 0.003
+Abbreviations: Δ CFI = difference in the Comparative Fit Index; Δ RMSEA = difference in the Root- Mean- Square Error of Approximation; CFI = Comparative Fit 
+Index; RMSEA = Root- Mean- Square Error of Approximation; TLI = Tucker–Lewis Index.
+***p < 0.001.
+TABLE 3 | Results of the ANCOVA test.
+Variable
+American Korean
+AI Human
+F
+AI Human
+FM(SD) M(SD) M(SD) M(SD)
+Manipulation check 6.29 (0.98) 2.97 (1.53) 381.24*** 5.70 (0.83) 2.59 (1.38) 507.44***
+Job relatedness 3.89 (1.58) 4.66 (1.28) 15.56*** 4.11 (1.29) 3.89 (1.18) 1.77
+Chance to perform 3.36 (1.61) 4.40 (1.43) 25.95*** 4.20 (1.34) 3.79 (1.25) 6.04*
+Consistency 4.70 (1.54) 4.64 (1.20) 0.22 5.33 (1.07) 5.01 (1.11) 5.56*
+Two- way communication 3.20 (1.41) 4.84 (1.01) 97.82*** 3.83 (1.34) 3.79 (1.18) 0.03
+Innovativeness 4.72 (1.55) 2.89 (1.49) 79.78*** 5.28 (1.05) 2.53 (1.28) 351.84***
+Organizational attractiveness 3.79 (1.81) 4.84 (1.20) 25.48*** 4.69 (1.06) 4.29 (1.15) 8.46**
+Note: AI = artificial intelligence.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001.
+
+[[page 9]]
+1169
+to human- based interviews. However, their perceptions of job 
+relatedness and two- way communication did not differ be -
+tween the two conditions. Regarding the innovativeness per -
+ceptions of the selection process, Koreans perceived AI- based 
+interviews as more innovative than human- based interviews, 
+and they were more attracted to organizations using AI- based 
+interviews than to those using human- based interviews. The 
+main effects within each culture suggested that cultural differences exist in perceiving procedural justice and organizational 
+attractiveness.
+3.2 | Cultural Differences Toward AI- Based Versus 
+Human- Based Interviews
+We first examined cultural differences in justice perceptions 
+(Hypotheses 1a) controlling for gender and age and found sig -
+nificant interaction effects between the selection method and 
+culture in predicting job relatedness, chance to perform, and 
+two- way communication (Table  4). As shown in Figure  1, the 
+negative effect of the selection method on job relatedness was 
+stronger among Americans than Koreans. Specifically, the negative relationship between selection methods and job relatedness 
+was significant among Americans, whereas this relationship 
+was not significant among Koreans. Thus, Hypothesis  1a was 
+supported. The interaction of selection methods and culture 
+on chance to perform was also observed. Interestingly, the re -
+lationship between selection methods and chance to perform 
+was negative among Americans, whereas it was positive among 
+Koreans. Thus, Hypothesis  1b was supported. Unlike the other 
+subdimensions of justice perception, the interaction between selection methods and culture on consistency was not significant; 
+therefore, Hypothesis 1c was not supported. Lastly, the negative 
+effect of the selection method on two- way communication was 
+stronger among Americans than Koreans. Americans viewed 
+AI- based interviews as less fair in terms of two- way com -
+munication compared to human- based interviews. However, 
+Koreans' perception of two- way communication did not differ 
+between the two conditions, supporting Hypothesis 1d.
+We also observed a significant interaction between the selection 
+method and culture in predicting perceived innovativeness of 
+the selection process. The positive effect of the selection method 
+on innovativeness perception was stronger among Koreans than 
+among Americans (Figure 2), supporting Hypothesis 2. Overall, 
+the results indicated that culture played a moderating role in the 
+effects of the selection method on job applicants' justice percep -
+tions and innovativeness perceptions.
+TABLE 4 | Interaction effects between selection methods (AI- based interviews vs. human- based interviews) and culture on the subdimensions of 
+procedural justice perceptions and innovativeness perceptions of the selection process.
+Variable
+Job relatedness 
+(H1a)
+Chance to 
+perform (H1b)
+Consistency 
+(H1c)
+Two- way 
+communication (H1d)
+Innovativeness 
+(H2)
+F 𝜼2 p F 𝜼2 p F 𝜼2 p F 𝜼2 p F 𝜼2 p
+Gender 0.44 0.00 0.26 0.00 0.44 0.00 0.20 0.00 0.59 0.00
+Age 0.12 0.00 0.14 0.00 1.47 0.00 2.87 0.01 1.41 0.00
+Selection 
+method
+4.70* 0.01 5.62* 0.01 3.36 0.01 48.95*** 0.09 343.08*** 0.42
+Culture 5.55* 0.01 0.58 0.00 16.14*** 0.03 3.36 0.01 0.29 0.00
+Selection 
+method × 
+Culture
+16.43*** 0.03 31.54*** 0.06 1.38 0.00 53.40*** 0.10 14.25*** 0.03
+Abbreviations: AI = artificial intelligence.
+*p < 0.05. 
+***p < 0.001.
+FIGURE 1 | Interaction effects between AI- based interviews (versus human- based interviews) and culture on subdimensions of justice perceptions.
+
+[[page 10]]
+1170 Human Resource Management, 2025
+3.3 | Mediating Effects of Justice 
+and Innovativeness Perceptions
+Using the PROCESS macro for SPSS (Model 4), we tested 
+Hypotheses  3a–d by examining the mediating effects of vari -
+ables that had significant relationships with the selection method 
+(Table 5). For Americans, we examined the mediating roles of job 
+relatedness, chance to perform, two- way communication, and innovativeness. Job relatedness and two- way communication fully 
+mediated the effects of the selection method on organizational 
+attractiveness. The indirect effects of job relatedness (bootstrap 
+estimate = −0.28, 95% CI [ −0.46, −0.13]) and two- way com -
+munication (bootstrap estimate = −0.73, 95% CI [ −1.03, −0.45]) 
+were significant (Table  6). Although Americans' justice percep -
+tions of the chance to perform were lower in AI- based interviews 
+than in human- based interviews, its mediating role was not 
+supported when accounting for the other mediators (bootstrap 
+estimate = −0.12, 95% CI [ −0.29, 0.05]). Additionally, despite 
+Americans perceiving higher levels of innovativeness in the se -
+lection process for AI- based interviews than for human- based 
+FIGURE 2 | Interaction effect between AI- based interviews (versus human- based interviews) and culture on perceived innovativeness of the 
+selection process.
+TABLE 5 | Mediating effects of the subdimensions of procedural justice perceptions and innovativeness perception of the selection process on the 
+link between selection methods and organizational attractiveness.
+Direct effect
+American Korean
+β SE β SE
+Selection method → Organizational attractiveness −0.64*** 0.21 0.36** 0.14
+Selection method → Job relatedness −0.51*** 0.20 — —
+→ Chance to perform −0.65*** 0.20 0.31* 0.17
+→ Consistency — — 0.30* 0.14
+→ Two- way communication −1.11*** 0.17 — —
+→ Innovativeness 1.03*** 0.20 1.54*** 0.15
+Selection method → Organizational attractiveness −0.05 0.20 −0.09 0.21
+Job relatedness 0.34*** 0.07 — —
+Chance to perform 0.11 0.07 0.29*** 0.05
+Consistency — — 0.05 0.06
+Two- way communication 0.41*** 0.08 — —
+Innovativeness 0.10 0.05 0.23* 0.06
+Note: Selection method was coded as a human- based interview = 0, and an AI- based interview = 1.
+Abbreviations: AI = artificial intelligence.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001.
+
+[[page 11]]
+1171
+interviews, its mediating effect was not supported either (bootstrap 
+estimate = 0.16, 95% CI [ −0.04, 0.37]). In sum, lower levels of job 
+relatedness and two- way communication explained the negative 
+effects of the selection method on American participants' organi -
+zational attractiveness; thus, Hypotheses 3a and d were supported.
+For Koreans, the chance to perform, consistency, and innovative -
+ness were examined as mediators. Table  5 and Table  6 indicated 
+that all variables, except for consistency, explained the effects of 
+the selection method on organizational attractiveness. The indirect 
+effects of the chance to perform (bootstrap estimate = 0.10, 95% CI 
+[0.02, 0.20]) and innovativeness (bootstrap estimate = 0.39, 95% CI 
+[0.03, 0.76]) were significant. Similar to the findings for Americans, 
+the mediating effect of consistency was not supported when ac -
+counting for the other mediators (bootstrap estimate = 0.02, 95% 
+CI [−0.03, 0.07]). Koreans' higher perceptions of the chance to perform and innovativeness in the selection process were identified 
+as drivers of the heightened levels of organizational attractiveness 
+employing AI- based interviews. Thus, Hypotheses  3b and e were 
+supported among the Korean participants.
+Additionally, we separately analyzed the mediating role of per -
+ceived innovativeness given its significance in prior research 
+(e.g., Folger et al. 2022). When excluding justice perceptions, AI- 
+based interviews were positively related to Americans' perceived 
+innovativeness in the selection process ( β = 0.52, p < 0.001), 
+which, in turn, was positively related to organizational attrac -
+tiveness (β = 0.39, p < 0.001). The indirect effect of the perceived 
+innovativeness of the selection process was also significant 
+(bootstrap estimate = 0.40, 95% CI [0.26, 0.55]). Among Koreans, 
+in the absence of justice perceptions, AI- based interviews exhibited a stronger positive association with perceived innovative -
+ness ( β = 0.77, p < 0.001), which was positively associated with 
+organizational attractiveness ( β = 0.37, p < 0.001). The indirect 
+effect appeared more pronounced without justice perceptions 
+(bootstrap estimate = 0.57, 95% CI [0.28, 0.87]). These results 
+indicated that innovativeness alone effectively mediated the 
+effect of the selection method on organizational attractiveness. 
+However, its significance or positive effect diminished when justice perceptions were included in the model.
+Control variables such as age and gender were included in all 
+analyses. Although we measured prior experience with AI- based 
+interviews, this variable was not included as a control variable 
+because its associations with the dependent variables were not 
+significant. Moreover, including an impotent control variable 
+can reduce statistical power or elevate Type I errors (Aguinis and 
+Vandenberg  2014). Additional analyses that include prior experi -
+ence with AI- based interviews as a control variable revealed that 
+the results remained consistent with and without it.
+3.4 | Supplementary Study
+We conducted a supplementary study using the same procedure 
+as in the main study, except we used a scenario that excluded the 
+final sentence regarding interview decisions. The scenario in the 
+main study includes a sentence about interview decisions, such as: 
+“Two weeks later, they call you and tell you they have decided to 
+(offer you the position)/ (not to offer you the position).” Participants 
+may interpret outcome expectations differently depending on their 
+attributional style or cultural background (Ababneh et  al.  2014; 
+Mezulis et al. 2004; Schinkel et al. 2016), which could affect their 
+perceptions of the selection process and organizational attrac -
+tiveness. For instance, individuals who tend to attribute positive 
+outcomes to internal cause display a more optimistic outlook and 
+TABLE 6 | Bootstrapping results of the indirect effects of the subdimensions of procedural justice perceptions and innovativeness perception of 
+the selection process.
+Indirect effect
+American Korean
+Effect
+Bootstrap 95% CI
+Effect
+Bootstrap 95% CI
+Low High Low High
+Selection method →
+Job relatedness→
+Organizational attractiveness
+−0.28 (0.09) −0.46 −0.13 —
+Selection method →
+Chance to perform → Organizational 
+attractiveness
+−0.12 (0.09) −0.29 0.05 0.10 (0.05) 0.02 0.20
+Selection method →
+Consistency →
+Organizational attractiveness
+— 0.02 (0.03) −0.03 0.07
+Selection method →
+Two- way communication → Organizational 
+attractiveness
+−0.73 (0.15) −1.03 −0.45 —
+Selection method →
+Innovativeness →
+Organizational attractiveness
+0.16
+(0.10)
+−0.04 0.37 0.39 (0.19) 0.03 0.76
+Note: Boot standard errors are in parentheses.
+Abbreviations: AI = artificial intelligence; CI = confidence interval. The selection method was coded as a human- based interview = 0, and an AI- based interview = 1.
+
+[[page 12]]
+1172 Human Resource Management, 2025
+evaluate the recruitment process and outcomes more favorably 
+compared to those who attribute positive outcomes to external 
+factors (Schinkel et al.  2016). Additionally, due to negativity bias, 
+individuals and job applicants are more strongly influenced by negative information than by positive information (Kanar et al. 2010). 
+The sentence that presents both potential failure and acceptance 
+might draw job applicants' attention to negative outcome, thereby 
+decreasing organizational attractiveness. Based on prior research 
+suggesting that the last sentence of a scenario can influence per -
+ceptions of the selection process and organizational attractiveness, 
+we conducted a supplementary study to replicate the findings of 
+the main study after omitting this sentence.
+We recruited independent samples of Americans ( n = 128) and 
+South Koreans ( n = 130). Following the same procedure as in 
+the main study, all participants were randomly assigned to 
+one of the two scenarios, each describing either AI- based or 
+human- based interviews. After reading one of the scenarios, 
+participants responded to items measuring their procedure 
+justice perceptions, perceived innovativeness of the selection 
+process, and organizational attractiveness. According to the 
+results (Table 7), Americans in AI- based interviews perceived 
+lower levels of chance to perform and two- way communica -
+tion compared to human- based interviews, consistent with the 
+main study's findings. However, in the supplementary study, 
+Americans' perception of job relatedness did not differ between 
+the two conditions. Regarding perceptions of innovativeness, 
+Americans exhibited higher levels of perceived innovativeness 
+of the selection process and reported lower levels of organiza -
+tional attractiveness in AI- based interviews than in human- 
+based interviews.
+In contrast, Koreans' perceptions of justice—job relatedness, 
+chance to perform, and consistency—did not differ between the 
+two conditions. Similar to the main study's findings, Koreans 
+perceived AI- based interviews as more innovative than human- 
+based interviews, and they were more attracted to the organization using AI- based interviews than those using human- based 
+interviews. Additionally, Koreans reported lower levels of 
+two- way communication in AI- based interviews compared to 
+human- based interviews. This finding differed from the main 
+study but aligned with our hypothesis.
+The interaction results (see Appendix B for details) showed that 
+the interaction effect between the selection method and culture 
+on perceived innovativeness of the selection process was signif -
+icant. The positive effects of AI- based interviews on perceived 
+innovativeness were stronger among Koreans than Americans. 
+Although the negative effects of AI- based interviews compared 
+to human- based interviews on chance to perform and two- 
+way communication tended to be more pronounced among 
+Americans than Koreans, these effects were not statistically 
+significant (see Appendix  B for details). Additionally, we found 
+the mediating effects of perceived two- way communication 
+and innovativeness on the relationship between the selection 
+method and organizational attractiveness for both Americans 
+and Koreans.
+4 | Discussion
+4.1 | Theoretical Implications
+Employing an established methodology and theoretical frame -
+work to analyze applicants' reactions to selection methods, we 
+identified notable cross- cultural differences and similarities between American and Korean job applicants. This study is one 
+of the few to conduct a cross- cultural examination of job appli -
+cants' responses toward AI- based recruitment. Our research 
+contributes to the existing literature on selection procedures 
+in cross- cultural comparisons (Alley and Cortina  2023; Hoang 
+et al. 2012; Steiner and Gilliland 2001), job applicants' responses 
+toward AI- based recruitment (Acikgoz et  al.  2020; Folger 
+et al. 2022), and workers' attitudes toward AI at work (Mantello 
+et al. 2023; Park et al. 2024).
+Most hypotheses concerning justice dimensions received sup -
+port except for the consistency dimension. Despite a significant 
+interaction between culture and job relatedness, this pattern 
+was different from our expectations. We expected that Koreans' 
+TABLE 7 | Results of the ANCOVA test after controlling for gender and age (Supplementary study).
+Variable
+American Korean
+AI Human
+F
+AI Human
+FM(SD) M(SD) M(SD) M(SD)
+Manipulation check 6.22 (0.84) 3.16 (1.61) 265.74*** 5.61 (0.89) 2.35 (1.33) 179.74***
+Job relatedness 4.49 (1.43) 4.76 (1.42) 1.23 3.76 (1.41) 4.14 (1.38) 0.91
+Chance to perform 4.12 (1.80) 4.75 (1.54) 4.60* 3.67 (1.21) 3.67 (1.37) 0.07
+Consistency 5.11 (1.44) 4.58 (1.40) 3.93 5.27 (1.03) 5.01 (0.99) 2.68
+Two- way communication 3.76 (1.78) 5.19 (0.95) 24.94*** 3.26 (1.18) 4.07 (1.11) 12.53**
+Innovativeness 4.94 (1.42) 3.46 (1.58) 26.76*** 4.65 (1.22) 2.41 (1.23) 88.45***
+Organizational attractiveness 4.37 (1.92) 5.05 (1.07) 5.30* 4.09 (1.25) 4.01 (1.24) 0.02
+Abbreviations: AI = artificial intelligence.
+*p < 0.05. 
+**p < 0.01. 
+***p < 0.001.
+
+[[page 13]]
+1173
+perception of job relatedness favored human over AI- based interviews, but their job relatedness did not differ between the two 
+conditions. The lack of a significant difference in job relatedness 
+could be attributed to Koreans' higher trust in AI and lower trust 
+in humans. Collectivists tend to exhibit reserved trust toward 
+unfamiliar humans (Van Hoorn 2015) while placing more trust 
+in AI at work than individualists (Mantello et  al.  2023). This 
+could impact justice perceptions of job relatedness and poten -
+tially contribute to the belief that job relatedness in AI- based interviews is comparable to that in human- based interviews.
+Chance to perform exhibited the most notable cultural dif -
+ferences. Americans perceived human- based interviews as 
+more likely to provide chance to perform, which is consistent 
+with prior research (Acikgoz et al.  2020; Köchling et al.  2023). 
+However, interestingly, Koreans displayed an opposing pattern: 
+they believed that AI- based interviews offered more opportu -
+nities to perform than human- based interviews. Prior research 
+conducted in the US and European countries has consistently 
+shown that chance to perform in AI- based interviews was lower 
+than in traditional face- to- face interviews (Acikgoz et al.  2020; 
+Köchling et  al.  2023). Moreover, this dimension was a critical 
+factor in shaping favorable applicants' responses across cultures 
+(Steiner and Gilliland  2001) and it served as a key mechanism 
+that explains the effects of AI versus traditional recruitment on 
+organizational attitudes (Acikgoz et al.  2020). Given its pivotal 
+role, this finding is noteworthy, as it supports the existence of 
+cultural variations in response to AI- based interviews.
+Regarding the consistency dimension, Koreans perceived AI- 
+based interviews to be more consistent than face- to- face in -
+terviews, whereas Americans did not exhibit any difference 
+between the two conditions. AI's capabilities to administer the 
+interview process, ask structural questions, and evaluate inter -
+view scores could be more consistently managed because it is 
+less influenced by self- regulatory resources and personal pref -
+erences than humans. However, Americans' ratings were not 
+higher on this justice dimension either. This null finding rep -
+licates prior research that showed no differences in the dimen -
+sion between AI- based and human- based interviews among 
+Europeans (Study 1 in Acikgoz et al.  2020). This finding is in -
+triguing in that Americans may harbor a positive bias toward 
+humans, believing that humans would be more just even on the 
+consistency dimension, whereas this bias does not seem to be as 
+pronounced among Koreans. However, the moderating effect of 
+culture on the relationship between the selection method and 
+consistency was not observed, and the consistency dimension 
+was the only justice dimension that showed little difference be -
+tween the two cultures.
+The moderating role of culture on the effect of the selection 
+method on two- way communication was also supported. 
+Americans exhibited the expected results, whereas Koreans 
+did not differ on this dimension. Given that two- way communication involves interpersonal aspects, it was expected that 
+AI- based interviews, lacking human presence, would result in 
+reduced social interaction and fewer opportunities to ask ques -
+tions regarding the job, organization, and selection processes. 
+Surprisingly, Koreans did not exhibit any differences in this 
+dimension. We assume that Koreans, who tend to adhere to 
+authority, may not actively engage in two- way communication 
+and offer their perspective even when interacting with human 
+recruiters. Thus, their justice perception regarding two- way 
+communication may not be significantly affected by an AI in -
+terviewer. This finding aligns with prior research highlighting 
+the differences in the selection methods preferred by Americans 
+and Vietnamese. Americans prefer personal contacts, whereas 
+Vietnamese favor objective selection methods such as written 
+tests and personality assessments, which involve little human 
+interaction (Hoang et al. 2012).
+Our findings on justice perceptions indicate that cultural vari -
+ance exists among job applicants' attitudes toward AI- based interviews, and that job applicants' responses found in Western 
+cultures cannot be generalized to other cultures. Although we 
+expected the negative effects of AI- based interviews versus 
+human- based interviews to be smaller among Koreans than 
+Americans, consistent findings revealed that Koreans perceived 
+AI- based interviews as fairer than, or as fair as, human- based 
+interviews. In contrast, Americans perceived human- based interviews as fairer than AI- based interviews on the three justice 
+dimensions, except for consistency. The belief in “unfair AI” 
+may not be generalized across cultures in the context of AI- 
+based recruitment.
+Cultural similarities were also observed regarding the per -
+ceived innovativeness of the selection process. Participants in 
+both cultures viewed AI- based interviews as more innovative 
+than human- based interviews. Consistent with other research 
+(Folger et al. 2022), in both cultures, the adoption of AI shapes 
+positive impressions on innovativeness. Although participants 
+in both cultures perceived higher innovativeness of the selec -
+tion process in AI- based interviews than in human- based in -
+terviews, the difference was more pronounced among Koreans 
+than Americans, and the mediating effect was significant only 
+among Koreans. This effect may be attributed to Koreans' familiarity with new technology and their perception of AI as indicative of leading organizations. In South Korea, a growing number 
+of major companies by sales have adopted AI- based recruitment 
+and interviews (Chea and Seo 2023), and 73% of workplaces use 
+AI (Baek  2024). Although the direct experience with AI- based 
+interviews was low among this study's participants, these trends 
+might have influenced their views of AI- based interviews as a 
+standard practice in top organizations. Given that Koreans are 
+more influenced by social norms than Americans (Heinrichs 
+et al. 2006) and that collectivists value employer reputation and 
+resourcefulness (Caligiuri et  al.  2010), these might enhance 
+the positive effects of AI- based interviews on innovativeness 
+perception.
+Mechanisms explaining the effects of AI- based interviews on 
+organizational attractiveness were also identified. Among the 
+various types of justice perceptions, Americans' justice percep -
+tions of job relatedness and two- way interaction were effective 
+mechanisms that lowered organizational attractiveness in AI- 
+based interviews. One of the most negative responses toward 
+technology- mediated selection and interviews was that they 
+lack interaction and feedback (Acikgoz et  al.  2020; Guchait 
+et  al.  2014). Our findings, which demonstrated the mediating 
+role of two- way communication, suggest that this justice di -
+mension requires continuous attention and action when adopt -
+ing AI- based interviews in the US. Koreans' justice perception 
+
+[[page 14]]
+1174 Human Resource Management, 2025
+regarding the chance to perform was also found to be a pri -
+mary driver to make differences, affecting organizational at -
+tractiveness, which is consistent with prior research (Acikgoz 
+et  al.  2020; Langer et  al.  2020). Furthermore, extending prior 
+research conducted in Western cultures, Koreans' justice per -
+ception of chance to perform was a critical perception that in -
+creased organizational attractiveness.
+Comparing perceptions of justice and innovativeness, the me -
+diating effects of justice perceptions were stronger than those 
+of innovativeness perceptions of the selection process in both 
+cultures. Among Americans, when accounting for the effects of 
+job relatedness and two- way interaction justice dimensions, the 
+mediating role of their innovativeness perception of the selec -
+tion process became non- significant, while Koreans' perception 
+of innovativeness remained significant even after accounting for 
+the effect of chance to perform. The cross- cultural differences 
+driving job applicants' organizational attractiveness appeared to 
+be mainly influenced by justice perceptions related to AI- based 
+interviews. Additionally, full mediation was observed in both 
+cultures. This full mediation suggests that, rather than the adoption of AI- based interviews per se, job applicants' interpretations 
+and perceptions are critical factors that affect their attitudes to -
+ward the organization. The findings underscore the importance 
+of ongoing societal and organizational endeavors to change and 
+reshape perceptions of AI- based interviews.
+The results of the supplementary study partially supported the 
+hypotheses. Consistent with the main study, Americans gen -
+erally perceived AI- based recruitment as less fair in terms of 
+chance to perform and two- way communication dimensions, 
+whereas Koreans' justice perceptions did not differ between the 
+two conditions, except for two- way communication. Although 
+the moderating role of culture in the relationship between se -
+lection methods and justice perceptions was not statistically 
+significant in the supplementary study, the observed tendencies 
+were consistent with the original findings. Regarding the in -
+novativeness perception, the findings were consistent with the 
+main study, demonstrating that culture moderated the effect of 
+the selection method on innovativeness perceptions of the selection process. The less pronounced cultural differences in justice 
+perceptions observed in the supplementary study may be partly 
+attributed to the smaller sample size, increased familiarity with 
+generative AI technologies, or other societal factors. For in -
+stance, as a societal factor, a recent high- profile crime involving 
+AI technology in South Korea may have influenced their per -
+ceptions, potentially raising awareness of AI's negative impacts 
+and decreasing justice perceptions toward AI- based interviews.
+Notably, the supplementary study omitted the sentence regard -
+ing the interview decision in the scenario, which could have af -
+fected the results. For example, interestingly, the mean level of 
+organizational attractiveness in AI- based interviews was higher 
+in the supplementary study than in the main study among 
+Americans. The omission of potential acceptance or rejection 
+outcomes in the interviews may have preserved favorable per -
+ceptions of the interview, thereby enhancing organizational 
+attractiveness. Research suggests that interview outcome fa -
+vorability tends to shape positive attitudes toward hiring or -
+ganizations (Acikgoz et  al.  2020), as job applicants expecting 
+unfavorable outcomes attribute their results to external factors, 
+such as an unjust selection process, leading to negative impres -
+sions of the organization (Ababneh et  al.  2014). Additionally, 
+research indicated that job applicants who optimistically attri -
+bute positive events to internal causes perceive the recruitment 
+process more positively and report higher organizational attractiveness (Schinkel et  al.  2016). This attributional style is more 
+prevalent among Westerners than non- Westerners (Mezulis 
+et  al.  2004). By omitting the possibility of rejection, the sup -
+plementary study may have allowed American participants to 
+maintain favorable expectations and positive attitudes toward 
+the organization, enhancing organizational attractiveness when 
+the sentence on interview outcome was removed. However, this 
+finding was not observed among Koreans. Although the find -
+ings of the supplementary study were not identical to those of 
+the main study, the overall patterns were similar to those of the 
+main study, with nuanced differences. These differences high -
+light the need for future research to explore evolving attitudes 
+toward AI- based and human- based interviews, as well as the influence of research methods on job applicants' perceptions and 
+attitudes toward AI- based interviews.
+4.2 | Practical Implications
+Our findings provide useful insights for organizations and 
+HR managers on how to effectively design and implement AI- 
+based interviews across cultures. First, as job relatedness and 
+two- way communication were negatively affected by AI- based 
+interviews among Americans, it is necessary to design and im -
+plement AI- based interviews to address these concerns. Adding 
+opportunities for job applicants to communicate with a human 
+interviewer or HR team members and providing feedback op -
+tions may be effective. Interview formats and content also affect 
+justice perceptions and job applicants' attitudes toward the or -
+ganization (Schleicher et  al.  2006). For example, synchronous 
+AI- based interviews were perceived more favorably than asyn -
+chronous AI- based interviews, as synchronous interviews al -
+lowed more interaction with recruiters, whether AI avatars or 
+chatbots (Suen et al.  2019). Providing some level of synchrony 
+can support two- way interaction and enhance the justice perception. Additionally, since the chance to perform dimension was 
+negatively affected by AI- based interviews among Americans, 
+designing interview content based on applicants' prior experi -
+ences and backgrounds may address this issue and improve the 
+justice perception (Schleicher et al.  2006). Therefore, in the US, 
+implementing synchronous AI- based interviews and tailoring 
+interview content to job applicants' individual profiles may help 
+alleviate the negative perceptions of justice, such as chance to 
+perform, and organizational attractiveness.
+Our findings also highlight the critical roles of HR professionals 
+in designing and developing AI- based interviews. HR managers 
+need to actively participate in the development of AI- based interview programs and provide feedback to enhance diverse justice 
+perceptions and organizational attractiveness. Gaining insights 
+into applicants' attitudes toward AI across cultures can inform 
+the development of AI- based interviews by helping them make 
+decisions regarding specific messages and designs. For exam -
+ple, studies on individuals' lay beliefs about AI have shown that 
+brief interventions that highlight AI's efforts (Magni et al. 2024) 
+or address existing biases toward AI (Longoni and Cian  2022) 
+
+[[page 15]]
+1175
+tend to reduce negative perceptions of AI. Tailoring messages 
+based on individual attitudes toward AI across cultures would 
+be effective. Additionally, to design and implement AI- based interviews effectively, organizations and HR professionals need to 
+consider conducting cross- cultural training to enhance cultural 
+awareness and cultural competence (Rehg et al.  2012) in man -
+aging interactions with job applicants from different cultural 
+backgrounds. By becoming more attuned to cultural differences 
+through such training, organizations and managers can better 
+apply and transfer their accumulated knowledge to tailor AI- 
+based interviews to different cultural groups.
+Finally, as the adoption of AI- based interviews can signal that 
+selection procedures are innovative, promoting a company's 
+adoption of AI technology in the selection process might en -
+hance organizational attractiveness, especially among Korean 
+applicants. As suggested by prior research (Van Esch et al. 2019), 
+the adoption of innovative selection methods, such as AI, can attract job applicants who value novelty and innovation. However, 
+since organizational image and attractiveness are influenced by 
+multiple factors, and the use of AI also affects both justice and 
+innovativeness perceptions, unjust perceptions from AI- based 
+interviews may negatively affect the overall perception of attractiveness among American job applicants. Therefore, promoting 
+AI- based interviews requires culturally nuanced messaging to 
+ensure positive perceptions across different cultural applicant 
+groups.
+4.3 | Limitations and Directions for Future 
+Research
+The current research is subject to several limitations that suggest 
+opportunities for future inquiry. First, the findings observed in 
+this study are specific to the contexts of the US and South Korea, 
+and should not be generalized to other cultures. Although indi -
+vidualism–collectivism is a critical cultural dimension relevant 
+to this study, cultural values were not measured and our find -
+ings should not be generalized across cultures solely on an in -
+dividualism–collectivism spectrum. Beyond this, other cultural 
+and societal factors may influence the observed differences. For 
+example, while both countries are industrialized, their beliefs 
+about new technology and autonomous agents may differ. Given 
+that technology glitches and unfamiliarity with technology negatively influence fairness perceptions (Guchait et al.  2014), the 
+widespread and active use of new technology in Korea might 
+ease the deleterious effects on the perceptions of AI- based interviews. Another study shows that economic and technology de -
+velopment may not be a common factor that explains the positive 
+effect of AI- based recruitment; students from less economically 
+developed regions such as Africa, Oceania, and Central Asia exhibit less concern and more favorable attitudes toward AI man -
+agement than the students from the US (Mantello et al.  2023). 
+Thus, considering both economic and cultural factors is crucial. 
+Future research that measures cultural values and includes participants from diverse backgrounds would enhance the validity 
+of these findings.
+The second limitation concerns the conceptualization of AI 
+technology and the roles of job applicants. AI technology var -
+ies according to developmental stages and specific features; 
+however, we conceptualized it rather broadly in this study. Prior 
+experience with AI- based interviews can be measured more 
+precisely, as experience with asynchronous video interviews or 
+synchronous interviews with virtual chatbot interviewers may 
+shape different perceptions of AI- based interviews. In addition, 
+we did not consider the role of job applicants' individual differ -
+ences in this study. According to Landers and Marin  ( 2021), 
+individuals may perceive the possibility of using the same tech -
+nology differently. The technological components and design 
+features of a technology shape users' beliefs about its potential 
+uses, which vary depending on their goals and abilities. For 
+example, job applicants' self- regulatory abilities may influence 
+justice perceptions such as two- way interaction. By helping ap -
+plicants control and adjust their thoughts and behaviors, these 
+abilities enable them to better utilize AI and manage anxiety toward AI- based interviews. This may foster positive beliefs about 
+the potential use of AI and enhance justice perceptions in AI- 
+based interviews. However, in this study, we did not assess in -
+dividual differences and examine their roles in these processes. 
+Future research that conceptualizes AI technology more specifically and considers job applicants' individual differences will 
+enrich our understanding of their attitudes toward AI- based 
+interviews.
+Third, our study focused on job applicants' justice and innova -
+tiveness perceptions; however, other alternative mechanisms 
+should be considered. Another cognitive mechanism, interper -
+sonal warmth, may account for the effects of AI- based recruitment on organizational attitudes. Cross- cultural examinations 
+of selection methods found that interpersonal warmth was one 
+of the dimensions that showed significant differences cross- 
+nationally (Hoang et al. 2012; Steiner and Gilliland 2001). Also, 
+job applicants' affective responses toward AI, such as fear or AI 
+use anxiety, could have subsequent impacts on recruiting out -
+comes (Park et al. 2024). For example, emotional creepiness was 
+found to mediate the effects of AI- based recruitment on job ap -
+plicants' organizational attractiveness along with the opportu -
+nity to perform justice dimension (Köchling et al. 2023).
+Finally, we utilized a scenario- based approach to examine the 
+causal effects of AI- based interviews on job applicants' reac -
+tions, but other designs or manipulating different stages of 
+AI- based interviews would complement the findings of our 
+study. Although this scenario experiment demonstrated good 
+reliability and internal validity (Acikgoz et al.  2020; Jung and 
+Park 2023), its external validity may be restricted because par -
+ticipants received only limited information within a short time 
+frame. Individual differences, such as the tendency to harmonize 
+with unfamiliar agents (e.g., agreeableness) or feel uncomfort -
+able with ambiguity (e.g., uncertainty avoidance), may affect job 
+applicants' perceptions of organizational attractiveness in such 
+research designs. Additionally, the scenario of the main study 
+includes a sentence regarding the interview decision, which may 
+affect job applicants' perceptions of justice and organizational 
+attractiveness. Although we conducted a supplementary study 
+that omitted the statement related to the interview decision to 
+replicate the findings, more research is needed to replicate and 
+extend the existing findings. Also, the recruitment and selec -
+tion procedures involve multiple stages, such as screening and 
+interviewing, and when and how AI technology is applied influences job applicants' reactions (e.g., Folger et al. 2022; Köchling 
+
+[[page 16]]
+1176 Human Resource Management, 2025
+et  al.  2023). Future cross- cultural investigations that employ 
+field study designs and distinguish the effects of AI at various 
+selection stages would deepen our understanding of culture and 
+its influence on job applicants.
+5 | Conclusion
+The growing adoption of AI technology in the recruitment 
+process has become prominent across cultures. This study investigates cross- cultural differences and similarities among job 
+applicants' responses to AI- based interviews. While Americans 
+generally perceive AI- based interviews as less fair than human- 
+based interviews, these findings do not generalize to Koreans. 
+Koreans view AI- based interviews more positively in terms of the 
+justice perceptions related to chance to perform and consistency, 
+as well as innovativeness perceptions, and they are more at -
+tracted to organizations incorporating AI- based interviews than 
+those using human- based interviews. Our findings highlight the 
+need for further research employing a cross- cultural perspective 
+in addressing the challenges associated with AI technology.
+Acknowledgments
+The authors have nothing to report.
+Ethics Statement
+Data have not been used in other published articles or in a manuscript 
+that is under consideration for another publication outlet. Approval was 
+obtained from the ethics committee of Duksung Women's University 
+(No. 2022- 002- 016). (A) This research was performed in line with the 
+principles of the Declaration of Helsinki.
+Conflicts of Interest
+The authors declare no conflicts of interest.
+Data Availability Statement
+The data that support the findings of this study are openly available in 
+the Open Science Framework at https:// osf. io/ ng54c/ .
+Endnotes
+ 1 Masculinity has been renamed as Motivation Toward Achievement 
+and Success.

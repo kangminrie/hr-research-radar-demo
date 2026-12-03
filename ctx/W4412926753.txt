@@ -1,0 +1,1497 @@
+[[page 1]]
+Human Resource Management, 2025; 64:1687–1707
+https://doi.org/10.1002/hrm.70009
+1687
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+The Dual Effects of Algorithmic Management on Platform 
+Workers: An Attribution Perspective
+Lian Zhou1 | Xue Lei2 | Fang Lee Cooke3 | Xinran Huang1 | Junwei Zhang1
+1School of Management, Guangdong University of Technology, Guangzhou, China | 2School of Business, East China University of Science and Technology, 
+Shanghai, China | 3Department of Management, Monash Business School, Monash University, Melbourne, Australia
+Correspondence: Junwei Zhang (zhangjunwei_1125@126.com)
+Received: 7 June 2024 | Revised: 4 June 2025 | Accepted: 15 July 2025
+Funding: This work was supported by National Natural Science Foundation of China (72002047, 72202064, and 72271065), Humanities and Social Science 
+Fund of Ministry of Education of China (20YJC630237), Basic and Applied Basic Research Foundation of Guangdong Province (2024A1515011284), 
+Shanghai Pujiang Program (22PJC028), and Economic and Social Research Council (ES/Z504713/1).
+Keywords: algorithmic management | algorithmic transparency | attributions | customer- oriented service behavior | online labor platforms | work 
+overload
+ABSTRACT
+Existing research often highlights the negative consequences of algorithmic management (AM) for platform workers. By con -
+trast, less is known about what, how, and when AM may produce both positive and negative outcomes. Drawing on attribution 
+theory, this study examines the dual effects of core AM dimensions (i.e., algorithmic recommending, restricting, evaluating, 
+and rewarding) on platform workers' perceptions of work overload and customer- oriented service behavior. A two- wave survey 
+of 213 online platform workers in China reveals that algorithmic recommending and rewarding improve customer- oriented 
+service behavior and reduce work overload through AM commitment attributions. However, AM control attributions link algo -
+rithmic restricting, recommending, and evaluating (the latter two at low algorithmic transparency) to increased work overload. 
+Algorithmic transparency moderates these effects, reducing the negative impacts of AM through AM control attributions. These 
+findings contribute to a more nuanced understanding of the dual effects of core AM dimensions and provide practical insights 
+for platforms seeking to enhance service quality while supporting worker well- being.
+1 | Introduction
+In recent years, online labor platforms (OLPs) have expanded 
+rapidly (Keegan and Meijerink 2022; Lu et al. 2024). Unlike traditional organizations, OLPs rely on algorithmic management 
+(AM)—a system that leverages machine- readable data and al -
+gorithms to automate managerial decisions related to direct -
+ing, evaluating, and disciplining workers (Kellogg et  al.  2020; 
+Meijerink and Bondarouk 2023). In addition, OLPs shift employment from standard contracts to more flexible, contract- based 
+arrangements (Keegan and Meijerink 2022), reshaping how platform workers perceive and respond to AM (Wang et al.  2025). 
+These developments have sparked growing interest among 
+HRM scholars in understanding workers' experiences with this 
+new management approach that utilizes big data and algorithms 
+(Lamers et al. 2024; Lu et al. 2024; Parent- Rocheleau et al. 2024).
+Distinct from traditional managerial approaches, AM is 
+characterized by opaque rules, constant surveillance, and 
+the removal of human intermediaries (Kellogg et  al.  2020; 
+Rahman  2021). As a result, much prior research has high -
+lighted its negative impacts, including reduced commitment 
+to service quality and lower work engagement (Benlian 
+et al. 2022; Lu et al. 2024; Parent- Rocheleau et al. 2024). More 
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, 
+provided the original work is properly cited.
+© 2025 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+The first author and the second author have equal contributions. All authors reviewed the results and approved the final version of the manuscript. 
+
+[[page 2]]
+1688
+ Human Resource Management, 2025
+recently, however, scholars have begun to question this overly 
+pessimistic view, calling for a more balanced understanding of 
+both the benefits and drawbacks of AM (Benlian et al.  2022; 
+Kim et  al.  2021; Meijerink and Bondarouk  2023; Wiener 
+et al. 2021).
+Despite increasing interest, limited research has examined how 
+AM produces both positive and negative effects, or under what 
+conditions its negative consequences may be mitigated. Notable 
+exceptions include Cram et  al.  ( 2022) and Wang et  al.  ( 2025). 
+Drawing on the technostress framework, their studies found 
+that algorithmic control and monitoring could elicit both chal -
+lenge and threat technostressors, influencing outcomes such 
+as workaround behavior and self- efficacy. While insightful, 
+this perspective alone cannot fully capture the complex causal 
+pathways through which AM shapes worker outcomes (Bellesia 
+et al. 2023; Meijerink and Bondarouk 2023). Moreover, most empirical studies either examine a single AM dimension (e.g., Zhang 
+et  al.  2024) or treat AM as a monolithic system (e.g., Parent- 
+Rocheleau et al. 2024), offering limited insight into how different 
+AM dimensions contribute to varying worker experiences (Cram 
+et al. 2022; Wang et al. 2025; Wiener et al. 2021). Given AM's multidimensional nature, it is critical to unpack the unique effects of 
+its core dimensions (Parent- Rocheleau et al. 2024).
+To address these gaps, we adopt the HR attribution perspec -
+tive (Nishii et al.  2008) and examine platform workers' attri -
+butions regarding AM—specifically, the causal explanations 
+that platform workers make regarding the platform's moti -
+vations for using AM—as a key mechanism driving the dual 
+effects of AM. The HR attribution perspective is particularly 
+relevant in this context, as prior HRM research has empha -
+sized that employee attributions strongly influence their re -
+sponses to HR practices (Meier- Barthold et al.  2023; Sanders 
+et  al.  2021; Van De Voorde and Beijer  2015). In OLPs, the 
+black- box nature of AM and the absence of human managers 
+allow for platform workers' varied interpretations of mana -
+gerial intent (Meijerink and Bondarouk  2023), contributing 
+to diverse worker responses (Koch- Bayram and Kaibel  2024; 
+Möhlmann et al. 2023).
+The attribution literature suggests that individuals typically 
+form attributions based on information about a stimulus, such 
+as the content of policies and their consequences for workers 
+(Hewett et al. 2018; Kelley and Michela  1980; Montag- Smit and 
+Smit 2021). Positive attributions emerge when workers perceive 
+benefits from policies, whereas policies with harmful impacts 
+elicit negative attributions (Jones and Davis  1965). Building on 
+this literature and Nishii et  al.'s  ( 2008) categorization of HR 
+control and commitment attributions, we propose that AM may 
+lead platform workers to form both AM control attributions and 
+AM commitment attributions. AM control attributions refer to 
+the perceptions that the platform uses AM to increase control 
+over and exploitation of workers, ultimately enhancing platform 
+profitability. In contrast, AM commitment attributions refer to 
+the perceptions that the platform use AM to improve customer 
+service quality and worker well- being.
+Specifically, we expect that certain AM dimensions (i.e., algo -
+rithmic restricting and evaluating) may lead platform work -
+ers to form AM control attributions due to their potentially 
+harmful effects. Conversely, other AM dimensions (i.e., al -
+gorithmic recommending and rewarding) may lead platform 
+workers to form AM commitment attributions due to their po -
+tential benefits. These two types of AM attributions, in turn, 
+are expected to shape workers' perceptions of work overload 
+and customer- oriented service behavior in distinct ways. Work 
+overload refers to “a situation when the expectations of work 
+exceed the available time, resources, or personal capability of 
+the worker” (Jensen et  al.  2013, p. 1703). Customer- oriented 
+service behavior is defined as “the extent to which workers en -
+gage in continuous improvement and exert effort on the job on 
+behalf of customers” (Peccei and Rosenthal  1997, p. 69). These 
+two outcomes are theoretically central to HR attribution re -
+search (Gürlek and Uygur  2021; Shantz et  al.  2016) and prac -
+tically relevant in platform work settings (Bellesia et  al.  2023; 
+Cameron 2022; Wu et al.  2023). The former captures concerns 
+about excessive working hours and fatigue under AM (Meijerink 
+and Bondarouk  2023), while the latter reflects expectations for 
+service performance in algorithmically managed environments 
+(Cameron 2022; Zhang et al. 2024).
+Furthermore, guided by attribution theory, which posits that individuals' perceptions depend on the object's attributes (Kelley 
+and Michela  1980; Nishii et al.  2008), we examine algorithmic 
+transparency as the boundary condition for the dual effects of 
+AM on platform workers. Algorithmic transparency refers to 
+the disclosure, clarity, and accuracy of information regarding 
+why and how AM is used (Parent- Rocheleau and Parker  2022; 
+Schnackenberg et  al.  2021). We argue that platform workers' 
+perceptions of algorithmic transparency attenuate the negative 
+effects of AM through AM attributions, as perceived algorithmic 
+transparency helps clarify concerns about AM and reduce un -
+certainties and power inequalities. The research model is sum -
+marized in Figure 1.
+This study makes four theoretical contributions. First, we enrich 
+the AM literature by demonstrating its dual effects on platform 
+workers, responding to calls for a more balanced perspective 
+for understanding the effects of AM (Benlian et al.  2022; Kim 
+et al. 2021). Second, we offer a novel attribution- based explanation for these dual effects, identifying specific AM dimensions 
+that elicit either positive or negative outcomes through distinct 
+attributional processes. Third, we advance the literature on al -
+gorithmic sensemaking, highlighting how platform workers 
+interpret the platform's motivations for implementing AM and 
+how these interpretations shape their attitudinal and behavioral 
+responses. Finally, by exploring the moderating role of algo -
+rithmic transparency, we identify the conditions under which 
+the negative effects of AM on platform workers are mitigated 
+through AM attributions. Together, these findings provide practical guidance for platforms seeking to mitigate the adverse im -
+pacts associated with AM implementation.
+2 | Theoretical Framework and Hypotheses
+2.1 | AM Within OLPs
+Based on the work of Kellogg et al. ( 2020) and Meijerink and 
+Bondarouk (2023), AM within OLPs serves several functions, 
+including algorithmic directing, evaluating, and disciplining. 
+
+[[page 3]]
+1689
+Human Resource Management, 2025
+Specifically, algorithmic directing involves algorithmic rec -
+ommending—using algorithms to provide workers with guidance on work schedules and customer service standards—and 
+algorithmic restricting—employing algorithms to limit the information displayed to workers and permit specific behaviors 
+while preventing others. Algorithmic evaluating involves employing algorithms to monitor worker activities and generate 
+real- time ratings and rankings of performance. Algorithmic 
+disciplining entails rewarding high- performing workers and 
+replacing underperformers via algorithms. Given that al -
+gorithmic recommending and restricting may have distinct 
+implications for AM attributions (as detailed below), we cate -
+gorized algorithmic directing into these two sub- dimensions, 
+resulting in four identified AM dimensions: algorithmic rec -
+ommending, algorithmic restricting, algorithmic evaluating, 
+and algorithmic disciplining. This four- factor structure of AM 
+was also supported in our later scale validation study.
+2.2 | AM and AM Attributions
+AM within OLPs involves the use of big data and algorithms 
+to support and govern HRM- related decision- making (Lamers 
+et al. 2024; Meijerink et al. 2021). Given the similarity between 
+AM use and HRM purposes, we build on previous research into 
+HR attributions (Nishii et al.  2008) to examine platform work -
+ers' attributions about the platform's motivation for implement -
+ing AM. We argue that the attribution perspective is particularly 
+valuable for understanding the dual effects of AM, largely due 
+to its inherent opacity. This opacity generates uncertainty and 
+a lack of information, prompting workers to independently in -
+terpret AM and assign it varying meanings (Meijerink and 
+Bondarouk  2023; Möhlmann et  al.  2023). Furthermore, the 
+absence of human managers in AM allows platform workers 
+greater freedom to interpret AM's operations and objectives 
+(Meijerink and Bondarouk  2023). As a result, the diverse inter -
+pretations that workers ascribe to AM are crucial in explain -
+ing variations in their performance and well- being outcomes 
+(Bellesia et al. 2023; Möhlmann et al. 2023).
+According to attribution theory, individuals typically form at -
+tributions based on information derived from the stimulus it -
+self—for example, the content of HR policies and their perceived 
+consequences for workers (Montag- Smit and Smit  2021; Meier- 
+Barthold et al.  2023). The “hedonic relevance” of HR practices 
+to employees significantly shapes their HR attributions (Nishii 
+et al. 2008). Specifically, practices perceived as beneficial tend 
+to elicit favorable attributions, while those perceived as harmful 
+lead to unfavorable ones (Jones and Davis 1965). Following this 
+logic, Nishii et al. ( 2008) categorized four internal HR attribu -
+tions—quality enhancement, cost reduction, maximizing em -
+ployee well- being, and exploiting employees—into two broader 
+attribution types: “commitment” and “control”. In their CFA of 
+scale validation, Nishii et al. ( 2008) confirmed that quality en -
+hancement and maximizing employee well- being attributions 
+clustered to form the commitment focus, reflecting a shared 
+concern for both employees and customers. In contrast, cost 
+reduction and exploiting employees formed the control focus, 
+conveying lower concern for employee well- being. Accordingly, 
+we propose that AM may lead platform workers to form AM 
+control attributions, due to its potential harmful effects, such as 
+perceived monitoring, exploitation, feelings of uncertainty, powerlessness, and frustration (Möhlmann et al.  2021). We also expect AM to prompt platform workers to form AM commitment 
+attributions because of its potential benefits, including facilitat -
+ing optimal supply–demand matching and enhancing platform 
+workers' monetary or non- monetary benefits (Meijerink and 
+Bondarouk 2023; Möhlmann et al. 2023). Below, we develop hypotheses based on the potential harmful effects and benefits associated with AM dimensions when predicting AM attributions.
+FIGURE 1 | Theoretical model. H3, H4, and H5 represent indirect effect hypotheses; H8 , H9, and H10 represent conditional indirect effect hy -
+potheses. AM, algorithmic management; AT, algorithmic transparency; CMA, AM commitment attributions; CNA, AM control attributions; CSB, 
+customer- oriented service behavior; DIS, perceived algorithmic disciplining; EVA, perceived algorithmic evaluating; REC, perceived algorithmic 
+recommending; RES, perceived algorithmic restricting; WO, work overload.
+
+[[page 4]]
+1690
+ Human Resource Management, 2025
+Algorithmic recommending. We anticipate that algorithmic recommending may foster AM commitment attributions because 
+it presents platform workers with positive challenges that 
+facilitate skill development and performance enhancement. 
+First, algorithmic recommending optimizes the matching of 
+workers with tasks and customers, thereby improving work -
+flow efficiency and promoting value co- creation (Möhlmann 
+et al. 2021). This optimization encourages workers to perceive 
+the platform's intentions as benevolent, thereby fostering 
+commitment attributions (Meijerink and Bondarouk  2023; 
+Parent- Rocheleau and Parker  2022). Second, algorithmic rec -
+ommending provides workers with clear performance metrics 
+and objectives, enabling them to view performance expec -
+tations as challenges rather than obstacles. This perspective 
+nurtures personal growth and strengthens commitment to 
+service quality (Lu et  al.  2024). Third, algorithmic nudges 
+and reminders encourage workers to maintain high perfor -
+mance and offer guidance on achieving better ratings. These 
+motivational tools help workers feel supported and valued, 
+further enhancing their commitment to the platform (Cram 
+et al. 2022; Cameron 2024).
+Conversely, algorithmic recommending can negatively impact 
+platform workers' experiences and contribute to AM control 
+attributions. This is because algorithmic recommendations 
+may be opaque, lack contextualization, and diverge from platform workers' intuitions, resulting in diminished autonomy 
+and feelings of frustration (Kellogg et al.  2020). For instance, 
+Cameron  (2024) has found that platform workers perceived 
+demand- based incentives—an aspect of algorithmic recom -
+mending—as misleading or insulting, particularly when such 
+incentives changed frequently or vanished altogether, leav -
+ing workers with a sense of dissatisfaction. Additionally, the 
+abundance of voice prompts and reminders generated by algorithmic recommending can cause information overload, making workers feel overwhelmed and controlled by the system 
+(Cram et al. 2022).
+Algorithmic restricting. We propose that platform workers will 
+develop AM control attributions when they encounter algo -
+rithmic restrictions on their platform work for two reasons. 
+First, algorithms limit workers' options regarding shifts, rides, 
+deliveries, and the accommodation of specific customer needs, 
+fostering a sense of control and reduced autonomy. For in -
+stance, many drivers report minimal ability to deviate from algorithmic instructions, as they must comply with app policies 
+and terms (Möhlmann et al. 2021). Drivers also face penalties, 
+such as bans, for frequently declining ride requests like Uber 
+POOL, alongside limited flexibility in meeting particular customer preferences (Kellogg et  al.  2020). Second, algorithmic 
+restrictions on task selection and completion can increase 
+work demands and job insecurity. This is because these re -
+strictions make it harder for platform workers to complete 
+their tasks, especially as the performance evaluation criteria 
+of the algorithms keep rising. The increased task difficulty affects completion rates, leading to lower performance scores, 
+fewer order allocations, and ultimately inducing a sense of job 
+insecurity (Parent- Rocheleau and Parker 2022). These heightened demands and insecurity can prompt platform workers to 
+perceive exploitation by the platform. Furthermore, the rigid 
+enforcement of platform policies through algorithms, without 
+room for individual discretion, can lead workers to perceive 
+the platform as controlling and restrictive, reinforcing control 
+attributions (Möhlmann et al. 2021).
+Conversely, a reduction in these activity restrictions does not automatically translate to an increase in commitment attributions. 
+We argue that the ability to choose work activities should be re -
+garded as a fundamental right of platform workers, rather than a 
+means to enhanced commitment. Drawing on Herzberg's (1974) 
+hygiene factors theory, which posits that certain workplace conditions only lead to dissatisfaction when absent, we propose that 
+unrestricted behaviors and choices may not inherently foster an 
+increased sense of commitment.
+Algorithmic evaluating. On the one hand, we propose that algo -
+rithmic evaluating may lead to AM commitment attributions. 
+These evaluations provide workers with constant feedback on 
+their customer service performance, which workers often view 
+as a positive indication that the platform values their efforts 
+and contributions (Cameron  2022). Moreover, these perfor -
+mance metrics are typically easy to understand and straight -
+forward, clarifying expectations and promoting role clarity 
+(Parent- Rocheleau and Parker  2022). High ratings and favor -
+able performance metrics can motivate workers to sustain high 
+levels of effort, as they perceive these evaluations as pathways 
+to more rewarding customer interactions (Bellesia et  al.  2023; 
+Cameron  2022). Additionally, algorithmic evaluating often 
+gamifies work by delivering real- time feedback through digital 
+points and badges. This gamification encourages platform workers' engagement with challenging tasks, enhances their task 
+management capabilities, and reinforces a sense of achievement 
+and commitment (Zhang et al. 2024).
+On the other hand, algorithmic evaluating also leads to AM control attributions. Algorithmic systems can monitor a wide range 
+of worker behaviors and provide real- time feedback, leading 
+workers to feel they are under continuous, invisible surveillance 
+and must self- police to comply with AM expectations (Kellogg 
+et  al.  2020; Rahman  2021). Moreover, using top performers' 
+scores as a benchmark for performance can lead to continually 
+rising expectations and increased work intensity. This constant 
+pressure to meet or exceed high standards may cause workers to 
+feel controlled and exploited by the platform (Parent- Rocheleau 
+and Parker  2022). In addition, negative feedback and low rat -
+ings can generate anxiety and distress, reinforcing perceptions 
+of algorithmic evaluating as punitive and controlling. These 
+emotional responses can further reinforce control attributions 
+(Bellesia et al. 2023).
+Algorithmic disciplining. We expect algorithmic disciplining to 
+generate both AM commitment and AM control attributions. 
+First, workers who comply with algorithmic assignments re -
+ceive immediate rewards such as more tasks and higher pay, 
+which enhance perceptions of procedural justice and foster AM 
+commitment. Second, gamified algorithmic rewarding effec -
+tively manufactures consent toward AM by granting workers 
+choices about when and where to work (Cameron  2024; Kellogg 
+et  al.  2020). Scheduling flexibility and self- determination are 
+frequently cited by high- performing workers as valued non- 
+monetary rewards (Duggan et  al.  2023). Finally, gamification 
+of algorithmic rewarding enhances the affective experience of 
+
+[[page 5]]
+1691
+Human Resource Management, 2025
+platform work, making it more positive and enjoyable (Kellogg 
+et al. 2020). Features such as badges, bonuses, and demand- based 
+incentives provide reinforcement and motivation, fostering dedication and commitment to the platform work (Cameron 2024).
+However, algorithmic disciplining can also reinforce AM control 
+attributions. The threat of deactivation due to poor performance 
+ratings creates job insecurity and instability, leading workers to 
+perceive the platform as controlling and exploitative (Parent- 
+Rocheleau and Parker  2022). Moreover, algorithmic rewarding 
+may undermine worker autonomy by limiting rewarded activ -
+ities and pressuring workers to work extended hours (Parent- 
+Rocheleau and Parker  2022; Meijerink and Bondarouk  2023). 
+Performance- based compensation also steers workers toward 
+economically rewarded tasks, diminishing autonomy and 
+fostering controlled, extrinsic motivation. This aligns with 
+Cameron's (2024) concept of “confined choice,” wherein work -
+ers are limited to make choices within the options provided by 
+the platform. Additionally, algorithmic rewarding promotes in -
+ternalization of hyper- meritocratic norms, encouraging workers 
+to intensify labor input to meet algorithmically defined pro -
+ductivity thresholds, often paradoxically increasing workloads 
+(Galière 2020). Thus, we hypothesize:
+H1. Perceived algorithmic (a) recommending, (b) restricting, (c) 
+evaluating, and (d) disciplining are positively related to AM con -
+trol attributions.
+H2. Perceived algorithmic ( a) recommending, ( b) evaluating, 
+and ( c) disciplining are positively related to AM commitment 
+attributions.
+2.3 | Mediating Role of AM Attributions
+According to attribution theory (Heider  1958; Kelley and 
+Michela  1980), individuals' interpretations of behaviors and 
+events shape their subsequent affective reactions and behavioral 
+responses. This theoretical framework has been supported by 
+previous HRM research, which demonstrates that HR attribu -
+tions influence employees' perceptions of work overload and 
+their service performance. Employees who perceive HR prac -
+tices primarily as cost- minimizing efforts may interpret these 
+practices as attempts to accelerate work and extract greater 
+value from employees (Shantz et al. 2016). Conversely, when employees recognize that HR practices aim to enhance employee 
+well- being, they tend to develop more favorable attitudes toward 
+the organization and demonstrate superior service performance 
+(Gürlek and Uygur 2021). Similarly, the causal attributions that 
+platform workers make regarding the use of AM by the platform 
+are likely to affect their perceptions of work overload and their 
+customer- oriented service behavior.
+When platform workers form AM control attributions, they perceive that the platform prioritizes efficiency and profit above all 
+else, leading them to view AM as a way of exploiting platform 
+workers. This perception often results in negative responses, 
+as workers believe AM creates a highly demanding work en -
+vironment characterized by time pressures and unattainable 
+goals, thereby increasing their experience of work overload 
+(Cameron  2022; Hu and Oh  2022). For example, workers may 
+perceive that continuous and invisible algorithmic surveillance 
+requires additional time and effort to comply with AM demands 
+(Kellogg et al.  2020), while algorithmic rating systems impose 
+extra- role workloads, such as fulfilling customers' additional 
+requests beyond formal job duties (Wu et al.  2023). Therefore, 
+we anticipate that AM control attributions will mediate the relationship between perceived AM dimensions and work overload.
+We do not posit a direct relationship between AM control attri -
+butions and customer- oriented service behavior, as AM enforces 
+strict rules, such as customer- rated performance and monitoring 
+systems, that compel platform workers to engage in customer- 
+oriented service behavior. Such service behavior may be obliga -
+tory or involuntary, given that AM diminishes platform workers' 
+authority and bargaining power in customer interactions (Wu 
+et al. 2023). Supporting this view, a recent meta- analysis by Hu 
+et al. (2025) found no significant association between HR con -
+trol attributions and performance outcomes.
+H3. AM control attributions mediate the relationship between 
+perceived algorithmic (a) recommending, (b) restricting, (c) evaluating, and (d) disciplining and work overload.
+In contrast, when workers make AM commitment attributions, 
+they cognitively expect the platform to prioritize service qual -
+ity, provide the necessary resources for task completion, and 
+consistently treat them fairly. Consequently, workers are more 
+likely to respond with positive behaviors. For instance, when 
+platform workers believe that the platform values both service 
+quality and worker well- being, they are less likely to experience 
+overwhelming workloads or feel pressured to work excessively 
+hard. This is because they perceive algorithms as opportunities 
+to enhance their individual visibility (i.e., algorithmic ratings as 
+indicators of high performance and rewards), with algorithmic 
+work offering unprecedented opportunities that energize their 
+careers (Bellesia et al. 2023). As Cameron (2022) observes, when 
+platform workers believe that AM aligns with their own inter -
+ests, they are more likely to follow the platform's suggestions, 
+assuming that making money is easy due to the algorithms' 
+tendency to assign them advantageous combinations of tasks. 
+Therefore, we anticipate that AM commitment attributions will 
+be negatively linked to work overload.
+Furthermore, workers' perception of positive management intentions helps to meet their expectations, encouraging them 
+to reciprocate by being trustworthy and contributing actively 
+to the employer (Alfes et  al.  2021; Lee et  al.  2020). Positive 
+attributions increase workers' desire to maintain and further 
+invest in the relationship. Therefore, workers are willing to 
+invest additional resources in platform tasks beyond the basic 
+requirements, such as engaging in customer- oriented service 
+behavior (Bellesia et al.  2023). Indeed, when platform work -
+ers believe that their efforts are fairly reflected in the AM 
+system (i.e., high ratings as indicators of successful service 
+performance and high- performing workers receiving more 
+profitable tasks), they are motivated to continue providing 
+high- quality customer service and nurturing relationships 
+with customers (Bellesia et al.  2023; Cameron  2022). For in -
+stance, Cameron  ( 2022) found that when platform workers 
+believed AM aligned with their personal interests, they were 
+more engaged in connecting with customers and providing 
+
+[[page 6]]
+1692
+ Human Resource Management, 2025
+high- quality service (e.g., offering gifts, extra services, and 
+emotional support). Combining the above rationales with 
+Hypothesis 2, we propose the following hypotheses:
+H4. AM commitment attributions mediate the relationship 
+between perceived algorithmic (a) recommending, (b) evaluating, 
+and (c) disciplining and work overload.
+H5. AM commitment attributions mediate the relationship 
+between perceived algorithmic (a) recommending, (b) evaluating, 
+and (c) disciplining and customer- oriented service behavior.
+2.4 | The Moderating Role of Perceived 
+Algorithmic Transparency
+According to attribution theory, the way individuals perceive 
+objects is influenced by the inherent attributes of the objects 
+themselves (Kelley and Michela 1980; Nishii et al. 2008). In this 
+sense, we propose that platform workers' formation of AM at -
+tributions may depend on a core characteristic of AM, namely, 
+algorithmic transparency (Kellogg et al.  2020). Specifically, we 
+argue that perceived algorithmic transparency can mitigate the 
+formation of AM control attributions and enhance AM commitment attributions for the following reasons.
+First, platform workers' perception of algorithmic transparency 
+significantly improves their awareness and understanding of 
+AM. This increased awareness reduces job insecurity, frustra -
+tion, and the negative technostress associated with algorithmic 
+recommending, restricting, evaluating, and disciplining (Cram 
+et al. 2022; Möhlmann et al. 2023). By fostering a clearer understanding of AM, perceived algorithmic transparency also diminishes feelings of control (Benlian et al.  2022; Parent- Rocheleau 
+and Parker 2022). As a result, workers are less likely to perceive 
+AM as a mechanism of surveillance or exploitation, thus reduc -
+ing the likelihood of forming control attributions. For example, 
+if platform workers understand that the data underlying algo -
+rithmic recommending are accurate and up- to- date, they are 
+less likely to view system- generated suggestions and reminders 
+as intrusive or overwhelming (Kellogg et  al.  2020). Moreover, 
+when workers are informed that algorithmic restricting is based 
+on justifiable criteria, they are more inclined to comply with 
+restrictions on their activities (Cram et al.  2022). Regarding al -
+gorithmic evaluating, platform workers are more likely to view 
+AM as beneficial when they perceive that the feedback they 
+receive is based on a thorough review of their previous perfor -
+mance and can assist in skill enhancement (Parent- Rocheleau 
+and Parker 2022). Additionally, transparency fosters predictability in algorithmic disciplining, thereby reducing uncertainty regarding job opportunities and earnings (Parent- Rocheleau and 
+Parker 2022).
+Second, algorithmic transparency empowers platform workers 
+to make more informed decisions about how they accept and 
+deliver their services, ultimately improving their income poten -
+tial (Benlian et al. 2022; Parent- Rocheleau and Parker 2022). For 
+instance, when drivers have a better understanding of how al -
+gorithms assign ride requests and assess performance, they can 
+more accurately determine the optimal times and locations to 
+work (Cram et al. 2022). Furthermore, once workers understand 
+the rationale behind algorithmic evaluating and disciplining, 
+they are more likely to improve their skills and maintain a 
+high- performance rating (Cram et al.  2022; Zhang et al.  2024). 
+Overall, algorithmic transparency leads platform workers to 
+believe that the platform aims to enhance their well- being and 
+customer service quality through AM, thereby fostering the formation of AM commitment attributions.
+Finally, algorithmic transparency helps bridge the communi -
+cation gap between platforms and workers caused by the dehu -
+manizing nature of AM. Platform workers often rely on their 
+idiosyncratic experiences or subjective perceptions to interpret 
+AM decisions, which may differ from the algorithmic outputs 
+(Kellogg et al. 2020). Algorithmic transparency facilitates com -
+munication of the platform's intentions, aligning workers' interpretations with algorithmic outputs (Lee et al. 2019). As a result, 
+workers' attributions toward AM are more strongly influenced 
+by the platform's communication regarding AM usage than by 
+their counterfactual thinking (Meijerink and Bondarouk  2023). 
+This fosters desired commitment attributions and reduces neg -
+ative control attributions toward AM. Moreover, greater trans -
+parency in the underlying logic of AM limits the opportunity for 
+a platform to engage in intentional manipulation or surveillance 
+(Benlian et al. 2022), thereby reducing platform workers' control 
+attributions toward AM.
+Taken together, we suggest that implementing more transpar -
+ent, clearer, and more accurate AM can help reduce uncertain -
+ties and power imbalances, enhance job autonomy, and address 
+workers' concerns through improved communication. As a re -
+sult, platform workers are less likely to perceive AM as control- 
+oriented and more likely to view it as commitment- driven. We 
+therefore hypothesize:
+H6. Platform workers' perceived algorithmic transparency 
+moderates the positive relationship between perceived algorithmic 
+(a) recommending, ( b) restricting, (c) evaluating and , (d) disciplining and AM control attributions, such that the relationship 
+is weaker when perceived algorithmic transparency is high rather 
+than low.
+H7. Platform workers' perceived algorithmic transparency 
+moderates the positive relationship between perceived algorithmic 
+(a) recommending, ( b) evaluating, and ( c) disciplining and AM 
+commitment attributions, such that the relationship is stronger 
+when perceived algorithmic transparency is high rather than low.
+Integrating all prior hypotheses, we propose a moderated mediation model in which the indirect effects of algorithmic recom -
+mending, restricting, evaluating, and disciplining on platform 
+workers' work overload and customer- oriented service behav -
+ior, mediated by AM attributions, are moderated by perceived 
+algorithmic transparency at the first stage. In other words, the 
+strength of these indirect effects between perceived AM dimensions and the two outcomes depends on the level of perceived algorithmic transparency. Accordingly, we propose the following 
+moderated mediation hypotheses:
+H8. The indirect effect of perceived algorithmic (a) recommending, ( b) restricting, (c) evaluating, and ( d) disciplining on work 
+overload through AM control attributions will be moderated by 
+
+[[page 7]]
+1693
+Human Resource Management, 2025
+perceived algorithmic transparency, such that the indirect effect 
+is weaker when perceived algorithmic transparency is high rather 
+than low.
+H9. The indirect effect of perceived algorithmic ( a) recommending, (b) evaluating, and (c) disciplining on work overload 
+through AM commitment attributions will be moderated by 
+perceived algorithmic transparency, such that the indirect ef -
+fect is stronger when perceived algorithmic transparency is high 
+rather than low.
+H10. The indirect effect of perceived algorithmic ( a) recommending, (b) evaluating, and (c) disciplining on customer- oriented 
+service behavior through AM commitment attributions will be 
+moderated by perceived algorithmic transparency, such that the 
+indirect effect is stronger when perceived algorithmic transpar -
+ency is high rather than low.
+3 | Methods
+3.1 | Pilot Study
+The main purpose of the pilot study was to develop and validate 
+a measure of perceived AM within the OLPs and a measure of 
+AM attributions, following Hinkin's  ( 1998) scale development 
+procedure.
+3.1.1 | Perceived AM
+We initially generated a pool of 15 items for perceived AM 
+based on existing literature on AM conceptualization (Kellogg 
+et  al.  2020; Meijerink and Bondarouk  2023) and our semi- 
+structured interviews (face- to- face) with 30 platform- based ride- 
+hailing drivers and food- delivery riders ( Sample 1 in the pilot 
+study; 100% male; M age = 32.17 years; Mplatform tenure = 3.67 years; 
+Mdaily working hours = 10.92 h). Notably, all pilot study participants 
+were platform- based ride- hailing drivers and food- delivery riders in China. We employed a convenience sampling method to 
+recruit participants through ride- hailing and food ordering, as 
+well as by contacting them at food delivery stations (except for 
+Sample 2 for the content validity analysis).
+During interviews, participants were asked to describe their perception of AM with OLPs (e.g., how platforms use big data and 
+algorithms to assign tasks, guide work activities, evaluate per -
+formance, and discipline workers). Interview data were content 
+analyzed following Mayring  ( 2000) and Schmid et  al.  ( 2019). 
+Specifically, the coding process began with the initial dimen -
+sions of AM identified in existing literature (Kellogg et al. 2020; 
+Meijerink and Bondarouk  2023): algorithmic directing, algo -
+rithmic evaluating, and algorithmic disciplining. For each di -
+mension, explicit definitions, examples, and coding rules were 
+provided to specify the conditions under which interview data 
+could be coded accordingly. The first two authors independently 
+coded the data and did not identify any additional forms of per -
+ceived AM. Notably, participants emphasized algorithmic re -
+stricting (illustrative response: “The algorithms impose limits 
+on income and working hours, requiring platform workers to be 
+online during specific periods”). This aligned with our proposal 
+to split algorithmic directing into recommending and restrict -
+ing dimensions, later validated via Exploratory Factor Analysis 
+(EFA) and Confirmatory Factor Analysis (CFA).
+Subsequently, we invited three professors specializing in HRM 
+with research experience on Chinese platform workers—one 
+based in a U.S. school of labor relations and two from business 
+schools in China—as well as 10 platform workers (five ride- 
+hailing drivers and five food- delivery riders) to evaluate the 
+extent to which the initial items (e.g., “The algorithms closely 
+monitor my performance”) aligned with our definition of AM. 
+We asked them to identify items that were unclear or irrelevant 
+and to suggest any additional AM- related items. Their feedback 
+centered on two key issues. First, some respondents found the 
+term algorithms unfamiliar or overly technical. In response, 
+we revised the phrasing to “The platform's algorithmic system 
+(i.e., app and intelligent voice).” Second, respondents noted that 
+workers with low ratings were often penalized through account 
+suspension or reduced order assignments. Therefore, the initial 
+item “The algorithms quickly recruit workers to replace those 
+with low ratings” was considered inappropriate for our research 
+context. As a result, we removed the item related to algorith -
+mic replacing and retained 14 initial items for the content va -
+lidity evaluation, following the procedures outlined by Colquitt 
+et al. (2019). Specifically, we recruited 80 platform- based ride- 
+hailing drivers and food- delivery workers in China ( Sample 
+2 in the pilot study; 66.3% male; M age = 28.97 years) through 
+Credamo, a Chinese online survey platform. Participants were 
+presented with the definition of perceived AM and two orbit -
+ing constructs—self- efficacy toward technological change and 
+positive appraisal of technological change—along with their respective items (three and five items, respectively, adapted from 
+Fugate et al. 2012). They were asked to rate the alignment of each 
+item with the target construct definition using a 7- point scale 
+(1 = extremely poor match; 7 = extremely good match). Based on 
+the benchmarks from Colquitt et al. (2019), our measure exhibited strong definitional correspondence ( htc = 0.87) and notable 
+distinctiveness from the orbiting constructs (htd = 0.56).
+We administered the 14- item survey to a convenience sam -
+ple of 275 platform workers ( Sample 3 in the pilot study; 
+97.1% male; M age = 28.58 years; Mplatform tenure = 1.87 years; 
+Mdaily working hours = 10.38 h). The items were scored on a 5- point 
+frequency scale ranging from 1 (Strongly Disagree) to 5 (Strongly 
+Agree). This scale was used to measure the extent to which re -
+spondents perceived each of the AM items as relevant to their 
+perceptions of the AM within the platform on which they pri -
+marily worked. We conducted an EFA with principal axis factoring to examine the underlying factor structure of perceived AM. 
+The results of the EFA, as presented in Table  1, indicated that 
+after removing three items that did not load onto the intended 
+dimension (i.e., “The platform's algorithmic system automati -
+cally punishes me by allocating fewer tasks or deactivating my 
+account if my ratings are too low”, “The platform's algorithmic 
+system automatically allocates tasks to me”, and “The platform's 
+algorithmic system motivates me to work by surging prices or 
+prioritizing task allocation”), a final set of 11 items loaded onto 
+four factors: algorithmic recommending, algorithmic restrict -
+ing, algorithmic evaluating, and algorithmic rewarding. These 
+factors had eigenvalues greater than 1 and explained 60.10% of 
+the variance. Notably, we focused on the algorithmic rewarding 
+
+[[page 8]]
+1694
+ Human Resource Management, 2025
+aspect of algorithmic disciplining because two items related to 
+algorithmic replacing or punishing were removed during the 
+content validity evaluation and EFA.
+We recruited another sample of 107 platform workers 
+(Sample 4 in the pilot study; 94.40% male; Mage = 29.15 years; 
+Mplatform tenure = 1.72 years; Mdaily working hours = 9.77 h) and conducted CFA to test the factor structure of perceived AM. 
+According to the CFA results, our hypothesized four- factor 
+model, χ2 (38) = 62.75, comparative fit index (CFI) = 0.92, root- 
+mean- square error of approximation (RMSEA) = 0.08, standardized root- mean- square residual (SRMR) = 0.07, fit the data better 
+than the alternative three- factor model (i.e., combining algorithmic recommending and algorithmic restricting, Δ χ2 (3) = 24.19, 
+p < 0.001, CFI = 0.86, RMSEA = 0.10, SRMR = 0.09). The CFA 
+factor loadings are presented in Table  1. These results support 
+the reliability and validity of the perceived AM measurement.
+3.1.2 | AM Control and Commitment Attributions
+We followed the procedures of Nishii et al. (2008) to develop a 
+measure of AM attributions. Initially, we gathered qualitative 
+insights from a panel of 12 management scholars with demonstrated research expertise on platform workers. This panel 
+included four HRM professors and eight graduate students 
+pursuing advanced degrees in Business Administration, all of 
+whom were well- versed in the relevant literature and platform 
+work. We asked them to share their views on the potential reasons platform workers might attribute to the implementation 
+of AM based on their academic knowledge and observations. 
+We identified five items from the survey responses: provid -
+ing high- quality customer service, enhancing platform profitability, monitoring workers' compliance with AM, exploiting 
+platform workers, and enhancing platform workers' well- 
+being. Notably, the HR commitment- focused (e.g., employee 
+TABLE 1 | Factor loadings from exploratory factor analysis and confirmatory factor analysis for algorithmic management items.
+Item
+Loading
+Algorithmic 
+recommending
+Algorithmic 
+restricting
+Algorithmic 
+evaluating
+Algorithmic 
+rewarding
+1. The platform's algorithmic system (i.e., the APP 
+and intelligent voice) provides suggestions for my 
+work schedule (i.e., when to turn on the APP to 
+receive tasks)
+0.86 (0.61) 0.04 0.09 0.06
+2. The platform's algorithmic system offers 
+suggestions about high- quality customer service 
+standards
+0.77 (0.74) −0.03 0.23 0.19
+3. The platform's algorithmic system restricts my 
+flexibility in completing platform tasks (i.e., setting 
+my working routes, working hours)
+−0.04 0.73 (0.66) 0.16 0.06
+4. The platform's algorithmic system prevents me 
+from canceling task assignments at my discretion.
+−0.03 0.60 (0.53) 0.13 0.16
+5. The platform's algorithmic system controls the 
+duration of my work and the number of tasks I can 
+accept.
+0.03 0.79 (0.74) 0.17 −0.11
+6. The platform's algorithmic system determines 
+how much I can earn from tasks completed on the 
+platform.
+0.10 0.70 (0.73) 0.19 −0.14
+7. The platform's algorithmic system closely 
+monitors my performance.
+0.18 0.25 0.78 (0.78) 0.01
+8. The platform's algorithmic system provides 
+instant feedback on my performance.
+0.19 0.09 0.78 (0.92) 0.22
+9. The platform monitors my performance through 
+its algorithmic system and customer ratings.
+0.03 0.21 0.72 (0.59) 0.20
+10. If I adhere to the rules of platform work, I can 
+receive algorithmic rewards such as order priority 
+or access to high- quality tasks.
+−0.03 −0.13 0.35 0.73 (0.75)
+11. If I obey the rules of platform work, I can 
+receive algorithmic rewards like a higher rank in 
+terms of digital points and badges.
+−0.05 −0.17 0.33 0.67 (0.74)
+Note: Factor loadings outside parentheses were EFA results (Bold figures are the highest factor loadings of items on factors from EFA), and factor loadings inside 
+parentheses were CFA results.
+
+[[page 9]]
+1695
+Human Resource Management, 2025
+well- being and service quality) and HR control- focused (e.g., 
+cost reduction and exploiting employees) attributions iden -
+tified by Nishii et  al.  ( 2008) were largely supported in the 
+responses (e.g., exploitation: “getting the most work out of 
+platform workers”, well- being: “providing instant feedback on 
+worker performance and identifying the specific areas where 
+the worker is doing well via algorithmic evaluation”, service 
+quality: “ensuring the speed and quality of food delivery for 
+customers”). However, we made two adaptations to Nishii 
+et  al.'s  (2008) measurement of HR attributions. First, we 
+adapted Nishii et al.'s (2008) “keep costs down” to “enhancing 
+platform profitability” based on insights from our participants 
+(e.g., “AM can help the platform reduce management costs, 
+enhance management efficiency, and ultimately contribute 
+to the profitability of the platform”). Second, we added an 
+item, “monitoring workers' compliance with AM” to Nishii 
+et al.'s (2008) “control attributions” because AM helps monitor 
+platform workers' activities and ensure its alignment with the 
+platform's requirements (e.g., “AM facilitates the monitoring 
+of drivers/riders at any time”).
+To further assess content clarity, we consulted 20 platform- 
+based ride- hailing drivers and food- delivery riders ( Sample 
+5 in the pilot study; 95% were male; M age = 31.27 years; 
+Mplatform tenure = 1.43 years; Mdaily working hours = 8.33 h). Overall, 
+they confirmed the relevance and clarity of the items. One no -
+table comment suggested that AM also promotes fairness and 
+motivates workers to exert greater effort in pursuit of higher 
+income. Drawing on related literature (Kellogg et al.  2020), we 
+found support for this view: algorithmic evaluating can reward 
+high- performing workers through more work opportunities and 
+higher earnings. Consistent with Koys ( 1991) and Montag- Smit 
+and Smit ( 2021), who argue that HR practices are designed to 
+treat employees with fairness, we added a sixth item: “promot -
+ing fairness and motivating platform workers to increase their 
+efforts for a higher income.”
+We then evaluated the content validity of the AM attribution 
+scale using Colquitt et  al.'s  ( 2019) procedures. The partici -
+pants were the same as those involved in the content validity 
+assessment for perceived AM. We provided definitions for AM 
+control and commitment attributions, along with two orbiting 
+constructs—AM external attributions and perceived agency of 
+AM—plus their corresponding items (three items for AM external attributions adapted from Montag- Smit and Smit 2021; four 
+items for perceived agency of AM adapted from Yam et al. 2021). 
+Based on the benchmarks from Colquitt et al. (2019), the htc and 
+htd statistics indicated strong content validity: AM control at -
+tributions showed high definitional correspondence ( htc = 0.87) 
+and distinctiveness ( htd = 0.55); AM commitment attributions 
+also demonstrated high definitional correspondence (htc = 0.90) 
+and distinctiveness (htd = 0.63).
+We then collected survey data using the six- item at -
+tribution scale (see Table  2). Responses were gathered 
+from 198 platform workers ( Sample 6 in the pilot study; 
+88.89% male; Mage = 29.24 years; Mplatform tenure = 1.77 years; 
+Mdaily working hours = 9.15 h). Participants rated each item on a 5- 
+point Likert scale (1 = Strongly Disagree, 5 = Strongly Agree), 
+with the prompt: “We would like to know your opinion about 
+why the platform you primarily work for has implemented 
+such an AM system (e.g., algorithmic task allocation, algo -
+rithmic restricting, algorithmic evaluating, and algorithmic 
+rewarding). Please tell us the extent to which you agree with 
+each of the statements.” The EFA results revealed a clear 
+two- factor structure. Three AM control attribution items 
+loaded onto one factor, and three AM commitment attribu -
+tion items onto a second factor (loadings of 0.79 or greater 
+on the expected factor, without cross loadings). Together, the 
+two factors accounted for 72.02% of the variance. We fur -
+ther conducted a CFA using data from 263 platform workers 
+(Sample 7 in the pilot study; 89.20% male; M age = 28.73 years; 
+Mplatform_tenure = 1.62 years; Mdaily_working_hours = 9.12 h). 
+Results showed that the two- factor model fit the data well: 
+χ2 (8) = 15.10, RMSEA = 0.06, CFI = 0.98, SRMR = 0.04. These 
+results supported the reliability and validity of the AM control 
+and commitment attribution measurements. We also followed 
+Nishii et  al.  (2008) in assessing attributions toward specific 
+AM dimensions—algorithmic directing, evaluating, and dis -
+ciplining (Kellogg et al. 2020)—in Sample 3 of the pilot study. 
+Participants evaluated the extent to which each AM dimen -
+sion was implemented to promote either worker well- being 
+and customer satisfaction (AM commitment attributions) or 
+control over workers and enhance platform profitability (AM 
+control attributions). This resulted in 18 total items (six per 
+TABLE 2 | Factor loadings from exploratory factor analysis and 
+confirmatory factor analysis for algorithmic management attributions 
+items.
+Item
+Loading
+AM control 
+attributions
+AM 
+commitment 
+attributions
+Enhancing platform 
+profitability (through 
+reducing management 
+costs and facilitating 
+management efficiency)
+0.87 (0.75) −0.09
+Monitoring workers' 
+compliance with 
+algorithmic management
+0.80 (0.69) 0.22
+Exploiting platform 
+workers
+0.84 (0.75) 0.04
+Providing high- quality 
+customer service
+0.21 0.79 (0.57)
+Promoting fairness and 
+motivating platform 
+workers to increase 
+their efforts for a higher 
+income
+−0.01 0.89 (0.89)
+Improving platform 
+workers' well- being (i.e., 
+perceptions of being 
+valued and respected)
+−0.03 0.85 (0.69)
+Note: Factor loadings outside parentheses were EFA results (Bold figures are the 
+highest factor loadings of items on factors from EFA), and factor loadings inside 
+parentheses were CFA results.
+
+[[page 10]]
+1696
+ Human Resource Management, 2025
+AM dimension). EFA results showed that all AM commitment 
+attributions items loaded onto one factor and all AM control 
+attributions items onto another, with no cross- loadings. In 
+line with Alfes et al. (2021) and Shantz et al. (2016), the results 
+suggested that items were grouped by attribution type rather 
+than by AM dimension. As a result, we chose to measure AM 
+attributions at the overall system level rather than by specific 
+dimensions in our main study. Another reason for adopting 
+a simplified measure was that the participants in our study 
+(platform- based riders and drivers) may have limited educa -
+tional backgrounds and demanding work schedules. Including 
+too many items related to AM attributions could compromise 
+data quality and reduce the response rate.
+3.2 | Main Study
+3.2.1 | Sample and Procedures
+Convenience sampling was conducted to recruit 253 platform 
+workers in China to participate in our two- wave survey. Our 
+research team visited various sites (i.e., locations where ride- 
+hailing drivers and food delivery workers commonly gather, 
+such as car charging stations and food delivery stations) to 
+explain the voluntary, anonymous, and confidential nature 
+of the survey and to distribute the questionnaire to partici -
+pants. Each participant was asked to complete the question -
+naire during a rest period and return it to the research team. 
+Identification codes were used to match responses across 
+the two waves to ensure confidentiality. At Time 1, platform 
+workers were asked to provide the name of the main platform 
+they were working on and to complete measures assessing 
+their perceived AM, AM control attributions, AM commit -
+ment attributions, perceived algorithm transparency regard -
+ing the main platform, and demographic information. At 
+Time 2, 2 months later, they were asked to complete measures 
+of work overload and customer- oriented service behavior re -
+lated to the same platform. After matching responses across 
+the two waves, we obtained a final sample of 213 platform 
+workers, resulting in a response rate of 84.19%. Of these 213 
+participants, 92.0% were male, 71.8% had completed high 
+school, 79.8% worked as full- time platform workers (i.e., 
+platform work was their main source of income), and 85.9% 
+were food delivery riders. The average age was 28.76 years 
+(SD = 7.50), the average tenure on the current platform was 
+1.69 years (SD = 1.61), and the average working hours per day 
+was 9.66 h (SD = 2.26).
+3.2.2 | Measures
+We employed a translation and back- translation procedure 
+(Brislin 1980) to translate all English items into Chinese. Unless 
+otherwise specified, all measures were rated on a 5- point Likert 
+scale (1 = Strongly Disagree, 5 = Strongly Agree).
+Perceived AM was measured using the four- dimension scale 
+described in the pilot study. The Cronbach's alpha coefficients 
+were 0.65 for algorithmic recommending, 0.77 for algorithmic 
+restricting, 0.75 for algorithmic evaluating, and 0.70 for algorithmic rewarding.
+AM Control and Commitment Attributions were each measured 
+with three items, as validated in the pilot study. The Cronbach's 
+alphas for both scales were 0.75.
+Perceived algorithmic transparency was measured using the 
+9- item scale developed by Schnackenberg et  al.  ( 2021) (see 
+Appendix  A). A sample item was: “The information I receive 
+from the platform fully encompasses the algorithmic manage -
+ment rules I want to know about (e.g., the algorithmic task allocating rule).” The Cronbach's alpha for this scale was 0.88.
+Work Overload was measured work overload with six items de -
+veloped by Macky and Boxall ( 2008). A sample item was: “The 
+platform work requires long periods of intense concentration.” 
+The Cronbach's alpha for this scale was 0.89.
+Customer- Oriented Service Behavior was measured with the 6- 
+item scale developed by Peccei and Rosenthal ( 2000). A sample 
+item was: “I am always working to improve the quality of service 
+I give to customers during my platform work.” The Cronbach's 
+alpha for this scale was 0.83.
+Control Variables included gender, age, education, job tenure, 
+job type, daily working hours, and platform type (ride- hailing 
+drivers or food delivery riders), as these factors may poten -
+tially influence on work overload and customer- oriented ser -
+vice behavior (Macky and Boxall  2008; Shantz et al.  2016; Wu 
+et al. 2023; Wang et al. 2025). For instance, ride- hailing drivers 
+who rely on platform work as their main source of income may 
+respond differently to AM compared to those with other sources 
+of income (Wu et al. 2019).
+3.2.3 | Analytic Strategy
+We used Hayes' (2013) PROCESS macro in SPSS 22.0 to test our 
+proposed hypotheses. Although structural equation modeling 
+(SEM) can account for measurement errors in data analysis, we 
+opted for the path model approach instead of SEM to examine 
+the proposed relationships. Our research model, based on four 
+dimensions of AM, is complex and comprises four independent 
+variables, two mediators, two dependent variables, one moderating variable, and seven interaction terms. Employing SEM would 
+require estimating a large number of parameters, which could 
+hinder robust parameter estimation (Li et al.  2023). Specifically, 
+for Hypotheses  1–5, we used PROCESS Model 4 (a mediation- 
+only model with AM control attributions and AM commitment 
+attributions as dual mediators) to estimate 95% bias- corrected 
+confidence intervals for indirect effects. For Hypotheses  6–10, 
+we used PROCESS Model 7 (a moderated mediation model) to 
+calculate 95% bias- corrected confidence intervals for conditional 
+indirect effects.
+4 | Results
+4.1 | Confirmatory Factor Analysis
+Before testing the hypothesis, we conducted a series of CFAs 
+to assess the discriminant validity of our focal constructs: 
+the four AM dimensions, AM control and commitment 
+
+[[page 11]]
+1697
+Human Resource Management, 2025
+attributions, perceived algorithmic transparency, work over -
+load, and customer- oriented service behavior. Item parceling 
+was used because scales with too many items may decrease 
+the ratio of the sample size to the number of estimated pa -
+rameters (Little et al. 2002). Specifically, we used dimensional 
+scores to create three parcels for perceived algorithmic trans -
+parency. Following Little et al. ( 2002), we also created three 
+parcels each for work overload and customer- oriented ser -
+vice behavior using the item- to- construct balance approach. 
+CFA results showed that the hypothesized nine- factor model 
+fit the data well: χ 2 (263) = 473.98, RMSEA = 0.06, CFI = 0.90, 
+SRMR = 0.06. Furthermore, chi- square difference tests re -
+vealed that the nine- factor model had a significantly better fit 
+than alternative models (see Table 3).
+4.2 | Hypotheses Testing
+The means, standard deviations, reliabilities, and correlations 
+among the study variables are presented in Table 4.
+As shown in Table  5, perceived algorithmic recommending 
+(γ = 0.15, p < 0.05) and algorithmic restricting (γ = 0.16, p < 0.05) 
+were positively related to AM control attributions, supporting 
+Hypotheses  1a and 1b . Perceived algorithmic recommend -
+ing ( γ = 0.18, p < 0.01) and algorithmic rewarding ( γ = 0.28, 
+p < 0.001) were positively related to AM commitment attribu -
+tions, supporting Hypotheses  2a and 2c . However, perceived 
+algorithmic evaluating ( γ = 0.12, p = 0.16) and algorithmic re -
+warding ( γ = −0.02, p = 0.81) were unrelated to AM control at -
+tributions. Perceived algorithmic evaluating ( γ = 0.03, p = 0.61) 
+was also unrelated to AM commitment attributions, failing to 
+support Hypotheses 1c, 1d, and 2b.
+As shown in Table 5, after controlling for four AM dimensions, 
+AM commitment contributions, and demographic informa -
+tion, AM control attributions were positively related to work 
+overload (γ = 0.23, p < 0.001). Furthermore, the positive indi -
+rect effect on work overload via AM control attributions was 
+significant for algorithmic restricting (estimate = 0.04, 95% CI 
+[0.005, 0.08]), but not significant for algorithmic recommending (estimate = 0.03, 95% CI [−0.003, 0.09]), algorithmic evaluating (estimate = 0.03, 95% CI [ −0.01, 0.08]), or algorithmic 
+rewarding (estimate = −0.004, 95% CI [ −0.05, 0.04]). Hence, 
+Hypothesis 3b was supported, whereas Hypotheses 3a, 3c, and 
+3d were not.
+As observed in Table  5, after controlling for four AM dimen -
+sions, AM control contributions, and demographic information, 
+AM commitment attributions were negatively related to work 
+overload (γ = −0.17, p < 0.05) and positively related to customer- 
+oriented service behavior ( γ = 0.22, p < 0.001). Furthermore, the 
+indirect effect on work overload via AM commitment attribu -
+tions was significant for perceived algorithmic recommending 
+(estimate = −0.03, 95% CI [ −0.07, −0.003]) and algorithmic 
+rewarding (estimate = −0.05, 95% CI [ −0.10, −0.01]), but not 
+significant for algorithmic evaluating (estimate = −0.01, 95% 
+CI [ −0.04, 0.02]). Similarly, the indirect effect on customer- 
+oriented service behavior via AM commitment attributions 
+was significant for perceived algorithmic recommending (es -
+timate = 0.04, 95% CI [0.01, 0.08]) and algorithmic rewarding 
+(estimate = 0.06, 95% CI [0.02, 0.12]), but not significant for 
+algorithmic evaluating (estimate = 0.01, 95% CI [ −0.02, 0.04]). 
+Hence, Hypotheses 4a, 4c, 5a, and 5c were supported, whereas 
+Hypotheses 4b and 5b were not.
+As shown in Table  5, perceived algorithmic recommending 
+(γ = −0.23, p < 0.01), algorithmic restricting ( γ = −0.22, p < 0.01), 
+and algorithmic evaluating ( γ = −0.23, p < 0.01) significantly and 
+negatively interacted with perceived algorithmic transparency to 
+predict AM control attributions. We plotted these moderating ef -
+fects in Figures 2, 3, and 4. The simple slope tests revealed that the 
+positive relationships between perceived algorithmic recommending (γ = 0.23, p < 0.01), algorithmic restricting ( γ = 0.37, p < 0.001), 
+algorithmic evaluating ( γ = 0.24, p < 0.05), and AM control attri -
+butions were significant when perceived algorithmic transparency 
+was low, while the relationship between perceived algorithmic recommending (γ = −0.12, p = 0.31), algorithmic restricting ( γ = 0.05, 
+p = 0.56), algorithmic evaluating (γ = −0.11, p = 0.29), and AM control attributions was not significant when perceived algorithmic 
+transparency was high. Thus, Hypotheses  6a–6c were supported. 
+However, Table 5 showed that Hypothesis 6d and Hypotheses 7a–
+7c were not supported, as perceived algorithmic transparency 
+did not moderate the relationship between perceived algorithmic 
+rewarding ( γ = 0.11, p = 0.17) and AM control attributions, nor 
+the relationships between algorithmic recommending ( γ = 0.02, 
+p = 0.80), algorithmic evaluating (γ = −0.004, p = 0.95), algorithmic 
+rewarding (γ = −0.09, p = 0.17), and AM commitment attributions.
+TABLE 3 | Model fit results for confirmatory factor analysis in the main study.
+Models χ2 df △χ2 △df RMSEA SRMR CFI
+Hypothesized nine- factor model 473.98*** 263 0.06 0.06 0.90
+Eight- factor model–combining AM control attributions 
+and AM commitment attributions
+720.71*** 271 246.73*** 8.00 0.09 0.10 0.79
+Eight- factor model–combining customer- oriented service 
+behavior and work overload
+883.80*** 271 409.82*** 8.00 0.10 0.10 0.72
+Seven- factor model–combining AM control attributions 
+and commitment attributions, combining customer- 
+oriented service behavior and work overload
+1123.31*** 278 649.33*** 15.00 0.12 0.13 0.61
+Abbreviations: △, change relative to the measurement model; CFI, comparative fit index; RMSEA, root- mean- square error of approximation; SRMR, standardized 
+root- mean- square residual.
+***p < 0.001.
+
+[[page 12]]
+1698
+ Human Resource Management, 2025
+TABLE 4 | Means, standard deviations and bivariate correlations among studied variables.
+Variables Mean SD 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+1. Gender 0.92 0.27 — — — — — — — — — — — — — — — —
+2. Age 28.76 7.50 −0.01 — — — — — — — — — — — — — — —
+3. Education 3.05 0.91 −0.10 −0.19** — — — — — — — — — — — — — —
+4. Job tenure 1.69 1.61 0.09 0.30** −0.12 — — — — — — — — — — — — —
+5. Job type 0.80 0.40 0.11 0.05 −0.17* 0.16* — — — — — — — — — — — —
+6. Daily working 
+hours
+9.66 2.26 0.09 0.09 −0.10 0.20** 0.28** — — — — — — — — — — —
+7. Platform type 0.86 0.35 −0.07 −0.45** 0.04 −0.24** 0.03 −0.06 — — — — — — — — — —
+8. REC 4.05 0.95 −0.09 −0.01 0.01 0.02 0.02 0.04 −0.002 (0.65) — — — — — — — —
+9. RES 3.3 1.05 −0.02 −0.003 −0.06 0.08 −0.05 0.10 −0.07 0.28** (0.77) — — — — — — —
+10. E VA 3.83 0.92 −0.01 0.11 −0.05 −0.06 0.04 0.02 −0.09 0.32** 0.43** (0.75) — — — — — —
+11. REW 4.03 0.91 −0.001 0.25** −0.06 0.10 0.13 0.09 −0.21** 0.25** 0.09 0.19** (0.70) — — — — —
+12. CNA 3.88 0.97 −0.04 −0.08 −0.10 −0.03 0.07 0.08 0.11 0.23** 0.26** 0.22** 0.03 (0.75) — — — —
+13. CMA 4.12 0.85 −0.06 0.09 −0.03 0.17* 0.20** 0.01 0.01 0.27** −0.002 0.10 0.36** −0.03 (0.75) — — —
+14. AT 3.83 0.75 −0.11 0.01 0.10 0.10 0.07 0.04 0.02 0.42** 0.18** 0.33** 0.28** 0.20** 0.46** (0.88) — —
+15. WO 3.68 0.92 0.05 0.09 0.00 0.04 0.17* 0.20** −0.07 −0.01 0.10 0.05 0.10 0.24** −0.12 −0.01 (0.89) —
+16. CSB 4.05 0.69 −0.01 0.18** 0.02 0.16* 0.14* 0.14* −0.21** 0.19** 0.13 0.15* 0.11 −0.01 0.30** 0.21** 0.16* (0.83)
+Note: N = 213. Gender was coded as 1 for male and 0 for female. Job type was coded as 1 for the full- time respondents with platform work as the main income, and 0 for part- time workers. Platform type was coded as 1 for food 
+delivery riders and 0 for ride- hailing drivers. The values on the diagonal are the Cronbach's alpha coefficients. *p < 0.05; **p < 0.01.
+Abbreviations: AT, perceived algorithmic transparency; CMA, AM commitment attributions; CNA, AM control attributions; CSB, customer- oriented service behavior; EVA, perceived algorithmic evaluating; REC, perceived 
+algorithmic recommending; RES, perceived algorithmic restricting; REW, perceived algorithmic rewarding; WO, work overload.
+
+[[page 13]]
+1699
+Human Resource Management, 2025
+TABLE 5 | Regression results.
+Variable AM control attributions AM commitment attributions
+Work 
+overload
+Customer- 
+oriented 
+service 
+behavior
+Constant 2.52*** (0.73) 3.31*** (0.73) 3.44*** (0.77) 3.18***(0.76) 2.69*** (0.75) 2.19*** (0.60) 3.56*** (0.58) 3.00*** (0.60) 3.06*** (0.59) 4.12*** (0.57) 1.91* (0.74) 2.42*** (0.54)
+Gender −0.13 (0.24) −0.11 (0.24) −0.09 (0.24) −0.10 (0.24) −0.10 (0.24) −0.21 (0.20) −0.11 (0.19) −0.11 (0.19) −0.11 (0.19) −0.11 (0.19) 0.10 (0.23) −0.03 (0.17)
+Age −0.01 (0.01) −0.01 (0.01) −0.01 (0.01) −0.01 (0.01) −0.01 (0.01) 0.001 (0.01) 0.003 (0.01) 0.003 (0.01) 0.003 (0.01) 0.003 (0.01) 0.01 (0.01) 0.01 (0.01)
+Education −0.10 (0.07) −0.08 (0.07) −0.10 (0.07) −0.11 (0.07) −0.10 (0.07) 0.01 (0.06) −0.04 (0.06) −0.03 (0.06) −0.03 (0.06) −0.04 (0.06) 0.09 (0.07) 0.06 (0.05)
+Job tenure −0.01 (0.04) −0.01 (0.04) −0.04 (0.04) −0.03 (0.04) −0.02 (0.04) 0.09* (0.04) 0.06 (0.03) 0.07 (0.03) 0.06 (0.03) 0.06 (0.03) −0.01 (0.04) 0.01 (0.03)
+Job type 0.12 (0.17) 0.12 (0.17) 0.12 (0.17) 0.14 (0.17) 0.10 (0.17) 0.31* (0.14) 0.28* (0.13) 0.28* (0.13) 0.29* (0.13) 0.29* (0.13) 0.34* (0.16) 0.14 (0.12)
+Daily working 
+hours
+0.02 (0.03) 0.01 (0.03) 0.03 (0.03) 0.03 (0.03) 0.02 (0.03) −0.03 (0.03) −0.03 (0.02) −0.03 (0.02) −0.03 (0.02) −0.03 (0.02) 0.05 (0.03) 0.03 (0.02)
+Platform type 0.26 (0.21) 0.26 (0.21) 0.26 (0.21) 0.27 (0.21) 0.22 (0.21) 0.25 (0.17) 0.18 (0.16) 0.18 (0.16) 0.18 (0.16) 0.20 (0.16) −0.07 (0.20) −0.35* (0.15)
+REC 0.15* (0.07) 0.06 (0.08) 0.09 (0.08) 0.12 (0.08) 0.11 (0.08) 0.18** (0.06) 0.09 (0.06) 0.09 (0.06) 0.08 (0.06) 0.09 (0.06) −0.06 (0.07) 0.08 (0.05)
+RES 0.16* (0.07) 0.15* (0.07) 0.21** (0.07) 0.16* (0.07) 0.15* (0.07) −0.07 (0.06) −0.07 (0.05) −0.07 (0.06) −0.07 (0.05) −0.06 (0.05) 0.06 (0.07) 0.05 (0.05)
+E VA 0.12 (0.08) 0.10 (0.08) 0.05 (0.08) 0.07 (0.08) 0.10 (0.08) 0.03 (0.07) −0.04 (0.06) −0.04 (0.07) −0.04 (0.06) −0.05 (0.06) −0.04 (0.08) 0.04 (0.06)
+REW −0.02 (0.08) −0.02 (0.08) −0.01 (0.08) −0.04 (0.08) −0.04 (0.08) 0.28*** (0.06) 0.22*** (0.06) 0.22*** (0.06) 0.22*** (0.06) 0.22*** (0.06) 0.11 (0.08) −0.08 (0.06)
+Perceived AT 0.12 (0.10) 0.12 (0.10) 0.10 (0.10) 0.16 (0.10) 0.41*** (0.08) 0.42*** (0.08) 0.41*** (0.08) 0.39*** (0.08)
+REC × AT −0.23** (0.08) 0.02 (0.06)
+RES × AT −0.22** (0.08) 0.02 (0.06)
+EVA × AT −0.23** 
+(0.08)
+−0.004 (0.06)
+REW × AT 0.11 (0.08) −0.09 (0.06)
+CNA 0.23*** (0.07) −0.02 (0.05)
+CMA −0.17* (0.08) 0.22*** (0.06)
+R2 0.14 0.18 0.17 0.18 0.15 0.23 0.33 0.33 0.33 0.34 0.15 0.19
+F 2.90** 3.30*** 3.20*** 3.43*** 2.76** 5.53*** 7.55*** 7.55*** 7.54*** 7.76*** 2.77** 3.62***
+Note: N = 213. Standard errors are presented in parentheses. Gender was coded as 1 for male and 0 for female. Job type was coded as 1 for the respondents with platform work as the main income. Platform type was coded as 1 for 
+food delivery riders and 0 for ride- hailing drivers. *p < 0.05; **p < 0.01; ***p < 0.001.
+Abbreviations: AT, algorithmic transparency; CMA, AM commitment attributions; CNA, AM control attributions; EVA, perceived algorithmic evaluating; REC, perceived algorithmic recommending; RES, perceived algorithmic 
+restricting; REW, perceived algorithmic rewarding.
+[Correction added on 13 August 2025, after first online publication: The data in column 9 under the “Platform type” variable has been changed from −0.18 to 0.18 in this version.]
+
+[[page 14]]
+1700
+ Human Resource Management, 2025
+FIGURE 2 | Moderating role of perceived algorithmic transparency on the association between perceived algorithmic recommending and AM 
+control attributions.
+3.000 
+3.200 
+3.400 
+3.600 
+3.800 
+4.000 
+4.200 
+4.400 
+Low perceived 
+algorithmic 
+recommending
+High perceived 
+algorithmic 
+recommending
+Low perceived algorithmic 
+transparency
+High perceived algorithmic 
+transparency
+AM control attributions 
+FIGURE 3 | Moderating role of perceived algorithmic transparency on the association between perceived algorithmic restricting and AM control 
+attributions.
+3.000 
+3.200 
+3.400 
+3.600 
+3.800 
+4.000 
+4.200 
+4.400 
+Low perceived 
+algorithmic restricting
+High perceived 
+algorithmic restricting
+Low perceived 
+algorithmic transparency
+High perceived 
+algorithmic transparency
+AM control attributions 
+FIGURE 4 | Moderating role of perceived algorithmic transparency on the association between perceived algorithmic evaluating and AM control 
+attributions.
+3.000 
+3.200 
+3.400 
+3.600 
+3.800 
+4.000 
+4.200 
+Low perceived 
+algorithmic evaluating
+High perceived 
+algorithmic evaluating
+Low perceived 
+algorithmic transparency
+High perceived 
+algorithmic transparency
+AM control attributions 
+
+[[page 15]]
+1701
+Human Resource Management, 2025
+As shown in Table  6, the conditional indirect effects of per -
+ceived algorithmic recommending (estimate = 0.05, 95% CI 
+[0.01, 0.11]), algorithmic restricting (estimate = 0.08, 95% CI 
+[0.02, 0.16]) and algorithmic evaluating (estimate = 0.05, 95% 
+CI [0.004, 0.12]) on work overload via AM control attributions 
+were significant when algorithmic transparency was low but 
+not significant when algorithmic transparency was high. 
+Regarding the indexes of moderated mediation, algorithmic 
+recommending showed a value of − 0.05 with 95% CI ranging 
+from [−0.11 to − 0.01], algorithmic restricting showed a value 
+of −0.05 with 95% CI ranging from [−0.10 to −0.01], and algorithmic evaluating showed a value of −0.05 with 95% CI ranging from [ −0.11 to − 0.01]. Hence, Hypotheses  8a, 8b, and 8c 
+were supported. In contrast, Hypothesis  8d, Hypotheses  9a–
+9c, and Hypotheses  10a–10c were not supported because al -
+gorithmic transparency did not moderate the relationship 
+between algorithmic rewarding and AM control attributions, 
+nor the relationships between algorithmic recommending, 
+evaluating, rewarding, and AM commitment attributions. A 
+summary of our hypotheses testing results is presented in 
+Table A1.
+5 | Discussion
+In this study, we draw on attribution theory to examine the 
+dual effects of core AM dimensions on platform workers. We 
+find that platform workers' perceptions of algorithmic recom -
+mending and rewarding are positively associated with their 
+customer- oriented service behavior and reduced work over -
+load, mediated by AM commitment attributions. In contrast, 
+AM control attributions serve as a pivotal mediator linking 
+algorithmic restricting, recommending, and evaluating to 
+heightened perceptions of work overload, though the latter two 
+effects emerge only under conditions of low algorithmic trans -
+parency. Algorithmic transparency serves as a critical moder -
+ating factor, attenuating the effects of algorithmic restricting, 
+recommending, and evaluating on work overload through AM 
+control attributions.
+5.1 | Theoretical Contributions
+Our study makes four related theoretical contributions. First, 
+we adopt a balanced approach to examine both the positive and 
+negative effects of AM on platform workers. Previous research 
+has mainly focused on the negative aspects of AM for these 
+workers (Duggan et al.  2023; Lu et al.  2024). We challenge the 
+prevailing conclusion that AM is always harmful to workers and 
+argue that AM is a mixed blessing. Our findings indicate that 
+platform workers do not uniformly view AM as negative; rather, 
+they acknowledge both its advantages and drawbacks (Bellesia 
+et al. 2023; Cram et al.  2022). By examining both the positive 
+and negative aspects of AM from workers' perspectives, our 
+research provides a more balanced understanding and under -
+scores the importance of investigating AM's potential benefits 
+(Benlian et al. 2022; Cram et al.  2022). This first step is crucial 
+for our second contribution, which is the main contribution of 
+this study: the role of workers' perceptions of the platform's mo -
+tivation for using AM.
+Second, we contribute to the AM literature by revealing how 
+and why AM produces dual effects on platform workers. While 
+recent empirical studies have explored these effects through 
+the lens of technostress (Cram et  al.  2022; Wang et  al.  2025), 
+we extend this line of research by offering a novel explanation 
+grounded in the HR attribution perspective. This approach suggests that not only the technostressors perceived by workers but 
+also their attributions for why platforms implement AM may 
+underlie these dual effects. Specifically, we identify AM control 
+attributions as a pivotal mechanism linking perceived AM di -
+mensions (restricting, recommending and evaluating; the latter 
+two only under low transparency) to increased perceptions of 
+work overload. Conversely, AM commitment attributions con -
+nect perceived algorithmic recommending and rewarding to 
+higher customer- oriented service behavior and lower work overload. By highlighting the attribution perspective in explaining 
+platform workers' different responses to AM, our findings align 
+with previous research (Cameron 2022; Möhlmann et al. 2023), 
+which suggests workers are more cooperative when AM is 
+TABLE 6 | Conditional indirect effects of perceived algorithmic management on work overload (via AM control attributions) at values of perceived 
+algorithmic transparency.
+Independent variable Level of perceived AT
+Work overload
+Boot indirect effect (Boot SE) 95% CI
+Perceived algorithmic recommending −1 SD 0.05 (0.03) [0.01, 0.11]
++1 SD −0.03 (0.03) [−0.08, 0.03]
+Perceived algorithmic restricting −1 SD 0.08 (0.04) [0.02, 0.16]
++1 SD 0.01 (0.02) [−0.03, 0.05]
+Perceived algorithmic evaluating −1 SD 0.05 (0.03) [0.004, 0.12]
++1 SD −0.03 (0.03) [−0.08, 0.02]
+Perceived algorithmic rewarding −1 SD −0.03 (0.03) [−0.09, 0.02]
++1 SD 0.01 (0.03) [−0.05, 0.07]
+Note: N = 213. Bootstrap sample size = 5000. Bootstrapped estimates for standard errors are presented in parentheses. AT for algorithmic transparency. Controlling for 
+gender, age, education, job tenure, job type, daily working hours, and platform type.
+
+[[page 16]]
+1702
+ Human Resource Management, 2025
+perceived as mutually beneficial but may experience fatigue and 
+disengagement when it is seen as adversarial.
+A related contribution is that we offer more nuanced insights 
+into which AM dimensions are most influential in shaping pos -
+itive or negative outcomes via different attribution pathways. 
+Prior empirical studies on the effects of AM have mainly fo -
+cused on a single algorithmic dimension (e.g., Zhang et al. 2024) 
+or treated AM as a monolithic system (e.g., Parent- Rocheleau 
+et  al.  2024). We advance this research stream by disaggregat -
+ing AM dimensions and examining their divergent effects on 
+platform workers. Our approach aligns more closely with the 
+multidimensional perspective in the AM literature (e.g., Cram 
+et  al.  2022; Kellogg et  al.  2020; Parent- Rocheleau et  al.  2024; 
+Wiener et al. 2021), thereby providing empirical evidence for the 
+importance of distinguishing core AM dimensions. Specifically, 
+we clarify the source of AM's dual effects by identifying which 
+aspects of AM are more prominent in generating positive or negative outcomes.
+Interestingly, we found no significant relationship between al -
+gorithmic rewarding and AM control attributions, nor an indi -
+rect effect via such attributions. One possible explanation is that 
+we removed items related to algorithmic replacing or punishing 
+in our scale development and focused on the rewarding aspect of 
+algorithmic disciplining. We suspect that algorithmic replacing 
+or punishing, rather than algorithmic rewarding, may be more 
+likely to trigger control interpretations toward AM, as gamified 
+algorithmic rewarding can manufacture consent and encourage 
+voluntary compliance (Cameron  2024; Kellogg et al.  2020). We 
+therefore call for future research that differentiates between the 
+two aspects of algorithmic disciplining to clarify their mixed effects on AM attributions.
+Similarly, algorithmic evaluating did not show a significant 
+relationship with AM commitment attributions or indirect ef -
+fects via such attributions. One explanation is that platforms 
+mainly use algorithmic monitoring to record worker behavior 
+and performance in an observational manner (i.e., gathering 
+data automatically without direct input from workers) rather 
+than an interactional one (i.e., gathering data through indirect 
+interactions with workers, such as telephone calls, emails or 
+apps). Observational algorithmic monitoring is unlikely to fos -
+ter AM commitment attributions because it creates information 
+asymmetry between platforms and workers, restricting workers' 
+flexibility and autonomy (Wang et al. 2025). Another possible explanation is that most platform workers in our sample rely heavily on platform work. For them, platform work is a crucial means 
+of earning a living, motivating them to take on more orders and 
+earn more income (Wang et al.  2024). This reliance may create 
+constant time pressure and overwork, which could undermine 
+their motivation and ability to fully engage with feedback from 
+algorithmic evaluating (Zhang et al. 2024). As a result, they may 
+be less likely to form AM commitment attributions.
+Third, by applying the HR attribution perspective, our research 
+contributes to the algorithmic sensemaking research stream. 
+We emphasize that platform workers' sensemaking of the plat -
+form's motivation to implement AM, which is a way of making 
+sense of the algorithmic working environment, determines their 
+different responses to AM. Aligning with sensemaking research 
+(Weick  1995), the black- box nature of AM creates uncertainty 
+and a lack of information for workers, prompting them to make 
+sense of their working environment in different ways (Meijerink 
+and Bondarouk 2023). However, extant studies have only begun 
+to document algorithmic sensemaking and the importance of 
+exploring platform workers' sensemaking of AM to fully un -
+derstand their different reactions to AM (Bellesia et  al.  2023; 
+Edwards et al.  2024; Möhlmann et al.  2023). For instance, the 
+qualitative study by Bellesia et  al.  ( 2023) found that platform 
+workers' different reactions to algorithmic scores depend on 
+their interpretation of these scores. The qualitative study by 
+Möhlmann et al. (2023) showed how algorithmic sensemaking 
+determines platform workers' different behavioral responses to 
+AM. We build on this previous research by emphasizing that 
+platform workers' sensemaking of the platform's motivation to 
+implement AM links their perceived AM and their different 
+attitudinal and behavioral responses to AM. In this way, we 
+suggest that exploring platform workers' different AM attribu -
+tions helps us better understand individual variations in how 
+they experience and respond to AM (Cameron  2022; Kellogg 
+et al. 2020; Möhlmann et al. 2023). This is because, as Meijerink 
+and Bondarouk (2023, p. 7) argue, “algorithms are socially con -
+structed by workers through everyday usage, making sense of, 
+and/or deciding how to use selected technical features. In so 
+doing, workers reproduce and sustain the rules and resources 
+embedded into HRM algorithms.”
+Our fourth and final contribution builds on the second one by 
+arguing that some mechanisms may help reduce the perception 
+of AM as negative and mitigate workers' negative responses. 
+Recent research has called for further investigations into 
+what platforms can do to mitigate negative worker outcomes 
+associated with the use of AM (Benlian et  al.  2022; Kellogg 
+et  al.  2020). However, empirical research on when AM may 
+lead to more or less negative outcomes remains limited (Parent- 
+Rocheleau and Parker  2022). Our findings contribute to this 
+research stream by theorizing that the extent to which AM 
+facilitates AM control attributions and work overload percep -
+tions depends on algorithmic transparency. That is, algorith -
+mic recommending, restricting, and evaluating are less likely 
+to trigger AM control attributions and work overload when al -
+gorithmic transparency is high (compared to low). This is be -
+cause algorithmic transparency can help reduce uncertainties 
+and power imbalances, enhance job autonomy, and address 
+workers' concerns through improved communication. Our theorization of algorithmic transparency as a pivotal boundary 
+condition for mitigating the negative effects of AM is crucial. 
+Despite research, practice, and ethical guidelines advocating 
+for algorithmic transparency, current studies conflict on how 
+platform workers can derive tangible benefits from transparent 
+AM (Cram et al.  2022). Therefore, our research contributes to 
+current understanding of the critical role of algorithmic trans -
+parency in counterbalancing the negative effects of AM (Deng 
+et al. 2025; Wang et al. 2024).
+That said, we acknowledge the lack of support for our prediction 
+that algorithmic transparency would moderate the relationship 
+between AM and AM commitment attributions. Our results are 
+partially aligned with those of Cram et al. (2022), who found no 
+moderating effect of algorithmic transparency on the relation -
+ship between algorithmic control and challenge technostressors. 
+
+[[page 17]]
+1703
+Human Resource Management, 2025
+One explanation is that transparent AM may not necessarily 
+be perceived as fair because transparency, which represents 
+the disclosure, clarity, and accuracy of AM processes, does not 
+guarantee that platform workers will understand or accept the 
+logic behind these processes (Lee et al. 2019). Given that fairness 
+is a crucial factor in shaping attributions toward HR practices 
+(Hewett et al.  2018), we encourage future research to consider 
+how fairness principles in AM design—beyond transparency, 
+such as output control or voice (Lee et al. 2019; Parent- Rocheleau 
+and Parker 2022)—may influence the relationship between AM 
+and AM commitment attributions. In addition, we did not find 
+support for the moderating effect of algorithmic transparency 
+on the relationship between algorithmic rewarding and AM 
+control attributions. One possible explanation is that gamified 
+algorithmic rewarding allows platform workers to make choices 
+that effectively manufacture consent (Cameron  2024; Kellogg 
+et al. 2020). Thus, platform workers may follow and trust AM 
+even though they are unclear about how the algorithms work 
+(i.e., under the conditions of low transparency, Cameron  2022). 
+Overall, we encourage future research to explore other bound -
+ary conditions to shed light on how AM can improve positive 
+attributions of AM or otherwise, thus extending knowledge on 
+the control vs. commitment chain.
+5.2 | Practical Implications
+Our study has several practical implications. The first implica -
+tion is the importance of platform workers' attributions for why 
+platforms implement AM. Platforms are increasingly focusing 
+on the design and implementation of AM to motivate workers 
+effectively. Our research suggests that platform workers may 
+develop both AM control and commitment attributions. These 
+attributions have distinct impacts on their customer- oriented 
+service behavior and work overload perceptions. Therefore, to 
+maintain high- quality customer service and keep the demands 
+on platform workers at a tolerable level, platforms need to be 
+aware of the dual effects of AM through AM control and com -
+mitment attributions. For instance, platforms can periodically 
+assess whether workers accurately interpret the intentions be -
+hind the development and implementation of AM. If discrep -
+ancies exist between the platform's intentions and workers' 
+interpretations, platforms should strive to identify the reasons 
+and design effective interventions. This could involve revising 
+problematic AM functions or communicating AM intentions 
+more transparently.
+The second implication relates to which AM dimensions are 
+detrimental in influencing platform workers' AM attributions 
+as commitment rather than control. Our findings suggest that 
+algorithmic recommending and rewarding promote platform 
+workers' AM commitment attributions, whereas algorithmic 
+restricting fosters AM control attributions. Therefore, platforms 
+should be aware of workers' AM control attributions when em -
+ploying algorithmic restricting to guide worker behavior. In this 
+regard, platforms could consider leveraging algorithmic rec -
+ommending and rewarding in a transparent manner to influ -
+ence workers' decisions, thereby aligning workers' efforts with 
+platforms' goals. Moreover, our results do not show a positive 
+relationship between algorithmic evaluating and AM commit -
+ment attributions. Therefore, platforms should explore ways 
+to increase platform workers' AM commitment attributions 
+regarding the use of algorithms for recording and rating their 
+behavior and performance. For instance, platforms can supple -
+ment the “always- on” algorithmic monitoring with humanized 
+interactions (Wang et  al.  2025). This could include providing 
+workers with opportunities to contribute to AM, such as shar -
+ing their problem- solving experiences to improve the system, or 
+allowing them to opt out of the system when necessary, for in -
+stance, by reporting issues like bad weather or unfair customer 
+ratings (Parent- Rocheleau and Parker 2022).
+The final practical implication is the benefits of algorithmic 
+transparency. This study demonstrates that the adverse effect 
+of AM in eliciting AM control attributions and work overload 
+perceptions is particularly evident in conditions of low algorithmic transparency. Therefore, it is critical for platforms to design 
+and implement AM more transparently to maintain tolerable 
+demands for workers. In this respect, platforms can provide 
+post hoc interpretations of algorithmic standards and outcomes 
+(Langer and König 2021), such as explaining the rationale behind 
+each algorithmic function and outcome, engaging in counterfactual explanations (i.e., what the algorithmic outcomes would be 
+if there were different input information; Benlian et al. 2022), or 
+communicating difficulties in AM (i.e., the inherent constraints 
+in some algorithmic decisions). Moreover, platforms should ad -
+here to regulations and ethical guidelines concerning algorith -
+mic transparency, such as being transparent about the collection 
+and storage of data and the logic of the algorithmic models 
+(Benlian et al. 2022). Additionally, it is worth noting that these 
+solutions may not be effective for platform workers with limited 
+knowledge about algorithmic systems. Therefore, it is neces -
+sary to provide them with easy- to- understand information and 
+interpretation (Cram et al.  2022). In specific circumstances, to 
+enhance workers' understanding and trust in AM, there should 
+be more personalized explanations provided by humans (i.e., 
+explanations and support given by core loyal platform workers 
+or community managers, Gegenhuber et al.  2021) beyond automated algorithms.
+5.3 | Limitations and Future Research Directions
+Our study has some limitations. First, collecting data from a 
+sin

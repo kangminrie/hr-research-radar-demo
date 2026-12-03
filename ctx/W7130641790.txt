@@ -1,0 +1,1513 @@
+[[page 1]]
+1033Human Resource Management, 2026; 65:1033–1054
+https://doi.org/10.1002/hrm.70063
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+How Signals of Silence Sustain Sexual Harassment 
+and What to Do About It
+Angela L. Workman-Stark1 | Zhanna Lyubykh2 | Ivana Vranjes3 | Lilia M. Cortina4 | M. Sandy Hershcovis5 | 
+Jennifer L. Berdahl6 | Carla Chrusch7
+1Faculty of Business, Athabasca University, Athabasca, Canada | 2Beedie School of Business, Simon Fraser University, Vancouver, Canada | 3Department 
+of Social Psychology, Tilburg University, Tilburg, the Netherlands | 4Department of Psychology, University of Michigan, Ann Arbor, Michigan, 
+USA | 5Haskayne School of Business, University of Calgary, Calgary, Canada | 6Department of Sociology, University of British Columbia, Vancouver, 
+Canada | 7Cumming School of Medicine, University of Calgary, Calgary, Canada
+Correspondence: Angela L. Workman- Stark (angela.workman-stark@athabascau.ca)
+Received: 4 August 2025 | Revised: 6 February 2026 | Accepted: 10 February 2026
+Keywords: ethical leadership | HR practices | scale validation | sexual harassment | silence
+ABSTRACT
+Sexual harassment has persisted for decades as an open secret within organizations, creating an ongoing challenge for Human 
+Resource practitioners. Many employees experience or witness harassment yet say nothing. When they contemplate complain -
+ing, they are discouraged from doing so. Some still muster the courage to speak out about these abuses, but find their complaints 
+ignored, downplayed, or dismissed by those in charge. Building on prior research, we propose that these practices add up to 
+signals of silence, which we conceptualize and empirically operationalize. Drawing on social information processing theory, we 
+explicate how these signals help sustain and perpetuate sexual harassment. We further argue that supervisors can counteract 
+these harmful signals of silence by modeling ethical leadership. We investigated these ideas with two sets of studies comprising 
+seven independent samples. In Study 1 ( Ntotal = 2649 participants), Phases 1 through 5, we developed and validated a higher- 
+order aggregate measure of harassment signals of silence (Harassment SOS scale) comprising three interrelated elements: being 
+silent, silencing others, and not listening. In Study 2 ( Ntotal = 1111 participants), we used field samples collected from two North 
+American police departments to test the relationship between signals of silence and experiences of harassment, along with the 
+role of ethical supervision in mitigating the harmful effects of silence. We discuss the implications of these findings for research 
+and practice, including the implementation of relevant HR policies and practices.
+Members are fearful to come forward, and suffer in 
+silence, while the tyrannical behavior of supervisors 
+affects every aspect of the officers' lives negatively.
+Police officer, mid- size North American police department.
+Across major corporations and public institutions such as 
+Google, Fox News, Ford Motor Company, and the Royal Canadian 
+Mounted Police, silence has shrouded sexual harassment, often 
+for years or even decades. Class- action lawsuits and internal in -
+vestigations have revealed a consistent, troubling theme: many 
+members of the organization knew about the misconduct, yet 
+systems in place failed to surface or address it. Notably, within 
+Hollywood, an investigation exposed that the now notorious producer Harvey Weinstein engaged in sexual harassment for over 
+30 years, enabled by a pervasive code of silence. Scott Rosenberg, 
+a writer- producer, characterized these occurrences as an “open 
+secret” that “everybody fucking knew.”
+From a human resources perspective, these cases raise crit -
+ical questions about the efficacy of sexual harassment report -
+ing mechanisms, the power of corporate culture, and the role 
+This is an open access article under the terms of the Creative Commons Attribution- NonCommercial License, which permits use, distribution and reproduction in any 
+medium, provided the original work is properly cited and is not used for commercial purposes.
+© 2026 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 2]]
+1034 Human Resource Management, 2026
+of leaders in cultivating environments where people feel safe 
+to speak up and respond to wrongdoing (e.g., McDonald  2012; 
+Hart 2019; Vijayasiri 2008). Research to date has predominantly 
+framed silence around sexual harassment as an individual- level 
+problem rooted in targets' reluctance to report (e.g., Kirkner 
+et  al.  2022; Tseng  2014), suggesting that resolving the issue 
+hinges on victims filing formal complaints (also see Cortina 
+and Areguin 2021). Recently, however, Hershcovis et al. ( 2021) 
+challenged this view, arguing that silence is not merely a per -
+sonal choice, but rather a phenomenon that manifests and is enforced through social networks in organizations. Through their 
+words and actions, members of organizational networks can 
+(both explicitly and implicitly) convey that harassment is toler -
+ated, accepted, or even expected, so people should keep quiet 
+about it. This reality results in signals of silence around sexual 
+harassment.
+Following Hershcovis et al. (2021) and drawing on social in -
+formation processing (SIP) theory (Salancik and Pfeffer 1978), 
+we propose that harassment signals of silence (SOS) capture 
+employee interpretations of social cues around silence. We define SOS as employee perceptions of workplace social cues about 
+remaining silent, silencing others, and not listening to those 
+who speak up about harassment in the workplace. Such signals 
+not only reinforce silence, but also suggest a lax harassment- 
+response system, undermining the organization's responsibility to protect employees and maintain a harassment- free work 
+environment (e.g., Aguinis  2011; Becton et  al.  2017; Jiang 
+et al. 2015). In addition, we go beyond illustrating how SOS 
+contribute to the perpetuation of sexual harassment by also 
+considering how these harms can be lessened. We theorize 
+that ethical behaviors enacted by supervisors can serve as potent countersignals. By modeling ethical behavior, discussing 
+ethics and values with employees, and disciplining those who 
+violate ethical standards (e.g., Mayer et al.  2010; Tenbrunsel 
+et  al.  2019), supervisors can attenuate the adverse effects of 
+harassment silence signals.
+To explore these ideas, we conduct two sets of investigations, 
+each consisting of multiple independent samples. In our first 
+set of studies, we develop and validate a robust, theoretically 
+grounded measure of harassment signals of silence (Harassment 
+SOS Scale) through a multi- phase approach that incorporates 
+best practices for construct and scale development (e.g., Lambert 
+and Newman  2023; Zickar  2020). Beyond establishing the psy -
+chometric properties of the measure, we demonstrate its incre -
+mental and predictive validity by showing that signals of silence 
+explain variation in multiple forms of sexual harassment above 
+and beyond related silence and climate constructs, and that they 
+predict change in harassment over time. Next, in our second set 
+of studies, we present two field samples from policing organi -
+zations in which we test how ethical supervision mitigates the 
+adverse effects of harassment silence signals.
+This research makes three key contributions to the sexual ha -
+rassment and human resources literature. First, by develop -
+ing and validating a measure of harassment signals of silence 
+(Harassment SOS Scale), we offer scholars and practitioners a 
+diagnostic tool to assess work environments that “hush” the 
+problem of harassment, effectively condoning it. This approach 
+shifts the focus from individual victims to the broader organizational context that includes all organizational members, offer -
+ing a more holistic perspective on the forces that fuel silence. 
+Second, integrating SIP theory (Salancik and Pfeffer  1978) al -
+lows us to theorize and demonstrate that signals of silence can 
+prompt harassment. In addition, we showcase how rather inconspicuous signals (such as ignoring concerns) can still powerfully 
+shape employees' experiences. Ultimately, this theoretical in -
+sight highlights how SOS can sustain toxic workplace behavior. 
+Finally, we demonstrate the role of ethical supervisors in coun -
+teracting the harmful effects of signals of silence on harassment. 
+From a theoretical standpoint, this highlights the importance of 
+countersignals. In terms of practice, our work helps identify a 
+point of intervention in a high- risk occupation (policing), thus 
+providing actionable insights into how organizations rife with 
+harassment can mitigate the damage of silence signals. In addi -
+tion, our tool (the Harassment SOS Scale) and findings can aid 
+and inform anti- harassment training in organizations, bridging 
+the scholar- practitioner gap (Perry et al. 2009).
+1 | Conceptual Development
+1.1 | Sexual Harassment and Signals of Silence
+Sexual harassment refers to behavior that demeans or humil -
+iates people based on sex or gender (Berdahl  2007), and it en -
+compasses multiple types of conduct (Fitzgerald et  al.  1988). 
+Gender harassment is the most common form of sexual harass -
+ment, referring to behavior that conveys denigrating, demean -
+ing, or hostile attitudes based on gender. A related variant is 
+not- man- enough harassment, which entails mistreating people 
+for not being sufficiently tough or courageous; this is a form of 
+gender harassment targeted primarily at men and at people in 
+stereotypically male industries (e.g., policing). Unwanted sexual 
+attention is a separate but related category of conduct, including 
+unwanted touches, attempts to draw people into conversations 
+of a sexual nature, and repeated requests for dates despite dis -
+couragement. Sexual harassment comes with costs, both indi -
+vidual and organizational. Employees who are harassed, and 
+witnesses to that harassment, often show worsened mental and 
+physical health, hindered work outcomes, and increased turn -
+over (e.g., Glomb et al. 1997; Hershcovis and Barling 2010; Jiang 
+et al. 2015; Lyubykh et al. 2025; Miner- Rubino and Cortina 2007; 
+Willness et al.  2007). Beyond targets and witnesses, sexual ha -
+rassment can also pose substantial reputational and legal risks 
+for organizations. Thus, there continues to be an urgent need to 
+understand why and how sexual harassment persists and what 
+can be done about it.
+Some studies of sexual harassment have focused on identifying 
+factors that spur harassment (e.g., Fitzgerald et al. 1997; Kabat- 
+Farr and Cortina 2014; Rubino et al. 2018), such as individual 
+predispositions to harass others (e.g., Pryor  1987), the gender 
+composition of workplaces (Riddle and Heaton  2023), organizational practices (Willness et  al.  2007), and organizational 
+masculinity contest culture (Alonso  2018; Glick et  al.  2018; 
+Pryor et al.  2024; Rawski and Workman- Stark 2018; Xie and 
+Zheng 2023). Importantly, organizational members (including 
+employees who are neither targets nor perpetrators) can play 
+
+[[page 3]]
+1035Human Resource Management, 2026
+a critical role in sustaining and perpetuating sexual harass -
+ment (e.g., Chawla et al. 2021; Goldberg et al. 2019; Fernando 
+and Prasad 2019; Hershcovis et al. 2021). For example, Chawla 
+et al. (2021) propose that the failure of organizational mem -
+bers to take action against sexual harassment can commu -
+nicate norms of non- interference and even endorsement, 
+prompting our exploration of how signals of silence sustain 
+sexual harassment.
+Past research on silence around sexual harassment has heavily 
+centered on the reluctance of targets to report, aligning with 
+conceptualizations of reporting as the victim's responsibility and 
+silence as individually motivated behavior (Dyne et  al.  2003). 
+Concerns about disbelief, blame, shame, inaction, and retaliation 
+are common reasons for harassed employees to maintain silence 
+(e.g., Cortina and Magley 2003; Fernando and Prasad 2019; Ford 
+et al. 2021; Scarduzio et al.  2020). We expand on this by empir -
+ically investigating signals of silence from other organizational 
+members, such as coworkers, bystanders, HR professionals, or 
+authority figures. From an SIP perspective, employees rely on 
+these cues to interpret ambiguous events, inform their expecta -
+tions about workplace norms, and regulate their own behavior 
+(Salancik and Pfeffer 1978). In the context of sexual harassment, 
+these cues from other organizational members provide salient 
+information about whether and how sexual harassment should 
+be addressed.
+We test the idea that organizational members, sometimes unwittingly, create environments that enable and perpetuate sexual 
+harassment by transmitting “signals” or social cues about silence 
+norms in the organization. Consistent with SIP theory, these signals function as inputs that employees attend to when making 
+sense of harassment incidents and deciding what responses are 
+expected, acceptable, or risky in that context. Importantly, these 
+signals of silence can be enacted by anyone in the organization: 
+victims, perpetrators, coworkers, supervisors, complaint recipients, HR professionals, and others in positions of power, regardless of whether they have personally experienced, witnessed, or 
+engaged in harassing behaviors. The signals emerge through 
+patterns of inaction, suppression, or dismissal by organizational 
+members, communicating that silence is expected or safer than 
+speaking up. Through repeated exposure to these cues, employees develop shared expectations about the likely consequences 
+of responding to harassment, including expectations that inter -
+vention will be ineffective, discouraged, or punished. Though 
+emanating from different actors, these silence signals work to -
+gether to sustain sexual harassment.
+According to Hershcovis et al. ( 2021), silence regarding sexual 
+harassment manifests in three highly interrelated ways: being 
+silent, silencing others, and not hearing (hereafter not listening). 
+From an SIP perspective, each of these forms of silence provides 
+observable signals that employees use to interpret how seriously 
+harassment is taken. The first element, being silent, refers to targets, witnesses, workgroup members, and others in- the- know 
+not voicing concerns (formally or informally) about harassing 
+incidents, regardless of whether they are personally affected. 
+This goes beyond targets withholding complaints, as it also 
+refers to managers not confronting known harassers and wit -
+nesses not speaking up (among other examples). The second element, silencing others, reflects organizational members actively 
+discouraging others from complaining or speaking up about 
+harassment. This can entail coworkers advising against report -
+ing someone in power; or a powerful harasser or organizational 
+representative threatening retaliation against an employee to 
+keep them from complaining. The third element, not listening, 
+captures organizational members' trivializing, dismissing, or 
+downplaying concerns related to sexual harassment. It can in -
+volve burying complaints and gas lighting complainants. We 
+propose that these three elements, being silent, silencing oth -
+ers, and not listening, collectively form a higher- order aggregate 
+construct of harassment signals of silence (harassment SOS).
+In line with Hershcovis et  al.  ( 2021), we further propose that 
+the three SOS elements are highly interdependent, often operating hand- in- hand. For example, when individuals remain silent 
+about harassment, those who attempt to silence others can do 
+so more effectively because speaking up is counter- normative. 
+Or when organizational members fail to respond when someone 
+speaks up, it signals that voicing concerns is unlikely to have any 
+impact, thus reinforcing both silence and silencing behavior. As 
+these cues accumulate, they reduce ambiguity about how to re -
+spond to sexual harassment, fostering the perception that any 
+response is futile. These signals shape employees' ongoing interpretations of sexual harassment events and guide behavior, such 
+that organizational members withhold intervention, discourage 
+reporting, or disengage from any response effort, reproducing 
+the conditions that allow sexual harassment to persist.
+1.2 | Distinguishing Signals of Silence From Other 
+Constructs
+Prior research has already examined organizational silence and 
+related constructs (e.g., Dyne et al. 2003; Edmondson 1999; Nye 
+et al. 2007; Vakola and Bouradas  2005); therefore, it is import -
+ant to distinguish sexual harassment SOS from these constructs. 
+Below, we describe the characteristics that distinguish signals 
+of silence, defined in Table  1. In this analysis, we consider five 
+related constructs: Sexual harassment climate (Nye et al. 2007), 
+organizational silence (Vakola and Bouradas  2005), defensive 
+employee silence (Dyne et al.  2003), whistleblowing intentions 
+(Kaptein  2011), and psychological safety (Edmondson  1999). 
+Table 1 compares our SOS construct with the others across dif -
+ferent factors: specificity, focus, measurement level, and scope 
+of responsibility.
+First, four of the five measures in Table 1 focus on silence more 
+generally without considering sexual harassment in particular. 
+Research suggests that non- domain- specific measures have 
+limited predictive validity (Schneider et al.  2013), lacking pre -
+cision in explaining the intended outcome of silence around 
+specific behaviors, such as harassment. Second, the extent to 
+which the focus is on silence versus voice varies across these 
+measures. Our SOS measure focuses on acts of silence and 
+silencing, as does the organizational silence and defensive si -
+lence measures. The other measures focus on voicing behav -
+iors, which likely operate differently and may have different 
+antecedents or outcomes (see Podsakoff et al. 2016). People can 
+remain silent for many reasons (e.g., norms, disengagement, 
+loyalty, fear, futility), and these motives can differ for voice 
+(e.g., efficacy beliefs, prosocial intentions). Further, some of the 
+
+[[page 4]]
+1036
+ Human Resource Management, 2026
+TABLE 1 | Construct comparison.
+Construct and definitions
+Sexual 
+harassment- 
+specific Focus of measure Measurement level Scope of responsibility
+Harassment signals of silence (SOS)
+Employee perceptions of workplace social cues about 
+remaining silent, silencing others, and not listening to those 
+who speak up about harassment in the workplace.
+Yes Silence Collective (any 
+organizational 
+member)
+Everyone
+Sexual harassment climate
+The extent that an organization is viewed as intolerant of 
+gender- specific harassing behavior in terms of its policies 
+regarding sexual harassment and subsequent reactions to it 
+(Rubino et al. 2018).
+Yes Organization procedures and responses Individual Organization
+Organizational silence (Vakola and Bouradas 2005)
+“[Employee's choice] to withhold their opinions and concerns 
+about organizational problems” (Morrison and Milliken 2000).
+No Silence Individual Managers
+Defensive employee silence (Dyne et al. 2003)
+Employees “withholding relevant ideas, information, or 
+opinions as a form of self- protection, based in fear” (Dyne 
+et al. 2003, 1367).
+No Silence Individual Target
+Whistleblowing intentions (Kaptein 2011)
+“The disclosure by organization members (former or current) 
+of illegal, immoral or illegitimate practices under the control of 
+their employers, to persons or organizations that may be able 
+to effect action” (Near and Miceli 1985, 4)
+No Voice Individual Target
+Psychological safety (Edmondson 1999)
+“Shared belief that the team is safe for interpersonal risk 
+taking” (Edmondson 1999, 354).
+No Blended (e.g., voice, risk- taking, civility) Team Individuals within teams
+
+[[page 5]]
+1037
+Human Resource Management, 2026
+measures are blended or ambiguous with respect to the focus 
+of the measure. For instance, the sexual harassment climate 
+measure focuses primarily on organizational responses to and 
+countermeasures against harassment, rather than voice or si -
+lence (Rubino et al. 2018).
+Finally, the key distinguishing features of the SOS construct are 
+its level of measurement and its suggested scope of responsibil -
+ity. Whereas existing constructs focus on either individual, team, 
+or organizational responses, our measure uniquely captures behaviors that can be enacted by any organizational member. This 
+entails not only the extent to which various employees (targets, 
+witnesses, perpetrators, managers, etc.) remain silent, but also 
+whether they silence and fail to listen to those who speak up. 
+Moreover, various constructs differ in where the responsibility 
+for (in)action is located. While existing measures either place 
+the responsibility on the individual (e.g., whistleblowing), the 
+team (e.g., psychological safety), or the manager (e.g., organiza -
+tional silence), the SOS scale highlights the role that all orga -
+nizational members play in transmitting and enforcing silence 
+around sexual harassment.
+2 | Hypothesis Development
+2.1 | Signals of Silence Sustain Sexual Harassment
+According to social information processing (SIP) theory 
+(Salancik and Pfeffer  1978), organizational members pay close 
+attention to the social cues in their work environment. They 
+process these cues to make sense of organizational norms, ex -
+pected behaviors, as well as anticipated consequences of various 
+behaviors. Salancik and Pfeffer ( 1978) argued that social infor -
+mation, or what we call signals, profoundly shapes employee attitudes and behaviors. In the context of harassment, we propose 
+that employees are particularly attuned to environmental cues 
+about whether to speak up given attendant risks (e.g., Bergman 
+et  al.  2002; Dobbin and Kalev  2017; Ilies et  al.  2003; Johnson 
+et al. 2016; Lonsway et al. 2013; National Academies of Sciences 
+Engineering and Medicine  2018; Rosenthal et al.  2016). These 
+cues signal how others respond to harassment, whether ha -
+rassment incidents are discussed, and whether organizational 
+members are willing to take steps to address harassment. Thus, 
+in addition to the targets of sexual harassment, bystanders, wit -
+nesses, and others (e.g., McDonald et al.  2016) are socially in -
+fluenced by organizational members who signal through their 
+(in)action what behavior is accepted (e.g., Bowes- Sperry and 
+O'Leary- Kelly 2005; Goldman  2001; Johnson and Smith  2017; 
+Latané and Darley 1970).
+We posit that the ramifications of SOS around sexual harass -
+ment may be profound. Silence can serve as an endorsement 
+of a sexual harassment status quo. An absence of vocal opposi -
+tion to sexual harassment implicitly communicates acceptance, 
+or at the very least, a lack of condemnation for such behavior 
+(Cortina and Magley  2003). These signals combine to create a 
+shield protecting wrongdoers from accountability and reinforc -
+ing a culture of impunity (Hershcovis et al.  2021). Perpetrators, 
+therefore, perceive a green light for their actions, emboldening 
+them to persist in their misconduct. In SIP terms, perpetrators 
+interpret this inaction, dismissal, or suppression as informative 
+cues indicating tacit acceptance, which influences their engagement in subsequent harassing behavior.
+In addition, the act of silencing those who muster the courage to 
+speak up about harassment creates a chilling effect around such 
+talk. Silencing signals may be communicated via seemingly 
+benevolent behaviors that aim to “protect” targets by advising 
+them to stay quiet (e.g., Herbert and Dunkel- Schetter  1992). 
+Malevolent actions may also be at play, involving outright retaliation against those who speak out: circulation of rumors that impugn the speaker's character or motives, social marginalization, 
+various forms of work sabotage, demotion, or even termination 
+(Cortina and Magley  2003; Lonsway et al.  2013). Silencing sig -
+nals may lead the speaker to feel isolated or question their own 
+judgment and understanding (e.g., Cortina 2004). Silencing people from speaking up about sexual harassment serves to warn 
+the messenger and protect the harasser, allowing sexual harassment to continue.
+Finally, ignoring or dismissing those who do speak up adds 
+another layer to SOS. Failing to respond, address, or attend to 
+individuals disclosing harassment sends a message that the or -
+ganization does not care to create a hospitable, harassment- free 
+environment. It may also convey that leaders will not believe or 
+accept harassment concerns and will not take corrective action 
+to address them (National Academies of Sciences Engineering 
+and Medicine 2018). Even leaders who become aware of sexual 
+harassment may fail to take action without a formal complaint 
+from the victim, placing the onus on the victim for addressing 
+sexual harassment (Clancy et al. 2020). Such inaction reinforces 
+the notion that the organization is indifferent to the issue. The 
+result, we suggest, is a toxic environment where targets of ha -
+rassment are further isolated, bystanders and authority figures 
+fail to act, and silence becomes entrenched. Together, these sig -
+nals send a powerful message to organizational members about 
+the tolerance of harassment and the futility of speaking out.
+Considering these dynamics, we posit a direct positive associ -
+ation between SOS and sexual harassment. From an SIP per -
+spective, repeated exposure to silence signals reduces ambiguity 
+about how sexual harassment is treated in the organization, 
+shaping employee expectations that such behavior will go un -
+challenged. That is, silence signals provide fertile ground for 
+perpetrators to continue engaging in misconduct and for others 
+to follow suit. To investigate this hypothesis, we focus on the 
+three forms of harassment defined earlier: (1) gender harass -
+ment, (2) not- man- enough harassment, and (3) unwanted sexual 
+attention. With more signals of silence, we expect higher levels 
+of sexual harassment in all three forms.
+H1. Signals of silence around harassment are positively related 
+to: (a) gender harassment; (b) not- man- enough harassment; and 
+(c) unwanted sexual attention.
+2.2 | Ethical Supervisors: Lessening the Harms 
+of Harassment Signals of Silence
+Research criticizing organizational responses to sexual ha -
+rassment has highlighted the tendency to focus too heavily 
+on the “bad apples” who perpetrate harassment rather than 
+
+[[page 6]]
+1038
+ Human Resource Management, 2026
+on the “bad barrels” of workplace contexts that generate 
+and tolerate sexual harassment (e.g., Tenbrunsel et  al.  2019; 
+Zimbardo 2004). How others in the environment respond is a 
+critical factor influencing the prevalence of harassing behav -
+ior (Willness et al. 2007). Therefore, it is essential to examine 
+factors within the work environment that can help mitigate the 
+harmful effects of silence signals on sexual harassment and 
+disrupt this self- reinforcing spiral (Tenbrunsel et al. 2019). SIP 
+theory suggests that such disruption is most likely when em -
+ployees are exposed to salient alternative cues that contradict 
+prevailing norms (i.e., SOS). We propose that ethical supervi -
+sion offers a potential solution.
+SIP emphasizes the strong influence of proximal, powerful 
+sources of information (Meyer  1994). Supervisor cues are es -
+pecially likely to shape employee interpretations of what is 
+expected. Immediate supervisors are the “most salient, tan -
+gible representative[s] of management actions, policies, and 
+procedures” (Kozlowski and Doherty  1989, 547); they serve as 
+an important source of social information for employees (e.g., 
+Boekhorst  2015). Employees pay close attention to the words 
+and behaviors of supervisors, upon whom they depend for work 
+assignments, performance evaluation, and other factors influ -
+encing their work experience, often mimicking their views or 
+emulating their behaviors. In other words, supervisors signal 
+what is normative, acceptable, and expected. Ethical super -
+vision can therefore serve as an important source of “coun -
+tersignals” to help mitigate signals of silence around sexual 
+harassment.
+Ethical supervision pertains to formal leadership behavior that 
+demonstrates appropriate conduct through personal actions and 
+interpersonal relationships, and promoting such behavior to employees through communication, reinforcement, and decision- 
+making (Brown et al. 2005). Ethical supervisors are seen as fair, 
+honest, and trustworthy (Trevino et  al.  2000, 2003); they not 
+only act as role models but also treat followers fairly and make 
+them equally responsible for the achievement of shared ethical 
+goals (Gini 1997). By communicating clear expectations for ethical behavior, modeling those behaviors themselves, and rewarding or disciplining accordingly, unit- level ethical supervisors 
+can counteract signals of silence that travel through the larger 
+organizational context.
+The moderating role of ethical supervision in the relationship 
+between silence signals and sexual harassment can be explained 
+by SIP theory (Salancik and Pfeffer  1978). Employees pay 
+closer attention to proximal cues (such as behaviors by imme -
+diate supervisors), compared to more distal social information 
+in the broader organizational environment. Since people are 
+more likely to attend to their direct supervisors than others in 
+the workplace, ethical supervisors serve as influential sources 
+of social information that normalizes and fosters expectations 
+around ethical behavior. Ethical supervisors are also influential 
+because they have the power to reinforce or punish behavior; 
+as such, they can help motivate employees to heed and model 
+their behavior. These effects are likely to be present even in the 
+context of an organization that is rife with harassment, due to 
+the proximal nature of cues signaled by immediate supervisors 
+(e.g., Leroy et al. 2018).
+Prior research in other domains lends further support to our 
+arguments. For example, observing prosocial actions commu -
+nicates expectations for such behaviors and thereby encour -
+ages individuals to engage in prosocial behavior themselves 
+(Bryan and Test 1967; Rosenhan and White 1967). In the context of leadership, research demonstrates that ethical super -
+vision reduces employee misconduct (e.g., Mayer et al.  2009, 
+2010; Miao et al.  2012). While signals of silence may exist as 
+distal contextual cues, ethical supervisors can counteract 
+these effects by sending proximal counter signals. SIP sug -
+gests that ethical supervision should weaken the influence of 
+silence signals by providing clearer, more immediate information about expected conduct and its consequences. In other 
+words, by demonstrating fairness, honesty, and accountability, 
+ethical supervisors can challenge and weaken SOS, lessening 
+the impact on sexual harassment. In sum, we posit that ethical 
+supervision can help mitigate the impact of silence signals on 
+sexual harassment.
+H2. Ethical supervision moderates the relationship between 
+signals of silence and sexual harassment, such that the silence- 
+harassment relationship is weakened under a highly ethical 
+supervisor.
+3 | Overview of Studies
+In our first set of studies, we used a multi- phase approach with 
+five unique samples to develop and validate a measure for ha -
+rassment signals of silence (Harassment SOS Scale). This was a 
+critical and necessary step, as currently no measure exists that 
+captures employees' perceptions of harassment silence signals 
+in their work environment. To address potential concerns about 
+construct proliferation (Klein and Delery  2012), it was also 
+important to distinguish the proposed measure from existing 
+measures of organizational climate and voice, and to provide 
+empirical evidence of its unique contribution. In our second set 
+of studies, we tested hypotheses about the adverse influence of 
+silence signals—and how to mitigate those influences—through 
+two field studies conducted in real- world policing organizations. 
+All anonymized data, syntax, and study materials are available 
+from the first author on request. All studies were approved by 
+ethics review boards.
+4 | Study Set 1: Scale Development
+To develop and validate a psychometrically robust measure of 
+harassment signals of silence, we followed a multi- phase ap -
+proach (Hinkin  1998; Zickar  2020). This involved generating 
+and refining items with feedback from subject matter experts 
+(Phase 1), exploring the factor structure of the items (Phase 2), 
+undertaking confirmatory factor analysis (Phase 3), demonstrating convergent, discriminant, and incremental validity (Phase 
+4), and demonstrating predictive validity of the measure over 
+time (Phase 5). Phases 2 through 5 involved online surveys, and 
+each entailed data quality features, including blocking duplicate 
+IP addresses and ensuring that respondents passed an a priori 
+cut- off of correctly identifying all attention checks (Goldammer 
+et al. 2020).
+
+[[page 7]]
+1039
+Human Resource Management, 2026
+4.1 | Phase 1: Item Generation
+We followed best practice recommendations for scale 
+(Hinkin 1998) and construct (Podsakoff et al. 2016) development 
+in generating an initial pool of items. Specifically, we used a deductive approach grounded in conceptual work by Hershcovis 
+et  al.  (2021) to generate items. To ensure we adequately cap -
+tured the construct domain while maintaining parsimony 
+(Hinkin 1998; Podsakoff et al.  2016), we aimed to generate an 
+approximately similar number of items for each theoretical ele -
+ment of harassment signals of silence: being silent, silencing others, and not listening. All authors were involved in this process, 
+generating an initial pool of 28 items.
+We then engaged 23 subject matter experts (both scientists and 
+practitioners who work on sexual harassment in organizations) 
+to review and rate the initial item pool and provide suggestions 
+on revisions. To facilitate this process, we provided raters with 
+the definitions of the SOS construct and each of the three el -
+ements. On a scale from 1 (“not very well”) to 7 (“very well”), 
+these experts then rated how well each of the initial items rep -
+resented the three silence signal elements. We also solicited 
+feedback from the subject matter experts with regards to the 
+construct coverage, through an open- text question at the end of 
+the survey. Based on expert ratings and feedback, we excluded 
+five items that were poorly rated, and we revised the wording for 
+eight moderately rated items. With respect to construct cover -
+age, subject matter experts expressed positive sentiment toward 
+the three elements of SOS and did not suggest expanding or narrowing the construct domain. The result of this phase was a pool 
+of 23 items.
+4.2 | Phase 2: Exploratory Factor Analysis
+Following the item- generation phase, we sought to reduce the 
+number of SOS items and explore the scale's factor structure.
+4.2.1 | Participants and Procedure
+We collected data from full- time employees in Australia, 
+Canada, New Zealand, the United Kingdom, and the United 
+States via Prolific. Following recommendations for conducting 
+exploratory factor analysis (Costello and Osborne  2005), we recruited a gender- balanced sample that provided a participant- 
+to- item ratio of 20:1. Overall, 570 individuals were invited to 
+take part in the survey. We excluded participants who did not 
+complete the survey or failed an attention check, retaining 511 
+cases. Of this sample, 50.7% identified as a woman (48.9% as a 
+man, 0.4% as non- binary) and had worked for their organiza -
+tion for 5 years or less (53.2%). Participants were primarily White 
+(82.8%), South Asian (5.3%), Black (3.3%), and Chinese (2.9%). 
+Mean age was 38.3 years.
+Participants were provided with a definition of sexual harass -
+ment (Berdahl  2007) and then asked to indicate their level of 
+agreement (1 = “strongly disagree”, 7 = “strongly agree”) with 
+the 23 SOS items using the stem: “When someone behaves in 
+a sexually harassing manner, most people in my workplace 
+would…” We randomized the order of SOS items for each par -
+ticipant. Because we expect silence signals to provide cues about 
+what organizational members would do when confronted with 
+sexual harassment, we designed the stem so that it is applicable 
+to all employees, regardless of whether they have personally experienced or witnessed sexual harassment.
+4.2.2 | Results
+We submitted the pool of 23 signals of silence items to princi -
+pal axis factor analysis (PAF) with oblique rotation (i.e., direct 
+oblimin), finding two factors with eigenvalues greater than 1. 
+However, the second factor accounted for a relatively small percentage of variance (4.77% as compared to 63.82% accounted by 
+the first factor). A visual examination of the scree plot revealed 
+a substantial decline in eigenvalues after the first factor, which 
+indicated a minimal change in variance. Further, within each 
+factor, items from all three SOS elements were represented. 
+These results point to the interdependent nature of silence sig -
+nals, suggesting that the three SOS elements are related enough 
+to form a higher- order aggregate construct (see Lambert and 
+Newman 2023).
+To explore this possibility, we re- ran the PAF restricting the 
+number of factors to one. The results showed that all items 
+had high factor loadings (ranging from 0.66 to 0.86). To re -
+duce the number of items, we used a combination of quan -
+titative and qualitative strategies (see Stanton et  al.  2002; 
+Zickar 2020). Specifically, we selected items with high load -
+ings (≥ 0.75), good variance (i.e., standard deviation of 1.00 or 
+higher), good coverage of the construct domain, and variation 
+in wording. Based on these guidelines, we retained 12 items, 
+with four items capturing each conceptualized SOS element 
+(see Table 2 for descriptive statistics, EFA loadings, and item- 
+total correlations). The 12- item Harassment Signals of Silence 
+(Harassment SOS) scale showed high internal reliability 
+(a = 0.96).
+4.3 | Phase 3: Confirmatory Factor Analysis
+4.3.1 | Participants and Procedures
+We collected data from a second prolific sample from the same 
+countries (excluding participants from Phase 2). Based on rec -
+ommendations (Wolf et  al.  2013), we aimed to recruit at least 
+460 participants. Overall, 555 participants attempted the survey. 
+After excluding incomplete cases and those that failed attention 
+checks, we retained 507 cases for analysis. In this sample, 47.9% 
+identified as a woman (51.5 as a man, 0.4% as non- binary, and 
+0.2% preferred not to answer), and most had worked for their organization for 5 years or less (56.6%). Participants were primar -
+ily White (71%), South Asian (6.9%), Black (6.3%), and Chinese 
+(3.9%). Mean age was 36.2 years.
+As in Phase 2, participants read a definition of sexual harass -
+ment (Berdahl  2007), then indicated their level of agreement 
+(1 = “strongly disagree”, 7 = “strongly agree”) with the 12 re -
+tained Harassment SOS items, in randomized order.
+
+[[page 8]]
+1040
+ Human Resource Management, 2026
+4.3.2 | Results
+We submitted the 12 SOS items to confirmatory factor analysis 
+(CFA) using Mplus version 8.8. A three- factor model fit the data 
+well, χ2(51) = 121.95, p < 0.001, comparative fit index (CFI) = 0.99, 
+Tucker- Lewis index (TLI) = 0.99, root- mean- square error of ap -
+proximation (RMSEA) = 0.05 (Hu and Bentler  1999). All items 
+had significant loadings on their respective factors (standardized 
+factor loadings ranged from 0.81 to 0.91). We then compared the 
+three- factor model to a one- factor model, finding significantly 
+better fit with the three- factor model, Δχ2(3) = 601.15, p < 0.001, 
+χ2(54) = 661.88, p < 0.001, CFI = 0.91, TLI = 0.89, RMSEA = 0.16. 
+Consistent with our conceptualization of Harassment SOS as a 
+higher- order aggregate construct and EFA results, we examined 
+a second- order model (i.e., three subordinate factors and one 
+second- order factor), finding an identical fit to the three- factor 
+model. As with Phase 2, the 12- item scale again demonstrated 
+high internal reliability ( a = 0.96). See Table 2 for CFA factor 
+loadings, item- total correlations, and reliability coefficients.
+4.4 | Phase 4: Convergent, Discriminant, 
+and Incremental Validity
+4.4.1 | Participants and Procedures
+We collected a new gender- balanced sample of full- time adults 
+working in Australia, Canada, New Zealand, the United 
+Kingdom, and the United States via Prolific. The survey consisted 
+of two waves administered 4 weeks apart. The Harassment SOS 
+scale along with convergent (defined as theoretically related 
+measures) and discriminant (defined as theoretically unrelated 
+measures) validity measures were administered at Time 1. 
+These data were used to examine the measure's convergent and 
+discriminant validity. At Time 2, we measured sexual harass -
+ment to test the incremental validity of SOS above and beyond 
+related constructs.
+At Time 1, we invited 750 employees. After excluding partici -
+pants who failed attention checks, we retained 702 for the final 
+Time 1 sample. Within this sample, 47% of participants identi -
+fied as women (53% identified as men, and 0.3% as gender di -
+verse), and 45% had worked for their organization for 5 years 
+or less. Participants identified as White (71.5%), Black (6.3%), 
+Chinese (3.8%), Hispanic or Latino (4.2%), South Asian (3.8%), 
+and North/Southeast Asian (3.8%). Mean age was 41.8 years.
+At Time 2, 4 weeks later, we invited 702 individuals. Of those, 
+550 attempted the survey (78% retention rate). After excluding 
+those who failed an attention check or did not complete the survey, we retained 547 participants for the incremental validity 
+analysis.
+4.4.2 | Measures
+Harassment SOS (Time 1). We used the same 12- item measure 
+as in Phase 3 (α = 0.98).
+TABLE 2 | Harassment signals of silence (SOS) items, descriptive statistics, and factor structure for study 1.
+Item
+Phase 2 (EFA) Phase 3 (CFA)
+M (SD) EFA Item- total r M (SD) CFA Item- total r
+Being silent
+Remain silent about it 2.97 (1.55) 0.83 0.82 3.19 (1.70) 0.92 0.86
+Keep quiet about what happened 2.91 (1.53) 0.82 0.82 3.16 (1.73) 0.92 0.87
+Don't report it 2.98 (1.60) 0.80 0.81 3.24 (1.71) 0.90 0.85
+Don't speak up about it 2.97 (1.58) 0.81 0.81 3.21 (1.71) 0.91 0.86
+Silencing others
+Discourage others from voicing their 
+concerns
+2.35 (1.28) 0.86 0.84 2.46 (1.43) 0.89 0.82
+Silence those who try to speak up 2.25 (1.27) 0.78 0.75 2.53 (1.44) 0.89 0.83
+Advise others to say nothing 2.37 (1.26) 0.86 0.83 2.38 (1.39) 0.91 0.83
+Pressure others to stay quiet about it 2.27 (1.25) 0.76 0.74 2.65 (1.51) 0.87 0.83
+Not listening
+Do not pay attention to concerns raised 2.56 (1.42) 0.82 0.80 2.76 (1.56) 0.88 0.86
+Make excuses for negative behaviors 2.79 (1.48) 0.83 0.80 2.98 (1.63) 0.87 0.84
+Disregard concerns about harassment 2.56 (1.40) 0.82 0.79 2.83 (1.58) 0.90 0.87
+Disregard those who speak up 2.39 (1.28) 0.84 0.81 2.63 (1.50) 0.91 0.86
+Note: The loadings for Phase 3 represent loadings estimated using a model with three first- order latent factors (being silent, silencing others, not listening) and one 
+second- order factor (signals of silence).
+
+[[page 9]]
+1041
+Human Resource Management, 2026
+Convergent validity measures (Time 1). To test the convergent 
+validity of the Harassment SOS scale, we assessed whether it 
+is related to, yet distinct from constructs that are conceptually 
+similar (see Rönkkö and Cho  2022). For this purpose, we drew 
+on Table  1 and measured constructs involving organizational 
+silence around misconduct: whistle- blowing intentions, generalized organizational silence , and defensive employee silence . We 
+also measured constructs pertaining to psychological safety and 
+a sexual harassment climate . All constructs were measured on 
+a scale from 1 = “strongly disagree” to 7 = “strongly agree” and 
+included the initial stem “To what extent do you agree with the 
+following statements about your current work environment?” 
+for consistency.
+We used three items from Kaptein  ( 2011) to measure whistle- 
+blowing intentions , or intentions to report wrongdoing ( α = 0.79). 
+The whistleblowing stem read, “If employees observe wrongdoing 
+in my work environment, most people would…” We changed one 
+item (from “call hotline” to “notify human resources”) to make 
+it applicable across various contexts. Two items from the origi -
+nal scale were removed from analysis because they substantially 
+detracted from scale reliability (“resolve the matter directly” and 
+“notify someone outside the organization”). We administered two 
+measures to capture generalized employee silence, not specific to 
+sexual harassment. First, we used a five- item measure of organizational silence from Vakola and Bouradas  ( 2005) (α = 0.91). A 
+sample item includes, “Employees are encouraged to express their 
+disagreements regarding organizational issues” (reverse- coded). 
+We also administered a five- item measure of defensive silence developed by Dyne et al. (2003) (α = 0.96). Sample item: “Employees 
+withhold relevant information due to fear”. With respect to psychological safety, we used seven items from Edmondson  ( 1999) that 
+were slightly adapted to align with the focus of the other conver -
+gent validity measures (α = 0.87). Sample items include: “People are 
+able to bring up problems and tough issues” and “It is safe to take a 
+risk”. Finally, we included six items from Nye et al.'s (2007) sexual 
+harassment climate measure ( α = 0.83). Sample item: “People can 
+report sexual harassment without fear of reprisals”.
+Discriminant validity measures (Time 1). To test the discrim -
+inant validity of the Harassment SOS scale, we assessed the 
+extent to which it does not correlate with other measures that 
+are theoretically unrelated (Rönkkö and Cho  2022). For this 
+purpose, we used personality and demographic measures. 
+We administered four items from De Vries  ( 2013) openness 
+to experiences scale. The question stem was: “To what extent 
+do you agree with the following statements?” A sample item 
+includes, I have a lot of imagination (1 = “strongly disagree” 
+to 7 = “strongly agree”). We also assessed age and educational 
+level as measures of discriminant validity, reasoning that they 
+should not be related to employee perceptions of signals of 
+silence.
+Sexual harassment (Time 2). We measured three types of ha -
+rassment: gender harassment (Stark et  al.  2002; 7 items, for 
+example, “Treated me differently because of my gender”; 
+α = 0.91), unwanted sexual attention (Stark et al.  2002; 3 items, 
+for example, “Made unwanted attempts to establish a romantic 
+sexual relationship with me, despite my efforts to discourage 
+it”; α = 0.89), and not- man- enough harassment (Berdahl and 
+Moore 2006; 3 items, for example, “Made me feel like I was not 
+tough enough (e.g., assertive, strong, or ambitious enough) for 
+the job”; α = 0.82). Participants reported how often they expe -
+rienced each of the behaviors in the past 4 weeks. Responses 
+ranged from 1 (“never”) to 5 (“very often”).
+4.4.3 | Results: Convergent and Discriminant Validity
+Table 3 includes descriptive statistics and intercorrelations.
+Harassment SOS showed significant correlations with the -
+oretically related constructs: whistleblowing intentions 
+(robserved = −0.66, rlatent = −0.77, p < 0.001), organizational silence ( robserved = 0.66, rlatent = 0.69, p < 0.001), defensive silence 
+(robserved = 0.64, rlatent = 0.66, p < 0.001), psychological safety 
+(robserved = −0.61, rlatent = −0.67, p < 0.001), and sexual harass -
+ment climate (robserved = 0.59, rlatent = 0.68, p < 0.001). In all cases 
+for correlations involving both observed and latent variables, 
+the correlations were below the threshold of what is generally 
+considered construct redundancy (r = 0.85; Henseler et al. 2015), 
+providing preliminary evidence for the construct's distinctive -
+ness. To further examine the distinctiveness of the SOS scale 
+from related constructs, we estimated a series of CFA models. 
+In the first set of models, Harassment SOS was specified as one 
+of six latent factors alongside whistleblowing, organizational silence, defensive silence, psychological safety, and sexual harassment climate. In the second set of models, SOS was combined 
+with each of these constructs individually to form five- factor 
+solutions and test whether these five- factor models fitted the 
+model better or worse than a six- factor model. As shown in 
+Table  4, the six- factor model demonstrated the best fit to the 
+data, indicating that SOS is empirically distinguishable from the 
+related constructs.
+Finally, as evidence of discriminant validity, harassment SOS 
+was not significantly associated with openness to experience 
+(r = −0.05, p = 0.236), age (r = 0.05, p = 0.204), or educational 
+level (r = −0.03, p = 0.496).
+4.4.4 | Results: Incremental Validity
+We estimated a series of stepwise (hierarchical) regressions en -
+tering each convergent validity construct measured at Time 1 
+(i.e., whistleblowing intentions, organizational silence, defen -
+sive silence, psychological safety, and sexual harassment cli -
+mate) as a predictor at Step 1 and adding Time 1 Harassment 
+SOS at Step 2 to test SOS's incremental contribution.1 Dependent 
+variables in this analysis were the three sexual harassment 
+measures, all measured at Time 2. Harassment SOS explained 
+additional variance in gender harassment over and above whis -
+tleblowing intentions ( β = 0.23, p < 0.001; ΔR2 = 0.03; p < 0.001), 
+organizational silence (β = 0.21, p < 0.001; ΔR2 = 0.03; p < 0.001), 
+defensive silence ( β = 0.21, p < 0.001; ΔR2 = 0.03; p < 0.001), 
+psychological safety ( β = 0.20, p < 0.001; ΔR2 = 0.03; p < 0.001), 
+and sexual harassment climate ( β = 0.21, p < 0.001; ΔR2 = 0.03; 
+p < 0.001).
+We also found evidence of Harassment SOS's incremental 
+validity on unwanted sexual attention over and above whis -
+tleblowing intentions ( β = 0.17, p = 0.002; ΔR2 = 0.02; p = 0.002), 
+
+[[page 10]]
+1042
+ Human Resource Management, 2026
+TABLE 3 | Descriptive statistics and correlations for study 1 (phase 4).
+M SD 1 2 3 4 5 6 7 8 9 10 11 12
+1. Harassment signals of silence T1 2.46 1.35
+2. Whistleblowing intentions T1 4.98 1.26 −0.66**
+3. Organizational silence T1 3.41 1.41 0.66** −0.60**
+4. Defensive silence T1 3.07 1.57 0.64** −0.57** 0.78**
+5. Psychological safety T1 4.90 1.18 −0.61** 0.57** −0.82** −0.77**
+6. Sexual harassment climate T1 5.40 1.14 −0.59** 0.57** −0.57** −0.56** 0.60**
+7. Gender harassment T2 1.14 0.39 0.30** −0.25** 0.27** 0.28** −0.29** −0.27**
+8. Unwanted sexual attention T2 1.10 0.40 0.22** −0.19** 0.17** 0.21** −0.19** −0.24** 0.83**
+9. Not- man- enough harassment T2 1.18 0.45 0.30** −0.23** 0.28** 0.28** −0.30** −0.23** 0.83** 0.67
+10. Openness to experience T1 4.21 0.83 −0.04 0.08* −0.10** −0.07 0.08* 0.03 0.03 0.07 0.03
+11. Age 41.83 11.04 0.05 −0.02 0.06 0.01 0.04 −0.03 −0.08 −0.07 −0.08 −0.01 —
+12. Educational level 2.79 0.99 −0.03 0.04 0.01 0.00 −0.03 0.00 0.03 0.004 0.03 0.01 −0.12** —
+13. Gender 2.46 1.35 −0.11** 0.06 −0.05 −0.02 0.03 0.03 0.05 −0.05 0.05 −0.11** −0.03 −0.04
+Note: N = 702 (Time 1). For harassment measures (Time 2), only matched cases included in the analysis (N = 547). Gender (1 = Woman, 2 = Man). Education: 1 = secondary school diploma, 2 = college diploma, 3 = university degree, 
+4 = professional or post- graduate degree.
+*p < 0.05; **p < 0.01.
+
+[[page 11]]
+1043
+Human Resource Management, 2026
+organizational silence (β = 0.19, p < 0.001; ΔR2 = 0.02; p < 0.001), 
+defensive silence ( β = 0.19, p < 0.001; ΔR2 = 0.02; p < 0.001), 
+psychological safety ( β = 0.17, p = 0.001; ΔR2 = 0.02; p = 0.001), 
+and sexual harassment climate ( β = 0.13, p = 0.011; ΔR2 = 0.01; 
+p = 0.011).
+Next, Harassment SOS explained variance in not- man- enough 
+harassment over and above whistleblowing intentions (β = 0.26, 
+p < 0.001; ΔR2 = 0.04; p < 0.001), organizational silence (β = 0.21, 
+p < 0.001; ΔR2 = 0.03; p < 0.001), defensive silence ( β = 0.21, 
+p < 0.001; ΔR2 = 0.03; p < 0.001), psychological safety ( β = 0.19, 
+p < 0.001; ΔR2 = 0.03; p < 0.001), and sexual harassment climate 
+(β = 0.25, p < 0.001; ΔR2 = 0.04; p < 0.001).
+As a supplemental analysis, we conducted relative weights analy -
+sis (RWA) (Johnson 2000; Tonidandel et al. 2009) to assess the relative importance of Harassment SOS alongside the five convergent 
+validity constructs on the three sexual harassment outcomes. We 
+used RWA syntax developed by Tonidandel and LeBreton ( 2015). 
+RWA allows us to isolate the unique contribution of each vari -
+able in the presence of multiple correlated predictors. We report 
+rescaled weights (scaled as a percentage of variable variance) for 
+every variable in the model. We also report confidence intervals for 
+raw weights, which we estimated with 1000 bootstraps.
+Harassment SOS at Time 1 emerged as a dominant predictor of 
+gender harassment at Time 2 (26.8% variance explained; 95% CI 
+[0.02, 0.10]), followed by sexual harassment climate (19.8%, 95% 
+CI [0.02, 0.08]), defensive silence (18.6%; 95% CI [0.02, 0.06]), 
+psychological safety climate (16.2%, 95% CI [0.02, 0.05]), organizational silence (11.2%, 95% CI [0.01, 0.03]), and whistleblowing 
+intentions (7.3%, 95% CI [0.01, 0.03]).
+Similarly, Harassment SOS at Time 1 was the dominant pre -
+dictor of unwanted sexual attention at Time 2 (31.2% variance 
+explained, 95% CI [0.01, 0.07]), followed by defensive silence 
+(22.9%, 95% CI [0.01, 0.04]), sexual harassment climate (19.1%, 
+95% CI [0.01, 0.06]), psychological safety climate (9.9%, 95% CI 
+[0.01, 0.02]), whistleblowing intentions (8.9%, 95% CI [0.003, 
+0.02]), and organizational silence (8.1%, 95% CI [0.004, 0.01]).
+Finally, for not- man- enough harassment, it was defensive si -
+lence that explained most variance (28.0% variance explained, 
+95% CI [0.03, 0.07]), followed by psychological safety (23.5%, 95% 
+CI [0.02, 0.06]), Harassment SOS (17.1%, 95% CI [0.01, 0.07]), 
+sexual harassment climate (14.5%, 95% CI [0.01, 0.06]), organi -
+zational silence (11.2%, 95% CI [0.01, 0.03]), and whistleblowing 
+intentions (5.4%, 95% CI [0.005, 0.01]).
+Collectively, results from the hierarchical regression and RWA 
+analyses provide support for Harassment SOS having incremental validity on employees' experienced sexual harassment, over 
+and above theoretically relevant constructs.
+4.5 | Phase 5: Predictive Validity
+To assess the predictive validity of the Harassment SOS scale, 
+we tested how well it forecasts change in the three subtypes of 
+sexual harassment across two time points. We conducted two 
+surveys, 4 weeks apart choosing the 4- week interval to use the 
+shortest possible interval for observing a cross- lagged effect, as 
+recommended by Dormann and Griffin  ( 2015). The primary 
+objective of this phase was to examine whether higher levels of 
+Harassment SOS predict increases in sexual harassment expe -
+riences over time. To do so, we implemented a stringent test by 
+controlling for baseline levels of experienced harassment to capture changes in harassment experiences.
+4.5.1 | Participants and Procedures
+We recruited a gender- balanced sample of full- time adults 
+working in Australia, Canada, New Zealand, the United 
+Kingdom, and the United States via Prolific. Overall, 1136 
+participants attempted the initial survey. We excluded those 
+who had not worked for their current organization for at least 
+6 months or for the same supervisor for at least 1 month, leaving 1080 participants. Approximately 4 weeks later, we invited 
+them to take part in the second survey. After excluding participants who failed attention checks in the first or second survey 
+or provided incomplete data, we retained 906 cases. Within 
+this sample, 49% of participants identified as women (50% as 
+men; 0.6% as non- binary), and 53% had worked for their or -
+ganization for 5 years or less. Participants identified as White 
+(70.6%), Black (6.2%), Chinese (5.7%), Hispanic or Latino 
+(4.2%), South Asian (4.2%), and North/Southeast Asian (3.5%). 
+Mean age was 37.6 years.
+TABLE 4 | Evidence of harassment signals of silence (SOS) distinctiveness: study 1 (phase 4).
+Measurement model χ2 df CFI TLI RMSEA SRMR Δχ2
+6 factors (SOS, DS, OS, WB, PS, SHC) 2044.41 632 0.95 0.95 0.06 0.05
+5 factors (SOS + DS, OS, WB, PS, SHC) 3777.22 637 0.89 0.87 0.08 0.11 1732.81**
+5 factors (SOS + OS, DS, WB, PS, SHC) 3495.85 637 0.90 0.88 0.08 0.08 1451.44**
+5 factors (SOS + WB, DS, OS, PS, SHC) 2364.80 637 0.94 0.93 0.06 0.05 320.39**
+5 factors (SOS + PS, DS, OS, WB, SHC) 3338.32 637 0.90 0.89 0.08 0.07 1293.91**
+5 factors (SOS + SHC, DS, OS, WB, PS) 3360.86 637 0.90 0.89 0.08 0.06 1316.45**
+Abbreviations: DF, defensive silence; OS, organizational silence; PS, psychological safety; SHC, sexual harassment climate; SOS, harassment signals of silence; WB, 
+whistleblowing intentions.
+**p < 0.01.
+
+[[page 12]]
+1044
+ Human Resource Management, 2026
+4.5.2 | Measures
+We administered the same survey at both time points (separated 
+by 4 weeks). It included the same Harassment SOS measure as 
+Phases 3 and 4 (12 items). We also measured three types of ha -
+rassment using the same measures as in Phase 4.
+4.5.3 | Results
+Analyses aimed to capture whether signals of silence at Time 1 
+predicted an increase in sexual harassment at Time 2. We sub -
+mitted the two waves of data to regression analysis of change 
+over time. When analyzing effects of the Time 1 silence signals 
+on Time 2 harassment, we controlled for harassment at Time 
+1. We also controlled for participant gender (given many prior 
+studies finding experiences of sexual harassment to vary by 
+gender).
+Table  5 presents means, standard deviations, and correlations 
+for all variables. According to regression results, SOS predicted 
+elevation in all forms of sexual harassment across two points in 
+time: gender harassment ( β = 0.15, p < 0.001), not- man- enough 
+harassment (β = 0.11, p < 0.001), and unwanted sexual attention 
+(β = 0.14, p < 0.001). Testing the same model without the gender 
+control, the findings remained unchanged.
+To summarize, across the five phases of Study 1, we devel -
+oped and validated a psychometrically robust measure—
+the Harassment SOS scale—to assess signals of silence 
+around  sexual harassment in organizations. We found these 
+signals to have three interrelated elements: being silent, 
+silencing others, and not listening. The new scale demon -
+strated convergent, discriminant, incremental, and predictive 
+validity.
+5 | Study Set 2: Investigating How to Mitigate the 
+Effects of Signals of Silence
+Thus far, we have shown that signals of silence are positively 
+related with sexual harassment, using data from employees 
+working in a range of industries. In the next set of studies, we 
+sought to replicate this finding by examining how signals of 
+silence relate to harassment in a specific, paramilitary indus -
+try known for high rates of harassment: policing (e.g., Brown 
+et al. 2017; Taylor et al. 2022).
+We also aimed to extend our research in three important ways. 
+First, in Sample 2a we investigated whether ethical supervision 
+lessens the effects of silence signals on sexual harassment (i.e., 
+gender harassment, unwanted sexual attention, and not- man- 
+enough harassment) in a regional police department with both 
+urban and rural policing responsibilities. In Sample 2b, we rep -
+licated the test of whether ethical supervision moderates not- 
+man- enough harassment2 in a large, federal police department. 
+In Sample 2b, we also expanded our scope to consider whether 
+signals of silence relate to other hostile work experiences, with 
+ethical supervision attenuating these effects. Specifically, we 
+used a two- wave survey to examine whether silence signals 
+measured at Time 1 relate to a specific form of general harass -
+ment (workplace incivility; Andersson and Pearson  1999) measured 7 months later.
+We focused on workplace incivility because it is one of the 
+most common manifestations of general harassment (Dhanani 
+et al. 2021). Workplace incivility represents a low- intensity deviant behavior with ambiguous intent to harm targets. Research 
+has theorized (Cortina 2008) and found (Cortina et al. 2013) that 
+women are more likely than men to be the target of incivility, 
+making it a hidden form of gender harassment. As such, and in 
+line with our earlier theorizing about the ways in which social 
+information processing influences perceptions and the salient 
+role of supervisors, we expect that signals of silence influence 
+the incidence of incivility and that ethical leadership mitigates 
+this effect.
+H3. Signals of silence around harassment are positively associated with general harassment (workplace incivility).
+H4. Ethical supervision moderates the relationship between 
+signals of silence and general harassment (workplace incivility), 
+such that the effects of silence signals on incivility are weakened 
+under a highly ethical supervisor.
+TABLE 5 | Descriptive statistics, means, and intercorrelations for study 1 (phase 5).
+M SD 1 2 3 4 5 6 7
+1. Harassment signals of silence T1 2.58 1.44 (0.98)
+2. Gender harassment T1 1.18 0.46 0.41** (0.89)
+3. Not man enough harassment T1 1.27 0.56 0.42** 0.75** (0.73)
+4. Unwanted sexual attention T1 1.13 0.43 0.31** 0.81** 0.64** (0.86)
+5. Gender harassment T2 1.18 0.44 0.39** 0.61** 0.53** 0.47** (0.89)
+6. Not man enough harassment T2 1.26 0.52 0.35** 0.48** 0.60** 0.30** 0.74** (0.78)
+7. Unwanted sexual attention T2 1.15 0.48 0.30** 0.52** 0.46** 0.55** 0.80** 0.57** (0.89)
+8. Participant gender 0.50 0.50 −0.10** −0.06* −0.07* 0.00 −0.07* −0.08* −0.01
+Note: Cronbach's alpha reliabilities are shown on the diagonal in brackets. Participant gender: 1 = woman or nonbinary, 0 = man.
+*p < 0.05; **p < 0.01.
+
+[[page 13]]
+1045
+Human Resource Management, 2026
+5.1 | Study Context
+Research indicates that sexual harassment is prevalent in male- 
+dominated, paramilitary organizations like policing that have 
+large power differences (e.g., Fitzgerald et  al.  1997). Because 
+such contexts are characterized by traditional masculine norms 
+that compel members (especially men) to prove their manhood 
+to gain positional status (e.g., Prokos and Padavic  2002; Rawski 
+and Workman- Stark 2018), the pressure to perform and exert 
+dominance can lead to aggressive action, including sexual ha -
+rassment, taken against other organizational members (e.g., 
+Hassell and Brandl  2009; Seklecki and Paynich  2007). This re -
+ality is compounded by a strict hierarchy, often creating power 
+dynamics that pressure employees to tolerate harassment and 
+remain silent. Taken together, policing organizations provide an 
+“ideal” context to study harassment and the factors that contribute to it. The two policing samples selected for this study are 
+from the North American context. The first is a midsize police 
+organization with regional policing responsibilities. The second 
+is a large organization with a diverse mandate that covers both 
+federal and state enforcement roles.
+5.2 | Sample 2A Methods
+5.2.1 | Participants and Procedure
+The Deputy Chief of a regional police department forwarded the 
+invitation to participate in the study to all employees via email, 
+encouraging (but not requiring) participation in this third- party 
+confidential survey. The same Deputy Chief sent out a reminder 
+notice 1 and 2 weeks following the initial invitation. Overall, 339 
+individuals attempted the survey (34% response rate). After ex -
+cluding those who failed attention checks or skipped core vari -
+ables, we retained 251 cases for analysis.
+The sample included both police officers (57.9%) and civilian 
+employees (42.1%). Consistent with the gendered nature of the 
+occupation, 69% of police officers identified as men, and 72.1% of 
+civilians identified as women (72.1%). Of the combined sample, 
+just over half identified as men (51.3%), with 42.1% identifying 
+as women and 1.5% as non- binary (5.1% of participants skipped 
+this question). Most participants were White (86.4%), followed 
+by East/Southeast Asian (1.2%), and South Asian (1.2%). Slightly 
+more than 60% of participants were 40 years of age and older 
+(60.6%) and had worked for the same police service as follows: 
+10 years or less (32.1%); between 11 and 20 years (34.3%); and 
+21 years or more (27.8%).
+5.2.2 | Measures
+Harassment signals of silence. We administered the validated 
+12- item Harassment SOS scale.
+Ethical supervision. We used a 10- item scale from Brown 
+et al. (2005) to measure ethical supervision. A sample item is: 
+“My direct supervisor makes fair and balanced decisions.” The 
+response anchors were 5- point Likert scales (1 = “strongly dis -
+agree”; 5 = “strongly agree”).
+Sexual harassment. Consistent with Study 1, Phases 4 and 5, 
+we measured three types of harassment: gender harassment, 
+unwanted sexual attention, and not- man- enough harassment. 
+Responses ranged from 1 (“never”) to 5 (“very often”).
+5.3 | Sample 2A Results
+Table  6 presents the means, standard deviations, reliabilities, 
+and correlations. Before testing our hypothesis, we performed a 
+series of CFAs to establish discriminant validity of the measures. 
+To improve the item- to- scale ratio (see Little et al. 2002), we used 
+a parceling approach when running CFAs. The results indicated 
+that the hypothesized model had an acceptable fit to the data: 
+χ2(67) = 196.13, p < 0.001, CFI = 0.96, TLI = 0.94, RMSEA = 0.09, 
+SRMR = 0.06. This model also fit the data better than alterna -
+tives, including a model with different types of sexual harass -
+ment loading on the same factor, Δ χ2(7) = 201.81, p < 0.001, 
+χ2(74) = 397.94, p < 0.001, CFI = 0.89, TLI = 0.87, RMSEA = 0.13, 
+SRMR = 0.07; and a model with items from all scales loading on 
+the same factor, Δ χ2(11) = 1702.69, p < 0.001, χ2(77) = 1898.82, 
+p < 0.001, CFI = 0.39, TLI = 0.27, RMSEA = 0.31, SRMR = 0.16.
+As expected, signals of silence were positively related to gen -
+der harassment (r = 0.47, p < 0.001), unwanted sexual attention 
+(r = 0.33, p < 0.001), and not- man- enough harassment (r = 0.42, 
+p < 0.001). We then proceeded to test the hypothesized interactions in PROCESS v4.0 (Hayes 2018). The interaction between 
+silence signaling and ethical supervision was significant for 
+TABLE 6 | Descriptive statistics, means, and intercorrelations, sample 2A.
+M SD 1 2 3 4 5 6
+1. Harassment signals of silence 3.47 1.64 (0.98)
+2. Ethical supervision 3.43 1.04 −0.30** (0.96)
+3. Gender harassment 1.31 0.59 0.47** −0.28** (0.87)
+4. Unwanted sexual attention 1.16 0.54 0.33** −0.20** 0.74** (0.79)
+5. Not man enough harassment 1.31 0.60 0.42** −0.31** 0.58** 0.48** (0.75)
+6. Gender — — −0.28** 0.28** −0.29** −0.12 −0.17** −0.07
+Note: Cronbach's alpha reliabilities are shown on the diagonal in brackets. Gender: 1 = Woman, 2 = Man.
+**p < 0.01.
+
+[[page 14]]
+1046
+ Human Resource Management, 2026
+all three types of experienced sexual harassment: gender 
+harassment ( b = −0.05, SE = 0.02, p = 0.011, 95% CI [ −0.08, 
+−0.01]), unwanted sexual attention ( b = −0.05, SE = 0.02, 
+p = 0.002, 95% CI [ −0.08, −0.02]), and not- man- enough ha -
+rassment ( b = −0.05, SE = 0.02, p = 0.014, 95% CI [ −0.08, 
+−0.01]). As hypothesized, ethical supervision attenuated the 
+effect of silence signals on sexual harassment. Figures 1–3 display these interactions.
+Simple slope analysis demonstrated that signals of silence pos -
+itively related to experienced gender harassment at all levels of 
+ethical supervision, with the effect diminishing with higher 
+FIGURE 1 | Interaction of signals of silence and ethical supervision on gender harassment (sample 2A).
+ 0.90
+ 1.00
+ 1.10
+ 1.20
+ 1.30
+ 1.40
+ 1.50
+ 1.60
+ 1.70
+ 1.80
+ 1.90
+ 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+Gender Harassment
+Harassment Signals of Silence
+Ethical Supervision
+Low
+Medium
+High
+FIGURE 2 | Interaction of signals of silence and ethical supervision on unwanted sexual attention (sample 2A).
+0.9
+1
+1.1
+1.2
+1.3
+1.4
+1.5
+ 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+Unwanted Sexual Attention
+Harassment Signals of Silence
+Ethical Supervision
+Low
+Medium
+High
+FIGURE 3 | Interaction of signals of silence and ethical supervision on not man enough harassment (sample 2A).
+0.9
+1
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+1.7
+1.8
+1.9
+ 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+Not Man Enough Harassment
+Harassment Signals of Silence
+Ethical Supervision
+Low
+Medium
+High
+
+[[page 15]]
+1047
+Human Resource Management, 2026
+levels of ethical supervision: low ( b = 0.21, SE = 0.03, p < 0.001, 
+95% CI [0.15, 0.27]), medium ( b = 0.15, SE = 0.02, p < 0.001, 95% 
+CI [0.10, 0.19]), and high ( b = 0.10, SE = 0.03, p = 0.004, 95% 
+CI [0.05, 0.16]). Further, silence signals positively associated 
+with experienced unwanted sexual attention at low ( b = 0.15, 
+SE = 0.03, p < 0.001, 95% CI [0.09, 0.20]) and medium ( b = 0.08, 
+SE = 0.02, p < 0.001, 95% CI [0.04, 0.11]) levels of ethical super -
+vision, with the relationship becoming non- significant at higher 
+levels of ethical supervision (b = 0.03, SE = 0.02, p = 0.237, 95% CI 
+[−0.02, 0.08]). Finally, signals of silence positively related to not- 
+man- enough harassment at all levels of ethical supervision, with 
+the association becoming weaker at higher levels of ethical su -
+pervision: low (b = 0.19, SE = 0.03, p < 0.001, 95% CI [0.12, 0.25]), 
+medium (b = 0.12, SE = 0.02, p < 0.001, 95% CI [0.08, 0.16]), and 
+high (b = 0.08, SE = 0.03, p = 0.009, 95% CI [0.02, 0.14]).
+5.4 | Sample 2B Methods
+5.4.1 | Participants and Procedure
+Following approval from the Head of the Department, an in -
+vitation to participate in the study was sent out nationwide to 
+all employees of a large law enforcement organization with 
+both federal and state enforcement roles. Employees received 
+a reminder notice approximately 10 days later. A total of 4058 
+employees consented to participate at Time 1. Following exclu -
+sion for failed attention checks and incomplete responses, 3399 
+cases were retained at Time 1. Approximately 7 months later, 
+an invitation to participate was once again sent to all employ -
+ees. Overall, 4426 employees consented to participate at Time 2. 
+After the same exclusion criteria were applied, 3810 cases were 
+retained at Time 2. To match participant responses across the 
+two surveys, at each time point we asked participants to answer 
+four questions (e.g., “What are the first two letters of the city 
+or town you were born in?”; “What day of the month were you 
+born?”), based on which a self- generated unique code for each 
+participant was created.3 We were able to match responses only 
+for those participants who answered all four questions consis -
+tently (and thus had the same unique code). The final analytical 
+sample was 860 matched cases.
+Within the sample of matched cases, civilian employees were 
+overrepresented (62.5%), compared to police officers (37.5%). 
+Of these two groups, just over 70% of police officers identified 
+as men (71.2%) and slightly more than 60% of civilians identi -
+fied as women (61.9%). Consistent with Sample 2A, more than 
+50% of the overall sample identified as women or gender di -
+verse (53.5%). They further identified as White (81.9%), Mixed 
+race (4.7%), East/Southeast Asian (3%, 4.7%) and Black (1.0%). 
+Participants were between the ages of 35 and 49 (51.9%) and had 
+worked for the same organization for 15 years or less (55.5%).
+5.4.2 | Measures
+Harassment signals of silence (SOS). We used the same validated 
+Harassment SOS scale. The question stem broadly referred to 
+harassment to capture its various forms (both gender- based and 
+general). Harassment SOS was measured at Time 1.
+Ethical supervision. We used the same ethical leadership scale 
+as for Sample 2A. Ethical supervision was measured at Time 1.
+Harassment and incivility. At the organization's request, we 
+measured only not- man- enough harassment (Berdahl and 
+Moore 2006; 3 items; 1 = “never” to 5 = “very often”) and more 
+general forms of harassment using six items from Cortina 
+et  al.'s  (2001) workplace incivility scale (e.g., “Made demean -
+ing or derogatory remarks about you”; 1 = “never” to 5 = “very 
+often”). Based on organizational feedback and to align better 
+with the context, we made minor adaptations to the incivility 
+scale. Both measures were administrated at Time 2.
+5.5 | Sample 2B Results
+Table  7 presents the means, standard deviations, reliabilities, 
+and correlations. First, we performed a series of CFAs to es -
+tablish discriminant validity of the measures, again using a 
+parceling approach (Little et  al.  2002). The results indicated 
+that the hypothesized model had an acceptable fit to the data: 
+χ2(48) = 145.04, p < 0.001, CFI = 0.99, TLI = 0.98, RMSEA = 0.05, 
+SRMR = 0.03. This model also fit the data better than alterna -
+tives, including a model in which not- man- enough and inci -
+vility were loaded on the same factor, Δ χ2(3) = 66.38, p < 0.001, 
+χ2(51) = 211.42, p < 0.001, CFI = 0.98, TLI = 0.97, RMSEA = 0.06, 
+SRMR = 0.04; and a model with all items loaded on the same 
+factor, Δ χ2(6) = 3293.15, p < 0.001, χ2(54) = 3438.19, p < 0.001, 
+CFI = 0.56, TLI = 0.47, RMSEA = 0.27, SRMR = 0.16.
+Signals of silence related significantly to both not- man- enough 
+harassment ( b = 0.40, p < 0.001, explaining 16% of the vari -
+ance) and incivility ( b = 0.38, p < 0.001, explaining 15% of the 
+TABLE 7 | Descriptive statistics, means, and intercorrelations, sample 2b.
+M SD 1 2 3 4
+1. Harassment signals of silence T1 3.25 1.57 (0.98)
+2. Ethical supervision T1 3.07 1.03 −0.58** (0.96)
+3. Not man enough harassment T2 1.27 0.52 0.40** −0.31** (0.67)
+4. Incivility T2 1.24 0.44 0.38** −0.36** 0.59** (0.80)
+5. Gender −0.07* −0.06 −0.05 0.11**
+Note: Cronbach's alpha reliabilities are shown on the diagonal in brackets. Gender: 0 = Man, 1 = Woman or gender diverse. T1 = Time 1 measure; T2 = Time 2 measure.
+*p < 0.05; **p < 0.01.
+
+[[page 16]]
+1048
+ Human Resource Management, 2026
+variance). The findings remained substantially similar with and 
+without controlling for gender.
+We then tested the hypothesized interactions in PROCESS v4.0 
+(Hayes  2018). The interaction between signals of silence and 
+ethical supervision was significant for both not- man- enough harassment (b = −0.03, SE = 0.01, p = 0.001, 95% CI [−0.05, −0.01]) 
+and incivility ( b = −0.04, SE = 0.01, p < 0.001, 95% CI [ −0.06, 
+−0.02]). As hypothesized, ethical supervision attenuated the effect of silence signals on both experiences. Figures  4 and 5 display these interactions.
+Similar to the results from Sample 2A, simple slope analysis 
+demonstrated that signals of silence positively related to not- 
+man- enough harassment, with the effect diminishing at higher 
+levels of ethical supervision: low ( b = 0.14, SE = 0.01, p < 0.001, 
+95% CI [0.11, 0.16]), medium ( b = 0.10, SE = 0.01, p < 0.001, 95% 
+CI [0.07, 0.13]), and high ( b = 0.07, SE = 0.02, p < 0.001, 95% CI 
+[0.04, 0.11]) ethical supervision. Further, silence signals were 
+positively associated with incivility at low ( b = 0.10, SE = 0.01, 
+p < 0.001, 95% CI [0.08, 0.13]) and medium ( b = 0.06, SE = 0.01, 
+p < 0.001, 95% CI [0.04, 0.08]) levels of ethical supervision, 
+with the relationship becoming non- significant at higher levels 
+(b = 0.02, SE = 0.01, p = 0.103, 95% CI [ −0.005, 0.05]). Overall, 
+the results of Sample 2B demonstrate remarkable robustness 
+and consistency of the moderating effect of ethical supervision 
+on the relationship between signals of silence and harassment 
+in organizations.
+6 | General Discussion
+This collection of studies developed and validated a new mea -
+sure of harassment signals of silence (Harassment SOS scale), 
+examined how these signals sustain sexual harassment, and 
+tested whether having an ethical supervisor lessens the adverse 
+effects of silence on sexual harassment. These silence signals 
+take multiple forms and emanate from multiple organizational 
+actors, not only the direct targets of harassment. The signals, in 
+turn, fuel further sexual harassment. Across two organizational 
+samples, we demonstrate that ethical supervision mitigates the 
+adverse effects of silence signals on workplace harassment, both 
+gender- based and general. Our findings have important implications for research and practice, discussed below.
+6.1 | Theoretical Implications
+Our findings shed light on the complex social dynamics involved 
+in silence around sexual harassment in organizations. Much of 
+the existing work on non- reporting conceptualizes silence either 
+as a problem with individual victims (e.g., fears, perceptions 
+of risk, or emotional responses) or as a product of inadequate 
+structures (e.g., unclear or unsafe reporting channels). Although 
+these perspectives have generated important insights, they im -
+plicitly frame silence as an individual or procedural failure. 
+Recent theorizing by Hershcovis et al. ( 2021) offers a different 
+lens, arguing that silence is in fact a social process that emerges 
+FIGURE 4 | Interaction of signals of silence and ethical supervision on not man enough harassment (sample 2B).
+0.9
+1
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+ 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+Not Man Enough Harassment
+Harassment Signals of Silence
+Ethical Supervision
+Low
+Medium
+High
+FIGURE 5 | Interaction of signals of silence and ethical supervision on general harassment (sample 2B).
+0.9
+1
+1.1
+1.2
+1.3
+1.4
+1.5
+ 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+General Harassment
+Harassment Signals of Silence
+Ethical Supervision
+Low
+Medium
+High
+
+[[page 17]]
+1049
+Human Resource Management, 2026
+from informal interactions and relational patterns within a 
+workplace. Our study fleshes out this idea, tests it, and builds 
+it out in new directions. By developing a measure that captures 
+how organizational members perceive and transmit signals of 
+silence, we show that silence surrounding harassment is embedded in the social context. The measure captures three interre -
+lated elements: staying silent, silencing others, and not listening, 
+which together constitute a higher- order construct distinct from 
+existing measures such as harassment climate, psychological 
+safety, or generalized silence. By demonstrating the scale's re -
+liability and validity, we enable more precise investigations into 
+how signals of silence operate in organizations. Future research 
+could leverage our measure to further map and refine the no -
+mological network surrounding harassment signals of silence, 
+clarifying how silences both shape and are shaped by organiza -
+tional contexts. Given that we focused on individual perceptions 
+of SOS and how these signals influence sexual harassment, fu -
+ture research would also benefit from understanding how these 
+signals develop and operate within social networks through so -
+cial network analysis.
+Next, our findings contribute to social informational processing 
+(SIP) theory by explicating the nature of social signals that can 
+spur harmful work behavior. Specifically, harassment signals 
+of silence represent socially transmitted cues about what is ex -
+pected, permissible, or futile in the organization. By applying SIP 
+theory, our work sheds light on why speaking up about sexual 
+harassment remains so rare and why victims so often perceive 
+speaking up as highly risky. SIP theory highlights that individuals look to others' behavior and communication to interpret ambiguous situations and determine appropriate courses of action. 
+When harassment occurs, employees read the reactions, advice, 
+and subtle interpersonal signals from their colleagues. These 
+cues are often informal and nuanced, making them difficult to 
+detect, yet they profoundly shape perceptions of what is norma -
+tive or expected behavior. These barriers to speaking up can be 
+implied in everyday conversational practices, patterns of support 
+(or the lack thereof), and unspoken rules about what concerns 
+are “acceptable” to raise, as captured by our Harassment SOS 
+scale. Our findings suggest that signals of silence can both nor -
+malize and perpetuate toxic dynamics, raising questions about 
+how such signals can be interrupted and how healthier norms 
+can be cultivated. We recommend that future studies document 
+the conditions under which silence signals weaken, the em -
+ployees who are most influential in transmitting or challenging 
+those signals, and the interventions that best disrupt harmful 
+communication patterns.
+We further demonstrate how proximal cues—cues transmitted 
+by ethical supervisors—can help curtail the harmful effects of 
+harassment signals of silence. In two field samples of employ -
+ees from North American police departments, we consistently 
+found that ethical supervisors can mitigate the harms of these 
+signals. Our findings suggest that ethical supervision can pro -
+vide potent countersignals, potentially mitigating the harmful 
+interpersonal dynamics surrounding harassment, signaling that 
+speaking up is valued, and positively influencing employee ex -
+periences. Importantly, we found that ethical supervision can 
+substantially lessen the effect of harassment SOS on both sex -
+ual and general harassment experiences of employees. We ob -
+served these effects consistently across both samples and for all 
+outcomes examined, speaking to the robustness of this finding. 
+Yet, just as leaders can lessen the effects of silence, they can also 
+reinforce it, as indicated by strong positive associations between 
+harassment SOS and experienced harassment under conditions 
+of low ethical supervision. Consistent with prior research (e.g., 
+Lian et  al.  2022; Mesdaghinia et  al.  2023), leaders who evade 
+responsibility, discourage complaints, or respond dismissively 
+may strengthen the silence signals that allow harassment to 
+proliferate. Future research could build on these findings by 
+examining the mechanisms through which ethical supervisors 
+disrupt signals of silence, while also identifying the conditions 
+under which these effects are most likely to emerge. Adopting a 
+multilevel perspective would allow scholars to investigate how 
+ethical supervisory behavior interacts with broader HR systems, 
+leadership structures, and organizational contexts (e.g., power 
+distance, risk, or formality) to either sustain or dismantle si -
+lence surrounding harassment. Further, our focus was on direct 
+(often frontline) supervisors. Direct supervisors cannot influ -
+ence signals about how things are done in other departments 
+and across the organization as their scope is limited to their own 
+team. Given that top leaders can influence and change estab -
+lished practices (e.g., Tucker et al.  2016), future research would 
+also benefit from examining the extent to which senior leader -
+ship may shape perceptions of SOS. Finally, while our measure 
+(the Harassment SOS Scale) focuses on silence around sexual 
+harassment, the implications of silence signals go beyond this 
+concept and may also prove useful in other related fields of re -
+search. Signals of silence can also promote higher incidences of 
+general harassment (operationalized, in our study, as workplace 
+incivility). This finding is important because it suggests that the 
+concept of silence signals can relate and spill over to forms of 
+harassment that (on their face) are unrelated to sex or gender. 
+Thus, we encourage future research to expand the nomological 
+network of harassment SOS.
+6.2 | Practical Implications: Rolling Back Silence 
+and Reducing Its Harms
+To date, anti- harassment HR policies and programs have fo -
+cused heavily on victims as the primary agents of silence in 
+organizations. Our research exposes a critical flaw in that ap -
+proach. The scope of responsibility for silence reaches beyond 
+the individual victim to all members of the workplace who 
+enforce, transmit, and perpetuate silence. Simply compelling 
+victims and bystanders to speak up, without recognizing the 
+social cues and gaslighting they may face, is not the solution. 
+Organizations have tried this for years, to little effect (Cortina 
+and Areguin 2021; National Academies of Sciences Engineering 
+and Medicine 2018). We demonstrate that silence is a collective 
+problem, requiring collective HR solutions. It is also a leader -
+ship problem that requires leadership- focused interventions. To 
+be effective, HR interventions to promote voice around sexual 
+harassment should broaden their focus beyond victims and by -
+standers to target the interpersonal mechanisms through which 
+silence takes form. Our measure offers a diagnostic tool for HR 
+professionals and organizations.
+Further, our findings suggest that anti- harassment HR interventions should target not just the silence surrounding sexual ha -
+rassment, but also unit- level leaders who can make a difference 
+
+[[page 18]]
+1050
+ Human Resource Management, 2026
+in lessening the toxic effects of silence. One option is to select 
+and promote ethical people to supervise workgroups. Prior re -
+search suggests that character traits such as honesty, humility, 
+empathy, and the courage to confront unethical behavior (like 
+sexual harassment) are key strengths of ethical leaders (Brown 
+et al. 2005; Brown and Trevino  2006). Before entrusting a per -
+son to lead others, organizations should also ensure that person 
+has a reputation and track record of being highly ethical, treat -
+ing people fairly, communicating expectations for appropriate 
+behavior, and holding people accountable when they mistreat 
+others (Brown et al. 2005). A second option is to train leaders to 
+be fairer and more ethical. Meta- analytic research (Lacerenza 
+et  al.  2017) has demonstrated that well- developed leadership 
+training (e.g., based on assessed needs, soft- skill development, 
+and inclusive of feedback) can improve leader learning in terms 
+of what trainees can do following the learning. This includes an 
+improvement in affective, cognitive, and skill- based outcomes. 
+Research also highlights key considerations for effective sex -
+ual harassment training that could be integrated to enhance 
+this training and make it more directly relevant to the sexual 
+harassment context (e.g., Perry et al.  2009). For best outcomes, 
+experts recommend conducting an organizational needs assessment prior to training, considering the role of the trainees and 
+meeting them where they are at, determining the methods that 
+are likely to be the most effective in each context, and evaluating 
+the training. Our findings can make a significant contribution 
+to this training by informing supervisors about how their ac -
+tions can mitigate the harms of silence signals that may travel 
+through the organization. Collectively, this training can im -
+prove organizational and employee outcomes.
+6.3 | Limitations and Future Directions
+Although we supported our predictions across seven indepen -
+dent samples, including two field samples, our research has limitations. All data were collected using single- source, self- report 
+methods. The nature of our constructs (e.g., signals of silence and 
+experiences of sexual harassment) makes the use of self- report 
+data appropriate; however, relying only on self- reported data 
+raises the potential that correlations may be unduly influenced 
+by common method bias. We built features into the research design to minimize such bias, following recommended procedures 
+(Conway and Lance  2010; Podsakoff et al.  2012). First, surveys 
+were anonymous, reducing social desirability and response consistency pressures and promoting honest responding. Second, 
+surveys assessed signaling and outcomes independently (even at 
+different time points in three of the samples, ranging from four 
+weeks to seven months); this psychological and temporal sep -
+aration of measurement decreases the salience of participants' 
+initial responses on later responses. Further, scale formats (e.g., 
+scale type, anchor labels) varied across variables to reduce an -
+chor- and end- point biases. Another limitation is that we were 
+unable to consistently use the same outcome measures in our 
+longitudinal field sample, which precluded our ability to assess 
+changes in these outcomes over time. Relatedly, due to confi -
+dentiality concerns that limited the data we were allowed to 
+collect (e.g., identification of units where individuals worked), 
+we were unable to gather the necessary data to conduct group- 
+level analyses or account for possible nesting in our field data. 
+However, given that we replicated findings across two samples, 
+one of which was large and less likely to include nested data, we 
+are confident in these results.
+The present study developed a valid measure of harassment 
+signals of silence (Harassment SOS Scale), tested whether sig -
+nals of silence influence sexual harassment, and investigated 
+the role of ethical supervision in weakening this relationship. 
+While the moderating effect of ethical supervision was robust 
+and consistent across samples and outcomes, it is likely not 
+the only moderator. Future studies can focus on additional 
+boundary conditions. For instance, it may be that strong HR 
+policies regarding sexual harassment either reduce signals of 
+silence or reduce the incidence of sexual harassment (or both). 
+Understanding conditions that achieve these goals will be im -
+portant. Future research on ways to give voice to organizational 
+members by diminishing silence signals may yield new insights 
+into sexual harassment prevention. Future studies might also 
+consider ho

@@ -1,0 +1,995 @@
+[[page 1]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Annual Review of Organizational Psychology and
+Organizational Behavior
+Workplace Incivility
+Vicki J. Magley,1 Dana Kabat-Farr,2
+Madison A. Malcore,1 and Benjamin M. Walsh3
+1Department of Psychological Sciences, University of Connecticut, Storrs, Connecticut, USA;
+email: vicki.magley@uconn.edu
+2Dalhousie University, Halifax, Nova Scotia, Canada
+3Seidman College of Business, Grand Valley State University, Grand Rapids, Michigan, USA
+Annu. Rev. Organ. Psychol. Organ. Behav. 2026.
+13:337–61
+The Annual Review of Organizational Psychology and
+Organizational Behavior is online at
+orgpsych.annualreviews.org
+https://doi.org/10.1146/annurev-orgpsych-020924072249
+Copyright © 2026 by the author(s). This work is
+licensed under a Creative Commons Attribution 4.0
+International License, which permits unrestricted
+use, distribution, and reproduction in any medium,
+provided the original author and source are credited.
+See credit lines of images or other third-party
+material in this article for license information.
+Keywords
+workplace incivility, workplace stressor, interpersonal conflict, employee
+well-being
+Abstract
+With meta-analytically derived prevalence rates of 75% of employees, workplace incivility is a widespread workplace stressor. Increasing research over
+the past 25 years has demonstrated its importance to both employee wellbeing and organizational effectiveness. This review carefully considers the
+major theoretical perspectives surrounding workplace incivility, examines its
+correlates and boundary conditions, and considers the importance of the
+workplace context to its incidence and intervention. We attend to the growing international literature and provide directions for future research and
+practical implications.
+337
+
+[[page 2]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+INTRODUCTION
+The study of workplace incivility has grown dramatically over the past 25 years. With only 5 articles published in 2000 and 2001 in PsycInfo (searching for “workplace” and “incivility”) growing
+to 839 products at the time of this writing (609 articles, 165 dissertations, and 65 books), it is clear
+that this is a topic of increasing importance to organizations. This is not at all surprising when
+considering that (a) there is a meta-analytically estimated 75% prevalence rate for workplace incivility, which is almost twice as frequent as all other forms of workplace mistreatment, and (b) it has
+been estimated to lead to $1.76 trillion lost in global annual productivity (Dhanani et al. 2021).
+These numbers simply demand attention, which is evident with the Society for Human Resource
+Management (SHRM) creating a Civility Index (SHRM 2024) and a number of very-recent metaanalyses being published (Chris et al. 2022, Dhanani et al. 2021, Han et al. 2022, McCord et al.
+2018, Park & Martinez 2022, Yao et al. 2022) (see Table 1 for a brief overview of the goals of each
+meta-analysis).
+With such meta-analytic work being conducted so recently, it is safe to say that this is still a
+developing area of study. Although early journal submissions were reviewed with disbelief of its
+seriousness, more current research on workplace incivility is clearly revealing it as an important
+factor for employee well-being, as well as organizational productivity. This review sets out to
+trace the major theoretical perspectives surrounding workplace incivility, examine its correlates
+and boundary conditions, and consider the importance of the workplace context to its incidence
+and intervention.
+CONSTRUCT EXPLICATION
+The study of workplace incivility has given a name to what so many experience day-to-day. It was
+defined by Andersson & Pearson (1999) as “low-intensity deviant behavior with ambiguous intent to harm the target, in violation of workplace norms for mutual respect. Uncivil behaviors are
+characteristically rude and discourteous, displaying a lack of regard for others” (p. 457). Aspects
+of this definition give clues as to why incivility was largely overlooked by the scholarly literature
+and management practitioners until 25 years ago. Namely, it is low intensity, making it easy to
+disregard as unimportant or without impact. Acts of incivility can meld into notions of an organization’s culture or “how it’s done around here,” leaving it to persist unchallenged. Incivility is
+also ambiguous in intent to harm the target. This means that it is easy to rationalize, explain away
+incivility (e.g., “I didn’t mean to cut you off”), or worse yet, blame it on the target (e.g., “You
+are being too sensitive”). The third distinguishing factor is violating workplace norms of mutual
+respect. Although key to distinguishing incivility, shared norms manifest as subjective, shifting,
+and context specific, leading to struggles and even apprehension in labeling ambiguous acts as
+Table 1 Overview of incivility meta-analyses
+Article Meta-analysis goal
+Chris et al. 2022 Test a dual path model (stress versus commitment) of experienced workplace incivility and common
+outcomes
+Dhanani et al. 2021 Identify the prevalence of multiple forms of workplace mistreatment, including workplace incivility
+Han et al. 2022 Investigate factors contributing to, outcomes related to, and the boundary conditions of workplace
+incivility experiences
+McCord et al. 2018 Examine the magnitude of sex and race differences in perceptions of workplace mistreatment
+(harassment, discrimination, bullying, and incivility)
+Park & Martinez 2022 Assess outcomes and moderators associated with instigated workplace incivility
+Yao et al. 2022 Examine the reliability and validity of incivility compared to other forms of workplace mistreatment
+338 Magley et al.
+
+[[page 3]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+incivility (e.g., a leader was short-tempered and rude in a meeting, to convey the severity of a
+matter—from the leader’s perspective, their behavior did not cross the line of respectful norms).
+Collectively, it seems that what makes incivility distinctive also makes it elusive and persistent in
+many organizations.
+Cortina et al. (2017) distinguished incivility from more high-intensity and less ambiguous
+forms of mistreatment such as aggression, bullying, and harassment. Incivility is unique compared to other forms of bad behavior in that it lacks three identifying characteristics: (a) an aim
+to injure the target [present in forms of psychological aggression (e.g., Baron 2004)], (b) a necessary repetition in pattern [present in harassment (e.g., Einarsen 2000)], and (c) aggressive behavior
+characteristic of bullying (Einarsen 2000). Yao et al. (2022) meta-analytically examined the construct validity of incivility and found it to be correlated with similar constructs (such as ostracism
+and aggressive behavior), yet empirically distinct and providing incremental validity in predicting
+outcomes beyond other mistreatment types.
+Further, incivility is distinct from microaggressions (Sue et al. 2007) in that acts of incivility
+lack overt reference to social identity (e.g., gender, race, sexual orientation, etc.): Anyone can experience incivility because it is facially neutral. However, Cortina’s (2008) selective incivility theory
+posits that it may not be experienced by all employees equally; incivility can take the form of modern discrimination when experienced disproportionately by marginalized or stigmatized employee
+groups. Subsequent empirical research finds support for this: Employees with marginalized identities experience it at higher rates than majority groups [e.g., women (Settles & O’Connor 2014),
+women of color (Cortina et al. 2013), immigrants (Krings et al. 2014), sexual minorities (Di Marco
+et al. 2018)]. For more on the distinctions among forms of mistreatment, see Table 2.
+Incivility is largely studied as an experiential construct—that is, most research is from the
+target’s perspective. This includes research that distinguishes its source, such as incivility coming from supervisors, coworkers, or outside the organization via customers. Han et al. (2022)
+included source in their meta-analysis and found it differentiated some outcomes (e.g., trust in
+supervisor, burnout, coworker support) but not others (e.g., emotional exhaustion, organizational
+commitment, job performance, organizational citizenship behavior, or turnover intentions). Another perspective takes that of observers of incivility, finding negative personal effects [e.g., angry
+and depressive mood, lowered self-esteem (Adiyaman & Meier 2022); greater perceptions of rudeness later in the day (Woolum et al. 2017)] but also pointing to observers’ ability to intervene and
+support the target (Hershcovis et al. 2017) or punish instigators (Reich & Hershcovis 2015).
+Research that examines perpetrated incivility is harder to come by, given the methodological challenges of measurement and social desirability effects, but the literature suggests that
+Table 2 Forms of mistreatment and their distinguishing factors
+Form of
+mistreatment
+Distinguishing factor
+Intensity
+Ambiguous in
+intent to harm
+Based on social
+identity of target Other distinguishing factor(s)
+Incivility Low Yes No Violates norms of mutual respect
+Selective
+incivility
+Low Yes Yes Violates norms of mutual respect; lacks
+overt reference to social identity
+Aggression High No No Can be physical or verbal
+Bullying High No No Experienced as a pattern of behavior
+Harassment Varies No Can be Experienced as a pattern of behavior
+Microaggression Low Sometimes Yes Social identity referenced in
+mistreatment
+www.annualreviews.org  Workplace Incivility 339
+
+[[page 4]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+experiences of incivility are associated with increased instigated incivility (Han et al. 2022), and
+other antecedents of instigation include obsessive passion for work (Birkeland & Nerstad 2016),
+a desire to condemn coworkers who enact moral transgressions (Miranda & Welbourne 2023),
+and experiencing incivility from coworkers (Torkelson et al. 2016). Park & Martinez (2022) took
+stock of the instigated incivility literature in a meta-analysis, finding negative associations with
+personal outcomes such as well-being and job attitudes and positive associations with ill-being
+and experienced and witnessed incivility.
+Three particular areas are in greater need of research when considering the construct of workplace incivility in its broadest way. First, as an artifact of the genesis of the incivility construct
+in the late 1990s, most research focuses on in-person forms. However, with increasing reliance
+on computer-mediated communication and remote work, scholars have articulated the need to
+understand and measure cyber forms of incivility (Lim & Teo 2009).
+Second, one feature of the construct definition yet to be fully researched is “violation of norms
+of mutual respect” (Andersson & Pearson 1999, p. 457). Scholars have identified this omission
+(Cortina et al. 2017), yet few have ventured into its operationalization. Conceptually, norms of
+respect (and whether the behavior in question is counter to them) pull context into consideration,
+underscoring the interpersonal nature of the incivility construct. Norms of respect are thus fundamental in fully grasping how disrespect and incivility both manifest and are interpreted in any
+given context. One way norms have been researched is by capturing shared perceptions of civility
+norms in a workgroup (e.g., Walsh et al. 2012). Civility climate is another contextual influence on
+incivility—it pertains to the perceptions of practices and policies supporting a civil organization
+(Daniels & Jordan 2019). Meta-analytic findings reveal that context related to incivility—such as
+lack of civility norms or incivility climate—is a stronger predictor of incivility experiences than individual differences (Han et al. 2022). This suggests that context is an important piece to consider,
+and one that is ripe for further inquiry.
+Third, to date most of the research on incivility relies on Western samples, using measures
+developed and validated in Western contexts. This leaves questions as to the generalizability of
+findings and leaves open the possibility that incivility takes different forms and functions in other
+cultures. Lim & Lee (2011) note that the conceptualization and definition of incivility are likely
+to be specific based on cultural context. Scholars have called for research to address socio-cultural
+issues in the study of incivility, particularly in Asia (Ghosh 2017).
+What does exist within the cross-culture study of workplace incivility has taken three forms.
+First, commonly used workplace incivility scales, developed in Western contexts, have been
+adopted in research in other cultures (used in English or translated into other languages). For
+example, Loh and colleagues (2021) examined workplace incivility outcomes in Australia (as a
+low power distance, individualist culture) and Singapore (as a high power distance, collectivist
+culture) using the Workplace Incivility Scale (WIS) in English. A second form involves rigorous
+scale-validation efforts that validate the cross-cultural convergence of the factor structure and validity of common incivility scales. For example, Jiménez et al. (2018) tested German translations
+of the WIS and the Instigated Workplace Incivility Scale (Leiter et al. 2011) with an Austrian sample of employees and found similar structure and validity as compared to an English version with
+Canadian samples. This is important in establishing “infrastructure” to enable studies of crosscultural variations ( Jiménez et al. 2018, p. 159); however, using a Western-based scale as a starting
+point may constrict the conceptual definition and operationalization of workplace incivility. To
+counter that concern, the final, third form takes a bottom-up approach to understanding workplace incivility cross-culturally. This involves qualitative investigations within a cultural context
+to inductively develop construct definitions and culturally specific examples of the phenomenon.
+For example, in their study of incivility in the Republic of Türkiye, Sümer et al. (2024) found
+340 Magley et al.
+
+[[page 5]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+that the collectivist culture of honor influenced behaviors considered uncivil, including threats to
+one’s reputation, omissions of gratitude and appreciation, and being scolded in front of coworkers. Other behaviors important in operationalizing incivility in the high-context Turkish culture
+include indirect messages that are interpreted from gestures, posture, and tone of voice (Sümer
+et al. 2024); even showing a person where to sit may constitute incivility when interpreted in conjunction with other contextual nuances (Sümer et al. 2024). Studies such as these demonstrate that
+the study of incivility benefits from culturally specific development.
+INCIVILITY SPREAD: SPIRALS, CONTAGIONS, AND BODILY CHANGES
+Theoretical models used to explain the spread of incivility range from spirals driven by emotions and reciprocation (Andersson & Pearson 1999, Pearson et al. 2000) to contagions fueled
+by activated cognitive networks (Foulk et al. 2016) to affiliative and nonaffiliative actions spurred
+by biobehavioral processes (Cortina et al. 2022). Andersson & Pearson (1999), in their foundational theorizing of incivility, suggested that it travels in spirals. That is, what is experienced by an
+individual translates into wider effects via a tit-for-tat process of reciprocation and escalation. Reactions to incivility, in this model, stem from feelings of injustice, a loss of face, negative emotions,
+and a desire for revenge. Through the spiraling process, low-level incivilities can grow into more
+egregious, aggressive behaviors, and key to this process is a tipping point at which norms of reciprocity turn negative. Deviance, in the form of incivility and subsequent hostilities, is amplified
+throughout the organization.
+Andersson & Pearson’s (1999) original theorizing also included facilitators of the spiral: hot
+tempers and informal climates. Individuals who are more impulsive and reactive are likely more
+easily threatened and offended by incivility. Because of this, these types of people will be more
+likely to escalate behavior in response and even engage in coercive actions. A climate of informality is also theorized to foster more intense spiraling. One rationale provided is that informal
+workplaces make it more difficult to understand acceptable behavior and that informality breeds
+banter, free expression of emotions, and less professionalism, potentially creating a climate conducive to incivility. To explain radiating effects of incivility, the theory also articulates a process
+of “secondary spirals” (Andersson & Pearson 1999, p. 465). That is, reciprocation does not necessarily only travel from party A to party B and back again, but rather a hurt target B can misdirect
+reciprocation toward other parties in the organization. Andersson and Pearson make the point
+that this applies to witnessing incivility as well, which is capable of spurring additional secondary
+spirals.
+Pearson et al. (2000) further delineated the ways incivility travels in organizations as nonescalating, spiraling, and cascading exchanges. A nonescalating exchange is when two parties are rude
+to each other, with behaviors that are similar in intensity: a tit-for-tat exchange. Even though
+the rudeness is between two parties, the damage may extend or exacerbate over time, as the
+incivility wears down relationships and deteriorates norms of respect. A spiraling exchange is
+described similar to Andersson & Pearson’s (1999) original theorization, with retaliation and escalation in intensity. Central to the spiraling process is that incivility represents an attack on one’s
+identity, triggering a desire to save face through increasingly aggressive actions. The negativity and detrimental outcomes radiate out to others in the organization and cumulate to negative
+organization-level outcomes. A cascading exchange is characterized when incivility spawns secondary spirals through behavioral modeling by witnesses, word of mouth, or displaced aggression
+by targets.
+To date the spiral theory’s tenets are largely untested; however, the basic notion that experienced and observed incivility are associated with instigation of incivility was confirmed by a
+www.annualreviews.org  Workplace Incivility 341
+
+[[page 6]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+meta-analysis by Park & Martinez (2022). Some research has found evidence of the role of negative emotions in targets, such as sadness, fear (Porath & Pearson 2012), frustration, annoyance,
+offense (Cortina & Magley 2009), anger, and guilt (Kabat-Farr et al. 2018), but the spiral process,
+as a whole, has yet to be fully tested. A full test of the model will necessitate a longitudinal assessment of incivility as a phenomenon that is both experienced and perpetrated by individuals, who
+over time may oscillate from the role of a perpetrator to a target and back again. In this, capturing
+the displacement of rudeness will be needed to track the theorized spirals and cascades.
+Another process used to explain the spread of incivility is a contagion effect driven by nonconscious and autonomic cognitive processes (Foulk et al. 2016). In this case, an experience of incivility
+activates similar concepts in the cognitive associative network. For example, in an experimental
+study, participants who were treated rudely were quicker to identify rude words in a lexical decision task, compared to a nonrude condition (Foulk et al. 2016). Furthermore, once related negative
+cognitions are activated, it becomes more likely that the target instigates subsequent rude behaviors. The same process is activated in witnesses: Simply observing incivility can trigger negative
+cognitive activation, priming witnesses to enact rude behavior and interpretations. The contagion
+theory of incivility is a shift from Andersson & Pearson’s (1999) theorizing in that it highlights
+that a contagion triggered by incivility can occur “instantly, subconsciously, and: : :does not require
+long-term exposure to negative behaviours” (Foulk et al. 2016, p. 53). Foulk and colleagues further
+specify that this same cognitive activation changes perceptions of behavior: Once activated, subsequent interactions, especially ambiguous ones, are interpreted as rude. Foulk et al. (2016) report
+support for this theorization across three studies, and Vahle-Hinz et al. (2019) likewise found that
+incivility experienced one day leads to rudeness the next. Given technological advancements, the
+contagion effect of incivility could undergo further empirical assessment with functional magnetic
+resonance imaging and facial recognition software to detect underlying changes in emotion and
+cognition.
+Most recently, Cortina et al. (2022) articulated a theory of biobehavioral responses to workplace
+incivility. Unlike the previous models of spirals and spread, this theory opens wide the possibility
+that reciprocation is but one of the possible responses to incivility. This builds on Andersson &
+Pearson’s (1999) suggestion that not all incivility triggers retaliation—the spiral could dissipate
+through “departure” points or responses to incivility that include ignoring, apologies, or giving
+excuses for bad behavior (p. 461). Cortina and colleagues’ (2022) biobehavioral model illuminates
+how small acts of incivility can have big effects and also why incivility so often does not map onto
+an increasingly intense spiral of mistreatment. Central to this theory is the notion that incivility
+stimulates biological changes in the bodies of those who experience incivility or even simply witness it. They describe a process whereby “biological responses drive behavioral responses, which
+in turn loop back into biology to influence further change within the body” (Cortina et al. 2022,
+p. 739). This highlights the importance of biology in influencing reactions and personal outcomes
+(e.g., stress, blood pressure, etc.). The biobehaviorally based theory of incivility (Cortina et al.
+2022) additionally articulates a four-quadrant framework to classify how targets respond: with
+reciprocation, retreat, relationship repair, and recruitment of support. This quadrant delineates
+behaviors that range across two dimensions: from approach to avoid the instigator/parties involved and from low to high levels of affiliation. The importance of affiliation, in particular, is a
+novel theoretical perspective that highlights how relationships and social support are integral to
+the incivility process. The four responses shed light on some responses that may facilitate incivility spread (i.e., reciprocation) but also point to responses that stymie the spread. Cortina et al.’s
+(2022) theory also includes consideration of the social and cultural contexts and their influence on
+the incivility process. For example, established power dynamics and interpersonal interdependencies are included in the organizational social context and serve as powerful forces in influencing
+342 Magley et al.
+
+[[page 7]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+responses to incivility. Research to fully test this comprehensive model will require measurement
+of each of these forces, at the individual, meso, and macro levels.
+Collectively, theories and models to explain incivility spread offer rich and interdisciplinary
+articulations of the complex emotional, cognitive, biological, relational, and contextual aspects.
+Despite these rich theoretical explanations, research has yet to fully test their propositions.
+Scholars continue to call for incivility research that goes beyond a dyadic approach to better
+contextualize its dynamic in organizations (Cortina et al. 2017).
+METHODOLOGICAL CONSIDERATIONS
+Before we proceed further in this review, it is of value to stop and elaborate on a couple of methodological issues, namely how incivility is most commonly measured and within what methodological
+designs.
+Measurement
+The first two measures that were developed of workplace incivility were the WIS (Cortina et al.
+2001) and the Uncivil Workplace Behavior Questionnaire (UWBQ) (Martin & Hine 2005). The
+WIS, developed in 2001, is a brief, 7-item, unidimensional measure that assesses the frequency of
+incivility experiences in an internally consistent and valid manner. Although developed to assess
+the frequency of experiences within the past five years, many studies have diverged from that time
+frame with one or two years being most typical. The WIS was updated in 2013 (Cortina et al.
+2013) to a 12-item measure, using a one-year time frame. The UWBQ adds specificity to the
+assessment of incivility via its carefully developed 20-item measure that captures incivility along
+four dimensions: hostility, privacy invasion, exclusionary behavior, and gossiping. The UWBQ
+also possesses strong measurement properties and utilizes a one-year retrospective time frame for
+frequency assessment. As noted throughout this review, there are other measures of workplace
+incivility that have been developed, but they largely have been done in effort of translating these
+two measures or creating a measure for a very specific population (e.g., nurses, customers). The
+one additional measure that is particularly noteworthy here is a 4-item measure developed by
+Matthews & Ritter (2016) as a reduction of the 12-item version of the WIS and found to be
+reliable, valid, and gender invariant. This 4-item scale is particularly useful in surveys where brief,
+valid measures are crucial, such as within longitudinal designs.
+Study Designs
+Utilizing a one-year time frame, as with the updated WIS or UWBQ, suggests that a crosssectional study is being conducted. By far, cross-sectional survey designs are the most common
+within the extant literature. Without cataloging all longitudinal studies, they certainly do exist
+and use quite different lag times between survey administration [e.g., four times weekly and five
+times monthly (Henderson & Matthews 2024), bimonthly over eight months (Meier & Spector
+2013), daily for ten days (Yang et al. 2023)]. What is curious, though, is that there seems to be
+little consideration about the rationale for the overall study length and lags between survey administrations, as implemented within a larger study. Although a full methodological discussion is
+beyond this review, it would behoove researchers to carefully map their theory to their method
+when conducting longitudinal research (Hopwood et al. 2022).
+IMPACT OF WORKPLACE INCIVILITY
+Perhaps the area with the greatest empirical evidence to date is examining the ways in which
+incivility negatively affects its targets. Although assessing such correlates might seem somewhat
+www.annualreviews.org  Workplace Incivility 343
+
+[[page 8]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Stress 
+Affective commitment 
+Emotional/cognitive
+appraisal
+Work rumination
+Job satisfaction
+Burnout 
+Antecedents
+Organizational climate
+Minoritized group
+membership
+Mistreatment
+experiences 
+Mediators
+Moderators
+Behavioral
+Performance
+Productivity
+Organizational
+citizenship behaviors
+Attitudinal 
+Cynicism
+Turnover intentions
+Job satisfaction 
+Affective commitment
+Worker health 
+Job stress
+Burnout
+Mental health
+Well-being
+Poor sleep
+Creativity
+Counterproductive
+ work behaviors
+Outcomes
+Incivility
+experiences 
+Individual factors
+Job involvement
+Demographics
+Organizational
+commitment
+Personality
+(e.g., self-efficacy,
+emotional stability)
+Contextual factors
+Organizational
+support
+Leader fairness
+Role ambiguity
+Role overload
+Figure 1
+Summary of nomological network surrounding workplace incivility experiences, including antecedents, moderators, mediators, and
+consequences of such experiences.
+intuitive, the fact of its low-level intensity required such empirical examination simply to establish
+that, truly, such experiences are of importance to both individuals and organizations. Unsurprisingly, more recent research has begun to explore greater complexity beyond the direct effects of
+incivility, by considering a host of mediators and moderators. We summarize the nomological
+network surrounding workplace incivility in Figure 1.
+Target Effects
+Experiencing incivility has direct and indirect negative effects on work attitudes, behaviors,
+and well-being for targets. Evidence for direct effects is found for turnover intentions with
+meta-analytic results demonstrating a medium effect size (Namin et al. 2022). Other work attitudes are negatively related to incivility experiences including organizational cynicism (Manzoor
+et al. 2020); decreased coworker, manager, and work satisfaction (Lim et al. 2008); role overload (Matthews & Ritter 2019); and affective commitment (Liu et al. 2019, Matthews & Ritter
+2019, Taylor et al. 2012). Individual behavior is also affected by experiencing workplace incivility.
+Some examples of behavioral outcomes are decreased job performance (Rahim & Cosby 2016),
+decreased citizenship behaviors (Taylor et al. 2012), work disengagement (Chen et al. 2013), decreased creativity (Zhan et al. 2018), increased counterproductive work behaviors (Welbourne &
+Sariol 2016), and engaging in incivility behaviors (Alqhaiwi et al. 2024, Bunk & Magley 2013).
+Additionally, incivility has a negative relationship with individual well-being, such as emotional
+exhaustion (Rhee et al. 2017), job stress (Parray et al. 2022, Rahim & Cosby 2016), work rumination (Demsky et al. 2019), poor mental health (Lim et al. 2008), subjective well-being (Matthews
+& Ritter 2019), burnout (Matthews & Ritter 2019, Rahim & Cosby 2016, Welbourne et al. 2015),
+and poor sleep (Yuan et al. 2020). From this abundance of evidence, it is clear that incivility negatively affects the target as well as leading them to engage in unproductive behaviors that harm the
+organization more broadly.
+344 Magley et al.
+
+[[page 9]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Indirect paths have been hypothesized and tested across several explanatory pathways. One approach to examining mediators in the incivility-outcome relationship is to consider how different
+paths may manifest for specific outcomes. For instance, a dual path model presented by Chris and
+colleagues (2022) suggests that incivility is related to health outcomes through increased stress
+and work outcomes through affective commitment. The authors’ meta-analytic results demonstrate that the relationship between experienced incivility and emotional exhaustion and somatic
+symptoms was partially mediated by stress. Further, affective commitment partially mediated the
+relationship between incivility and job satisfaction and turnover intentions (Chris et al. 2022).
+The mediating role of affective commitment may be extended to job behaviors with Taylor and
+colleagues’ (2012) finding that incivility is related to decreased citizenship behaviors by reducing
+affective commitment. Therefore, this dual path model presents a conceptual explanation as to
+why incivility behaviors impact individuals’ own well-being but also their work-related attitudes
+and behaviors.
+Another multi-path explanation for the negative relationships between incivility and individual outcomes was presented by Bunk & Magley (2013) in which they examined the role of
+combinations of emotions and appraisals. In particular, optimism and emotionality mediated the
+effects of incivility on aspects of job satisfaction. Similarly, Kabat-Farr and colleagues (2018) examined self-focused (guilt) and other-focused (anger) emotional pathways from incivility to job
+and well-being outcomes, where guilt mediated the effects of incivility on self-esteem, which leads
+to increased turnover intentions, and anger mediated the effects of incivility on decreased empowerment and self-esteem, as well as increased turnover intentions. These studies suggest that the
+target’s emotions and appraisals that follow incivility experiences are important for understanding
+how incivility may lead to different outcomes for targets. More research is needed, though, in this
+area.
+Other important mediators have been tested showing promising results. Using a sample of
+US Forest Service employees, Demsky and colleagues (2019) found evidence that workplace
+incivility experiences lead to increased negative work rumination and ultimately to increased
+insomnia symptoms. Decreased coworker, supervisor, and work satisfaction are significant mediators between incivility and poorer mental health; further, poor mental health was associated
+with decreased physical health (Lim et al. 2008). Emotional exhaustion partially explains the impact incivility has on turnover intentions and job stress (Parray et al. 2022). The incivility–turnover
+intentions relationship is partially mediated by burnout (Rahim & Cosby 2016). These mediation
+analyses along with the models presented by Chris and colleagues (2022) and Kabat-Farr and colleagues (2018) suggest that incivility experiences lead to harmful shifts in emotions and attitudes
+that lead to poorer work and personal well-being outcomes.
+Workgroup Effects
+Incivility experiences harm not only targets directly but also workgroup members and workgroup
+performance. Witnessing incivility among coworkers demonstrates harmful effects for other
+group members. For instance, witnessing incivility directed toward coworkers is associated
+with increased negative emotions (Miner & Eischeid 2012). Additionally, incivility experiences
+observed within a workgroup are associated with lower job satisfaction and mental health (Lim
+et al. 2008). These findings suggest that group members are negatively impacted by incivility
+even if they are not the target of the behavior. It may also be the case that witnessing incivility
+is harmful due to a perceived personal responsibility for intervening when interpersonal mistreatment occurs. Miranda et al. (2020) found that witnessing incivility may illicit feelings of
+shame or guilt that may lead to avoiding the instigator and the target as well as withdrawing from
+www.annualreviews.org  Workplace Incivility 345
+
+[[page 10]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+work. Therefore, it is clear that witnessing the incivility of workgroup members is harmful to the
+workgroup as a whole and not just the individual.
+Measuring witnessed incivility at an individual level is associated with negative emotional
+(Miner & Eischeid 2012, Miranda et al. 2020), mental health (Lim et al. 2008), and job attitudes (Lim et al. 2008); however, examining these experiences at a workgroup level may highlight
+how workgroup-level dynamics deteriorate when incivility occurs in workgroups. Although incivility has not yet been thoroughly examined at a workgroup level, one study demonstrated
+that workgroup incivility is associated with decreased workgroup trust, which leads to decreased
+job satisfaction, increased turnover intentions, and higher levels of burnout for group members
+(Miner-Rubino & Reed 2010). Another study conducted by Zhao and colleagues (2020) found
+support for the moderating effects of workgroup incivility on the relationships between individual incivility and career satisfaction. Specifically, these results suggest that the effects of individual
+incivility are reduced when most people in a workgroup are experiencing incivility (Zhao et al.
+2020). These findings demonstrate promise for examining other workgroup-level mediators (e.g.,
+team cohesion) and outcomes (e.g., team performance) that may deteriorate from high levels of
+workgroup incivility.
+Incivility from managers or supervisors may be particularly harmful to workgroup performance
+and attitudes. Supervisor incivility is associated with reduced psychological safety of workgroup
+members (Liu et al. 2020). Additionally, Smittick and colleagues (2019) found that in a sample
+of women’s basketball teams, coach incivility was related to lower team cohesion, psychological
+safety, and team performance. This breakdown in essential team functioning may be explained
+by target behavior change resulting from experiencing incivility. When supervisor incivility is
+experienced by team members, targets are less likely to engage in knowledge sharing within their
+workgroup, leading to reduced team creative performance (Sharifirad 2016). Therefore, it is clear
+that supervisor incivility is associated with not only poorer supervisor-subordinate relationships
+but also poorer relationships throughout the workgroup.
+Moderators
+Demographic factors have been considered as moderators between incivility and its negative
+effects. When examining gender as a moderator, it has been found that women experience amplified negative impacts of incivility on work [e.g., turnover and work engagement (Tricahyadinata
+et al. 2020)] and well-being outcomes (e.g., Oyet et al. 2019). Indeed, the perceptions behind the
+motivations of incivility (rooted in gender bias or not) lead to more harmful effects for women
+(Lopez-Alvarez et al. 2024). Beyond gender, ethnicity and cultural values have been examined as
+moderators of incivility and poor outcomes. Cultural values have been suggested to increase resilience to incivility, and values that emphasize sociability and warm interpersonal relationships
+increase resilience to burnout (Welbourne et al. 2015). Further, Hispanic workers have demonstrated more successful coping strategies to mitigate the effects of incivility than non-Hispanic
+workers, which is hypothesized to be due to increased coping resources outside of work because
+of strong family relationships (Welbourne et al. 2015). Taken together these results suggest that
+demographic factors may influence motivation ascribed to incivility (Lopez-Alvarez et al. 2024) as
+well as available coping resources (Welbourne et al. 2015), leading to differential outcomes based
+on group membership.
+Individual personality and attitudinal factors have received a lot of attention as buffers to
+the incivility–negative outcomes relationships. First, self-efficacy has been found to reduce the
+negative effects of coworker incivility and emotional exhaustion (Rhee et al. 2017). Further, when
+job satisfaction is the outcome, people with higher emotional intelligence show improved job
+satisfaction following incivility compared to those with lower emotional intelligence (Chen &
+346 Magley et al.
+
+[[page 11]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Wang 2019). Resilience has also been identified as a significant moderator between incivility and
+burnout (Bani-Melhem et al. 2020). It is also the case that individual characteristics lead to more
+negative outcomes following incivility. For instance, employees with relatively high mental health
+are less affected by customer incivility (Baker & Kim 2024). Additionally, when workers have high
+levels of job involvement, they are more likely to engage in counterproductive work behaviors
+following incivility experiences (Welbourne & Sariol 2016). Daily diary findings suggest that
+having low emotion stability, high hostile attribution bias, and an external locus of control
+strengthens the relationship between experiencing incivility and end-of-day negative affect (Zhou
+et al. 2014). Finally, higher organizational commitment is associated with an increase in guilt
+(Kabat-Farr et al. 2018) and burnout (Liu et al. 2019) when incivility experiences occur. This
+suggests that highly committed workers may be more impacted by incivility and that personality
+characteristics and attitudes may play a significant role in the impact of incivility experiences.
+Organizational contextual factors are important for reducing the negative impacts of incivility when it occurs. One such factor is leadership. Bani-Melhem and colleagues (2020) identified
+perceptions of leader fairness to buffer the relationship between incivility and burnout and willingness to engage in customer problem-solving behaviors. Similarly, if complaints of incivility
+were taken seriously by leaders, the relationship between incivility and work withdrawal and work
+satisfaction weakened (Loh et al. 2023). Larger views of the organization are likely to impact the
+negative effects of incivility. For example, perceptions of organizational support can reduce the
+impact that incivility has on job performance (Mehmood et al. 2024). Organizational structural
+demands and resources can mitigate positive relationships between incivility and turnover (Sguera
+et al. 2016). Specifically, role ambiguity and working at night increase the strength of the incivilityturnover relationships, whereas team-building and personal management interviews weaken the
+relationship (Sguera et al. 2016). In a daily diary study, Zhou and colleagues (2014) found that the
+relationship between incivility and end-of-day negative affect was stronger when chronic workload
+and job constraints were low. Therefore, it is clear that organizational structures and perceptions are able to mitigate some of the negative effects of incivility and may be important areas for
+intervention.
+ORGANIZATIONAL CLIMATE ASSOCIATED WITH INCIVILITY
+A review of the workplace incivility literature would be incomplete if it did not consider the work
+environment surrounding these deleterious behaviors, given the central role social context plays
+in organizational behavior ( Johns 2006). Incivility scholars investigate such contextual factors by
+considering relevant psychological and organizational climate constructs. Although a thorough
+review of the climate literature is beyond the scope of this article, it is imperative to distinguish
+psychological climate from organizational climate. Psychological climate captures employees’ idiosyncratic perceptions of their work context, including norms, policies, practices, and procedures
+(Beus et al. 2023). Employees formulate such perceptions as they make sense of their own and
+others’ interactions, giving insight into the kinds of behaviors that are expected, rewarded, and
+supported (Schneider et al. 2017), and they play a key role in helping to reduce the uncertainty
+workers experience about how to fit into one’s workplace and workgroup (Beus et al. 2023). It is
+from these individual perceptions—the psychological climate—that group and organizational climates form; as members of workgroups and organizations interact over time, shared perceptions
+of the work environment develop, thereby leading to the creation of group and organizational
+climates (Beus et al. 2023).
+Although some scholars have studied global climate constructs (e.g., Carr et al. 2003), others have encouraged researchers to investigate facet-specific climates (Schneider et al. 2017). For
+www.annualreviews.org  Workplace Incivility 347
+
+[[page 12]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+instance, literatures exist on climates for safety (Zohar 1980) and service (Ehrhart et al. 2011),
+among others. Facet-specific climate constructs have been studied in the broader literature on
+interpersonal workplace mistreatment, such as workplace mistreatment climate (Yang et al. 2014)
+and toxic work climate (Priesemuth & Schminke 2024), and still others have focused their attention specifically on psychological and organizational climates for incivility (e.g., Paulin & Griffin
+2017, Walsh et al. 2012). We highlight two such examples—one by Walsh et al. (2012) and the
+other by Paulin & Griffin (2017)—while acknowledging that other sound conceptualizations and
+measures in this construct space also exist (e.g., Osatuke et al. 2009).
+The first conceptual and operational definition of incivility climate was generated by Walsh
+and colleagues (2012). Walsh et al. (2012) focused especially on one of the defining features of
+incivility as behaviors that violate workplace norms for mutual respect (Andersson & Pearson
+1999), leading them to focus on employee perceptions of norms supporting civility and discouraging incivility within one’s workgroup. As their scale name, Civility Norms Questionnaire–Brief
+(CNQ–B), suggests, the authors intentionally framed the construct with a positive valence (i.e.,
+civility over incivility), leading to a definition of climate for civility as “employee perceptions of
+norms supporting respectful treatment among workgroup members” (Walsh et al. 2012, p. 409).
+In their initial scale development, Walsh et al. (2012) provided evidence for the factor structure,
+reliability, and validity of their measure at the individual level of analysis, consistent with psychological climate for incivility. Subsequent research provided evidence of its utility as a measure of
+group climate (e.g., Clark & Walsh 2016, Gallus et al. 2013). Paulin & Griffin’s (2017) scale, the
+Team Incivility Climate Scale (TICS), was developed more recently, and several notable features
+are worth highlighting. The TICS was intentionally oriented to the team level of analysis, and it
+includes items that tap into policies and practices within the team that are designed to minimize
+incivility, in addition to items that tap into perceived norms, akin to the CNQ–B. The TICS
+serves as an operational definition for their conceptualization of incivility climate, which Paulin
+& Griffin (2017) define as “shared perceptions about the team norms, practices, and procedures
+about uncivil team behavior” (p. 322). Paulin & Griffin (2017) provide evidence for a single-factor
+structure, as well as evidence for the validity of the TICS at the individual and team levels of
+analysis.
+Regardless of the operational definition, research on incivility climate showcases its impactful
+role on employee experiences, attitudes, and behaviors in at least three ways. First, incivility climate
+is a consistent predictor of incivility experiences, such that individuals working in climates tolerant
+of incivility (i.e., high climate for incivility) are more likely to report experiencing incivility (Paulin
+& Griffin 2017, Walsh et al. 2018). Robotham & Cortina (2021) also found that sexual and racial
+harassment are less frequent in a similarly construed climate for respect. In brief, employers can
+expect more frequent incivility and other forms of mistreatment when the work climate tolerates
+incivility. Second, incivility climate explains variability in important work attitudes and perceptions (e.g., intention to quit, job satisfaction, well-being), above and beyond the effects of incivility
+experiences (Paulin & Griffin 2016, Walsh et al. 2012). These results attest to the importance of
+assessing and attending to the incivility climate, in addition to one’s personal incivility experiences.
+Finally, incivility climate functions as a moderator, altering the linkage between antecedent and
+outcome variables (e.g., Clark & Walsh 2016, McGonagle et al. 2016). For instance, McGonagle
+et al. (2016) studied workers in hazardous occupations, reporting that incivility climate (as
+measured by the CNQ–B, with higher scores suggesting intolerance of incivility) moderated
+relations between management commitment to safety and several (albeit not all) studied outcome
+variables, including safety motivation. The positive management commitment to the safety–safety
+motivation relation was stronger in climates tolerant of civility and weaker in climates tolerant of
+incivility, suggesting that the incivility climate can shape whether manager commitment to safety
+348 Magley et al.
+
+[[page 13]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+actually translates to employee motivation to behave safely while on the job (McGonagle et al.
+2016).
+INTERVENTIONS ASSOCIATED WITH INCIVILITY
+Given the destructive nature of incivility and the demonstrated role of the incivility climate in such
+behaviors, scholars have studied the effectiveness of various incivility interventions. The ultimate
+goal of any intervention is arguably to catalyze change from a climate that tolerates incivility
+to one that does not tolerate incivility and instead supports mutual respect among employees.
+To that end, here we review incivility interventions, with a focus on those for which there is a
+strong evidence base for their effectiveness. We start with a group-focused intervention that is
+designed to enact group-level change in the climate and incivility experiences in a workgroup and
+individual-focused interventions that are designed to build skills and/or personal resources needed
+to minimize uncivil behavior.
+Group-Focused Interventions
+The exemplar group-level intervention in workplace incivility is the program known as Civility,
+Respect, and Engagement in the Workplace (CREW), which has been implemented predominately in healthcare organizations (Leiter et al. 2011, Osatuke et al. 2009). CREW aims to
+fundamentally change and enhance the quality of interpersonal relationships within the groups
+and teams who participate in the program. The program requires participants to own and tailor
+the process to their own group’s needs, with the help of a trained facilitator (Hanrahan & Leiter
+2014). Groups identify specific aspects of their interactions to improve upon, and the intervention
+is customized to meet their unique needs. Groups meet regularly for a significant time period
+[e.g., six months (Osatuke et al. 2009)] while working on exercises designed to build new and
+respectful ways of interacting with one another (Leiter et al. 2011). Although the hard work of
+interpersonal change is achieved within groups, management support is nonetheless essential for
+the effectiveness of the intervention (Leiter et al. 2011, Osatuke et al. 2009).
+Research has consistently shown that CREW is effective at changing how group members
+interact with one another, leading to increases in civility and respect, along with decreases in
+workplace incivility. Osatuke et al. (2009) implemented CREW in the US Veterans Health Administration and found that in contrast to control sites, sites where CREW was implemented
+showed significant increases in group civility from pre- to post-intervention. Leiter et al. (2011)
+implemented CREW in Canadian healthcare organizations, including in Nova Scota and Ontario,
+while capturing source-specific incivility (e.g., from supervisors) and other work outcomes. In sites
+where CREW was implemented, reductions from baseline levels were observed in incivility from
+supervisors and coworkers (although the coworker incivility effect was not statistically significant),
+and increases were observed in civility and respect. These findings, among others (e.g., Leiter et al.
+2012), suggest that CREW is a model intervention for catalyzing within-group change in incivility and other indicators of the quality of social interactions. Research is needed to identify other
+group-focused interventions that are capable of achieving comparable results, possibly without
+the extensive time commitment that is required of a method like CREW.
+Individual-Focused Interventions
+Scholars have also evaluated the effectiveness of individual-focused interventions to mitigate workplace incivility. We situate these interventions into two categories: skill-building
+interventions [e.g., cognitive rehearsal interventions (Griffin & Clark 2014)] and resourcebuilding interventions [e.g., gratitude interventions (Locklear et al. 2021)].
+www.annualreviews.org  Workplace Incivility 349
+
+[[page 14]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+One approach taken is to educate individual employees on the nature of workplace incivility,
+and how to intervene when it occurs, using a model known as cognitive rehearsal training (Griffin
+2004, Griffin & Clark 2014). Implemented predominately in healthcare contexts, especially
+among nurses, cognitive rehearsal training involves (a) educating employees about the nature and
+consequences of incivility, (b) learning and rehearsing verbal responses to incivility when it occurs,
+and (c) ongoing practice of the learned responses (Griffin & Clark 2014). Research suggests that
+cognitive rehearsal training is an effective approach to building the skill set needed to respond
+to incivility when it occurs (Griffin & Clark 2014). For instance, Kile et al. (2019) studied the
+effectiveness of cognitive rehearsal training on nurses’ ability to recognize and confront instances
+of workplace incivility. Participants received training on definitions of incivility and tactics for
+responding to common types of incivility; role-playing was used to practice responses to incivility.
+Although a control condition was not utilized, the researchers observed significant decreases in
+experiences of several forms of incivility from pre- to post-training.
+Another approach taken to intervene in workplace incivility is via writing/journaling interventions of various kinds, such as expressive writing interventions (Kirk et al. 2011) and gratitude
+journaling interventions (Locklear et al. 2021). These interventions are designed to build up personal resources within participants, where personal resources are “positive self-evaluations that
+refer to individuals’ sense of their ability to control and impact their environment successfully”
+(Bakker et al. 2023, p. 33). For example, Kirk et al. (2011) had participants engage in an expressive writing intervention that was designed to promote emotional self-efficacy. Participants were
+asked to reflect on and write about their thoughts and feelings related to their workday, with
+explicit encouragement to consider whether they could increase their confidence in their ability to understand and manage their own emotions, and the emotions of those with whom they
+work. Kirk et al. (2011) found that in contrast with the control condition, participants in the expressive writing condition experienced increases in a range of personal resources (e.g., emotional
+self-efficacy, emotional intelligence) and also reported a decrease in enacted workplace incivility.
+More recently, Locklear et al. (2021) studied the effectiveness of gratitude journaling for reducing workplace incivility and other forms of workplace mistreatment, where (state) gratitude is “a
+feeling of appreciation in response to an experience that is beneficial to, but not attributable to,
+the self” (Locklear et al. 2021, p. 1315). Participants in the gratitude condition were asked to list
+and describe the aspects of their job for which they are grateful, as well as the reasons for their
+gratitude. Across two studies, Locklear et al. (2021) found that participants in the gratitude condition (in contrast to a control condition) experienced increases in resources, including self-control,
+which led to decreases in enacted workplace incivility, as reported by participants’ coworkers.
+Clearly, evaluation of incivility interventions remains a much-needed area of research.
+SPECIAL POPULATIONS
+Although much of the incivility literature is based on samples of working adults, without considering their specific occupational context, there are exceptions with nursing scholarship and
+higher education scholarship. Additionally, Cortina (2008) proposed that incivility—ostensibly a
+form of workplace mistreatment that is not identity based—could, in fact, be more prevalent in
+contextually minority groups. It is to these special populations that we now turn.
+Nursing
+Incivility has received an abundance of attention in the nursing literature. This is likely due to
+the incidence of incivility that comes from a variety of sources including coworkers, supervisors,
+subordinates, and patients (Atashzadeh-Shoorideh et al. 2021). Indeed, nurses experience higher
+rates of incivility than other healthcare professionals (Atashzadeh-Shoorideh et al. 2021), with
+350 Magley et al.
+
+[[page 15]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+67–90% of nurses reporting they have experienced incivility (Bambi et al. 2018). Under the umbrella of workplace incivility, the nursing literature differentiates between lateral violence and
+bullying (Lynette et al. 2016). Lateral violence refers to uncivil behaviors perpetrated by those
+with the same level of power as the target, such as coworkers (Vessey & Williams 2020). Bullying
+refers to uncivil behaviors that come from organizational members with more power in the organization than the target, such as supervisors, charge nurses, or physicians (Lynette et al. 2016).
+In fact, the type of incivility experienced by nurses may be unique from other populations, leading to the development of the Nursing Incivility Scale (Guidroz et al. 2010). This scale measures
+the specific types of incivility that occur from different sources, specifically physicians, coworkers, patients, and direct supervisors (Guidroz et al. 2010). Due to the prevalence and uniqueness
+of these experiences, a distinct literature space has been carved out for incivility toward nurses.
+This provides important insights into how incivility may manifest differently across jobs and
+contexts.
+Examining incivility within nursing specifically has allowed researchers to understand the
+direct and indirect outcomes of incivility experiences within a specific high-risk population. Experiences of incivility lead to increased turnover intentions for nurses (Namin et al. 2022). This
+relationship may be particularly strong when incivility comes from a supervisor ( Jiang et al. 2023).
+Other work in the nursing context suggests that experiencing workplace incivility also leads to reduced psychological well-being (Mehmood et al. 2024), increased stress (Lewis 2023), burnout,
+emotional exhaustion, anxiety, cynicism, and reduced job satisfaction (Bambi et al. 2018). Incivility experiences also have important negative effects on nurse performance (Mehmood et al. 2024).
+Specifically, experiencing incivility leads to cognitive impairment and psychological distress resulting in medical errors, threats to patient safety, patient mortality, and decreased quality of care
+and patient satisfaction (Lewis 2023). This work makes clear that incivility toward nurses harms
+the well-being of not only nurses themselves but also their patients.
+Due to the clear effects of incivility on nurses’ well-being, job attitudes, and performance, a
+great deal of attention has been paid to interventions to reduce incivility incidence. These interventions are largely consistent with general incivility interventions with additional considerations
+for the context and type of incivility that need to be addressed. A systematic review conducted
+by Armstrong (2018) provides some basic guidelines for what makes a nursing incivility intervention successful. They assert that incivility programs should include several elements: (a) education
+on what incivility is and its impact, (b) training on effective communication when conflict arises,
+and (c) practice responding to incivility scenarios. Consistent with these recommendations, Vessey
+& Williams (2020) examined interventions aimed at addressing incivility and found positive impacts of additional mentoring, supporting others when speaking up, and providing education and
+resources. Further, they suggested that leadership plays an important role in addressing incivility toward nurses. Organizational leaders should establish a supportive unit climate and help
+their staff with conflict resolution and promoting civility (Vessey & Williams 2020). Others have
+gone even further by suggesting that management have zero-tolerance policies for incivility (e.g.,
+Phillips et al. 2018). Overall, organizational climate, management responsibility, and training and
+education are presented as important areas for intervention to reduce incivility toward nurses.
+Higher Education
+Academic incivility has been examined with faculty and students as targets of incivility. Incivility
+directed at faculty comes from several sources including students, coworkers, and senior faculty
+(Irwin & Cederblad 2017). The occurrence of incivility among coworkers can be increased when
+perceptions of unfair or unequal working arrangements (e.g., flexible work arrangements) exist in
+a workgroup (Howard et al. 2021). Experiences of incivility from coworkers are associated with
+www.annualreviews.org  Workplace Incivility 351
+
+[[page 16]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+increased distrust of coworkers, leading to knowledge hiding (Wu et al. 2022). This indicates a
+breakdown in the effectiveness of divisions, departments, and colleges within universities where
+incivility exists. However, it seems that incivility may be engrained in the culture of higher education (Irwin & Cederblad 2017). In fact, in a review of incivility in higher education, Hodgins and
+colleagues (2024) found resistance to anti-incivility policies because they are viewed to potentially
+reduce the rigor of academic development due to the perceived fuzziness of boundaries between
+incivility and fair critiques of staff in the service of excellence. Drawing from these findings, it
+seems that the competitive nature of higher education leads to an increase in incivility among
+coworkers.
+When considering incivility for academic faculty members, 91% of US professors in one
+sample reported student-based incivility (Lampman 2012). Women, minoritized, and younger
+professors experienced more incivility than their respective counterparts (Lampman 2012). Of
+value to note is that common examples of student incivility directed at faculty differ from other
+measures of incivility and include arriving late or leaving early from class, talking to other students
+during class, text messaging, using a computer for nonclass activities, showing faculty disdain during teaching, and being challenged or confronted in class (Burke et al. 2014). Incivility is more
+common in larger class sizes, required courses, and undergraduate-level (versus graduate-level)
+classes, and at research-focused universities (compared to teaching universities) (Burke et al. 2014).
+Incivility from students leads to impairment of physical, psychological, and emotional well-being
+for faculty members (Park & Kang 2020). Additionally, uncivil students may damage the reputations of educators publicly or through course evaluations, resulting in professional hurdles
+and increased psychological distress (Park & Kang 2020). Consistent with the incivility spiral
+suggested by Andersson & Pearson (1999), student incivility directed at faculty increased the likelihood of incivility from students and vice versa (Rawlins 2017), suggesting that a broader climate
+of incivility is often in place.
+Students’ experiences of incivility from faculty in university settings may be overlooked or dismissed due to the framing of the traditional student-teacher relationship. However, experiencing
+incivility is detrimental to student success. For instance, faculty incivility toward students is associated with low student self-efficacy and poor academic achievement (Nguyen-Viet & Nguyen
+2024). The Academic Incivility Scale for higher education was developed to understand student
+experiences with incivility and includes subscales of interpersonal communication and personal
+conduct (Campbell et al. 2023). Further, Alt & Itzkovich (2017) created a four-factor scale examining responses to faculty incivility directed toward students. The four response categories are
+loyalty (e.g., keeping a low profile), voice (e.g., talking to the lecturer), neglect (e.g., filing a complaint), and exit (e.g., taking a different course). The development of these scales suggests that
+relationships between professors and students are unique. Because of this, incivility may manifest
+differently in these relationships than it does in other professional relationships as well as elicit
+novel coping strategies for targets.
+Selective Incivility
+Beyond considering occupations that have increased susceptibility to experiencing incivility, it is
+crucial to consider the risk of incivility for marginalized populations. Cortina (2008) presented
+the theory that frames selective incivility as modern-day discrimination. This theory posits that
+while incivility behaviors are not overtly tied to the marginalized identities of targets, they are a
+manifestation of covert bias. Further, due to the inconspicuous nature of incivility, perpetrators
+may not recognize incivility behaviors as harmful to a target group and bystanders may not identify
+them as a form of discrimination (Cortina 2008). This may make these behaviors particularly
+harmful because people are less likely to call them out as discriminatory (Cortina 2008). Further,
+352 Magley et al.
+
+[[page 17]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+perpetrators are likely to continue the behaviors even if they are confronted because they do not
+view them as ill-intentioned or harmful (Cortina 2008). Although perpetrators may not be aware
+that they are engaging in selective incivility in some instances, selective incivility may also be
+used to maintain current social hierarchies (Buchanan & Settles 2018). This motivates incivility
+behaviors that devalue or exclude a member or members of minoritized groups in a context that
+is made up of majority group members (i.e., token group members) (Buchanan & Settles 2018).
+In fact, demographic dissimilarity was found to exacerbate the negative impact of even low levels
+of incivility on turnover intentions for women (Oyet et al. 2019). Therefore, the motivation for
+engaging in selective incivility may differ across instances. Unfortunately, though, the behaviors
+are harmful to targets regardless of intention.
+This theory has received broad support across identities, manifestations of incivility, and contexts. Racially minoritized groups report experiencing more incivility than whites (Cortina et al.
+2013, Labelle-Deraspe & Mathieu 2023). These findings have been replicated with cyber incivility
+where nonwhite employees report experiencing more incivility via email than their white counterparts, which was associated with perceptions of discrimination (Daniels & Thornton 2019). In fact,
+meta-analytic results support the assertion that racial minorities experienced more incivility than
+white people across industries and types of incivility (McCord et al. 2018). Further, when ethnicity
+is central to one’s identity, witnessing incivility to a target with an ethnic identity that is perceived
+to be similar elicits social identity threat (Fernando & Kenny 2023). This indicates that even simply
+observing incivility toward an in-group member may lead to individual harm. Another minoritized group that has received a great deal of attention in this space is women. Women experience
+significantly higher rates of incivility than men (Cortina et al. 2013, Zurbrügg & Miner 2016).
+Further, it seems that incivility has a greater negative impact on women. For instance, women
+report lower job satisfaction than men at high levels of incivility (Zurbrügg & Miner 2016). Additionally, when women in leadership positions experience incivility from supervisors, they perceive
+this mistreatment as a communication that their role and status are not valued within the organization (Holmvall & Sobhani 2019). Further, Cortina and colleagues (2013) took an intersectional
+lens to selective incivility and found that women of color are subjected to double jeopardy and experience higher levels of incivility than white women, men of color, and white men. This suggests
+that holding multiple marginalized identities increased the likelihood of experiencing incivility.
+Beyond race, ethnicity, and gender minority targets, research on sexual minorities found some
+preliminary support for the theory of selective incivility. For instance, Zurbrügg & Miner (2016)
+found that although there were no significant differences in selective incivility between heterosexuals and sexual minorities, sexual minority women reported the highest levels of incivility at
+work. Additionally, workers with physical disabilities were found to experience more incivility than
+those without disabilities, which is associated with greater psychological distress (Labelle-Deraspe
+& Mathieu 2023). Therefore, the theory of selective incivility has received consistent empirical
+support across several marginalized groups.
+Although incivility was not initially conceptualized as a form of discrimination in the literature,
+there is evidence to suggest that these behaviors shed light on how bias toward minoritized groups
+may manifest in the form of incivility behaviors. It is important to understand and label these
+experiences as mistreatment, regardless of their ambiguity, because the harmful effects of incivility
+are clear for targets. This is particularly important to avoid dismissing the lived experiences of
+marginalized group members. Further, due to the current social and political shifts away from
+diversity, equity, and inclusion in the United States, incivility behaviors may be an important area
+for organizations and their leaders to consider because they are not explicitly tied to any identity.
+Additionally, any interventions directed toward correcting general incivility lead to benefits for all
+workers in an organization.
+www.annualreviews.org  Workplace Incivility 353
+
+[[page 18]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Table 3 Recommendations for future research and practice
+Area of overview Recommendation
+Construct explication Extension to cyber incivility
+Examination of violation of norms of mutual respect with respect to construct definition
+Cross-cultural examination of measures with respect to form and function of the
+measurement
+Better tests of incivility spiral, contagion spread, and biobehavioral responses
+Methodological consideration Map theory into method when designing timing of longitudinal studies
+Impact of incivility Emotion and appraisal explanations of the impact of incivility
+Generally, greater consideration of workgroup effects
+Climate associations with incivility
+and interventions
+Continued development of interventions (e.g., based on individual mindfulness, selfcompassion)
+Continued evaluation of interventions
+Special populations Consideration of differential mediators/moderators for selective incivility situations
+Utilization of incivility research and interventions to assist improvement of workplace for all
+employees
+RECOMMENDATIONS FOR FUTURE RESEARCH AND PRACTICE
+Although it is rewarding to see this literature develop, such that there are now sufficient data to
+begin producing meta-analytic statements about the nature, correlates, and boundary conditions
+associated with workplace incivility, there is considerably more that can be done. Throughout
+this review, we have posed areas of potential future research, which we summarize in Table 3.
+In addition to these suggestions, we add that these broad areas of overview—construct explication, methodological considerations, impact of incivility, climate associations with incivility and
+interventions, and special populations—can overlap. For instance, we added to Table 3 the need
+for consideration of differential mediators/moderators for selective incivility situations. In other
+words, the research around selective incivility has predominantly centered on predicting incivility incidence, but it could expand to include the ways in which previously studied mediators
+(e.g., emotions) and/or moderators (e.g., resilience) enter the nomological network surrounding
+incivility experiences for minoritized groups.
+Perhaps the greatest area for future research is with respect to the practical creation and evaluation of incivility interventions. Such interventions can benefit with the increasing understanding
+of, in particular, the mediators and moderators associated with the impact of incivility. Further,
+although this accumulated body of research clearly demonstrates how enormous of a concern incivility should be for organizations, how much they genuinely care is debatable. Similarly, that
+SHRM now has its Civility Index is an important stride forward for the possibility of raised
+awareness to these issues within organizations, but it is on the shoulders of practitioners to be
+the stewards of this information sharing.
+With respect to practitioner work yet to be done, we have a few additional thoughts worth highlighting. As noted previously, there is a need to develop and test interventions designed to cultivate
+climates of respect in organizations. We had described CREW as a model intervention, yet it is
+not without its drawbacks, namely the extensive time and resources required in the CREW model.
+Research is needed to investigate whether benefits comparable to those achieved via CREW (e.g.,
+reductions in incivility experiences) can be obtained with less time and resources expended by the
+organization.
+One possibility may be to couple the study of individual- and group-focused interventions and
+phenomena. For instance, by deploying individual interventions such as those described earlier,
+354 Magley et al.
+
+[[page 19]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+such as Kirk et al.’s (2011) expressive writing intervention, organizations may be able to catalyze
+positive change in incivility climate in an emergent, cross-level process (Preacher et al. 2010), such
+that individual change (e.g., in efficacy beliefs about responding to incivility) may catalyze group
+change (e.g., in workgroup incivility climate) in an emergent process over time.
+Yet another possibility is to investigate whether interventions that are primarily designed to
+reduce incivility may have additional unintended yet productive benefits. Researchers have, for
+instance, suggested that (in)civility interventions may have additional impacts, such as reducing
+levels of other deleterious interpersonal behaviors, including workplace sexual harassment (Walsh
+& Magley 2019). Rigorous studies are needed to investigate such possibilities for the greatest
+practical effect.
+CONCLUSION
+There is a quiet desperation to the impact of low-level acts of disrespect and hostility that define
+workplace incivility; even stone wears away with slow, constant drips of water. Studying workplace
+incivility highlights that employee well-being can and does wear. But it also highlights that respectful, civil organizational climates have a direct influence on the decreased incidence of workplace
+incivility. We look forward to watching this literature continue to grow in effort of enhancing
+employee well-being, for all employees.
+DISCLOSURE STATEMENT
+The authors are not aware of any affiliations, memberships, funding, or financial holdings that
+might be perceived as affecting the objectivity of this review.
+LITERATURE CITED
+Adiyaman D, Meier LL. 2022. Short-term effects of experienced and observed incivility on mood and selfesteem. Work Stress 36(2):133–46. https://doi.org/10.1080/02678373.2021.1976880
+Alqhaiwi ZO, Gunasekara A, Luu T, Djurkovic N. 2024. When incivility begets incivility among hotel employees: the moderating effects of trait mindfulness and negative affect. Int. J. Hosp. Manag. 123:103918.
+https://doi.org/10.1016/j.ijhm.2024.103918
+Alt D, Itzkovich Y. 2017. Cross-validation of the reactions to faculty incivility measurement through a multidimensional scaling approach. J. Acad. Ethics 15(3):215–28. https://doi.org/10.1007/s10805-017-92888
+Andersson LM, Pearson CM. 1999. Tit for tat? The spiraling effect of incivility in the workplace. Acad. Manag.
+Rev. 24:452–71. https://doi.org/10.2307/259136
+Armstrong N. 2018. Management of nursing workplace incivility in the health care settings: a systematic
+review. Workplace Health Safety 66(8):403–10. https://doi.org/10.1177/2165079918791153
+Atashzadeh-Shoorideh F, Moosavi S, Balouchi A. 2021. Incivility toward nurses: a systematic review and metaanalysis. J. Med. Ethics Hist. Med. 3(14):15. https://doi.org/10.18502/jmehm.v14i15.7670
+Baker MA, Kim K. 2024. The impacts of organizational support and customer incivility on employee vulnerability and job performance: the moderating role of employee mental health. Int. J. Hosp. Manag.
+118(1):103686. https://doi.org/10.1016/j.ijhm.2023.103686
+Bakker AB, Demerouti E, Sanz-Vergel A. 2023. Job demands–resources theory: ten years later. Annu. Rev.
+Organ. Psychol. Organ. Behav. 10:25–53. https://doi.org/10.1146/annurev-orgpsych-120920-053933
+Bambi S, Foà C, De Felippis C, Lucchini A, Guazzini A, Rasero L. 2018. Workplace incivility, lateral violence and bullying among nurses. A review about their prevalence and related factors. Acta Biomed.
+89(Suppl. 6):51–79. https://doi.org/10.23750/abm.v89i6-S.7461
+Bani-Melhem S, Abukhait RM, Shamsudin FM, West M. 2020. Customer incivility and customer problemsolving behaviour in frontline employees: testing a moderated mediation model. Total Q. Manag. Bus.
+Excell. 33(3–4):278–96. https://doi.org/10.1080/14783363.2020.1842187
+www.annualreviews.org  Workplace Incivility 355
+
+[[page 20]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Baron RA. 2004. Workplace aggression and violence: insights from basic research. In The Dark Side of
+Organizational Behavior, ed. RW Griffin, A O’Leary-Kelly. Jossey-Bass
+Beus JM, Smith JH, Taylor EC. 2023. Integrating organizational climate theory: a domain-independent explanation for climate formation and function. J. Appl. Psychol. 108(12):2018–39. https://doi.org/10.1037/
+apl0001117
+Birkeland IK, Nerstad C. 2016. Incivility is (not) the very essence of love: passion for work and incivility
+instigation. J. Occup. Health Psychol. 21(1):77–90. https://doi.org/10.1037/a0039389
+Buchanan NT, Settles IH. 2018. Managing (in)visibility and hypervisibility in the workplace. J. Vocat. Behav.
+113(1):1–5. https://doi.org/10.1016/j.jvb.2018.11.001
+Bunk JA, Magley VJ. 2013. The role of appraisals and emotions in understanding experiences of workplace
+incivility. J. Occup. Health Psychol. 18(1):87–105. https://doi.org/10.1037/a0030987
+Burke LA, Karl K, Peluchette J, Evans WR. 2014. Student incivility: a domain review. J. Manag. Educ.
+38(2):160–191. https://doi.org/10.1177/1052562913488112
+Campbell LO, Tinstman Jones J, Sutter CC, Stickl Haugen J. 2023. The development of the Academic Incivility Scale for higher education. Learn. Environ. Res. 27(2):1–17. https://doi.org/10.1007/s10984-02309478-6
+Carr JZ, Schmidt AM, Ford JK, DeShon RP. 2003. Climate perceptions matter: a meta-analytic path analysis
+relating molar climate, cognitive and affective states, and individual level work outcomes. J. Appl. Psychol.
+88(4):605–619. https://doi.org/10.1037/0021-9010.88.4.605
+Chen H, Wang C. 2019. Incivility, satisfaction and turnover intention of tourist hotel chefs. Int. J. Contemp.
+Hosp. Manag. 31(5):2034–53. https://doi.org/10.1108/IJCHM-02-2018-0164
+Chen Y, Ferris DL, Kwan HK, Yan M, Zhou M, Hong Y. 2013. Self-love’s lost labor: a self-enhancement model
+of workplace incivility. Acad. Manag. J. 56(4):1199–219. https://doi.org/10.5465/amj.2010.0906
+Chris AC, Provencher Y, Fogg C, Thompson SC, Cole AL, et al. 2022. A meta-analysis of experienced incivility
+and its correlates: exploring the dual path model of experienced workplace incivility. J. Occup. Health
+Psychol. 27(3):317–38. https://doi.org/10.1037/ocp0000326
+Clark OL, Walsh BM. 2016. Civility climate mitigates deviant reactions to organizational constraints. J. Manag.
+Psychol. 31(1):186–201. https://doi.org/10.1108/JMP-01-2014-0021
+Cortina LM. 2008. Unseen injustice: incivility as modern discrimination in organizations. Acad. Manag. Rev.
+33(1):55–75. https://doi.org/10.5465/AMR.2008.27745097
+Cortina LM, Hershcovis MS, Clancy KBH. 2022. The embodiment of insult: a theory of biobehavioral
+response to workplace incivility. J. Manag. 48(3):738–63. https://doi.org/10.1177/0149206321989
+Cortina LM, Kabat-Farr D, Leskinen EA, Huerta M, Magley VJ. 2013. Selective incivility as modern discrimination in organizations: evidence and impact. J. Manag. 39(6):1579–605. https://doi.org/10.1177/
+0149206311418835
+Cortina LM, Kabat-Farr D, Magley VJ, Nelson K. 2017. Researching rudeness: the past, present, and future of
+the science of incivility. J. Occup. Health Psychol. 22(3):299–313. https://doi.org/10.1037/ocp0000089
+Cortina LM, Magley VJ. 2009. Patterns and profiles of response to incivility in the workplace. J. Occup. Health
+Psychol. 14(3):272–88. https://doi.org/10.1037/a0014934
+Cortina LM, Magley VJ, Williams JH, Langhout RD. 2001. Incivility in the workplace: incidence and impact.
+J. Occup. Health Psychol. 6(1):64–80. https://doi.org/10.1037/1076-8998.6.1.64
+Daniels S, Thornton LM. 2019. Race and workplace discrimination: the mediating role of cyber incivility and
+interpersonal incivility. Equal. Divers. Incl. 39(3):319–35. https://doi.org/10.1108/EDI-06-2018-0105
+Daniels SR, Jordan SL. 2019. The effect of paternalism on incivility: exploring incivility climate as
+an important boundary condition. J. Leadersh. Organ. Stud. 26:190–203. https://doi.org/10.1177/
+1548051818795817
+Demsky CA, Fritz C, Hammer LB, Black AE. 2019. Workplace incivility and employee sleep: the role of
+rumination and recovery experiences. J. Occup. Health Psychol. 24(2):228–40. https://doi.org/10.1037/
+ocp0000116
+Dhanani LY, LaPalme ML, Joseph DL. 2021. How prevalent is workplace mistreatment? A meta-analytic
+investigation. J. Organ. Behav. 42(8):1082–98. https://doi.org/10.1002/job.2534
+Di Marco D, Hoel H, Arenas A, Munduate L. 2018. Workplace incivility as modern sexual prejudice. J. Int.
+Violence 33(12):1978–2004. https://doi.org/10.1177/0886260515621083
+356 Magley et al.
+
+[[page 21]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Ehrhart KH, Witt LA, Schneider B, Perry SJ. 2011. Service employees give as they get: internal service as a
+moderator of the service climate–service outcomes link. J. Appl. Psychol. 96(2):423–31. https://doi.org/
+10.1037/a0022071
+Einarsen S. 2000. Harassment and bullying at work: a review of the Scandinavian approach. Aggress. Violent
+Behav. 5(4):379–401. https://doi.org/10.1016/S1359-1789(98)00043-3
+Fernando D, Kenny E. 2023. The identity impact of witnessing selective incivility: a study of minority ethnic
+professionals. J. Occup. Organ. Psychol. 96(1):56–80. https://doi.org/10.1111/joop.12408
+Foulk T, Woolum A, Erez A. 2016. Catching rudeness is like catching a cold: the contagion effects of lowintensity negative behaviors. J. Appl. Psychol. 101(1):50–67. https://doi.org/10.1037/apl0000037
+Gallus JA, Walsh BM, van Driel M, Gouge MC, Antolic E. 2013. Intolerable cruelty: a multilevel examination
+of the impact of toxic leadership on U.S. military units and service members. Mil. Psychol. 25(6):588–601.
+https://doi.org/10.1037/mil0000022
+Ghosh R. 2017. Workplace incivility in Asia- How do we take a socio-cultural perspective? Hum. Resour. Dev.
+Int. 20(4):263–67
+Griffin M. 2004. Teaching cognitive rehearsal as a shield for lateral violence: an intervention for newly licensed
+nurses. J. Contin. Educ. Nurs. 35(6):257–63. https://doi.org/10.3928/0022-0124-20041101-07
+Griffin M, Clark CM. 2014. Revisiting cognitive rehearsal as an intervention against incivility and lateral violence in nursing: 10 years later. J. Contin. Educ. Nurs. 45(12):535–42. https://doi.org/10.3928/
+00220124-20141122-02
+Guidroz AM, Burnfield-Geimer JL, Clark O, Schwetschenau HM, Jex SM. 2010. The Nursing Incivility Scale:
+development and validation of an occupation-specific measure. J. Nurs. Meas. 18(3):176–200. https://doi.
+org/10.1891/1061-3749.18.3.176
+Han S, Harold CM, Oh I, Kim JK, Agolli A. 2022. A meta-analysis integrating 20 years of workplace incivility
+research: antecedents, consequences, and boundary conditions. J. Organ. Behav. 43(3):497–523. https://
+doi.org/10.1002/job.2568
+Hanrahan M, Leiter MP. 2014. Workplace mistreatment: recent developments in theory, research, and
+interventions. In Work and Wellbeing, ed. PY Chen, CL Cooper. Wiley Blackwell
+Henderson AA, Matthews RA. 2024. A temporal investigation of experienced incivility and perpetrated counterproductive work behaviour. J. Occup. Organ. Psychol. 97(2):672–98. https://doi.org/10.1111/joop.
+12487
+Hershcovis MS, Neville L, Reich TC, Christie AM, Cortina LM, Shan JV. 2017. Witnessing wrongdoing: the
+effects of observer power on incivility intervention in the workplace. Organ. Behav. Hum. Decis. Process.
+142:45–57. https://doi.org/10.1016/j.obhdp.2017.07.006
+Hodgins M, Kane R, Itzkovich Y, Fahie D. 2024. Workplace bullying and harassment in higher education
+institutions: a scoping review. Int. J. Environ. Res. Public Health 21(9):1173. https://doi.org/10.3390/
+ijerph21091173
+Holmvall CM, Sobhani SM. 2019. Incivility toward managers: gender differences in well-being outcomes.
+Equal. Divers. Incl. 39(3):301–17. https://doi.org/10.1108/EDI-07-2018-0120
+Hopwood CJ, Bleidorn W, Wright AGC. 2022. Connecting theory to methods in longitudinal research.
+Perspect. Psychol. Sci. 17(3):884–94. https://doi.org/10.1177/17456916211008407
+Howard E, Luksyte A, Amarnani RK, Spitzmueller C. 2021. Perceived overqualification and experiences of
+incivility: Can task i-deals help or hurt? J. Occup. Health Psychol. 27(1):89–103. https://doi.org/10.1037/
+ocp0000304
+Irwin A, Cederblad AM. 2017. Faculty experience of rudeness in Scottish higher education: dealing with
+rudeness from students and colleagues. J. Furth. High. Educ. 43(5):658–73. https://doi.org/10.1080/
+0309877x.2017.1394987
+Jiang L, Xu X, Jacobs S. 2023. From incivility to turnover intentions among nurses: a multifoci and selfdetermination perspective. J. Nurs. Manag. 2023:7649047. https://doi.org/10.1155/2023/7649047
+Jiménez P, Bregenzer A, Leiter M, Magley V. 2018. Psychometric properties of the German version of the
+Workplace Incivility Scale and the Instigated Workplace Incivility Scale. Swiss J. Psychol. 77(4):159–72.
+https://doi.org/10.1024/1421-0185/a000213
+www.annualreviews.org  Workplace Incivility 357
+
+[[page 22]]
+Downloaded from www.annualreviews.org. Guest (guest) IP: 165.246.19.35 On: Thu, 19 Nov 2026 00:05:08
+OP13_Art13_Magley ARjats.cls December 4, 2025 9:24
+Johns G. 2006. The essential impact of context on organizational behavior. Acad. Manag. J. 31(2):386–408.
+https://doi.org/10.5465/amr.2006.20208687
+Kabat-Farr D, Cortina LM, Marchiondo LA. 2018. The emotional aftermath of incivility: anger, guilt, and
+the role of organizational commitment. Int. J. Stress Manag. 25(2):109–28. https://doi.org/10.1037/
+str0000045
+Kile D, Eaton M, deValpine M, Gilbert R. 2019. The effectiveness of education and cognitive rehearsal in managing nurse-to-nurse incivility: a pilot study. J. Nurs. Manag. 27(3):543–52. https://doi.org/10.1111/
+jonm.12709
+Kirk BA, Schutte NS, Hine DW. 2011. The effect of an expressive-writing intervention for employees
+on emotional self-efficacy, emotional intelligence, affect, and workplace incivility. J. Appl. Soc. Psychol.
+41(1):179–95. https://doi.org/10.1111/j.1559-1816.2010.00708.x
+Krings F, Johnston C, Binggeli S, Maggiori C. 2014. Selective incivility: Immigrant groups experience subtle
+workplace discrimination at different rates. Cult. Divers. Ethnic Minor. Psychol. 20(4):491–98. https://doi.
+org/10.1037/a0035436
+Labelle-Deraspe R, Mathieu C. 2023. Exploring incivility experiences of marginalized employees: implications
+for psychological distress. Curr. Psychol. 43(6):5163–78. https://doi.org/10.1007/s12144-023-04470-y
+Lampman C. 2012. Women faculty at risk: U.S. professors report on their experiences with student incivility,
+bullying, aggression, and sexual attention. NASPA J. Women High. Educ. 5(2):184–208. https://doi.org/
+10.1515/njawhe-2012-1108
+Leiter MP, Day A, Oore DG, Spence Laschinger HK. 2012. Getting better and staying better: assessing
+civility, incivility, distress, and job attitudes one year after a civility intervention. J. Occup. Health Psychol.
+17(4):425–34. https://doi.org/10.1037/

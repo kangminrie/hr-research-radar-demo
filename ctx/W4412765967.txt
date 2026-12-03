@@ -1,0 +1,1033 @@
+[[page 1]]
+Human Resource Management Journal
+-
+RESEARCH ARTICLE
+OPEN ACCESS
+Disconnected Workers: Can Digital Voice Fill the Gap?
+Senia Kalfa1
+ | Bora Kwon2
+ | Rea Prouska3
+ | Adrian Wilkinson4
+1Department of Management, Macquarie Business School, Macquarie University, Sydney, Australia | 2Department of Management, The Jack Welch College
+of Business & Technology, Sacred Heart University, Fairfield, Connecticut, USA | 3Hult International Business School, London, UK | 4Department of
+Management, Griffith Business School, Griffith University, Brisbane, Australia
+Correspondence: Senia Kalfa (senia.kalfa@mq.edu.au)
+Received: 15 November 2024 | Revised: 9 July 2025 | Accepted: 21 July 2025
+Keywords: distance | employee silence | employee voice | hybrid work | remote work
+ABSTRACT
+Employee voice research has traditionally focused on co‐located, synchronous work environments, overlooking how voice is
+evolving in remote and hybrid settings, now a widespread reality in the post‐pandemic workplace. In this conceptual paper, we
+examine how psychological, temporal, structural, and technological distance inherent in remote/ hybrid work create new
+barriers to employee voice. We explore the potential of digital platforms to bridge these barriers, while also highlighting how
+their limitations, especially when combined with remoteness, reshape both voice and silence. We make three key contributions.
+First, we argue that traditional direct voice mechanisms, built on assumptions of physical proximity and synchronous work,
+have significant limitations for remote/hybrid work contexts. In doing so, we extend voice scholarship by incorporating distance
+as a factor. Second, we problematise the boundaries between formal and informal voice that have shaped existing scholarship.
+Third, we contribute to the voice and silence literatures by identifying how digital voice architectures can unintentionally
+reinforce cultures of silence.
+1 | Introduction
+Employee voice, defined broadly as the ways and means
+through which employees attempt to have a say about, and influence, their work and the functioning of their organisation
+(Wilkinson et al. 2020), has mostly been studied in the context
+of traditional work environments characterised by physical
+proximity and synchronous working. Yet, a recent review on
+employee voice and silence offered by Morrison (2023) indicates
+minimal progress in the study of how macrolevel contextual
+factors affect voice and silence at work. While scholars have
+investigated how national culture (e.g., power distance, institutional collectivism etc.) (e.g., Knoll et al. 2021; Kwon and
+Farndale 2020) and the economic context (Prouska and Psychogios 2018, 2019) affect the exercise of employee voice, we
+have limited evidence of the impact of remote or hybrid working
+patterns on voice.
+Although there is no commonly accepted definition of ‘remote
+work’ or ‘hybrid work’, it can be described as ‘situations where the
+work is fully or partly carried out on an alternative worksite other
+than the default place of work’ (ILO 2020, 5). Remote and hybrid
+working need to be considered along two axes: place (where work
+takes place) and time (when work takes place) (Roper et al. 2022).
+During and following the COVID‐19 pandemic, the axis that has
+received most attention is ‘place’ (Nyberg et al. 2021), as workers
+shifted from being place‐constrained (working in the office) to
+being place‐unconstrained (working anywhere). In the post‐
+COVID‐19 period, many organisations adopted hybrid working
+arrangements, responding to strong employee preferences for
+flexibility and its growing importance in talent attraction and
+retention (Office for National Statistics 2024; Mizen et al. 2021;
+Adamson et al. 2023). While a marked shift is currently underway
+with large organisations such as Amazon and public sector institutions in the US increasingly mandating a return to office‐
+This is an open access article under the terms of the Creative Commons Attribution‐NonCommercial‐NoDerivs License, which permits use and distribution in any medium, provided the original work
+is properly cited, the use is non‐commercial and no modifications or adaptations are made.
+© 2025 The Author(s). Human Resource Management Journal published by John Wiley & Sons Ltd.
+32 Human Resource Management Journal, 2026; 36:32–47
+https://doi.org/10.1111/1748-8583.70006
+
+[[page 2]]
+based work (e.g., The White House 2025), hybrid work remains
+widespread, particularly in knowledge and administrative roles
+(Herbert 2025; Chartered Institute of Personnel and Development 2025). This trend reflects a broader movement towards
+hybrid models as the new normal, with employers negotiating
+flexible arrangements amid media discourse framing remote
+work both as a privilege and as a challenge (Ford and Cook 2025;
+Herbert 2025). In addition to location, there has also been a shift
+in workers from being time‐constrained (synchronous working)
+to being time‐unconstrained (asynchronous working) (Gratton 2021). This means that managers and employees may not only
+be in different locations when working but may also engage with
+work at different times of the week.
+However, despite the end of the pandemic signalling a new era
+of remote/hybrid work, voice research on remote/hybrid
+workers who are in a traditional employment relationship is
+lacking. In this conceptual paper, we argue for a need to
+further interrogate whether and how remote/hybrid work impacts direct employee voice and voice channels. To do so, we
+draw on Leonardi et al.’s (2024) framework on remoteness and
+resources and ask: What gaps do the dimensions of remoteness
+create for remote/hybrid workers' voices? How can digital platforms be used to bridge the voice gap for remote/hybrid workers?
+In what ways do the limitations of digital platforms, combined
+with dimensions of remoteness, shape remote/hybrid workers'
+voice or silence? Our focus is on direct employee voice mechanisms. We exclude representative voice mechanisms such as
+Works Councils, Joint Consultative Committees, and unions as
+well as the more procedural avenues of voice, such as grievance processes, mediation and the ombudsman, as they are
+bound by legislative requirements, which are harder to change,
+and are therefore not equally affected by remote/hybrid work.
+We make three key contributions: first, by examining how
+different forms of distance affect voice, we argue that traditional direct voice mechanisms, which have been designed
+under assumptions of co‐location and synchronous work,
+cannot adequately cover the needs of remote/hybrid workers.
+In doing so we also extend the voice scholarship, which has
+not yet incorporated distance.
+Our second contribution lies in the problematisation of the
+boundaries between formal and informal direct voice. With the
+increasing reliance on digital communication platforms, such as
+Microsoft Teams, Slack, and email, employees are expressing
+their views in writing more so than ever before (Sherif 2023).
+Unlike face‐to‐face conversations, digital interactions create a
+record, formalizing what the voicer may perceive to be an
+informal exchange (Brooks 2018). Consequently, the increasing
+use of digital voice channels due to remote and/or hybrid work,
+challenges the taken‐for‐granted distinction between formal and
+informal direct voice, reshaping how employees perceive and
+navigate the act of speaking up in hybrid or fully remote settings.
+Third, we extend the voice and silence literatures by offering insights into how organizations can address the enduring voice gap
+experienced by remote/hybrid workers, which persists despite the
+plethora of digital voice channels. This study reveals that certain
+voice gaps can be partially addressed through digital voice,
+facilitated by its inherent affordances, including enhanced visibility, associational connectivity, persistence, and anonymity
+(Ellmer and Reichel 2021; Khan et al. 2023). Nevertheless, digital
+voice does not offer a comprehensive replacement for traditional
+voice mechanisms (Khan et al. 2025), and in fact creates new
+antecedents for employee silence that have not yet been examined
+in the relevant literature.
+To answer our research questions, we present how direct
+employee voice mechanisms are impacted by psychological and
+technological distance, underlining how types of remoteness
+and distance from resources traditionally found in the office,
+can change employee voice. We then progress to a discussion of
+social media as a form of digital voice that is potentially more
+suitable for the post‐pandemic workplace and ask if it could
+close the gap that traditional direct voice mechanisms leave for
+remote/hybrid workers. We continue with the limitations of
+digital voice, before we conclude with implications for theory
+and practice and present future research opportunities.
+2 | Employee Voice and Remote/Hybrid Work
+Formal employee voice can be defined as ‘codified, pre‐arranged,
+and regular practices/concrete structures’ (Marchington and
+Sutter 2013), often provided by the employer and used to signal to
+employees that voice is welcome (Brooks 2018). Voice mechanisms can be used by employees to promote their personal interests, such as improved working conditions, as well as to express
+suggestions for organisational improvements (Barry and Wilkinson 2016; Brykman and Raver 2023; Wilkinson, Dundon,
+et al. 2020). Voice can be expressed collectively through unions,
+works councils or joint consultative committees, as well as
+through more individualised avenues, such as grievance processes and suggestion systems.
+Practitioner Notes
+• What is currently known?
+◦ Employee voice encompasses the ways and means
+through which workers have a say about issues that
+concern them at work.
+◦ A key theme in the HRM literature, voice has been
+examined under assumptions of physical proximity
+and synchronous working.
+• What does this paper add?
+◦ It explores how forms of distance impact remote
+workers' opportunities and ability to speak up.
+◦ It challenges the traditionally accepted boundaries
+between formal and informal direct voice.
+◦ It explains how digital voice channels can help bridge
+the voice gap experienced by remote/hybrid workers
+yet unintentionally create new barriers to speaking up.
+• Implications for practitioners
+◦ Organisations that rely heavily on digital voice
+channels risk creating systems that appear to support
+employee voice but instead can end up stifling it.
+◦ We urge organisations to develop a keen understanding of when digital tools are appropriate for
+voice and when more direct, personal interactions are
+necessary.
+Human Resource Management Journal, 2026 33
+
+[[page 3]]
+There is scant literature examining how these voice channels
+are changing to reflect the ‘new normal’ (Kougiannou and
+Holland 2022, 523). Remote/hybrid work limits the opportunities co‐workers have for face‐to‐face communication, and,
+therefore, it is safe to assume that previously ‘analogue’ channels for employee voice, such as meetings of all levels (Mowbray
+et al. 2015), shift to digital channels (Fuchs and Reichel 2021), at
+least occasionally. In a qualitative study of how employees of an
+international organisation use digital voice channels, Fuchs and
+Reichel (2021, 44) found that ‘the shift from analogue to digital
+voice channels discourages employees from speaking up’. They
+explained their findings by reference to four factors, namely the
+novelty of the digital communication channel; the lack of non‐
+verbal communication in online meetings; the need for orderly,
+one‐at‐a‐time communication during online meetings; and the
+fact that people often multi‐task during virtual meetings and
+therefore, their attention is divided (see also Edmondson and
+Daly 2020). Wang et al. (2021) also found that online meetings
+lacked the intimacy and closeness of face‐to‐face meetings,
+which is supported by Stumpf and Süß (2022) and Karl
+et al. (2022). These authors argued that the focus on task
+completion in online meetings leaves little, if any, time for
+discussing personal concerns or ways to improve organisational
+functioning (also see Lantz 2001). Khan et al. (2025) reported
+that in the context of the global pandemic, workers found ways
+to speak up through social media (SM), with anonymity as a key
+facilitator. Despite critical comments not being well received by
+management, employees refashioned SM, which was primarily
+used for top‐down communication before the pandemic, into
+more of a bottom‐up voice mechanism.
+Informal voice is often assumed to happen in person (Burris 2012). Here too we have limited knowledge on the impact of
+remote/hybrid work patterns on informal employee voice behaviours. For instance, Janardhanan et al. (2022) in a longitudinal study of 359 professionals working in the UK during the
+beginning of the pandemic, found that employee voice significantly decreased at the onset of the COVID‐19 crisis. However,
+they also found that an organisation's positive collective affect,
+which they defined as ‘the emotions employees observed being
+displayed by their managers… such as enthusiasm, energy,
+calmness, contentment’ (p.12), positively influenced individuals'
+propensity to engage in voice behaviour in the macro‐context of
+a crisis like COVID‐19. Wee and Fehr (2021) found that team‐
+level compassion was a key moderator that weakened the
+negative indirect effect of COVID‐19 on promotive and prohibitive voice. De Clercq and Pereira (2022) found that employees' passion during the COVID‐19 pandemic enhanced their
+propensity to speak up about problems. They attributed their
+finding to employees seeking work‐related goal congruence,
+that is alignment with colleagues about the organisation's goals,
+during the crisis. Buzás and Faragó (2023) found that work from
+home (WFH) reduced promotive voice and Chernoglazova (2022) found that remote workers, on their days away from
+the office, voiced less. In the same study, the frequency of
+remote work did not predict voice behaviour.
+Therefore, while informal voice is often assumed to occur in
+person, the shift to remote/hybrid work complicates voice dynamics and raises important questions about how such working
+patterns influence employee voice behaviours.
+3 | Employee Silence and Remote/Hybrid Work
+Similarly to the scholarship on employee voice, scholars have
+also yet to address the correlation between remote/hybrid work
+and employee silence, which is defined as ‘information that is
+held back by workers intentionally, rather than not having
+anything to say or unintentionally failing to communicate’
+(Kougiannou and Holland 2022, 514–515). Researchers have
+investigated the motivational factors underlying employee
+silence (see Knoll et al. 2021) Numerous empirical studies have
+established that employee silence is often predicated on the
+perceived fear of voicing concerns, including potential adverse
+effects on career progression and interpersonal relationships
+within the organization (quiescent silence, Pinder and Harlos 2001). Furthermore, employees may refrain from voice
+expression due to a perceived lack of efficacy in their contributions or the anticipation of their input being disregarded
+(acquiescent silence, Pinder and Harlos 2001). Beyond these
+two motivational factors, employees may also engage in voice
+withholding as an act of altruism, seeking to safeguard or
+prevent the embarrassment of fellow organizational members
+(prosocial silence, Van Dyne et al. 2003). Lastly, employees
+may elect to withhold their voice to preserve a knowledge
+advantage or to mitigate the imposition of additional workload
+(opportunistic silence, Knoll and Van Dick 2013). Furthermore, scholars posit that employee silence is significantly
+influenced by management's deliberate construction and
+maintenance of a voice‐inhibiting organizational climate;
+however, this approach may yield detrimental consequences in
+the form of lower employee commitment, engagement, and
+performance (Cullinane and Donaghey 2020; Kougiannou and
+Holland 2022).
+Given the diminished interaction between remote/hybrid
+workers and their managers and colleagues, resulting in
+reduced relational quality, fewer career advancement opportunities, lower organizational identification and cohesion, and
+fewer knowledge‐sharing opportunities, it is reasonable to
+suggest that remote/hybrid workers are more likely to experience fear and futility regarding voice expression (Kougiannou and Holland 2022; Knoll et al. 2022). Remote/hybrid
+workers may perceive that articulating their opinions and
+suggestions poses an elevated risk to their professional and
+interpersonal security due to the diminished opportunity for
+in‐person defence (Kougiannou and Holland 2022). They may
+perceive their contributions as marginalized due to their
+physical distance from pivotal decision‐making processes and
+managerial responsiveness, thus anticipating inadequate
+consideration of their voice (Knoll et al. 2022). Furthermore,
+remote/hybrid workers experiencing a perceived informational
+deficit regarding workplace dynamics and exhibiting diminished cohesion and organizational identification may opt for
+silence as a demonstration of cooperation rather than
+engaging in enquiries that could be perceived as disruptive
+(Knoll et al. 2022). Conversely, the physical separation
+inherent in remote/hybrid work may diminish remote
+workers' capacity to discern the attitudes and preferences of
+their colleagues, thereby potentially mitigating perceived
+threats and fears associated with voice expression, which, in
+turn, may reduce instances of autonomic silencing (Knoll
+et al. 2022).
+34 Human Resource Management Journal, 2026
+
+[[page 4]]
+4 | Dimensions of Remoteness, Work Resources
+and Impact on Employee Voice
+To better explore how voice is affected by the shift to remote/
+hybrid work we draw on the work of Leonardi et al. (2024) who
+argue that physical distance that is traditionally associated with
+remote work, in fact incorporates four types of distance: psychological, temporal, technological, and structural. Furthermore, Leonardi et al. (2024) argue that by working remotely,
+workers become disconnected from social, material, and symbolic resources, which have been traditionally offered in the
+workplace. Here we argue that psychological distance, as well as
+social and symbolic resources are the most pertinent when
+examining the impact of remote/hybrid work on employee
+voice. At the same time, temporal and structural distance can
+exacerbate the effect of psychological distance on direct voice.
+We also argue that technological distance, coupled with distance
+from social and symbolic resources has transformed traditional
+direct voice mechanisms. We present a summary of the dimensions of remoteness and work resources that guide this
+discussion in Table 1.
+4.1 | Psychological, Temporal and Structural
+Distance
+According to Leonardi et al. (2024, 196) psychological distance,
+defined as ‘cognitive, affective, or social separation between
+oneself and another person’ can be experienced as lack of social
+connectedness (Raghuram and Wiesenfeld 2004) or increased
+conflict (Hinds and Bailey 2003). Remote/hybrid work reduces
+the access that workers have to social resources traditionally
+found in the ‘office’, such as a supportive network of colleagues
+(Collins et al. 2016; Ipsen et al. 2021). Since workers often have
+informal discussions and ‘rehearse’ a message with trusted
+colleagues before they convey it to management (Matsunaga 2015), the lack of a socially supportive network resulting
+from extensive remote working patterns could discourage voice
+or increase its negative consequences for the voicer. Therefore,
+psychological distance borne out of lack of sufficient social
+interaction in the workplace can prove to be problematic for
+employee voice, since speaking up is predicated on trust (e.g.,
+Guzman and Fu 2022; Holland et al. 2017; Hu and Jiang 2018)
+and the existence of psychological safety within a team/organisation (e.g., Detert and Burris 2007; Detert and Trevino 2010;
+Edmondson and Bransby 2023; Subhakaran and Dyaram 2018)
+that some researchers argue is built easier through physical
+proximity (Golden and Raghuram 2010; Hinds and
+Cramton 2014).
+In addition, we argue that temporal distance, defined as ‘separation across time due to differences in work schedules, time
+zones, or asynchronous communication’ (Leonardi et al. 2024,
+196), exacerbates psychological distance as it pertains to direct
+voice: when colleagues work across time zones or even at
+different times of the same day, concurrent social interaction
+opportunities which are key for effective communication and
+relational coordination (Fuchs and Reichel 2023) are limited
+(Bjørn et al. 2024; Knoll et al. 2022) and that could lead to
+further depletion of the social resources necessary for the
+exercise of employee voice. Additionally, when individuals work
+remotely, they can be disconnected from symbolic resources
+(e.g., physical layout, dress code, language, etc.) that convey the
+unspoken rules of the workplace (Leonardi et al. 2024). Being
+remote from symbolic resources can contribute to structural
+distance, defined as ‘separation‐based misalignments between
+formal and informal organisational demands, functions, and
+departments, and workers and their bosses’ (Leonardi
+et al. 2024, 198). This occurs because ‘features of the work and
+the organisation’ (Leonardi et al. 2024, 198) become less
+perceptible for remote/hybrid workers, who are less embedded
+in the organisational norms and systems (Asatiani et al. 2021).
+Structural distance could be challenging for employee voice,
+because remote/hybrid workers' work is ‘hidden’ from supervisors, making work evaluation harder (Pianese et al. 2023).
+Remote/hybrid workers often struggle to receive immediate
+feedback which can help them understand the context or their
+fit with the company (Petrilli et al. 2022). This means that they
+may be unaware of the culturally appropriate ways to communicate and speak up to supervisors, the topics that are open to
+discussion, the history of the organisation and whether some
+issues have been addressed in the past, and could remain
+oblivious to matters that are discussed ‘around the water cooler’
+(Saridakis et al. 2023).
+4.2 | Technological Distance
+Leonardi et al. (2024, 196) define technological distance as ‘the
+discrepancy in technology‐related features and practices ‐ such
+as tool use, media richness, or technological proficiency—that
+create a disconnection between workers’. We use technological distance to examine direct voice mechanisms such as
+meetings, open‐door policies, and emails. We argue that technological distance, coupled with distance from social and symbolic resources has transformed traditional direct voice
+mechanisms. For instance, the prevalence of remote/hybrid
+work has impacted how organisations run virtual or hybrid
+meetings at all levels: at a minimum, most meeting invitations
+include an online attendance option to accommodate remote
+workers, who are increasing in numbers (Haan 2024). However,
+running a hybrid meeting is harder than when participants are
+all face‐to‐face or all online (Frisch and Greene 2021) and have
+been argued to be less effective (Standaert et al. 2016). Frustrations can be borne out of technological distance (Saatçi
+et al. 2020): subpar equipment or lack of ability to use that
+equipment to its full potential could result in inadvertently
+ignoring the contributions of the participants attending
+remotely. This could be exacerbated if all online participants do
+not use the same technology and some join from a laptop, others
+from a tablet, and others yet through their phone. According to
+Standaert et al. (2021, 268), ‘the fractured access’ to digital tools
+hinders interaction, which would be detrimental to employee
+voice.
+Another direct voice mechanism that is changing is the use of
+open‐door policies. An open‐door policy often means that
+employees can walk into their manager's office at any time to
+discuss issues or share ideas. However, in remote/hybrid work
+environments, because of a complete or partial lack of co‐
+Human Resource Management Journal, 2026 35
+
+[[page 5]]
+TABLE 1 | Dimensions of remoteness and impact on voice.
+Dimension of
+remoteness Definition Example Example of impact on voice
+Psychological ‘Cognitive, affective, or social
+separation between oneself and
+another person’ (Leonardi
+et al. 2024, 196).
+Virtual workers might feel social
+disconnection from the
+organisational community and the
+support it provides (Raghuram and
+Wiesenfeld 2004) or increased
+conflict (Hinds and Bailey 2003).
+Psychological distance might
+discourage trust among team
+members (e.g., Guzman and Fu 2022;
+Holland et al. 2017; Hu and
+Jiang 2018).
+Without trust, employees may find it
+hard to voice (e.g., Detert and
+Burris 2007; Detert and Trevino 2010;
+Edmondson and Bransby 2023;
+Subhakaran and Dyaram 2018).
+Temporal ‘Separation across time due to
+differences in work schedules, time
+zones, or asynchronous
+communication’ (Leonardi
+et al. 2024, 196)
+An employee works a traditional 9–
+5 schedule, while their colleague
+starts and finishes later in the day
+to accommodate caregiving
+responsibilities, or colleagues
+working across time zones (Bjørn
+et al. 2024).
+Temporal distance might make it
+hard to communicate and coordinate
+(Fuchs and Reichel 2023) during team
+meetings where remote/hybrid
+workers can express their views on
+important workplace issues.
+Technological ‘The discrepancy in technology‐
+related features and practices that
+create disconnection between co‐
+workers’ (Leonardi et al. 2024, 196)
+Employees communicate with
+their managers through email, chat
+and other technological means.
+Employees who are less comfortable
+with digital tools or who do not have
+access to appropriate digital tools
+might struggle to participate in virtual
+discussions (Standaert et al. 2016).
+Open‐door policies have evolved to
+employee‐manager direct messages
+through social media or digital
+communication platforms or emails
+that can take place any time to
+schedule an impromptu phone/video
+call, hence potentially creating more
+avenues for voice.
+Emails are increasingly used as an
+informal method of communication
+(Wu et al. 2023) potentially limiting
+voice depending on perceptions of
+their formal use.
+Structural ‘Separation‐based misalignments
+between formal and informal
+organisational demands, functions,
+and departments, and workers and
+their bosses’ (Leonardi
+et al. 2024, 198).
+Remote workers might receive
+little to no attention or guidance
+from management and may
+struggle to receive immediate
+feedback in order to understand
+the context and to understand their
+fit with the company (Petrilli
+et al. 2022).
+Structural distance makes it hard for
+remote/hybrid workers to be familiar
+with the workplace culture (Asatiani
+et al. 2021) and the norms regarding
+speaking up (e.g., appropriate topics,
+previous history).
+Work is ‘hidden’ from the
+supervisor, making evaluation of
+work harder (Pianese et al. 2023)
+Work resources: Elements of work from which a person can be remote
+Social
+resources
+The informal relations,
+information, and emergent
+qualities inherent to social
+networks (Collins et al. 2016; Ipsen
+et al. 2021).
+A network of people who can
+collectively solve a problem
+(Collins et al. 2016; Ipsen
+et al. 2021).
+Voice towards managers is
+discouraged or negative consequences
+increase for the voicer if one cannot
+rely on a peer network to ‘rehearse’
+the message beforehand
+(Matsunaga 2015).
+(Continues)
+36 Human Resource Management Journal, 2026
+
+[[page 6]]
+location between the employee and manager, or engagement
+with work at different times of the day, the concept of an
+open‐door policy has evolved. It now means that employees
+can send direct messages to their manager through social
+media (e.g., WhatsApp) or through digital communication
+platforms (e.g., MS Teams, Slack) or emails at any time or to
+freely schedule an impromptu phone/video call with them. As
+leaders became more visible during the pandemic (Hailey 2021) some employees bypassed their immediate supervisor
+and asked their questions or raised their complaints directly to
+someone higher up in the hierarchy. In that regard we argue
+that hybrid/remote work arrangements and the technologies
+they popularised, can potentially ease the access one has to
+social resources such as higher status individuals, and be
+beneficial for employee voice.
+Finally, emails have traditionally served as both formal and
+informal direct voice forms. However, where other voice avenues are lacking (e.g., opportunities for scheduling online
+meetings, having impromptu phone/video calls, or access to
+instant messaging), emails may be increasingly used as an
+informal method of communication in remote/hybrid work
+environments (Wu et al. 2023). This could potentially limit
+voice, depending on the employee's and manager's perception of
+the formal use of emails, meaning it might make some remote/
+hybrid employees less likely to engage in open, casual conversation, ask questions, or share ideas through an email.
+Based on the above discussion and on Table 1, we summarise
+the gaps in employee voice created by dimensions of remoteness
+and lack of work resources in Figure 1. In the next section we
+offer a review of social media and digital voice as new direct
+voice forms before moving on to problematise if such channels
+help bridge the voice gap created by the transition to remote/
+hybrid work patterns.
+5 | New Direct Voice Forms: Social Media and
+Digital Voice
+As mobile technology has advanced, more and more employees
+have been exchanging their thoughts through social media
+(Martin et al. 2015). Social media is defined as ‘a group of
+internet‐based applications that build on the ideological and
+technological foundations of Web 2.0, and that allow the creation
+and exchange of User Generated Contents’ (Kaplan and Haenlein 2010, 61). They gained popularity and became a major
+communication channel due to their characteristics, such as
+allowing multidirectional communication and immediacy
+(Ghani and Malik 2023; Holland et al. 2016; Treem and Leonardi 2012). Social media initially developed as a universal,
+public platform rather than as a tool for internal organisational
+use (Boyd and Ellison 2007; Leonardi and Vaast 2017). A social
+media platform is created and managed by social media organisations and is used by anyone with internet access. They include
+social network sites (Facebook, X, Instagram), video‐based platforms (YouTube), wikis (Wikipedia), direct messaging platforms
+(WhatsApp), and video conferencing platforms (Zoom, Webex)
+(Khan et al. 2023). As employees started to join and interact with
+other employees on these public social media, organisations have
+started to implement in‐house social media platforms to support
+internal communication and collaboration (Leonardi and
+Vaast 2017; Li et al. 2021). Such enterprise social media now used
+by organisations include Chatter, Slack, SharePoint, Yammer,
+and MS Teams (Li et al. 2021).
+As content discussed on social media can be anything,
+including personal feelings, opinions, status, etc., people can
+post, interact, and spread issues and opinions related to their
+workplace on external or internal social media (Khan
+et al. 2023). By doing so, social media, which has been created
+as a communication and networking tool (Boyd and Ellison 2007; Li et al. 2021), has naturally complemented the
+direct voice channels that connect a voicer and voice targets
+directly, as well as the existing informal and formal voice
+mechanisms (Martin et al. 2015; Huang et al. 2024). Social
+media was seen by some commentators as the preferred voice
+mechanism by employees over traditional direct voice channels
+(Ghani and Malik 2023). Furthermore, social media can support indirect voice as it helps ‘disseminate information, gather
+support, express issues and concerns, and mobilize members
+faster’ for union activities (Khan et al. 2023, 11).
+Social media voice had complemented traditional voice
+mechanisms before the COVID‐19 pandemic, in which in‐
+person work arrangements were dominant. Research conducted during the pandemic led scholars to argue that social
+media had subsumed traditional formal and informal direct
+voice mechanisms for remote and hybrid workers (Kulik 2022;
+Minbaeva and Navrbjerg 2023). In the post‐COVID world,
+Bernauer and Kornau (2022) introduced the concept of e‐voice,
+which included voice through other technology‐mediated
+channels such as chat rooms, email, or online surveys in
+addition to social media. In the context of remote and hybrid
+work arrangements, communication primarily occurs through
+electronic voice channels. This signifies a reliance on
+TABLE 1 | (Continued)
+Dimension of
+remoteness Definition Example Example of impact on voice
+Symbolic
+resources
+The objects and elements within an
+organisation that have meaning,
+and significance based on the
+collective interpretation of
+individuals (Leonardi et al. 2024).
+Physical layout, dress code,
+language, which convey meaning
+about an organisation's language
+(Leonardi et al. 2024).
+Could potentially lead to expressing
+voice in inappropriate ways,
+increasing the cost of voice and
+reducing the possibility of success
+(Saridakis et al. 2023).
+Human Resource Management Journal, 2026 37
+
+[[page 7]]
+technology‐mediated interactions, with a significant reduction,
+or even complete absence, of face‐to‐face communication.
+Video conferencing platforms, emails, and enterprise social
+media have become the primary (virtual) places for organisational communication and collaboration since many employees
+have stopped working on the same schedule or in the exact
+location (Wang et al. 2021).
+Voice scholars have focused on specific features of social media
+to understand how they encourage employee voice or perpetuate employee silence (Ellmer and Reichel 2021; Holland
+et al. 2016; Kougiannou and Holland 2022; Khan et al. 2023;
+Mao and DeAndrea 2019; Wilkinson et al. 2021). First, social
+media is multidirectional, enabling anyone beyond the voicer
+and voice target to see, react, and add their voice (Holland
+et al. 2016). While this makes voice challenging to control and
+manage, some see that it has the potential to democratise the
+workplace (Kougiannou and Holland 2022). Social media also
+works in real‐time and enriches voice flow (Holland et al. 2016;
+Kougiannou and Holland 2022). This immediacy benefits both
+employees and management, as the issues can be reached and
+processed relatively faster than voice through traditional voice
+mechanisms. Knoll et al. (2022) suggested that social media
+platforms afford novel avenues for voice expression, encompassing increased heterogeneity of voice input, a mechanism for
+self‐promotion to compensate for diminished career prospects,
+direct communication with voice targets, and mitigation of fear‐
+based silencing. However, they also argued that social media
+voice can impede employee voice by diminishing knowledge
+sharing, thereby reducing remote/hybrid workers' contextual
+awareness, eroding relationship quality and psychological
+safety, and lessening felt responsibility (Knoll et al. 2022).
+Recently, voice researchers have used social media affordances
+(Treem and Leonardi 2012; Khan et al. 2023) to explain the
+affordances and constraints of social media as voice mechanisms (Ellmer and Reichel 2021; Khan et al. 2023; Mao and
+DeAndrea 2019). Technology affordance is defined as ‘the
+intersection between people's goals and a technology's material
+features’ (Leonardi and Vaast 2017, 7). Treem and Leonardi (2012) identified four technology affordances—visibility,
+association, persistence, and editability, and later scholars added
+anonymity to complete five social media affordances. Scholars
+argue that voice through social media and its interaction with a
+management response encourages or discourages employee
+voice (Ellmer and Reichel 2021). Employee voice is encouraged
+through social media because voice can be highly visible as it is
+posted on users' main pages (visibility), is maintained and
+retrieved over time (persistence), is easily edited and tailored to
+meet the voice purposes (editability), can create connections
+with other members to form a relationship and consensus (association) and can be safer than traditional voice mechanisms as
+employees can sometimes post their voice anonymously (anonymity) (Ellmer and Reichel 2021; Khan et al. 2023). However,
+social media voice can be discouraged due to the same features:
+too many voices create a noise that is then easily ignored
+without consensus (visibility), employees might feel unsafe as
+their voice persists (persistence), employees speak only promotive voice to be recognized (editability), voice targets can be
+unresponsive to certain issues which fail to form an association
+FIGURE 1 | Gaps in employee voice created by dimensions of remoteness and lack of work resources.
+38 Human Resource Management Journal, 2026
+
+[[page 8]]
+(association), and anonymous voice might not be addressed
+properly (anonymity) (Khan et al. 2023).
+Various features in social media influence how managers enact
+employees' voices through this new channel (Brykman and
+Raver 2023; Stumpf and Süß 2022; Liang et al. 2024). First, voice
+through social media becomes public voice regardless of its
+content due to high visibility. Scholars have previously argued
+that since public voice is considered a greater threat to a manager's authority it is less frequently endorsed and enacted than
+private voice (Isaakyan et al. 2021). However, voice observers
+(colleagues and other employees) can quickly and easily evaluate the quality and relevance of the ‘public’ proposal, especially
+if it is related to their own situation and creates an association,
+using functions such as likes and comments, (Liang et al. 2024).
+The peripheral information displayed with social media voice,
+such as the number of readings, likes, and comments, function
+as peer endorsement (Brykman and Raver 2023), can move the
+voice to an ‘important hot topic’ (Walker 2021) and can influence voice endorsement and the enactment process (Liang
+et al. 2024). Second, voice can be easily posted on social media
+anonymously (Khan et al. 2025). Whether the voicer is identified influences the level of support of the proposal, such that if
+the voicer has high credibility and high status, readers might
+positively evaluate and endorse the proposal (Lam et al. 2019;
+Liang et al. 2024). Persistence also enables observers to have
+enough time to evaluate the quality of voice content before
+endorsement (Brykman and Raver 2023). Additionally, the role
+of the administrator of social media is also significant, as they
+have the authority to move certain posts to the visible top page
+(Walker 2021). Once a voice is endorsed by many colleagues
+positively, it becomes a majority opinion and powerful collective
+voice that management cannot ignore, although the public
+message could still be considered a threat (Isaakyan et al. 2021;
+Khan et al. 2025; Liang et al. 2024).
+What distinguishes social media voice from traditional voice is
+that voice content needs to be selective to be posted publicly,
+endorsed by voice observers, and enacted by managers (Khan
+et al. 2025). Voice mechanisms enable employees to express a
+wide spectrum of organizational feedback, including opinions,
+ideas, and grievances. Some traditional voice mechanisms are
+inherently confidential (e.g., one‐on‐one meetings) with access
+limited to the voicer, recipient, and process participants
+(Isaakyan et al. 2021). However, as all posts on social media are
+public, employees recognise that their voice will be shown to
+others, and their identity (if posted with an identifier) will be
+open to all with access. High visibility within this mechanism
+may impede the expression of individual or team‐level issues
+due to voicer identifiability (Khan et al. 2025) and limit the
+potential for endorsement from observers (Brykman and
+Raver 2023). Using an editability affordance of a social media
+voice, employees may seek to enhance the perceived quality of
+their voice through the demonstration of high rationality,
+feasibility, novelty, and organizational alignment (Brykman and
+Raver 2023). This approach aims to mitigate the risk of being
+dismissed as a purveyor of irrelevant information (as defined by
+the manager) and to maximize the potential for endorsement
+and implementation. As a result, voice content suitable for social media and collective endorsement is primarily restricted to
+organizational‐focused proposals (Brykman and Raver 2021).
+6 | Discussion: Can Digital Voice Close the Gap?
+Our analysis illustrates that with remote and hybrid work
+becoming permanent fixtures in modern organisations, traditional voice mechanisms such as face‐to‐face meetings, and
+open‐door policies, are less available and hence there is a voice
+gap for remote and hybrid workers. The question therefore becomes: can digital voice channels help bridge the voice gap
+created by the transition to remote/hybrid work patterns? We
+argue that they have potential to do so if organisations can
+address the key barriers associated with the dimensions of
+remoteness and lack of work resources characterising remote/
+hybrid work (see Figure 2).
+Research has shown that psychological distance can negatively
+impact trust between employees and leaders/managers, limiting
+the voice of remote and hybrid workers (Leonardi et al. 2024) and
+contributing to a climate of silence. Digital platforms have the
+potential to bridge psychological distance over time as trust develops slower when interaction is virtual (Wilson et al. 2006).
+Considering the scarcity of social and symbolic resources in
+remote/hybrid environments (Varma et al. 2022), the role of
+leaders and managers in empowering organisational members
+and enabling psychological connection becomes pivotal.
+Empowering leadership (Pham et al. 2023) can reduce psychological distance by providing structure (facilitating short‐term,
+concrete tasks essential for daily work), showing consideration
+(demonstrating care and kindness), and communicating a clear
+vision (Marstand et al. 2025). Additionally, frequent, transparent,
+and consistent general communication is vital to diminish psychological distance (Sull et al. 2020). Consequently, leaders and
+managers can serve as vital symbolic resources for digital voice in
+remote/hybrid work environments (Gajendran and Joshi 2012).
+Digital voice tools (e.g., employee engagement applications) can
+be used to include remote/hybrid workers' voices in significant
+decisions. Digital voice channels offered through advanced
+communication technologies can help bridge temporal distance
+(Fuchs and Reichel 2023). For example, asynchronous tools like
+emails and recorded video messages, can allow team members
+to communicate and collaborate across different time zones,
+enabling them to respond and engage with content at their
+convenience rather than needing to be present in a central
+workplace for real‐time discussions (Allen et al. 2015). Synchronous and semi‐synchronous tools (e.g., call and chat functions) can also be used to organise meetings at times that
+accommodate different time zones and flexible work arrangements (Malhotra and Majchrzak 2014), eliminating the need for
+travel and supporting workers who may not be able to be in the
+office due to responsibilities such as caregiving. Further,
+research by Espinosa et al. (2015) indicated that temporal distance in dispersed teams can be reduced through effective
+communication strategies, such as increasing the frequency of
+interactions to enhance information sharing and alignment
+depending on the task, ensuring structured turn‐taking to
+improve decision‐making quality, and adopting asynchronous
+and synchronous tools that facilitate both information conveyance (speed) and convergence (accuracy). This points to a need
+for organisations to offer specialised training for remote/hybrid
+workers in this mode of work as such training has been found to
+enhance employee outcomes (Pham et al. 2023).
+Human Resource Management Journal, 2026 39
+
+[[page 9]]
+Organisations can mitigate technological distance by focusing
+on the key factors that can collectively bridge the technological
+gap and enhance remote communication efficiency (Begemann
+et al. 2024). Accessibility refers to the proper functioning of the
+technological setup, ensuring that employees have reliable
+access to the necessary tools and platforms. Usability emphasizes the importance of designing technology that is intuitive
+and easy to use, reducing the learning curve and enhancing
+user engagement. Additionally, visibility plays a crucial role in
+fostering connection during virtual interactions, as it allows
+individuals to see their conversational partners and interpret
+visual cues related to their availability and engagement.
+Selectivity gives individuals the autonomy to choose their
+interaction partners and define their audience, which fosters a
+sense of control and personalisation in communication.
+Further, technological distance can be reduced by ensuring
+that employees and managers have strong technological
+communication proficiency for remote/hybrid work (e.g., virtual ‘soft’ skills, skills for maintaining rapport virtually) giving
+them confidence with the technology involved (Henke
+et al. 2022; Standaert et al. 2022).
+Digital platforms have the potential to create accessible records
+which remote/hybrid employees could consult before speaking
+up to correct ‘misalignments regarding organisational demands,
+functions, and departments, workers, and their bosses’ (Leonardi et al. 2024, 198). Such practices, however, need to be part
+of a wider robust and transparent digital voice architecture to
+reduce structural distance. This architecture can combine digital
+voice channels using advanced communication technologies
+(Fuchs and Reichel 2023) and organisational norms around how
+voice should occur and how leaders/managers should recognize
+it and act on it. Crucially, leaders/managers play an integral role
+in this architecture by creating an open voice climate and
+empowering organisational members (Pham et al. 2023) to
+participate in the voice process.
+Digital platforms for employee voice have the potential to create
+new social and symbolic resources for remote/hybrid workers.
+For example, employees could use digital platforms to bypass
+line managers and get direct access to decision‐makers therefore
+increasing their access to social resources. Further, digital voice
+platforms are symbols in themselves that over time will illustrate the voice culture of the organisation. Norms may concern
+the use of technology and its features, rules of contact (social
+etiquette; see Bleakley et al. 2021), and ritualized informal interactions (e.g., pre‐meeting small talk) (Begemann et al. 2024)
+or other pre‐scheduled outreach and engagement opportunities
+(Loyless 2023). Such norms can create important social resources for remote/hybrid workers, all of which can further
+battle psychological distance (Leonardi et al. 2024). These
+evolving practices can transform digital platforms into symbolic
+resources that convey an organisation's culture and how voice is
+exercised within it.
+FIGURE 2 | Bridging the gaps for remote/hybrid workers' voice through digital voice.
+40 Human Resource Management Journal, 2026
+
+[[page 10]]
+While digital voice holds great promise and can be used to
+create social and symbolic resources for remote and hybrid
+workers, it is not without limitations. Figure 3 presents these
+limitations and further positions them with respect to the gaps
+in employee voice created by the dimensions of remoteness and
+lack of work resources (presented in Figure 1) and the potential
+of digital platforms to bridge these gaps (presented in Figure 2).
+Despite their ease of use and accessibility, digital platforms may
+reduce employee voice opportunities due to limitations arising
+from the digital voice channels themselves. We group these into
+two categories. First, limits to voice expression arise from digital
+platforms being best suited for brainstorming/prosocial voice,
+often not providing avenues for dissenting voices to be heard
+(Khan et al. 2025). In their review of social media affordances,
+Khan et al. (2025) highlight that while digital platforms could be
+effective for sharing ideas, they are unsuitable for the resolution of
+individual grievances due to the high visibility of messages to
+multiple stakeholders, which compromises privacy and confidentiality. We argue that organisations that rely primarily on
+digital platforms to capture workers' voices, run the risk of
+creating voice systems akin to ‘empty shells’ (Hoque and
+Noon 2004) that have symbolic rather than practical significance
+(Guest and Conway 1999). As Donaghey et al.’s (2011) comment
+management, can deliberately or not, create a weak voice architecture where only non‐threatening issues are discussed. This
+results in employees losing the capacity to ‘have their own
+particular independent concerns adequately raised and
+addressed’ (Donaghey et al. 2011, 61). Recent research confirms
+our views: in investigating Chinese tech workers' speaking out
+against overtime practices on social media, Yang and
+Zhang (2025) found that while social media generated pressure,
+enforcement of labour law remained inadequate leaving workers
+vulnerable to unsustainable working conditions.
+Further, relying on less‐rich media that maintain a written record blurs the boundaries between formal and informal voice,
+potentially leading to silencing. WhatsApp is a prime example of
+this. The platform is often used for both personal and work‐
+related conversations, making it difficult to distinguish between informal chats and formal feedback (Carramenha
+et al. 2019). Additionally, the app's written records further
+formalize communication. This ambiguity in boundary delineation results in a diminished capacity for remote/hybrid
+workers to initiate voice, particularly in the form of informal
+communication, ultimately culminating in voice withholding
+(Khan et al. 2025).
+Second, challenges in communication and response arise due to
+several factors. The reduction or loss of contextual and
+nonverbal cues can lead to potential misinterpretation (Kelley
+and Kelloway 2012). Digital tools lack the richness of face‐to‐
+face interactions, which are crucial for building trust, fostering
+deep relationships, and conveying nuanced information (Kordova and Hirschprung 2023). In addition, the temporal nature of
+remote/hybrid work means that gathering evidence on an issue
+raised can take time, which may delay action on the voice being
+heard, affecting the immediacy of feedback (Brooks et al. 2023;
+Espinosa et al. 2015). It can also present difficulties in facilitating real‐time discussions, making dynamic exchanges more
+challenging (Allen et al. 2015; Malhotra and Majchrzak 2014).
+Furthermore, while digital platforms enhance the speed and
+efficiency of communication, this often comes at the expense of
+in‐depth and meaningful interactions (Kordova and
+Hirschprung 2023).
+Therefore, while digital platforms offer the potential to bridge
+the voice gap for remote and hybrid workers, their limitations
+must not be overlooked. The absence of rich interactions and
+FIGURE 3 | Framework for voice and silence outcomes of digital platforms.
+Human Resource Management Journal, 2026 41
+
+[[page 11]]
+the potential for reduced confidentiality in digital communications can prevent employees from raising critical concerns. As a
+result, instead of fostering genuine dialog, these platforms may
+inadvertently perpetuate a culture of silence (Cullinane and
+Donaghey 2020), or a ‘deaf ear, ’ indicating the existence of voice
+mechanisms without corresponding managerial response
+(Pinder and Harlos 2001). Based on the work of Shipton
+et al. (2023) who find that voice with the sole purpose to benefit
+the organisation has a direct effect on employee burnout, we
+argue that organisations that rely heavily on these digital
+channels risk creating systems that appear to support employee
+voice but, in practice, may stifle it. To avoid this, and to prevent
+burnt out workers from seeking alternative, potentially public
+outlets for their voice, organisations must ensure that digital
+voice channels are complemented by mechanisms that
+encourage substantive discussion, protect privacy, and address
+grievances effectively.
+6.1 | Implications for Theory
+By using Leonardi et al. ’s (2024) framework on remoteness, we
+add nuance to how employee voice is conceptualised in the post‐
+pandemic workplace. To our knowledge, there is limited
+research that has examined the impact of physical distance on
+HRM practices. For instance, Saundry et al. (2021) examined
+how different dimensions of organisational proximity determined the relationships between Human Resource Practitioners
+(HRPs), line managers, and trade union representatives in
+handling and resolving conflict. They drew on Boschma's (2005)
+dimensions of proximity: geographical, organisational, social,
+cognitive, and institutional. They found that organisations with
+on‐site HRPs (high geographical proximity) were characterised
+by high trust relationships (high social proximity), adopted a
+partnership model when working with employee representatives (high institutional proximity), shared common values and
+norms (high cognitive proximity), and allowed line managers
+greater freedom in how they resolved conflict (low organisational proximity). These various forms of distance have not been
+incorporated in the examination of employee voice. Therefore,
+interrogating how psychological, temporal, technological, and
+structural distance associated with remote and hybrid work
+affect direct employee voice, allows us to understand the limitations of current mechanisms, which were designed based on
+assumptions of co‐location and synchronous work. While digital
+voice can help bridge this gap, it also comes with limitations.
+Our second contribution is that by applying Leonardi et al.
+’s (2024) framework, we challenge the boundaries between
+formal and informal direct voice that have shaped the existing
+scholarship. Technological distance, marked by reliance on tools
+such as MS Teams, Slack, WhatsApp, or email, increases perceptions of voice formality because by its nature, communication through these less‐rich media leaves a permanent record
+(Brooks 2018). Permanence complicates the traditional understanding of informal voice, which is assumed to be delivered
+verbally (Burris 2012). Further, according to Brooks (2018), a
+voice mechanism that is open to a wide audience also heightens
+perceptions of formality. Therefore, the sheer presence of a
+written record, which can be screenshot and forwarded, even if
+it was originally intended as an informal comment for a limited
+audience, could change what is currently considered informal to
+formal voice. These boundaries are important, because formal
+voice has been characterized to be adversarial, used by individuals who do not have a close relationship with their supervisors (Klaas et al. 2012). Considering that workers
+frequently initiate the voice process via informal mechanisms
+due to their perceived lower risk (Brooks et al. 2023; Khan
+et al. 2025), the substitution of informal voice with digital
+platforms may preclude opportunities for voice initiation,
+thereby fostering a culture of silence. Considering these
+changes, we urge scholars to closely investigate how remote and
+hybrid workers are currently using digital voice platforms,
+document their concerns, and assess the associated risks and
+benefits. Ultimately, this will help clarify when informal exchanges shift into the realm of formal voice, a critical distinction
+for understanding employee voice in contemporary work
+environments.
+Third, this study contributes a nuanced perspective to the
+existing voice and conversely silence literatures by demonstrating, through an affordance‐based analysis of digital
+communication platforms, that while digital communication
+can address the voice gap for remote/hybrid workers, its efficacy
+is limited. On the one hand, digital voice can reduce psychological, temporal, technological, and structural distances experienced by remote/hybrid workers and compensate for
+diminished social and symbolic resources. On the other, the
+affordances inherent in digital voice platforms, specifically visibility, association, persistence, editability, and anonymity,
+engender limitations and challenges pertaining to voice
+expression, communication and response, agenda setting, and
+influence, which may, in turn, cultivate a culture of silence
+(Brooks et al. 2023; Carramenha et al. 2019; Donaghey
+et al. 2011; Khan et al. 2025). Therefore, in demonstrating the
+limitations of digital voice for remote/hybrid work environments, our paper contributes to scholarly conversations on
+silence and its antecedents, that have also been traditionally
+examined in the traditional, co‐located and synchronous
+workplace.
+6.2 | Implications for Applied Scholarship
+Our analysis illustrates that the benefit of digital voice is that it
+creates social and symbolic resources for remote and/or digital
+workers, which in turn could alleviate psychological distance
+and be beneficial for upward problem‐solving (prosocial) voice.
+However, developing social resources, such as trust, over digital
+platforms requires more time compared to face‐to‐face interactions (Wilson et al. 2006) and therefore, organisations
+relying heavily on digital platforms for collaboration and voice
+ought to allocate time in the hybrid workplace for teams to
+develop ‘relational confidence’ (Keppler and Leonardi 2023).
+This confidence, the belief that one has a close enough relationship with a colleague to give and receive necessary knowledge, is often lower in remote or hybrid teams due to a lack of
+face‐to‐face interactions, which can hinder team dynamics and
+limit voice in these environments. Therefore, we recommend
+that organisations maintain opportunities for workers to
+42 Human Resource Management Journal, 2026
+
+[[page 12]]
+interact in person, such as through periodic team gatherings,
+retreats, or hybrid work arrangements that include regular office days. It is essential for organisations to develop a keen
+understanding of when digital tools are appropriate for voice
+and when more direct, personal interactions are necessary. By
+balancing digital and face‐to‐face voice channels, organisations
+can ensure that all employees feel heard and connected,
+regardless of the location and the time in which they conduct
+their work.
+Second, to alleviate technological distance, we recommend that
+organisations provide training and support for all employees to
+become proficient in relevant digital communication platforms,
+whether they work remotely, in a hybrid mode, or exclusively at
+the office (Leonardi et al. 2024). Such training programmes
+should extend beyond technical skills and serve as a platform for
+establishing shared norms on effective technology use.
+Depending on the extent to which they rely on technology
+especially for establishing relationships, Standaert et al. (2022)
+recommend that organisations invest in immersive telepresence
+rooms, with high‐quality resolution video and sophisticated
+virtual presence features.
+However, our most important recommendation is that organisations recognise the limitations of digital communication
+platforms as a vehicle for employee voice. To that end, we
+recommend that HR practitioners maintain a variety of mechanisms for voice in their organisations ensuring that both formal
+and informal channels are available to employees. While digital
+platforms may be sufficient for prosocial voice, more sensitive or
+complex issues, such as concerns over organisational policies,
+workplace conditions, or interpersonal conflicts, require more
+personal or confidential avenues. Traditional voice mechanisms,
+which fulfil the functional requirements of substantive discussion, privacy protection, and effective grievance redress, should
+therefore be maintained as viable options. By offering diverse
+and accessible voice options, organisations can ensure that all
+employees, regardless of their location, can be heard. Our recommendations are particularly salient given the current re‐
+evaluation of remote work globally. As hybrid work becomes
+an enduring feature of many industries, despite some high‐
+profile organisations calling employees back to the office
+(Goldberg 2025), organisations must evolve voice mechanisms
+accordingly to remain inclusive and responsive. As such, voice
+strategies must reflect this ongoing reality, rather than assume a
+full return to traditional office‐based norms.
+7 | Conclusion
+In this paper, we apply Leonardi et al. ’s (2024) framework on
+remoteness in the context of remote and hybrid work to the
+study of employee voice. We argue that psychological, temporal,
+technological, and structural distances have reshaped how
+employee voice is expressed in the post‐pandemic workplace,
+creating a gap that traditional voice mechanisms, designed for
+co‐location and synchronous work, are not fully equipped to
+address. We assert that social media and digital voice can
+partially bridge this gap by generating social and symbolic resources for remote and hybrid workers. However, while digital
+voice is effective for prosocial purposes, such as problem‐solving
+or sharing ideas and suggestions, it is less suitable for addressing
+employee dissatisfaction or advancing workers' interests. In
+addition, digital platforms, which preserve a written record of
+most exchanges, blur the boundaries between formal and
+informal voice and may end up discouraging remote/hybrid
+workers from speaking up and therefore increasing their
+perception of psychological distance. Thus, for organisations to
+maintain meaningful dialogueue with their employees, a diverse
+range of voice mechanisms must be provided. It is worth noting
+that while this study focused on digital voice for remote and
+hybrid workers as direct voice mechanisms, the consideration of
+the broader landscape of voice mechanisms should encompass
+unions, Joint Consultative Committees, and Works Councils.
+These traditional forms of representative voice have been
+extensively researched and shown to be particularly effective for
+addressing grievance‐related voices (Townsend et al. 2022).
+Future research can examine how digital platforms can be used
+to foster deeper, more meaningful interactions, with a focus on
+enhancing trust and the richness of communication. Studies can
+also investigate the design of hybrid voice systems that combine
+digital and in‐person mechanisms to ensure a more balanced
+approach of practical rather than symbolic significance.
+Empirical studies can investigate how management practices
+influence the effectiveness of digital voice, especially in ensuring
+that these platforms do not become tools for controlling or
+limiting employee input. Such research could extend to cross‐
+industry and cross‐cultural comparisons to determine best
+practices for fostering genuine direct employee voice in the
+evolving landscape of remote and hybrid work.
+Acknowledgements
+Open access publishing facilitated by Macquarie University, as part of
+the Wiley ‐ Macquarie University agreement via the Council of
+Australian University Librarians.
+Data Availability Statement
+Data sharing not applicable to this article as no datasets were generated
+or analysed during the current study.

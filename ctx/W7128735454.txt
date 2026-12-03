@@ -1,0 +1,1429 @@
+[[page 1]]
+995Human Resource Management, 2026; 65:995–1013
+https://doi.org/10.1002/hrm.70060
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+Embracing Complexity in HRM Research: A Call for System 
+and Process Perspectives
+Rebecca Hewett | Madleen Meier-Barthold
+Rotterdam School of Management, Erasmus University, Rotterdam, the Netherlands
+Correspondence: Rebecca Hewett (hewett@rsm.nl)
+Received: 17 December 2025 | Revised: 28 January 2026 | Accepted: 3 February 2026
+Keywords: complexity theory | HR processes | HR systems | process theorizing | systems thinking
+ABSTRACT
+Human resource management (HRM) is inherently complex. It involves systems of principles, practices, and activities operating 
+at individual, group, organizational, and macro levels, which are interlinked through complex processes. Yet, empirical research 
+has not kept pace with this conceptual richness. We hope to inspire HRM scholars to address complexity. We draw on theoretical 
+frameworks that explicitly conceptualize systems as systems , processes as processes and systems as processes complemented by 
+empirical examples (mainly from adjacent fields) to illustrate how these modes of thinking have helped solve complex problems 
+and how this could be applied to HRM. Embracing complexity in HRM is not about making research harder for its own sake but 
+about seeing the field as it truly is dynamic, interconnected, and evolving. We need to shift our attention from isolated variables 
+toward patterns, processes, and interdependencies across time. This requires richer data, deeper collaboration, and methodo -
+logical boldness, and opens new possibilities for understanding the patterns and dynamics that shape people and organizations. 
+Complexity in HRM invites us to see connections rather than fragments, to uncover the dynamics beneath the surface, and to 
+design insights that matter. Perhaps the future of HRM research lies not in simplifying complexity, but in embracing it.
+1 | Introduction
+Human resource management (HRM) is inherently complex. It 
+involves systems of principles, practices, and activities operat -
+ing at individual, group, organizational, and macro levels which 
+are interlinked through systems of interconnected processes. 
+Recognizing this complexity is nothing new. Classic models of 
+strategic HRM (e.g., the so- called Harvard and Michigan models 
+first codified in the 1980s) have conceptualized HRM as a system 
+of interrelated practices, actors, and goals. Subsequent research 
+has emphasized how combinations or bundles of practices pro -
+duce synergistic effects on outcomes (Delery and Doty  1996), 
+how organizations' approaches to HRM influence performance 
+through the implementation and experience of those systems, 
+which are in turn shaped by the external context (Nishii and 
+Wright 2008; Paauwe and Farndale 2017), and have conceptualized HRM as an (eco)system of complex relations (Colbert 2004; 
+Snell and Morris 2019). There is also a growing appreciation that 
+HRM is dynamic, accounting for how practices are enacted, 
+adapted, and experienced over time within changing organiza -
+tional contexts (Boon et al.  2025; Snell et al.  2023), particularly 
+in the light of global crises such as the COVID- 19 pandemic 
+(Kunisch et al. 2021) and radically new forms of work and organization (Burke and Morley 2023).
+Yet, empirical research has not kept pace with this conceptual 
+richness. While early HRM research focused on understanding 
+cases as complex systems (Emery and Trist  1965), as the field 
+has matured, there has been fragmentation between perspec -
+tives (Keegan and Boselie  2006; Wright and Boswell  2002). For 
+example, research on micro (and to some extent multi- level relationships) has been important to establish fundamental rela -
+tionships (i.e., impact of HR practices on individuals; see Wright 
+and Boswell 2002 for examples). However, this research is dominated by single- level designs, decontextualized research, and/
+or static models, which limit our understanding of how HRM 
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, 
+provided the original work is properly cited.
+© 2026 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 2]]
+996 Human Resource Management, 2026
+functions in real- world organizations, and has been criticized as 
+incremental, micro- focused, inward- looking, and time- agnostic 
+(Boon et al. 2025; Kaufman 2020; Lewis et al. 2019). An almost 
+entirely separate body of work has continued to consider macro 
+and meso concerns, which is critical for understanding HRM 
+in context (i.e., impact of HR practices across organizations, see 
+Wright and Boswell  2002). This work is often criticized for fo -
+cusing too much on context, and for being too descriptive with 
+a lack of abstraction to the level which leads to meaningful 
+theory development (Lewis et al.  2019; Troth and Guest  2020; 
+Wright and Boswell  2002). Limited integration between these 
+approaches also means that there has, together, been little attention paid to the complexity which arises from the interdependencies, nonlinearities, uncertainties, and the emergent properties 
+of HR- related phenomena (Boon et al. 2025; Colbert 2004).
+Overall, a lack of research on the complexity of HRM means we 
+are sometimes limited in our ability to develop theory to explain 
+complex, particularly emergent, phenomena. For example, the 
+COVID- 19 pandemic was one of the most wide- reaching challenges for work and employment since the industrial revolutions 
+more than a century earlier. While it was anticipated that the 
+pandemic would lead to lasting changes in work practices, such 
+as the widespread adoption of remote work for office workers, 
+evidence suggests some reversion to pre- pandemic norms (e.g., 
+a seeming return to in- person collaboration and office atten -
+dance mandates; Perrigino et  al.  2026). A simple approach to 
+explaining this shift would focus on one explanation at a time 
+(e.g., preferences of recent graduates or organizational lead -
+ers toward remote working, or team dynamics in remote work 
+settings). While such analyses allow for generalizable insights 
+about specific relationships or processes, which are import -
+ant and valuable, they might miss the interconnectedness be -
+tween these factors. A complex, systems- based approach could 
+provide a richer explanation for how multiple interdependent 
+dimensions—technological, cultural, economic, and employee- 
+attitude- based factors—interacted to shape working policies. 
+From this perspective, the partial return to office work is not 
+simply a matter of managerial preference but the emergent out -
+come of complex interactions across levels of the work ecosystem 
+that no single factor alone can explain. In short, by examining 
+how macro phenomena, such as regulatory changes and eco -
+nomic shifts, interact with micro changes in employee attitudes 
+and preferences, scholars can develop more complete theories 
+to explain trends in practice implementation. This approach not 
+only highlights the interconnectedness of these factors but also 
+sheds light on the dynamic processes that influence organiza -
+tional practices.
+We do not suggest that all research in the HRM field should be 
+complexified. In fact, we agree with the principle, attributed to 
+Einstein, that theory “should be made as simple as possible, but 
+not simpler”. Examining relatively simpler relationships sup -
+ports generalizable insights which are more easily replicated 
+and supports parsimonious theoretical explanations about un -
+derlying processes or constructs. Complexity should not merely 
+embellish research but should emerge from necessity, provid -
+ing a more accurate and meaningful understanding of HRM 
+phenomena. This is particularly important where phenomena 
+are interconnected (across levels or time), where we expect dy -
+namic and/or nonlinear relationships, or where uncertainty and 
+ambiguity are inherent and might otherwise be dismissed as 
+noise or outliers. In these circumstances, embracing complexity 
+within research questions, design, data collection, and analysis 
+provides deeper insights which a simpler approach would miss.
+The term ‘complexity’ has been defined in various ways across 
+the scientific literature. At its core, it emphasizes understand -
+ing phenomena through holistic description rather than seeking 
+simplicity via parsimonious explanations. Complexity science 
+views organizations as complex systems. Two factors are often 
+highlighted in discussions of such systems: (a) the configura -
+tion of interdependent parts that form a whole whose proper -
+ties differ fundamentally from the sum of its parts; and (b) the 
+emergent behaviors or dynamic processes through which novel 
+patterns and outcomes arise (Amaral and Uzzi  2007; Anderson 
+et  al.  1999). Because both systems and processes are well- 
+established concepts in the HRM literature, we adopt these perspectives to frame our understanding of complexity. We do not 
+focus here on other forms of complexity, such as individual cognitive complexity, structural complexity of organizations (e.g., 
+number of hierarchies or units), or environmental complexity 
+confronting organizations.
+We therefore present inspiration for theoretical principles and 
+research questions that address systems as systems, processes as 
+processes or systems as processes , complemented by empirical 
+examples (many from adjacent fields) that illustrate how these 
+modes of thinking have helped solve complex problems and how 
+this could be applied to HRM (Table  1). Within each section, 
+we outline potential research questions and discuss theoretical 
+and methodological considerations associated with each mode 
+of thinking. Using our selected examples, we illustrate qualita -
+tive, quantitative, and multi- method approaches to complexity 
+and present a range of options for each approach, from more 
+straightforward to more elaborate strategies for researching 
+complexity. We hope this offers inspiration for scholars across 
+diverse research philosophies and methodological preferences. 
+Where possible, we selected examples that are relevant to the 
+HRM context, but in some cases, the best examples we found 
+came from other fields, so we included these instead. With this, 
+we hope to support idea generation for scholars interested in researching the management of people.
+While calls for complexity in HRM research are not new (e.g., 
+Colbert 2004; Jackson et al.  2014), empirical research remains 
+limited, partly due to perceived methodological barriers. To ad -
+dress this, we outline a range of approaches (from configura -
+tional methods to Bayesian networks, dynamic modeling, and 
+longitudinal in- depth case studies) that enable researchers to 
+capture interdependencies, nonlinearities, and uncertainty. 
+Importantly, our argument is not that simple HRM models need 
+more complex methods, an approach that has often produced 
+unnecessary analytical complication without deeper theoretical 
+insight. Rather, we argue that HRM research needs more com -
+plex models that genuinely reflect organizational realities. These 
+models naturally require richer, more complex data structures 
+and approaches capable of analyzing them.
+We go beyond a conceptual recognition that HRM is com -
+plex (which has been the focus of prior work) to inspire schol -
+ars to move beyond static, single- level models and instead 
+
+[[page 3]]
+997Human Resource Management, 2026
+TABLE 1 | Forms of complexity and implications for theory and design.
+Form of complexity Theoretical goals Relevant theories
+Methodological 
+concerns
+Systems as systems
+Configurations
+– Non- linearity in configurations
+– Uncertainty in outcomes of 
+configurations
+Networks
+– Structure and dynamics within 
+networks
+– Multi- level networks
+Examining the structure and 
+functioning of interconnected parts 
+as an integrated whole
+– Explaining the relationship 
+between different combinations 
+of components (e.g., practices, 
+organizational contexts, and 
+external environments) and 
+theoretical outcomes
+– Explaining non- linear 
+relationships that vary in shape, 
+strength, or direction between a 
+system and outcome
+– Predicting the likelihood 
+that combinations of system 
+components predict specific 
+outcomes
+– Mapping and measuring 
+relationships and flows of 
+resources, information, or 
+influence among actors within 
+and across organizations
+– Explaining relationships within 
+networks
+– Explaining relationships within 
+and between networks (within 
+and between organizations)
+General systems theory
+Configurational 
+theories
+Social network theory
+Network theories
+Types of data:
+Cross- sectional 
+data about the focal 
+(sub)systems and 
+their context (e.g., 
+system components, 
+interaction patterns 
+within the system, 
+environmental 
+characteristics, etc.)
+Methods:
+Approaches to 
+incorporate the 
+configurational 
+nature of HR systems 
+(e.g., QCA, distance- 
+based measures), the 
+nonlinear relationships 
+of HR systems (e.g., 
+polynomial regressions, 
+decision trees and 
+random forests), and 
+the uncertainty in 
+forecasting outcomes 
+of HR systems (e.g., 
+Bayesian methods)
+Processes as processes
+– Linear processes
+– Contingent linear processes
+– Multi- level linear processes
+– Parallel or comparative 
+processes
+– Recursive processes
+Examining temporal relationships 
+between variables, objects, and/or 
+actors
+– Explaining a sequence of 
+prescribed relationships between 
+variables, objects, and/or actors 
+over time
+– Explaining factors which disrupt 
+unidirectional relationships over 
+time
+– Explaining linear relationships 
+between macro, meso and micro 
+factors (crossing levels) over time
+– Comparing processes between 
+empirical situations (seeking 
+convergence or divergence)
+– Explaining ongoing cycles of 
+adaptation and/or reproduction 
+between factors over time
+Process theories
+Process ontology
+Types of data:
+Rich, longitudinal 
+qualitative (or mixed) 
+data from multiple 
+sources, collected 
+to represent the 
+temporality of the 
+focal process.
+or
+Longitudinal, 
+quantitative data with 
+repeated measurement 
+over time to represent 
+the temporality of 
+the focal process.
+Methods:
+Longitudinal 
+case studies or 
+ethnographic studies 
+adopting a process 
+ontology; optimal 
+matching analysis 
+and related event 
+sequence methods
+(Continues)
+
+[[page 4]]
+998
+ Human Resource Management, 2026
+conceptualize HRM as an adaptive system embedded within 
+broader organizational and societal contexts. This shift matters 
+because it enables richer theorizing about phenomena that can -
+not be explained by simple additive models such as the interplay 
+between technological change, cultural norms, and employee 
+attitudes in shaping work practices. Because these questions are 
+inherently systemic and temporal, they require empirical de -
+signs that generate more complex data over time, across levels, 
+and between interdependent components. Doing so, we provide 
+a foundation for research that better reflects the complexity of 
+real- world HRM dynamics.
+Our goal with this paper is not to provide a comprehensive overview of systems and process theorizing (which can be found 
+elsewhere, in the papers we cite here), but rather to inspire new 
+avenues for complexifying empirical research to support schol -
+ars to put this into practice. With this, we call HRM researchers 
+to more often embrace complexity, explore its inner workings, 
+and leverage it, rather than trying to simplify or exclude it from 
+analyses. Studying complexity in HRM is an invitation to push 
+boundaries. We welcome contributions from all disciplines—
+management, sociology, psychology, political science, and be -
+yond—to explore how people, systems, and contexts interact to 
+shape the evolving world of work.
+2 | Systems as Systems
+Systems thinking offers an integrative lens for understanding 
+complex phenomena by focusing on the relationships, interde -
+pendencies, and feedback loops within and between systems. At 
+its core, it rests on a few key ideas: systems are integrated wholes 
+made up of interdependent parts; they are open and connected 
+to broader contexts; they exist within nested hierarchies; they 
+rely on feedback loops for self- regulation; and they show emer -
+gent, self- organizing properties that arise from dynamic interactions among their components (Grewatsch et al.  2023). Systems 
+thinking explicitly embraces nonlinearity, equifinality, and dy -
+namic interactions.
+The roots of systems thinking go back to Ludwig von 
+Bertalanffy's (1949) General Systems Theory, which introduced 
+the idea of open, interacting systems and helped shift thinking 
+away from reductionism toward more holistic and adaptive perspectives. Since then, systems thinking has shaped a wide range 
+of fields from biology and ecology to engineering, sociology, and 
+management (Kast and Rosenzweig  1972), and has inspired 
+numerous theoretical developments (e.g., open system theory, 
+Katz and Kahn  1978; social systems theory, Luhmann  1995; 
+socio- ecological systems, Holling  1973). Yet, despite this broad 
+influence, most studies only adopt selective aspects of systems 
+thinking, which limits the potential to tackle increasingly com -
+plex challenges (Grewatsch et al. 2023).
+Conceptually, systems thinking can be understood through 
+several perspectives that differ in the unit of analysis and com -
+plexity. The most common perspective in HRM research is the 
+single- system, configurational perspective. Configurational 
+theories explore how combinations of independent variables 
+work together to shape outcomes, highlighting the importance 
+of interactions over isolated cause- effect relationships (i.e., the 
+system holistic principle, “the whole is greater than the sum of 
+its parts”). While these ideas have been conceptually influen -
+tial, relatively few empirical studies actually test configurational 
+assumptions, in part due to methodological challenges in cap -
+turing these interactions (DeSarbo et al.  2005; Doty et al.  1993; 
+Wiklund and Shepherd  2005). More recent work moves beyond 
+the single- system perspective to look at networks of interacting 
+systems and systems nested within larger ecosystems (Snell 
+et al. 2023). This shift enables scholars to examine how multi -
+ple systems interact across units, firms, or even entire sectors, 
+capturing emergent dynamics and interdependencies that traditional configurational approaches often miss.
+Scholars have applied systems thinking across a wide range of 
+theoretical lenses to understand the structure and dynamics 
+of systems (e.g., chaos theory, Levy  2007; systems dynamics, 
+Sterman 2002) and the interconnections of diverse actors or networks (e.g., complex adaptive systems theory, Anderson 1999; or 
+Form of complexity Theoretical goals Relevant theories
+Methodological 
+concerns
+Systems as processes
+– Complex adaptive systems
+Examining system dynamics change 
+over time
+Complexity theory
+Complex adaptive 
+systems theory
+Types of data:
+Rich, longitudinal 
+qualitative (or mixed) 
+data from multiple 
+sources, collected 
+to represent the 
+temporality of the 
+focal process.
+Methods:
+Longitudinal 
+case studies or 
+ethnographic studies 
+adopting a process 
+ontology focusing 
+on multiple actors or 
+objects over time
+TABLE 1 | (Continued)
+
+[[page 5]]
+999
+Human Resource Management, 2026
+actor- network theory, Newton  2002). Methodologically, studies 
+using a systems thinking approach are also quite diverse. In 
+particular, hard systems approaches assume problems can be 
+clearly defined and modeled mathematically (e.g., system dy -
+namics, operations research), and soft systems approaches, rec -
+ognize that problems are socially constructed and benefit from 
+more exploratory methods (e.g., Checkland 1989).
+2.1 | HR Systems as Systems
+The notion of systems is inherent in, particularly, strategic HRM 
+literature. Here, an HR system is “the pattern of planned human 
+resource activities intended to enable an organization to achieve 
+its goals” (Wright and McMahan 1992, 298). Similarly, research 
+on industrial, labor and work relations is fundamentally about 
+systems of actors, institutions, regulations, and practices oper -
+ating at organizational, national, sector, and transnational lev -
+els (Wright and Lansbury  2019). This systems perspective can 
+therefore be seen in both micro (e.g., concerned with causes and 
+effects within HR systems) and macro HRM research (e.g., ex -
+ploring networks or ecosystems). While many theoretical and 
+conceptual studies acknowledge the need for systems thinking 
+in HRM research (Jackson et  al.  2014; Snell et  al.  2023), very 
+few empirical studies actually capture this complexity. Even 
+the single- configuration perspective seems to be overlooked 
+in much of the current methods we apply in HRM research, 
+let alone greater complexity such as networks of systems or sys -
+tems of systems. Here we consider how both configurational and 
+network- focused approaches to systems dynamics could be ap -
+plied in more depth, and provide relatively more straightforward 
+to relatively more complex approaches to this.
+2.1.1 | Configurations as Systems
+Systems thinking made its mark in strategic HRM most clearly 
+with Delery and Doty's  ( 1996) configurational argument, sup -
+ported by evidence showing that combinations of HR practices 
+can produce effects beyond the sum of individual practices (e.g., 
+Combs et al.  2006). Building on this single- configuration view 
+of HR systems, strategic HRM research has developed ideal- 
+type HR systems and applied equifinality logic to link different 
+configurations to strategy (e.g., Lepak et al.  2006). Empirically, 
+however, Boon et al.'s (2019) systematic review of nearly 500 HR 
+system studies highlights a persistent empirical limitation: HR 
+systems are often measured using simple additive indices, es -
+sentially averaging the presence of practices, rather than cap -
+turing the interactions, complementarities, or trade- offs among 
+practices that would better reflect systemic synergies. While this 
+approach is convenient, it assumes that practices operate inde -
+pendently, which constrains our understanding of the complex 
+interdependencies that actually shape HR systems.
+Instead of relying on additive indices, we suggest using meth -
+ods that better approximate the configurational nature of 
+HR systems . Popular approaches to do so include Qualitative 
+Comparative Analysis (QCA; Furnari et al. 2021) and Necessary 
+Conditions Analysis (NCA; Dul  2016) which allow researchers 
+to identify and compare empirically derived configurations of 
+HR practices (in the case of NCA, to identify when practices are 
+necessary or sufficient to predict certain outcomes) rather than 
+imposing a priori typologies. These methods have gained some 
+traction in HRM research in recent years. For example, several 
+studies have used fuzzyset QCA (an approach which allows for 
+greater complexity via continuous measures of each condition; 
+Fiss  2011) to examine how different configurations of human 
+capital (Meijerink and Bondarouk  2018) or high- performance 
+work practices (Meuer  2017) relate to performance- related 
+outcomes. Likewise, NCA has been used to examine how HR 
+practices operated differently in terms of being a “necessary 
+condition” for outcomes, including human capital and employee 
+attitudes (Hauff et al.  2021) and how configurations of factors 
+at different levels predict downsizing (Goyer et al.  2016). While 
+these methods are effective at identifying the complexity of in -
+teractions between conditions and theoretical outcomes, they 
+have also been criticized for staying at the level of describing 
+relationships, rather than explaining the complexity of relationships (Miller 2018; Thiem 2021).
+Alternative approaches have been developed to capture the 
+configurational nature of HR systems. A few studies have 
+empirically tested and compared ideal types of HR system 
+configurations (e.g., Meier- Barthold et  al.  2023). Mayrhofer 
+et  al.  (2024) go further by applying distance- based methods 
+from spatial econometrics, originally developed in geographic 
+sciences and occasionally been used in organizational research 
+(Plummer 2010), to capture and assess the impact of similarities 
+among HR systems across different contexts. Using data from 
+4768 organizations in 34 countries, they constructed distance 
+matrices to measure the extent to which HR systems resemble 
+one another across firms and countries. These methods enable 
+researchers to compare configurations of HR systems rather 
+than additive indices. These methods enable researchers to conceptualize HR systems in more nuanced ways, such as exper -
+imenting with the relative importance of specific components 
+(e.g., the relative importance of individual HR practices).
+To add an additional layer of complexity to configurational 
+studies, HRM researchers can draw on methods that enable the 
+modeling of nonlinear relationships of HR systems. Non- linearity 
+means that the relationship between HR system and outcomes 
+does not stay at a constant rate, but that the relationship is vari -
+able in shape, strength, or direction depending on factors such as 
+the system's implementation level or the contextual conditions 
+in which the HR system operates. This can include nonlinear effects of the overall HR system or nonlinear effects of individual 
+practices within it. For example, Han et  al.  ( 2020) propose an 
+inverted U- shaped relationship between the extent of HPWS implementation and employee reactions. Testing such propositions 
+requires methods capable of capturing nonlinear effects. A common statistical approach for modeling nonlinear relationships 
+is polynomial regression, which allows researchers to examine 
+whether the relationship between one or more independent variables and the dependent variable can be modeled as a higher- 
+degree polynomial (e.g., cubic). Polynomial regression can thus 
+help identify nonlinear patterns, inflection points, or optimal 
+levels of HR practices that maximize outcomes.
+Beyond parametric approaches, researchers can also employ 
+machine learning (ML) techniques that flexibly capture com -
+plex, potentially nonlinear interactions without prespecifying 
+
+[[page 6]]
+1000
+ Human Resource Management, 2026
+their form. ML techniques such as decision trees and random 
+forests provide an alternative way to uncover differential effects 
+and thresholds in subsets of data. While these approaches are 
+not primarily designed to model nonlinearity in the traditional 
+sense, they are effective at identifying subgroups of organiza -
+tions or contexts where the effects of HR practices differ, and 
+at detecting cutoff points or conditions under which certain 
+practices become more or less effective. As one example, model- 
+based recursive partitioning (MOB) combines the estimation of 
+theoretically derived parametric models (e.g., regression mod -
+els) with data- driven partitioning based on decision trees to 
+identify interaction structures in the data (Zeileis et  al.  2008; 
+Zeileis and Hothorn  2015). MOB has been used in medical re -
+search to identify patient subgroups with differential treatment 
+effects and their predictive factors (Seibold et al.  2016). Applied 
+to HR systems, it can reveal which combinations of HR practices 
+are most effective under specific conditions, identify threshold 
+effects where certain practices become influential, and detect 
+interactions that traditional linear models may overlook.
+A third promising avenue involves integrating complexity by 
+explicitly addressing the uncertainty in forecasting outcomes of 
+HR systems. This uncertainty arises from intricate interdepen -
+dencies among HR practices, organizational contexts, and ex -
+ternal environments, which make precise predictions difficult. 
+Bayesian methods, such as Bayesian Networks (for more infor -
+mation, see Barbrook- Johnson and Penn 2022) or Bayesian rule 
+sets (see Chiu and Xu 2023), are particularly suited to such complexity because they model probabilistic relationships among 
+variables and explicitly account for uncertainty, conditional 
+dependencies, and interdependencies. Bayesian Networks, 
+for instance, can estimate the likelihood that various known 
+causes contributed to an observed event. Advantages of these 
+approaches include handling uncertainty with probabilistic outputs, modeling interdependent factors, incorporating and updating prior knowledge as new data emerge, and functioning even 
+with limited and incomplete datasets. These methods enable researchers to explore multiple possible outcomes and pathways.
+Applications of Bayesian approaches in related fields highlight 
+their potential for HRM research. For example, Lauría and 
+Duchessi  (2006) used Bayesian Networks to model “what- if” 
+scenarios in IT implementation, while Aalders  ( 2008) applied 
+them in ecology to integrate land managers' characteristics into 
+models of land- use change, enhancing understanding despite 
+sparse or fragmented data. Similar approaches could examine, 
+for example, how leader characteristics shape the implementa -
+tion of HR practices across organizations. Building on this logic, 
+Kaibel and Biemann (2021) propose a Bayesian adaptation of experimental designs that integrates prior knowledge into ongoing 
+analyses, allowing researchers to update inferences dynamically 
+as new evidence accumulates—an approach well aligned with 
+the evolving and uncertain nature of organizational realities.
+Together, these examples demonstrate how moving beyond simplistic, linear models could allow HRM researchers to capture 
+the complexity of HR systems. It is even possible to incorporate 
+dynamic mechanisms and feedback loops that emerge when 
+multiple systems interact. For scholars interested in this addi -
+tional temporal and structural complexity, Dynamic Bayesian 
+Networks might prove helpful (Mihajlovic and Petkovic 2001).
+The methods outlined here illustrate a first step in describing 
+configurational system dynamics. Research questions that are 
+interested in explaining why and how configurations influence 
+or are influenced by outcomes could make use of richer, longi -
+tudinal, qualitative or mixed data. This can be combined with 
+the methods outlined above; for example, deeper theoretical in -
+sights can emerge by making more use of the “Q” in QCA to 
+justify causal inferences and explain why or how certain configurations of practices relate to focal outcomes in different ways 
+(see Miller 2018 for more discussion on this).
+Rich case studies, particularly comparative or multiple case studies (Eisenhardt 1991), can also be used to develop theoretical insights about complex configurations. This approach has a strong 
+tradition in earlier research on HR- related phenomena including 
+change and organizational structures (Emery and Trist  1965; 
+Pugh et al. 1968). More recently, Farndale et al. (2010), for example, analyzed 16 multi- national companies to identify different 
+configurations of corporate HR functions (ranging from more 
+to less independence between head office and subsidiaries), 
+with some insights about how companies shifted their approach 
+over time. Going deeper into configurational dynamics, based 
+on a comparative case study of 12 technology- based ventures, 
+Graebner and Eisenhardt  ( 2004) repositioned acquisition as a 
+complex “courtship” rather than takeover, which was informed 
+by sellers' strategic hurdles and personal motivations, and the 
+types of offers that buyers make. This approach focuses on not 
+only identifying the nature of configurations but also explain -
+ing why and how these configurations shape outcomes. These 
+methods could be used, for example, to examine questions about 
+configurational dynamics in emergent forms of employment, 
+people management practices in alternative forms of organizing, 
+or comparing how organizations adapt HR systems in response 
+to the same macro event.
+2.1.2 | Networks as Systems
+Early strategic HRM pioneers (Beer et  al.  1984; Fombrun 
+et al. 1984) emphasized that HRM is embedded within broader 
+organizational and environmental contexts shaped by multiple 
+actors, organizations, and institutional forces. Yet, despite the -
+oretical progress, researchers continue to acknowledge signifi -
+cant weaknesses in empirical research (e.g., Jackson et al. 2014). 
+Specifically, studies often overlook the internal environment, 
+such as the existence of multiple co- existing HR systems, the 
+reciprocal dynamics between HRM and other organizational 
+systems, and the influence of individual employees on HR 
+practices.
+Similarly, insufficient attention has been paid to the external 
+environment and the dynamic interactions between organiza -
+tional and contextual forces (Lewis et al. 2019). In industrial and 
+labor relations and international HRM, contextual factors like 
+legal frameworks, trade unions, economic conditions, culture, 
+social norms, market development, and historical legacies are 
+critical (Wright and Lansbury 2019). However, researchers have 
+noted challenges such as sampling difficulties to get comparable 
+data across contexts and methodological constraints that limit 
+the ability to capture the contextual embeddedness of HRM 
+practices (Farndale et al. 2017; Farndale et al. 2023).
+
+[[page 7]]
+1001
+Human Resource Management, 2026
+These limitations have prompted growing interest in the no -
+tion of HR ecosystems, which emphasize that HRM activities 
+are shaped by the interactions among networks of diverse ac -
+tors, inside and outside of organizational boundaries (Snell 
+and Morris  2019). Still, there remains relatively little empirical 
+research that captures the complexity, interdependencies, and 
+emergent dynamics within such ecosystems (Snell et al. 2023).
+The most common approach to modeling networks can be seen 
+in (social) network analyses, which quantitatively map and 
+measure the relationships and flows of resources, information, 
+or influence among actors within and across organizations. 
+These approaches allow researchers to analyze characteristics 
+of network actors, interactions between actors, and higher- level 
+characteristics of the network (e.g., Kilduff and Brass  2010) and 
+have many potential applications in HRM (Brass  2003; Methot 
+et al. 2018). For example, Powell et al. ( 1996) analyzed interor -
+ganizational collaboration in biotechnology networks, showing 
+how cycles of learning and knowledge transfer across firms generated system- level innovation; and Collins and Clark  ( 2003) 
+found that top management teams' social networks mediated 
+the relationship between HR practices and firm performance, 
+and examined how specific HR practices informed the charac -
+teristics of these networks. By capturing both the structure and 
+dynamics of relational ties, network analysis provides a power -
+ful lens for understanding HRM as a system of interconnected 
+actors, offering insights into coordination, knowledge sharing, 
+and emergent properties that are otherwise invisible when ex -
+amining organizations in isolation.
+Given the need for comprehensive, rich data to capture the 
+complexity in network interactions, case studies also serve as 
+a useful methodological choice. One illustrative example comes 
+from a case comparison of two major German airports, which 
+explored network- oriented HR practices in service delivery net -
+works (Sydow et al. 2020). The study highlighted that HR strat -
+egies are not only implemented within a single organization 
+but are also coordinated across multiple organizational actors 
+to achieve system- level outcomes, such as service quality and 
+customer experience. Here, HR systems operate both within 
+and between organizations, with relational and informational 
+dependencies influencing the effectiveness of HRM.
+Addressing HR systems as a factor influencing networks, Gittell 
+et  al.  (2010) analyzed nine case hospitals and identified how 
+high- performance work systems shaped relational networks. 
+As another example from broader management research, 
+Glynn  (2008) conducted two rich, in- depth case studies of the 
+Olympic Games as a field- configuring event, showing how 
+mega- events shape relational and symbolic systems across cit -
+ies. By introducing new actors, relationships, and ideologies, the 
+Games created multi- actor networks whose emergent properties 
+could not be understood by analyzing individual organizations 
+in isolation. These examples show how multi- source, multi- level 
+rich data can offer insights into the complexity of networks, 
+which other methods find it hard to capture.
+By treating HR systems as systems, we gain a richer understanding of the complex ways configurations of HR- relevant aspects 
+interact within organizations, as well as incorporating the complexity of contextual factors inside and outside of organizational 
+contexts within broader environmental contexts. Yet, while 
+these approaches highlight structure and interconnections, they 
+often overlook the temporal dynamics that shape how systems 
+change over time. Understanding processes (i.e., how patterns 
+emerge, stabilize, and transform) requires shifting the focus 
+from static snapshots of system structure to dynamic mech -
+anisms. This sets the stage for the next chapter, in which we 
+examine how processes as processes enable us to explain time, 
+sequencing, and adaptation.
+3 | Processes as Processes
+Nested within systems theories, process theories aim to explain 
+emerging phenomena by addressing “questions about how managerial and organizational phenomena emerge, change, and unfold over time” (Langley et al.  2013, 1). Processes can be seen 
+as aspects of systems (e.g., the dynamics through which one 
+part of the system interacts) or as a process of the system itself 
+(e.g., the way in which systems adapt over time). Studies adopt -
+ing a process ontology focus on questions about “how and why 
+things emerge, develop, grow, or terminate over time, as dis -
+tinct from variance questions dealing with covariation among 
+dependent and independent variables” (Langley et al.  2013, 1). 
+Whereas variance studies imply a causal relationship between 
+X and Y, studies adopting a process ontology seek to examine 
+“patterns in events, activities, and choices over time” (Langley 
+and Tsoukas  2010, 8) to explain phases, sequences, and differ -
+ent paths between actors, events, or variables. Process studies, 
+instead of aiming to prove a certain truth about whether (and 
+how much) X predicts Y, focus instead on seeking explanation 
+for observed connections and relationships.
+Process studies are important in the context of examining 
+complexity in HRM such that they specifically address tempo -
+ral dynamics, which are not necessarily recognized in studies 
+inspired by systems theories. Overall, however, processes are 
+relatively neglected in HRM studies. Variance- based theorizing 
+dominates HR scholarship, relative to studies adopting a process 
+ontology, and a recent review from Boon et al. ( 2025) about the 
+theorizing and measurement of time in HRM studies, found that 
+even then, very few papers actually theorize and measure time 
+in a way that processes can truly be inferred.
+Process theorizing has shaped influential work in areas like 
+strategy- as- practice (e.g., Jarzabkowski et  al.  2013) and sen -
+semaking (e.g., Weick  1988), and decision processes (W. K. 
+Smith  2014) where the emphasis lies on how actors enact and 
+re- enact organizational realities through ongoing, situated practices, which are also highly relevant to our understanding of HR- 
+related processes. Building on earlier work, Ann Langley and 
+colleagues (e.g., Abdallah et al. 2019; Cloutier and Langley 2020; 
+Langley et  al.  2013) have elaborated the ontological assump -
+tions underpinning these process studies, appropriate methods 
+aligned to different types of questions, and explanations for 
+how to develop theoretical contributions from process studies. 
+Langley and colleagues' work provides a comprehensive intro -
+duction to this process approach.
+Given the complexity that process studies aim to explore and 
+explain, these types of studies also require “process data” 
+
+[[page 8]]
+1002
+ Human Resource Management, 2026
+(Langley  1999), which focus on events instead of variables, 
+multiple levels of analysis, and capture the temporality of the 
+process. Process data are therefore necessarily longitudinal, 
+rich and varied. In terms of empirical design, Langley and 
+Tsoukas (2010) discuss how process studies can address time 
+in different ways: by tracing back (collecting archival data 
+and/or retrospective accounts to reconstruct the processes 
+leading to a specific outcome), following forward (observing 
+a process in action and collecting data from various sources 
+as it unfolds), or reconstituting the evolving present (collect -
+ing ethnographic, real- time data over a longer period of time 
+to explain how processes are reconstituted by actors through 
+experience). Process studies are therefore an appropriate fit 
+for questions addressing how things emerge, develop, grow or 
+terminate over time; require studies designed to capture an 
+already present outcome, or explaining a process as it unfolds; 
+and require data which capture the focal processes within appropriate temporal bounds. See also Abdallah et al. (2019) for 
+a more elaborate discussion on types of process studies; and 
+Dooley and Van De Ven (1999) on how to decide which kind of 
+process theory is best suited for explaining the dynamics of a 
+particular empirical time series.
+3.1 | HRM Processes as Processes
+Process theorizing is particularly important within HRM as it 
+is often seen as a “process through which management builds 
+the workforce and tries to create the human performance that 
+the organization needs” (Boxall and Purcell 2015, 28). In HRM, 
+the process perspective has generally been used to explain how 
+HR practices are implemented, adapted, and interpreted in practice, instead of assuming they function as designed (Sanders 
+et al. 2021). Yet, while process theorizing is so central to HRM, 
+these dynamics have received scant empirical attention (Boon 
+et al. 2025).
+Process studies can capture complexity to different extremes, 
+ranging from more straightforward, linear processes to more 
+complex recursive (Cloutier and Langley 2020) or dialectical processes (which “consider phenomena in terms of confrontation 
+between opposing forces, and attempt to understand the effects 
+emerging from these confrontations”; Langley and Ravasi 2019, 
+193). Here, we consider a range of process studies which capture 
+increasing amounts of complexity.
+Linear process models address a “sequence of prescribed stages” 
+(Van De Ven and Poole  1995, 514) occurring one after another, 
+in a specific order, unidirectionally. In HRM research, this form 
+of process model is present in multiple theoretical perspectives. 
+For example, Wright and Nishii's (Nishii and Wright  2008) 
+process model of Strategic HRM includes a linear, multi- level 
+process which flows from intended HR practices (designed at 
+the organizational or job group level), through actual processes 
+(implemented at unit level), through individuals' perceptions of 
+practice, their reactions to these, and then back up to unit or organizational level as a performance outcome. Linear process models in this domain are dominated by variance- based approaches. 
+For example, Jiang et al. (2021) make use of company- level data 
+about 912 companies in the US stock market between 2002 and 
+2015 to highlight how companies' use of high- investment HR 
+systems was present in peer companies in the following year, 
+implying a process of spillover.
+Linear processes are the most straightforward mode of process 
+theorizing and have received some criticism for appearing to 
+over- simplify complex processes and for combining process on -
+tology and variance theorizing, which may lead to conceptual 
+unclarity (Cloutier and Langley 2020). As such, this form of process model may not represent empirical reality, and empirical 
+examples using rich, multi- source data are rare. More sophisti -
+cated examples of linear processes which represent a process ontology tend to have branches or contingencies within the linear 
+process, leading to the potential for greater theoretical contri -
+bution. For example, Smith's (2014) study on how senior leaders 
+manage strategic paradoxes highlighted that leaders responded 
+to the experience of paradoxical tensions and either/or dilem -
+mas by either differentiating between aspects of the tension (e.g., 
+allocating domain- specific roles) or by integrating the aspects 
+of the tension (e.g., allocating roles focused specifically on in -
+tegration). She mapped this linear process based on 2 years of 
+interview, observational, and archival data.
+Within the HRM domain, linear process models are ideal for examining questions relating to how interventions (e.g., the implementation of practices, strategic HR decisions, change initiatives, 
+or macro changes) shape aspects of the work or organizational 
+environment, at multiple levels. For example, the Ability- 
+Motivation- Opportunity (AMO) model is a well- established 
+theoretical explanation for how systems of HR practices inform 
+organizational performance by developing employees' ability, 
+motivation and opportunity to perform at their best, but empir -
+ical studies have not considered temporality in how ability, mo -
+tivation and opportunity operate in a process (Boon et al. 2025). 
+Linear process studies could allow scholars to develop more nuanced explanations of the patterns or events and activities which 
+explain when, how, and why practices directly shape employees' 
+A, M and O. This recognizes the complexity with which prac -
+tices are designed, communicated, implemented, and experi -
+enced by multiple organizational actors, and that it is likely that 
+many employees are not aware of how HR practices operate or 
+apply to them (e.g., Piening et  al.  2014), particularly in newer 
+forms of organization where workers are not closely connected 
+to HR practices (Burke and Morley 2023; Duggan et al. 2020).
+More complex linear models are also well placed to explain processes across multiple levels of analysis. Multi- level linear pro -
+cess studies could offer insights into, not only, how meso and 
+macro level factors influence HR practices (as suggested by Boon 
+et  al.  2025) but also explore the dynamics of market, field, or 
+institutional level processes through which organizational HR 
+decisions and actions shape, for example, social norms around 
+work (e.g., increased acceptance of gig work), legal structures 
+(e.g., how powerful companies use HR practices to challenge 
+established laws), mimetic or isomorphic forces across organi -
+zational contexts (e.g., how so- called best practices come to be 
+seen as best practices).
+The theoretical dynamics explaining the spillover of practice 
+between peer companies highlighted in Jiang et  al.'s  ( 2021) 
+study could be explored with more complex process models. For 
+example, Wright and Zammuto ( 2013) made use of 48 years of 
+
+[[page 9]]
+1003
+Human Resource Management, 2026
+rich, historical archival data about the top- level English cricket 
+to explore how processes of change evolved over multiple levels 
+in mature organizations. Based on this, they developed a the -
+ory of institutional change in which society- level change creates 
+organization- level resource pressures through events and re -
+sponses at the field level. They found that deviation from field- 
+level values (e.g., accepted norms about cricket) by peripheral 
+actors triggered proactive work by mid- status actors to create 
+alignment between societal, field, and organizational levels. 
+This study helps us better understand how mature organizations 
+respond to and proactively shape their field or market context 
+through the actions of specific actors. This also highlights the 
+potential of archival data to explore processes that have un -
+folded, which could be used in HRM to explain, for example, 
+how organizations and institutions have interacted to shape employment legislation or workplace norms. This approach can be 
+seen in a study by Francis and Sinclair (2003), who made use of 
+company documents and interview data during a change process 
+in two company subsidiaries to highlight how HRM discourse 
+emerged at the organizational level as a result of conversations 
+about change at strategic, managerial, and operational levels.
+More complex forms of linear models can be seen in parallel, 
+or comparative, process models . These studies aim to compare 
+processes between two or more empirical situations (e.g., events, 
+companies, business units, or time periods), and/or explore how, 
+when and why processes converge or diverge. For example, 
+Stensaker and Langley (2010) collected interview, observational, 
+and archival data from three divisions of a Norwegian oil com -
+pany over a four- year period to explore how divisional change 
+agents approached change management and how these differ -
+ing approaches informed change outcomes. This comparison 
+enabled them to identify three distinct change management trajectories across the three divisions based on alternative ways of 
+balancing the concerns, with differential consequences for other 
+important dimensions such as corporate approval and relation -
+ships with employees.
+Cloutier and Ravasi ( 2020) drew on longitudinal case data (in -
+terviews, observations, and archival documents) from four 
+nonprofits to explore how the organizations' identities shifted 
+over time. They identified parallel processes of identity work 
+(one more planned, rigorous and structured, and the other 
+more ad hoc, flexible and emergent) to explain how organiza -
+tions alternatively refined or enriched their identities over time. 
+Parallel models are ideal for HRM- related questions about con -
+text and contingencies. Strategic HRM within organizations is 
+influenced by meso and macro factors such as market forces, 
+historical factors, and institutional mechanisms such as legal 
+and political frameworks (Paauwe and Farndale  2017), and the 
+whole sub- field of comparative HRM focuses on exploring the 
+nature and influence of these contingencies at different levels.
+Recursive process models “reflect processes as ongoing cycles of 
+adaptation and/or reproduction, very often represented diagrammatically through one or multiple feedback loops” (Cloutier and 
+Langley 2020, 11). Van De Ven and Poole ( 1995) argue that all 
+theoretical processes are in principle recursive, and a lack of recognition of recursivity is a common criticism of variance- based 
+models (commonly represented in discussions about, for exam -
+ple, reverse causality). An underlying assumption of recursive 
+process models is that they do not end with the focal outcome 
+but are assumed to continue indefinitely unless interrupted. 
+Theoretically, recursivity is commonly represented in HRM 
+models. Models of strategic HRM such as the Harvard model 
+(Beer et al.  1984) and models of contextual HRM (Paauwe and 
+Farndale 2017) propose a multi- level linear process with a recursive element, such that it is assumed that the consequences of 
+HR systems shape the antecedents in a continuous loop.
+Likewise, more recent discussion about alternative forms of 
+work and organizations have highlighted a theoretically recur -
+sive relationship whereby, for example, algorithmic management 
+gives employees more autonomy, which triggers more proactive 
+work redesign, which in turn maintains or changes the nature 
+of algorithmic management (Meijerink and Bondarouk  2023). 
+These theoretically recursive ideas, however, have received 
+little empirical attention. Recursive process models require 
+rich, longitudinal, often multi- source data. For example, Van 
+Oorschot et  al.  (2013) made use of real- time product develop -
+ment cycles to collect observational, interview, and archival data 
+across 61 weeks to enable them to explain how “decision traps” 
+emerged as a result of chronic problems being filtered through 
+different information processes, which explained why product 
+development cycles often continue even when they are doomed 
+to fail.
+There are also interesting examples of process studies which explain recursive sub- processes, within a broader linear process. 
+For example, Feuls et al. (2025) developed a comparative linear 
+process model with three recursive stages to explain how dif -
+ferent mechanisms interacted at each stage (in different ways 
+between product teams) to enable sustainability teams to find 
+creative solutions to product challenges; Fitzsimons et al. (2025) 
+theorized four recursive “defensive organizing cycles”, which 
+were observed in a multi- level, linear process (one cycle after 
+another) to explain how leaders responded to a drop in team 
+performance to alleviate their own, and others', anxiety while 
+letting them perform their roles, and also highlighted when this 
+collapses, to the detriment of leaders; and Hartmann et al. (2025) 
+explained how teams develop resilience in response to adverse 
+events, through recursive caring processes whereby teams experienced joint struggles and acted to prevent resource loss.
+These are all examples of how embracing the complexity within 
+processes can lead to deeper theoretical insights about multi- 
+actor, multi- phase processes as they unfold. Within HRM 
+research, more attention to these highly complex processes 
+might enable a more nuanced theoretical explanation of ques -
+tions relating to, for example, how multiple stakeholders are 
+involved in the development, enactment, and revision of HR 
+practices and what implications this in turn has for these stakeholders. Likewise, given the increased attention to how HRM 
+relates to macro- level concerns, both in terms of responding 
+to global challenges (e.g., Harney and Collings  2021; Hughes 
+and Donnelly  2024) and in creating a positive impact beyond 
+the boundaries of the organization (Aust et  al.  2020), a better 
+empirical and theoretical understanding of complex processes 
+is critical.
+While, in general, rich, multi- source, qualitative data are prob -
+ably best suited to capture more complex processes, there are 
+
+[[page 10]]
+1004
+ Human Resource Management, 2026
+examples of studies which aim to quantify processes. For example, research on sequences of events (e.g., of routine dynamics; 
+Salvato and Rerup 2011), and methods such as optimal matching 
+analysis (Abbott  1990). These studies make use of rich, multi- 
+source qualitative or mixed data to quantitatively code events 
+and event sequences. For example, Salvato analyzed product 
+cycles to explain how micro activities in companies (e., management interventions) shape overall organizational capabilities; 
+Sabherwal and Robey  ( 1993) coded sequences of events in in -
+formation system implementation based on qualitative reports 
+of 53 implementation projects, and from this developed a taxonomy of different event sequences present in system implemen -
+tation projects; and Blair- Loy (1999) used the same approach to 
+identify how female finance executives' careers were shaped by 
+the collective action of their predecessors to enforce equality 
+legislation, and how the speed of career progression for these 
+women narrowed their career choices.
+This approach to sequence analysis could be used to under -
+stand processes relevant to HR theory. For example, to explain 
+sequences of implementation of HR practices between business 
+units or organizations; differences in how organizations man -
+age events such as layoffs or major organizational change; how 
+employees respond differently to the same HR intervention; or 
+the sequences of events at micro, meso, and macro levels that 
+explain how novel HR practices come into being.
+4 | Systems as Processes
+Bringing together system and process perspectives provides 
+more opportunities for explaining complexity in HRM by 
+examining systems as processes . Whereas systems capture 
+relational dynamics and processes capture temporal change, 
+approaching “systems as processes” provides a lens for study -
+ing how system dynamics develop and transform over time. 
+For simplicity, we focus on one way of combining system and 
+process theorizing. We acknowledge that other combinations 
+are possible, such as processes within systems or processes as 
+systems. We do not discuss these here because we believe that 
+the ideas presented in the preceding sections offer a sufficient 
+foundation for exploring such alternatives, making use of ei -
+ther systems or process theorizing, depending on the main 
+empirical focus.
+A strong theoretical base for this integrative view can be found 
+in complexity science, which conceptualizes systems as adap -
+tive, nonlinear, and co- evolving (e.g., Santa Fe Institute re -
+search; Holland 1995). This body of work enables researchers to 
+examine emergent phenomena, tipping points, and cross- level 
+dynamics—issues that are increasingly relevant for addressing 
+“wicked problems” like climate change, global health crises, and 
+organizational resilience (Grewatsch et al.  2023). Within com -
+plexity science, the framework of complex adaptive systems the -
+ory is particularly useful for understanding how systems evolve 
+through processes of interaction and adaptation. Complex adaptive systems theory highlights that “systems transition naturally 
+between equilibrium points through environmental adaptation 
+and self- organization; control and order are emergent rather than 
+hierarchical” (Dooley  1997, 76). It further suggests that system 
+dynamics are shaped by the initial conditions of different actors, 
+that systems self- sustain energy, and that networks of actors coevolve through periods of instability and chaos (Anderson 1999). 
+This evolution of complexity- based theorizing highlights a shift 
+from relatively static, single- system models toward dynamic, 
+multi- level frameworks capable of capturing interdependencies 
+and emergent behaviors.
+The theoretical perspectives associated with complexity science 
+and, in particular, complex adaptive systems theory have sev -
+eral implications for HRM research and have already received 
+some recent theoretical attention. For example, Burke and 
+Morley (2023) suggest that temporary organizing requires us to 
+conceptualize HR systems as dynamic ecosystems. Drawing on 
+complexity theory, they propose that HR systems have “struc -
+tural (open boundaries and relational constitution), emergent 
+(contextual and complex causality), and temporal (dynamic 
+and adaptive) properties” of complex adaptive systems (Burke 
+and Morley  2023, 31). The propositions they develop from this 
+suggest, for example, that the scope of HRM expands to con -
+sider dynamics of resources and capabilities; that the influence 
+of HRM lies in shaping collaboration and relational dynamics 
+within the system; and that HRM value is co- created through 
+these dynamics, implying that HR strategies and practices are 
+themselves continually dynamic.
+In a related domain, Schneider and Somers ( 2006) explore the 
+implications of complex adaptive systems for leadership theory, 
+including how leaders and leadership might need to be different 
+in complex adaptive systems and propose additional methods 
+(dynamic systems simulation and artificial neural networks), 
+which might be appropriate to explore such dynamic complex -
+ity. Wright and Lansbury ( 2019), likewise, set out a conceptual 
+model for analyzing work and employment relations by con -
+sidering the dynamics between politics, ideas, and events at 
+national, sectoral, and transnational levels. These insights are 
+highly relevant to HRM research, which is concerned with questions about organizational adaptation, forces of continuity and 
+change, and the role of leaders in HRM.
+The fundamental principles of complex adaptive systems also 
+raise more potential opportunities to complexify HRM re -
+search. For example, Dooley  ( 1997, 79) suggests that “systems 
+can be understood by looking for patterns within their complexity, patterns that describe potential evolutions of the system”. 
+This invites HRM scholars to give more attention to patterns 
+across time. Likewise, the principle of chaos, which is central 
+to adaptive systems, offers a means to explore both deliberate 
+and random dynamics within HRM (e.g., how practices, poli -
+cies, or implementation behaviors emerge in different ways; how 
+HR systems evolve in response to chaotic events such as wars 
+or pandemics; and how actors together co- create responses to 
+chaos).
+Given the complexity of this theoretical lens, most scholarship 
+on complex adaptive systems has remained at the concep -
+tual level. A good example of how complex system dynamics 
+can be empirically examined can be seen in a longitudinal 
+study of United Nations climate conferences from Schüssler 
+et al. (2014). These authors conceptualized a changing system 
+of interactions between events (event structures, processes 
+and outcomes), and different actors across four phases, and 
+
+[[page 11]]
+1005
+Human Resource Management, 2026
+highlighted how this changing system of interactions led to 
+institutional change in transnational climate change policy. In 
+another example, based on interview and archival data from 
+social entrepreneurs in Zambia, Savaget et al. (2025) theorized 
+a process through which organizations form an ecosystem 
+around a new product or service, and then withdraw from this 
+ecosystem as the organization becomes redundant within it. 
+A similar approach could help us to understand, for example, 
+how systems of HR practices change and evolve over time in 
+response to internal and external stimuli, how stakeholder dynamics in response to organizational events inform organizational design, or how single or groups of organizations shape 
+field- level work or employment practices.
+5 | Discussion: Turning Theory into Practice
+5.1 | Additional Considerations
+Before concluding, we highlight three additional reflections 
+that are relevant across all three perspectives we have dis -
+cussed here: the practical challenges associated with, the 
+value of visualization in, and the limits of complexifying 
+HRM research.
+5.1.1 | Practical Challenges
+It is clear that the research questions, data, and analysis meth -
+ods that we discuss here require time and deep attention. All 
+of the methods outlined in this paper require rich configura -
+tional and/or longitudinal data of different types (which could 
+include historical and/or archival data), which take time in 
+terms of gaining access, collecting, analyzing, and interpreting 
+the data. Scholars must weigh these costs against the potential 
+benefits: engaging with complexity may yield deeper, contex -
+tually grounded insights, especially for emergent phenomena 
+that cannot be adequately captured through simplified models 
+(Alvesson and Sandberg  2024; Dencker et al.  2023). By reflect -
+ing explicitly on the nature and necessity of complexity, HRM 
+researchers can better identify the “sweet spot” where the rich -
+ness of insight justifies the investment in complexifying their 
+research. As we highlighted in our introduction to this paper, we 
+argue not for more complex methods, but more complex models, 
+which reflect the temporally sensitive, multi- level, multi- actor 
+systematic complexity that is inherent in HRM.
+We are well aware that many scholars, particularly junior scholars, are under time pressure to publish due to normative, insti -
+tutional and organizational pressures. We therefore suggest that 
+embracing complexity must be a collective effort, including col -
+laboration from senior scholars and, more aspirationally, changing norms about what “good” research is. Or as a colleague once 
+put it: “what we need is not more research, but better research.” 
+A focus on more thoughtful, more complex research is cer -
+tainly accepted in some universities, but far too few (Berg and 
+Seeber 2017). For junior scholars themselves, we can only rec -
+ommend practical strategies such as collaborating with senior 
+researchers, leveraging existing longitudinal or archival data -
+sets, creating opportunities for rich data collection by regularly 
+interacting with practitioners, structuring complex projects into 
+smaller stages, and developing advanced methodological skills 
+through workshops or partnerships with methodologists.
+5.1.2 | Visualization
+We also wish to highlight the importance of visualization, both 
+as part of the process of theorizing complexity, and as a method 
+for communicating findings and theoretical insights. By visual -
+ization we mean the presentation of exhibits (tables and figures) 
+which aid theorizing, support research transparency and clarity, 
+and help the reader to understand complexity. A comprehensive 
+explanation of approaches to mapping systems (using some of 
+the methods we discussed here) and examples of visualizations 
+can be found in the book by Barbrook- Johnson and Penn (2022), 
+and there are more specific examples of, for example, visualizing 
+networks (Pokorny et al.  2018). Likewise, excellent discussions 
+on the value of visualization in process theorizing can be found 
+by Ravasi and Langley (Langley and Ravasi  2019; Ravasi 2017). 
+It is important to reinforce here that visualizing complexity is 
+not simply a step in writing up results, but is rather an inher -
+ent part of the research process. Any visual representation is 
+specific not only to the methods employed but also the research 
+question and theoretical conclusions, so we also direct readers 
+to the examples we provide in this paper, many of which have 
+excellent examples of effective visualizations.
+5.1.3 | The Limits of Complexity
+Our final reflection is about the limits of complexifying HRM 
+research. As we highlighted at the outset, there is much to argue 
+for the need for simplicity in empirical research and theorizing, 
+as overly complex models can be difficult to operationalize, test, 
+and interpret. However, we argue that the balance is off when 
+we consider our field overall: while most of the fundamental 
+theories which shape our understanding of HRM recognize 
+complexity, empirical studies do not. In contrast, adjacent fields 
+in management (particularly, it seems, organization studies/theory, and strategy) embrace complexity to a greater extent, often 
+leading to richer theoretical insights, as illustrated by the empirical examples that we highlighted in this paper. We therefore encourage scholars interested in the study of people management, 
+whether identifying as an “HRM scholar” or not, to carefully 
+reflect on when complexity is theoretically and empirically warranted. Complexity may be important when multi- level, temporal dynamics are central, when nonlinearity and/or recursivity 
+are critical, or when uncertainty is at the heart of the problem.
+It is also useful to distinguish between the complexity of the 
+observed phenomenon and the complexity of the underlying 
+mechanisms or rules. Is this a complex phenomenon which 
+could be understood by simplifying elements of it into general -
+izable insights, or are there complex processes or mechanisms 
+underpinning this phenomenon which need to be understood in 
+their entirety? Similarly, scholars should consider whether HR 
+systems or processes are truly complex or merely complicated. 
+Complicated systems may involve many elements, but their be -
+havior can be understood by decomposing the system into in -
+dividual parts and analyzing them separately, often allowing 
+for generalizable insights. By contrast, truly complex systems 
+
+[[page 12]]
+1006
+ Human Resource Management, 2026
+involve interdependent components, feedback loops, and emer -
+gent behaviors, such that simplifying the system risks losing the 
+very dynamics that produce the outcomes of interest.
+5.2 | Research Implications
+With this paper, we seek to highlight ways in which HR schol -
+ars and scholarship could embrace the complexity which is so 
+fundamental to the study of people management. With this, we 
+translate the conceptual aspiration to study complexity into ac -
+tionable methodological guidance. The methods we highlight 
+here provide tools for moving beyond additive indices and static 
+snapshots toward designs that reflect the systemic and tempo -
+ral nature of HRM phenomena. By offering concrete options for 
+scholars with diverse epistemological and methodological pref -
+erences, we reduce barriers to studying complexity and open 
+new avenues for empirical innovation. In Table  2, we include 
+some suggested questions which might be inspired by these different perspectives. In the same way that we did not intend this 
+paper to be a comprehensive overview of system and process 
+theories, these questions are by no means exhaustive and the 
+topics inevitably reflect our own scholarly interests. They are 
+designed to provide guidance on the formulation of questions 
+in each domain and we hope, therefore, inspiration for future 
+research.
+Each of our individual sections—systems as systems, processes 
+as processes, and systems as processes—also advances the po -
+tential for future scholarship on different forms of complex -
+ity. Despite HRM being inherently systemic, where outcomes 
+emerge from the interdependencies among practices, individ -
+uals, teams, and organizational contexts, empirical research 
+rarely adopts a systems perspective. This is less a limitation of 
+HRM theorizing than a reflection of the difficulty traditional 
+analytical methods face in testing configurational, nonlinear, 
+and networked relationships. Consequently, linear, isolated- 
+variable approaches continue to dominate. We invite scholars to 
+adopt a systems lens to gain deeper theoretical insights into how 
+HRM configurations produce intended or unintended organi -
+zational outcomes. Likewise, although HRM is fundamentally 
+processual (concerned with how practices are implemented, 
+adapted, and experienced), empirical studies rarely adopt a process ontology. We argue that this neglect limits our ability to 
+explain how HR phenomena emerge and evolve over time. We 
+challenge the dominance of variance- based models and invite 
+scholars to focus on patterns of events, activities, and choices 
+rather than static relationships among variables. By doing so, we 
+enable deeper theoretical insights into the dynamics of HRM, 
+particularly in contexts of uncertainty and change.
+Finally, we introduce the idea of “systems as processes,” drawing 
+on complexity science and complex adaptive systems theory to 
+conceptualize HRM as an evolving ecosystem. This perspective 
+integrates relational and temporal dimensions, allowing schol -
+ars to examine how HR systems adapt and co- evolve in response 
+to internal and external stimuli. It highlights emergent behav -
+iors, tipping points, and cross- level dynamics – issues that static 
+models cannot capture. This contribution is particularly rele -
+vant for understanding HRM in turbulent environments, where 
+uncertainty and interdependence dominate, and for addressing 
+“wicked problems” such as global crises or sustainability chal -
+lenges. By combining systems and process theorizing, we offer 
+a novel lens for studying HRM as a dynamic, adaptive phenom -
+enon, opening pathways for research that is both theoretically 
+robust and practically relevant.
+By drawing on theory and empirical research from other areas 
+of scholarship we also highlight the importance of stepping outside of our home domain to look to fields where complexity has 
+long been explored. The suggestions that we set out here also require scholars to bridge between micro- focused, variance- based 
+research and macro- level, context- driven studies. We argue that 
+the general fragmentation of these approaches has constrained 
+theory development and led to only partial explanations of 
+HRM phenomena. Our paper offers a conceptual roadmap for 
+integrating these perspectives by highlighting how complexity 
+emerges from interactions across levels—individual, organiza -
+tional, and institutional—and across time. This integration is 
+critical for addressing questions that neither perspective can answer alone, such as how global shocks (e.g., pandemics) interact 
+with local HR practices and employee experiences to produce 
+emergent outcomes. By advocating for multi- level theorizing 
+and empirical designs, we encourage scholars to overcome dis -
+ciplinary silos and develop more comprehensive explanations of 
+HRM in context.
+5.3 | Practical Implications
+This paper was written with researchers in mind. Often, that 
+implies scholars employed by universities, but we also see a 
+critical role here for reflective practitioners—those working in 
+management or HR practice who wish to more critically under -
+stand practical questions—and hybrid “pracademics”, operating 
+at the intersection of research and management practice (Lau 
+et  al.  2025). Who better to understand the complexity of HR- 
+related questions than the people experiencing them at the coal 
+face? Our own experience of working with part- time PhD can -
+didates (also known as external or executive PhDs) illustrates 
+this; so often we spend the first period of our supervisory rela -
+tionship coaching them to think smaller, to focus on something 
+which is “reasearchable”. What if we instead approached these 
+practice- based research projects with a view to understanding 
+the complexity, rather than simplifying it? A PhD trajectory is 
+the perfect opportunity to design and conduct research that ex -
+amines the complexity we have outlined here.
+The strong emphasis in modern HR departments on people an -
+alytics also provides an opportunity to put these principles into 
+practice. Some of the most prominent examples of people ana -
+lytics practice do exactly this. Google's famous “Project Oxygen” 
+(Garvin 2013) explored the complexity of what makes a “good” 
+manager through multiple sources of data, across time, involv -
+ing many different actors. While the main outcome of this proj -
+ect was a set of management competencies, the understanding of 
+the complexity behind this is a good example. Applying systems 
+thinking or adopting a process approach could help organiza -
+tions to better understand the multi- stakeholder, multi- level, 
+temporal dynamics behind complex problems. This moves be -
+yond people analytics based on discrete variables and static 
+metrics (see the papers included in the special issue introduced 
+
+[[page 13]]
+1007
+Human Resource Management, 2026
+TABLE 2 | Inspiration for complexifying HRM research.
+Form of complexity
+Types of questions and 
+HRM- related examples
+Systems as systems: to explain, model, or design effective (sub)systems
+Configurations
+– Non- linearity in configurations
+– Uncertainty in outcomes of configurations
+Questions relating to configurations of 
+system components, for example:
+How do increasing levels of 
+combinations of high- performance 
+work practices (e.g., training hours, 
+employee voice mechanisms, incentive 
+intensity) relate to outcomes, and 
+at what tipping points do these 
+relationships reverse in direction or 
+magnitude (i.e., inflection points)?
+At what point do additional 
+investments in HRM begin to produce 
+diminishing or accelerating returns on 
+outcomes?
+Which contextual conditions (e.g., 
+manager capability, union involvement, 
+or labor- market tightness) cause 
+similar HR configurations to generate 
+divergent outcomes?
+What is the probabilistic impact 
+of different HR configurations on 
+outcomes?
+Networks
+– Structure and dynamics within networks
+– Multi- level networks
+Questions relating to networks of 
+relationships in a system, for example:
+Which individuals act as gatekeepers 
+for sharing HR knowledge across 
+organizational actors?
+How does the density and centrality 
+of HR- related networks affect the 
+pace and success of HR adoption or 
+organizational change?
+How do trust and advice ties inside 
+external HR practitioner networks (e.g., 
+industry forums, alumni networks) 
+influence similarities in HR systems 
+across organizations?
+What relationships in multi- level, 
+multi- actor networks (e.g., policy 
+makers, local communities, activists) 
+explain the adoption of HR practices 
+across firms (e.g., diversity- and- 
+inclusion practices, workforce 
+regulations)?
+(Continues)
+
+[[page 14]]
+1008
+ Human Resource Management, 2026
+Form of complexity
+Types of questions and 
+HRM- related examples
+Processes as processes: to explain how and why things emerge, develop, grow, or terminate over time.
+– Linear processes Questions relating to more 
+straightforward, linear process, for 
+example:
+How do people- related decision 
+processes unfold over time and to what 
+end?
+What stages characterize the adoption 
+of new HR technologies, and how 
+do these stages influence employee 
+acceptance?
+– Contingent linear processes
+– Multi- level linear processes
+– Parallel of comparative processes
+Questions relating to contingencies, 
+branches, and levels within processes, 
+for example:
+Under what conditions does the 
+process of performance management 
+implementation accelerate or stall?
+How do organizational size and 
+industry context alter the sequence 
+through which HR practices are 
+implemented and adapted?
+How do organizational size and 
+industry context alter the sequence 
+through which HR practices are 
+implemented and adapted?
+How do macro- level policy changes 
+cascade through organizational 
+HR systems to influence individual 
+employee outcomes?
+How do processes of implementing 
+flexible work arrangements vary across 
+industries, and what explains these 
+differences?
+How do HR change processes differ 
+between organizations responding 
+to the same external shock (e.g., 
+pandemic)?
+– Recursive processes Questions about non- linear temporal 
+dynamics within processes, for 
+example:
+How do feedback loops between 
+employee reactions and HR practice 
+adjustments shape the evolution of HR 
+systems?
+How do recursive cycles of 
+performance evaluation and goal- 
+setting influence long- term employee 
+development?
+(Continues)
+TABLE 2 | (Continued)
+
+[[page 15]]
+1009
+Human Resource Management, 2026
+by Edwards et al.  2024, for examples), and we argue it enables 
+organizations to make more informed, holistic decisions that 
+account for the complex, interconnected dynamics of people 
+management.
+A final practical implication of applying complex thinking to 
+HR problems highlights the importance of research- practice 
+partnerships. The theoretical lenses, research questions and 
+empirical methods we have highlighted here require field (and/
+or archival) data. We see this as an opportunity to create posi -
+tive synergies between practitioners' problems and researchers' 
+methodological and theoretical knowledge. It calls for a more 
+active process of collaboration, beyond simply “gaining access.” 
+An example of this can be seen in the research from Barnett 
+et  al.  (1996), whose first author was a senior HR manager in 
+one of the organizations in the study, enabling greater depth of 
+understanding of the complexity of the cases. Likewise, the co- 
+creation processes codified by Sharma and Bansal (2020), highlighted how scholars and entrepreneurs interacted in a dynamic 
+process over time to generate new knowledge (and this paper is 
+a nice example of a process study in itself).
+6 | Conclusion
+Embracing complexity in HRM is not about making research 
+harder for its own sake but about seeing the field as it truly is: 
+interconnected, dynamic, and evolving. We need to shift our 
+attention from focusing solely on isolated variables toward 
+patterns, processes, and interdependencies across time. This 
+requires richer data, deeper collaboration, and methodological 
+boldness, but it also opens new possibilities for understanding 
+the patterns and dynamics that shape people and organizations. 
+Complexity in HRM is not chaos—it is opportunity. It invites 
+us to see connections rather than fragments, to uncover the dy -
+namics beneath the surface, and to design insights that matter. 
+Perhaps the future of HRM research lies not in simplifying complexity, but in embracing it.
+Acknowledgments
+We wish to thank Corine Boon, David Guest, and Torsten Biemann for 
+feedback on earlier drafts of this manuscript.
+Funding
+The authors have nothing to report.
+Conflicts of Interest
+The authors declare no conflicts of interest associated with this 
+manuscript.
+Data Availability Statement
+Data sharing not applicable to this article as no datasets were generated 
+or analyzed during the current study.

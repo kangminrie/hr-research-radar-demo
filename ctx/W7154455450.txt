@@ -1,0 +1,1564 @@
+[[page 1]]
+The International Journal of Human Resource
+Management
+ISSN: 0958-5192 (Print) 1466-4399 (Online) Journal homepage: www.tandfonline.com/journals/rijh20
+Work–life balance in the digital era: conﬁguring
+demands and resources at work
+Amadeja Lamovšek, Ivan Radević, Matej Černe, Aleš Popovič, Shaima’
+Mohammed & Carlos M. DaSilva
+To cite this article: Amadeja Lamovšek, Ivan Radević, Matej Černe, Aleš Popovič, Shaima’
+Mohammed & Carlos M. DaSilva (2026) Work–life balance in the digital era: conﬁguring
+demands and resources at work, The International Journal of Human Resource Management,
+37:2, 294-332, DOI: 10.1080/09585192.2026.2650420
+To link to this article: https://doi.org/10.1080/09585192.2026.2650420
+© 2026 The Author(s). Published by Informa
+UK Limited, trading as Taylor & Francis
+Group
+View supplementary material 
+Published online: 14 Apr 2026.
+Submit your article to this journal 
+Article views: 4682
+View related articles 
+View Crossmark data
+Citing articles: 1 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=rijh20
+
+[[page 2]]
+The InTernaTIonal Journal of human resource m anagemenT
+2026, Vol. 37, no . 2, 294–332
+Work–life balance in the digital era: configuring 
+demands and resources at work
+Amadeja Lamovšek a, Ivan Radević b, Matej Černe a, Aleš Popovič c, 
+Shaima’ Mohammed d and Carlos M. DaSilva e
+aschool of e conomics and Business, university of ljubljana, ljubljana, slovenia; bfaculty of 
+economics, university of m ontenegro, Podgorica, m ontenegro; cneoma Business s chool, 
+mont-saint-aignan, f rance; dnorthumbria university newcastle, Tyne, uK; eheg s chool of 
+management f ribourg hes -so, university of a pplied s cience Western, Delémont, s witzerland
+ABSTRACT
+Work–life balance (WLB) now rivals salary and career 
+advancement as a top employee priority, yet organizations 
+continue to struggle with designing work that enables both 
+performance and balance. This challenge has intensified with 
+distributed work arrangements, where employees face dis -
+tinct demands across on-site, hybrid, and remote contexts. 
+Drawing on the Job Demands–Resources (JD-R) theory, we 
+examine how combinations of job design and ICT character -
+istics jointly shape WLB. Using a two-step fuzzy-set qualita -
+tive comparative analysis (fsQCA) across two national 
+samples (France, N = 605; Montenegro, N = 1,535), we identify 
+multiple configurational pathways that foster high WLB. 
+Study 1 inductively derives work and technology design 
+configurations, while Study 2 tests their robustness in a dif -
+ferent cultural context. Enriched work design supports WLB 
+across forms of work (FoW), though the optimal mix of job 
+and ICT characteristics differs. Notably, IT presenteeism 
+appears necessary for hybrid workers. Job and technological 
+complexity act as interchangeable demands, interdepen -
+dence and feedback show asymmetric effects, and 
+techno-overload consistently undermines balance. We 
+advance theory by extending JD-R to digitally mediated con -
+texts, integrating ICT demands into work design, and 
+demonstrating the value of configurational reasoning. 
+Practical implications highlight tailored strategies for on-site, 
+hybrid, and remote work.
+© 2026 The a uthor(s). Published by Informa uK limited, trading as Taylor & f rancis group
+CONTACT matej Černe matej.cerne@ef.uni-lj.si s chool of e conomics and Business, university of 
+ljubljana, ljubljana, slovenia.
+ supplemental data for this article can be accessed online at https://doi.org/10.1080/09585192.2026.2650420.
+https://doi.org/10.1080/09585192.2026.2650420
+This is an o pen a ccess article distributed under the terms of the c reative c ommons a ttribution license ( http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the orig -
+inal work is properly cited. The terms on which this article has been published allow the posting of the a ccepted m anuscript 
+in a repository by the author(s) or with their consent.
+KEYWORDS
+Work-life balance; work 
+design; on-site work; 
+hybrid work; remote 
+work; fuzzy-set qualitative 
+comparative analysis
+
+[[page 3]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 295
+Introduction
+Across industries, employees increasingly view work–life balance (WLB) 
+as just as important, if not more, as salary or career advancement 
+(Rashmi & Kataria, 2022; Rizqulloh et  al., 2024; Urquhart, 2022). Yet 
+many organizations still struggle to design work arrangements that sup -
+port both high performance and genuine balance (Vaziri et  al., 2022). 
+This challenge has intensified with the rise of distributed work practices 
+(e.g. remote work, telework), enabled by rapid advances in information 
+and communication technologies (ICT; Wajcman & Rose, 2011; Wang 
+et  al., 2020). As work becomes more flexible and location-independent, 
+the boundaries between work and home blur (Chan et  al., 2023), making 
+WLB increasingly difficult to achieve (Haar & Brougham, 2022). At the 
+same time, ICT underpin these new by removing the need for physical 
+presence and keeping employees virtually reachable anywhere, anytime 
+(Gajendran & Harrison, 2007). Although some studies warn that greater 
+technology use heightens work–life conflict (WLC) and stress (Ayyagari 
+et  al., 2011), others show that new forms of work (FoW) can enhance 
+employees’ sense of balance (Yang et  al., 2023). These issues are critical, 
+as numerous studies have demonstrated the benefits of WLB for both 
+employees, such as psychological well-being (Eby et  al., 2005), as well as 
+organizations. Strategic implementation of WLB initiatives can enhance 
+recruitment, performance, engagement, commitment, productivity, and 
+motivation (Hyman & Summers, 2004; Lazar et  al., 2010). Given the 
+ongoing changes in work structures and the rise of new distributed FoW, 
+further research is needed to deepen our understanding of the anteced -
+ents and consequences of WLB in this new context (Haar & 
+Brougham, 2022).
+The extant literature indicates a tendency toward diverse distributed 
+work configurations, including hybrid models, which are driven by 
+organizational and individual preferences (Gascoigne, 2021). As interest 
+in such work continues to grow, it is essential for HR practitioners to 
+assist employers in making well-informed decisions regarding remote 
+work arrangements (Shirmohammadi et  al., 2022). It is possible that 
+work-related factors may disrupt WLB, particularly in the context of 
+remote work, where the boundaries between work and personal life are 
+less distinct (Bellmann & Hübler, 2020). Chan et  al. ( 2023) emphasize 
+the necessity of implementing multi-level interventions to address the 
+multifaceted demands of contemporary work environments. Additionally, 
+Chatterjee et  al. ( 2021) advised to explore whether employee-centered 
+outcomes such as WLB are enhanced or compromised by new work 
+environments, which will be of value to the information systems (IS) 
+community.
+
+[[page 4]]
+296 A. LAMoVŠEK ET AL.
+Despite extensive interest in WLB, research remains fragmented in two 
+ways. First, most studies examine a single FoW—typically remote, or 
+hybrid, or on-site—rather than comparing how work design operates 
+across these arrangements (e.g. Bellmann & Hübler, 2020; Haar & 
+Brougham, 2022). Second, prior research has largely focused on isolated 
+job characteristics (e.g. autonomy, feedback, workload), overlooking how 
+multiple job and ICT conditions interact to shape WLB. However, con -
+temporary work is characterized by many job resources and demands, 
+suggesting that examining single factors may mask the complexity of 
+how WLB is shaped. As Chan et  al. ( 2023) note, the complexity of dig -
+itally enabled work requires examining combinations of demands and 
+resources rather than linear effects. This leaves an important gap: we still 
+know little about which configurations of job and ICT characteristics fos -
+ter high WLB across different forms of work and whether these config -
+urations are stable across national contexts.
+To address this gap, our study advances understanding in three ways. 
+First, we address the lack of comparative research across different forms 
+of work. Existing studies typically examine only one FoW in isolation, 
+thereby limiting understanding of whether work design functions simi -
+larly or differently across these contexts (e.g. Bellmann & Hübler, 2020; 
+Haar & Brougham, 2022). Recent evidence shows that job characteristics 
+can have different effects across forms of work and that hybrid work 
+often requires the most complex combination of design elements 
+(Lamovšek et  al., 2025b). Yet we still know little about how job and ICT 
+characteristics jointly shape WLB across these arrangements. Our study 
+fills this gap by directly comparing work design configurations across 
+on-site, hybrid, and remote work.
+Second, we expand the scope of work design research by incorporat -
+ing ICT characteristics alongside traditional work design elements (i.e. IT 
+complexity, IT presenteeism, techno-uncertainty, technology overload; 
+Chan et  al., 2023; Ragu-Nathan et  al., 2008; Suh & Lee, 2017; Lamovšek 
+et  al., 2025a). In doing so, we build on Martineau et  al. ( 2022) call to 
+examine additional work design characteristics beyond autonomy and job 
+feedback, as outlined in Humphrey et  al. ( 2007). Our approach aligns 
+with this recommendation by capturing a broader set of job and technol -
+ogy conditions that jointly shape employee outcomes. To anchor these 
+elements theoretically, we draw on the extended Job Demands-Resources 
+theory (JD-R; Bakker & Demerouti, 2017), which highlights how the 
+interplay between job demands and job resources shapes employee 
+well-being. Within this framework, work design emerges as a central 
+mechanism influencing WLB. Previous research already indicates that job 
+autonomy, control, and demands significantly influence WLB (Haar & 
+Brougham, 2022), while Lamovšek et  al. ( 2023) found that enriched job 
+
+[[page 5]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 297
+design correlates positively with WLB in on-site work, further underscor -
+ing that work design is a key predictor of WLB.
+Third, we employ fuzzy-set qualitative comparative analysis (fsQCA) to 
+investigate the joint effects of job characteristics on WLB, building on the 
+work of Farivar et  al.’s (2022). Study 1, based on data from professionals 
+in France, inductively identifies key configurations of work and technology 
+design across on-site, hybrid, and remote contexts. Study 2, drawing on 
+data from Montenegro, focuses on the most salient conditions from Study 
+1 to assess whether these configurations also hold in a distinct national 
+setting. Together, this two-sample design strengthens the theoretical 
+grounding of our findings and responds to calls for more rigorous config -
+urational research on work and technology in diverse contexts. Guided by 
+this reasoning, our core research question is: Which work design configura -
+tions most benefit employees’ WLB across different forms of work?
+Given the shift in employee preferences towards WLB as a primary job 
+motivator over salary (Urquhart, 2022), this paper offers important insights 
+for both academics and practitioners. For managers, it clarifies why effec -
+tive work design configurations are essential for fostering WLB and high -
+lights the distinctive dynamics of on-site, hybrid, and remote work forms. 
+Our findings extend the existing practical recommendations offered by 
+Chan et  al. ( 2023) by emphasizing team-and organizational- level HR strat -
+egies and exploring the potential influence of job design on WLB, with a 
+particular focus on various forms of work. For scholars, this paper contrib -
+utes to the discussions on HR management and development practices, 
+organizational design, more specifically the most effective work design 
+practices, and the future of work. It bridges the literature on work design, 
+digital work (primarily conducted through ICT and investigated in the IS 
+field), and the future of work (organizational behavior).
+Theoretical background
+The significance of work-life balance
+WLB is an inherently multidisciplinary construct spanning management, 
+human resources, organizational psychology, sociology, and family stud -
+ies. Its complexity has generated diverse conceptualizations, operational -
+izations, and theoretical frameworks, including Overall Appraisal, Human 
+Capital, and Boundary/Integration theories (Bello & Tanko, 2020). Since 
+the term emerged in 1986, WLB has evolved into a broad concept reflect -
+ing how individuals prioritize and navigate work and non-work domains 
+(Rincy & Panchanatham, 2014). The ‘work–life’ component encompasses 
+the relationship between paid work and a wide array of non-work activ -
+ities (Chang et  al., 2010), while ‘balance’ refers to achieving harmony and 
+stability between these spheres (Clarke et  al., 2004).
+
+[[page 6]]
+298 A. LAMoVŠEK ET AL.
+Scholars have defined WLB in multiple ways. Clark ( 2000) character -
+izes it as ‘satisfaction and good functioning at work and at home with a 
+minimum of role conflict’ (p. 751). Kalliath and Brough ( 2008) empha -
+size perceived compatibility between work and non-work activities aligned 
+with one’s life priorities. In this study, we adopt perception-based defini -
+tion of WLB as an individual’s ability to manage and sustain equilibrium 
+between work and non-work demands (Omar, 2016). This perspective 
+recognizes WLB as inherently subjective, shaped by personal values, pref -
+erences, and goals (Kossek et  al., 2014).
+WLB is associated with numerous work and non-work outcomes, 
+including higher job satisfaction (Jackson & Fransman, 2018), improved 
+performance (Johari et  al., 2018), stronger organizational commitment 
+(Hutagalung et  al., 2020), lower depression and anxiety, greater life satis -
+faction (Haar et  al., 2014), and reduced burnout (Kocatepe et  al., 2024). 
+Harmonious integration of work and personal roles is therefore essential 
+for employee well-being (Peng et  al., 2011).
+Organizations play a central role in enabling employees to balance 
+work and personal responsibilities. When job demands extend beyond 
+regular working hours, supporting WLB becomes particularly import -
+ant for preventing overload and strain (Duan et  al., 2023; Selim & 
+Kee, 2022). Embedding WLB initiatives into organizational culture 
+benefits both employees and employers. Autonomy over when and 
+how work is performed is especially critical (Moore, 2007), while 
+rigid schedules and low autonomy increase turnover intentions (Nalla 
+& Cobbina, 2017). Consistent with the Job Demands–Resources (JD–
+R) theory, organizations can counteract job demands (e.g. overload) 
+by strengthening resources such as autonomy and feedback (Bakker 
+et  al., 2005). Empirical evidence shows that higher levels of enriched 
+work design characteristics are associated with better WLB (Jindal 
+et  al., 2013).
+Diverse forms of work, same aim: improving work-life balance through 
+work design
+Work design has become a central focus in the study of future work, digi -
+talization, and organizational systems, reflecting its broad relevance for both 
+scholars and practitioners (Lamovšek & Černe, 2023). It encompasses a 
+range of job elements—including roles, responsibilities, tasks, and contextual 
+features—that jointly shape how work is structured and experienced (Ferris 
+et  al., 2008; Parker, 2014). Foundational theories (Hackman & Oldham, 
+1976; Humphrey et  al., 2007) suggest that managers can use work design 
+strategically to enhance motivation, performance, and employee well-being, 
+including WLB.
+
+[[page 7]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 299
+The JD-R theory is a significant framework for understanding employee 
+well-being (Bakker & Demerouti, 2007). It distinguishes between job 
+demands (i.e. aspects of work requiring sustained physical, psychological, 
+social, or organizational effort, potentially leading to physiological and 
+psychological costs) and job resources (i.e. structural and psychological 
+assets enhancing role functioning and performance; they enhance role 
+functioning and buffer the impact of demands). JD-R theory is particu -
+larly relevant for examining the effects of job demands and job resources 
+on employees’ WLB. Demands such as excessive workload or ICT intru -
+sion can undermine balance, while resources such as autonomy or feed -
+back can restore it (Bakker & Demerouti, 2007; Selim & Kee, 2022).
+Within this framework, ICT characteristics can function as both 
+demands and resources. Technology-related demands include complexity, 
+overload, uncertainty, and invasion, each of which increases cognitive or 
+emotional strain (Ayyagari et  al., 2011). At the same time, ICT can oper -
+ate as a resource by enhancing autonomy, flexibility, efficiency, commu -
+nication, and social connection (Day et  al., 2012; Wang et  al., 2020). 
+Organizational ICT support mechanisms—such as digital literacy training 
+and technical assistance—further buffer these demands (Ragu-Nathan 
+et  al., 2008). Recognizing this dual role of ICT is essential for contem -
+porary work design, where technology simultaneously enables distributed 
+work and introduces additional forms of demand. This theoretical duality 
+provides a solid basis for integrating ICT characteristics into the JD–R 
+framework as central components of modern work design.
+Distributed work represents a key context in which these dynamics 
+unfold. It refers to arrangements that allow employees to perform work 
+from multiple locations outside the central office, varying in terms of 
+workplace location, geographic dispersion, and reliance on ICT for coor -
+dination (Lamovšek & Černe, 2023). This umbrella concept therefore 
+includes remote work, telework, telecommuting, and working from home. 
+As ICT-enabled work practices proliferate (Schöllbauer et  al., 2021), 
+understanding how distributed work intersects with work design is 
+increasingly important. Applying the JD–R framework to this setting 
+helps identify how updated design principles can address the demands of 
+digitally intensive environments.
+The adoption of distributed work practices allows for greater flexibility 
+in when and where employees perform their duties, benefiting both 
+organizations and employees by increasing productivity and enabling bet -
+ter management of work and family responsibilities (Hill et  al., 2003). 
+Building on this dual role of ICT, remote workers often face challenges 
+in drawing clear boundaries between work and non-work (Vaziri et  al., 
+2022). Increased reliance on ICT for communication, coordination, and 
+task execution—particularly when navigating complex or less familiar 
+
+[[page 8]]
+300 A. LAMoVŠEK ET AL.
+digital platforms—has heightened psychological stress among employees 
+who lack adequate ICT resources or experience (Carillo et  al., 2021; 
+Ipsen et  al., 2021). At the same time, ICTs can also function as job 
+resources by enabling faster information access, supporting real-time 
+coordination, facilitating timely communication, and allowing greater 
+autonomy over when and where work is performed—mechanisms shown 
+to enhance task performance, productivity, and well-being (Wang 
+et  al., 2020).
+This inherent duality reflects the ambivalent nature of technostress. 
+ICT characteristics such as overload, uncertainty, insecurity, complexity, 
+and invasion can create strain, burnout, and reduced WLB, yet the same 
+technologies can also enhance efficiency, learning, collaboration, and 
+knowledge acquisition when used under manageable conditions (Garfin, 
+2020; Pansini et  al., 2023). Individual differences—including age, techno -
+logical experience, and personality—further influence whether ICT is 
+experienced as a demand or a resource. Understanding this multifaceted 
+dynamic is therefore essential for explaining how the same ICT features 
+can undermine WLB in some situations and enhance it in others (Pansini 
+et  al., 2023).
+These developments highlight the need to treat ICT characteristics as 
+integral components of modern work design rather than peripheral tech -
+nological add-ons. Thus, beyond the traditional Work Design 
+Questionnaire (WDQ; Morgeson & Humphrey, 2006), research should 
+consider ICT-specific aspects including IT complexity, IT presenteeism, 
+techno-uncertainty, technology overload, and ICT-enabled information 
+sharing (Fonner & Roloff, 2010; Suh & Lee, 2017). As distributed work 
+becomes more pervasive, the JD–R model must evolve to incorporate 
+these technology-enabled design features (Lamovšek et  al., 2025).
+To understand how these job and ICT characteristics jointly influence 
+WLB, however, a framework capable of capturing their interdependent, 
+nonlinear, and compensatory effects is needed. While the JD–R theory 
+provides a robust foundation for understanding how demands and 
+resources shape employee well-being, most applications assume additive 
+and independent effects. In digitally mediated work, however, job and 
+ICT characteristics often interact in nonlinear, conjunctural, and com -
+pensatory ways. A configurational perspective captures these forms of 
+causal complexity by revealing how multiple distinct combinations of 
+demands and resources can produce similar levels of WLB, and how the 
+role of a single characteristic may depend on the broader constellation in 
+which it appears (Fiss, 2011; Misangyi et  al., 2017; Woodside, 2013). 
+Integrating this configurational logic therefore enriches JD–R theorizing 
+by showing that well-being in the digital era emerges not from isolated 
+
+[[page 9]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 301
+job elements, but from specific configurations of mutually reinforcing or 
+compensating conditions.
+Finally, work design and ICT demands do not operate independently 
+of institutional and cultural environments. The two countries featured in 
+this study—France and Montenegro—illustrate meaningful contextual 
+variation. France has a mature and institutionalized HRM system with 
+strong employment protections, well-developed HR practices (OECD, 
+2021), and high digital readiness (European Commission, 2022). 
+Montenegro, by contrast, is a transitional economy characterized by 
+evolving HR structures (World Bank Group, 2022) and lower digital 
+maturity (International Telecommunication Union, 2021). Cultural dimen -
+sions such as uncertainty avoidance, power distance, and work-norm 
+expectations further differentiate the two contexts (Hofstede Insights, 
+2023). These differences imply that employees may experience ICT 
+demands, job resources, and boundary control differently across coun -
+tries. Considering such contextual variation enhances the relevance of the 
+cross-national comparison and strengthens the international HRM con -
+tribution of this research.
+Configurational approach and research design
+Configurational approach
+The configurational approach was employed to examine the coexistence 
+of various work characteristics in specific configurations, whether present 
+or absent, and their interaction in influencing WLB. This perspective 
+emphasizes three aspects of causal complexity: conjunctural causation, 
+equifinality, and causal asymmetry (Fiss, 2011; Ragin, 2008b).
+Conjunctural causation indicates that a particular outcome is a prod -
+uct of multiple and interdependent explanatory conditions, rather than a 
+single one (Misangyi et  al., 2017). A second aspect of causal complexity 
+that traditional regression-based methods frequently fail to consider is 
+equifinality. This concept describes the existence of multiple pathways, 
+each of which may be equally significant, that can ultimately lead to the 
+same outcome (Fiss, 2011; Katz & Kahn, 1978). Third, causal asymmetry 
+denotes that certain factors influence the presence or absence of an out -
+come based on their interaction with other factors (Berg-Schlosser et  al., 
+2009; Woodside, 2013). Asymmetry indicates that a factor that is posi -
+tively associated with an outcome in one combination or configuration 
+may be irrelevant or even negatively associated in other scenarios 
+(Misangyi et  al., 2017).
+Ragin ( 2008b) introduced fsQCA as a means of investigating these 
+principles and the configurations. This method investigates the link 
+between all possible combinations of factors and an outcome based on 
+
+[[page 10]]
+302 A. LAMoVŠEK ET AL.
+set theory and Boolean algebra (Fiss, 2007; Ragin, 1987, 1999, 2008b). 
+Unlike regression, which estimates net effects, fsQCA identifies meaning -
+ful configurations of antecedents that jointly produce high levels of an 
+outcome (Ganter & Hecker, 2014; Ragin, 2008b). This method goes 
+beyond the evaluation of the linear, potentially additive net effects of 
+individual antecedents. Instead, it reveals the combinatorial effects by 
+illustrating how combinations of antecedents jointly appear in configura -
+tions related to an outcome (Rihoux & Ragin, 2009). This method is 
+therefore particularly suited to the present study because WLB is shaped 
+not by individual job characteristics in isolation, but by configurations of 
+work design characteristics that may interact differently across on-site, 
+hybrid, and remote forms of work. Furthermore, fsQCA enables the dif -
+ferentiation between necessary and sufficient conditions (Ragin, 1999), 
+thus facilitating for the identification of core and peripheral conditions 
+in relation to an outcome (Fiss, 2011; Woodside, 2014).
+Research design
+To clarify the overall research design, we explicitly distinguish the roles 
+of the two studies. Study 1 (France) serves as an inductive, full-condition 
+fsQCA analysis in which all job and ICT characteristics are examined to 
+identify initial configurational patterns associated with high WLB. Study 
+2 (Montenegro) builds on these findings and functions as a cross-national 
+replication using only the most salient conditions emerging from Study 
+1. This two-step structure allows us first to explore causal complexity 
+comprehensively and then test whether the resulting patterns remain 
+robust across different national contexts.
+Ethical considerations
+Data for both Study 1 (France) and Study 2 (Montenegro) were collected 
+through anonymous, voluntary, and non-invasive, non-interventional 
+online surveys. At the time of data collection, formal institutional ethics 
+committee approval was not required under national and university 
+guidelines for anonymous, minimal-risk survey research. For Study 1, 
+ethical considerations were nevertheless explicitly addressed as part of 
+the internal institutional project approval process. All participants received 
+an information sheet outlining the study purpose, data protection prac -
+tices, voluntariness of participation, and their right to withdraw at any 
+time without penalty. Informed consent was obtained before respondents 
+accessed the questionnaire, no identifying information was collected, and 
+all data were processed in compliance with GDPR regulations. Respondents 
+completed the survey individually on their own devices under standard 
+
+[[page 11]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 303
+online survey conditions. Participation was voluntary and anonymous, 
+and no employer involvement was required or requested. All procedures 
+complied with the ALLEA European Code of Conduct for Research 
+Integrity and the ethical principles of the Declaration of Helsinki, includ -
+ing voluntary participation, informed consent, confidentiality, and the 
+right to withdraw at any time.
+Measures
+All measures were administered in the national language where data col -
+lection took place. Unless otherwise noted, responses were recorded on 
+a five-point Likert scale ranging from 1 = strongly disagree to 
+5 = strongly agree .
+The FoW was evaluated through the question where participants indi -
+cated the number of days per week they worked remotely. A response of 
+0 days meant they worked exclusively on-site, 1–4 days signified a hybrid 
+work arrangement, and 5–7 days indicated they worked completely 
+remotely. Job design characteristics were assessed using the Work Design 
+Questionnaire adapted from Morgeson and Humphrey ( 2006), which was 
+expanded with newly recognized important characteristics by Suh and 
+Lee (2017), and Raghuram et al. ( 2019). Wee assessed eighteen job design 
+characteristics combining task (e.g. autonomy, task variety, task signifi -
+cance, task identity, feedback from the job), knowledge (e.g. job com -
+plexity, information processing, problem-solving, skill variety, 
+specialization), social (e.g. social support, interdependence, interaction 
+outside the organization, feedback from others, and ICT (e.g. IT com -
+plexity, IT presenteeism, techno-uncertainty, technology overload). WLB 
+was evaluated using four questions adapted from Valcour’s Valcour ( 2007) 
+validated work–family balance scale. The original instrument conceptual -
+izes balance as the individual’s overall appraisal of effectiveness in meet -
+ing both work and non-work role demands, and is widely used in 
+international research settings. Because the original wording refers spe -
+cifically to ‘family’, we followed prior adaptation practices (e.g. Omar, 
+2016) to add also the term ‘personal life’, thereby ensuring applicability 
+across respondents with and without family responsibilities. Additionally, 
+adaptations of the original items also involved updating wording to 
+reflect distributed work environments.
+All measures were administered as structured questionnaires (see 
+Appendix 1 ) using established multi-item scales. To ensure cross-cultural 
+equivalence, we followed a rigorous translation–back translation proce -
+dure for both the French and Montenegrin versions of the instrument 
+(Brislin, 1970). In each country, bilingual experts independently trans -
+lated the original English questionnaire into the target language, after 
+
+[[page 12]]
+304 A. LAMoVŠEK ET AL.
+which a separate bilingual translator back-translated the items into 
+English. Discrepancies were discussed jointly with the research team to 
+ensure semantic accuracy, conceptual clarity, and cultural appropriate -
+ness. The final versions were pre-tested on small pilot groups in both 
+countries to ensure comprehensibility and linguistic adequacy before 
+full-scale data collection. This procedure increases confidence that the 
+measurement instruments captured the intended constructs equivalently 
+across the French and Montenegrin samples.
+Study 1
+Data collection and sample
+Bilendi, a specialized research agency in France, collected the data from 
+28. 11. 2022 to 5. 12. 2022 in France. The data was collected through a 
+professional panel with a distributed online survey. On average, partici -
+pants needed approximately 20–23 min to complete the full survey. The 
+final data sample consisted of 605 respondents aged between 19 and 69. 
+More specifically, 18.2% of the respondents were between 18 and 29 years, 
+32.9% from 30 to 44 years, the most (42.5%) from 45 to 59, and the least 
+(6.4%) between 50 and 74 years. 44.3% of the respondents were men, and 
+32.7% had at least a master’s degree. Most of the respondents (62.6%) 
+had no children up to 12 years leaving with them, while 21% had 1, 
+11.7% 2, 3.1% 3, and 0.07% more than 3 children up to 12 years old 
+living with them. To ensure balanced representation across forms of 
+work, we implemented a quota sampling strategy. Consequently, the sam -
+ple consisted of 34% of respondents working completely on-site, 34% 
+hybrid, and 32% completely remote. They worked in various different 
+industries, e.g. business services (7.8%), education (9.9%), telecommuni -
+cations (2.3%), multimedia designers, web agencies, and online market -
+ing (1.2%). The participants were from both private (58.8%) and public 
+organizations (41.2%).
+As described in previous section, under ‘Measures’, technology-expanded 
+job design characteristics (α = 0.95) and WLB (α = 0.93) were used.
+Data analysis
+We conducted the analysis in two stages. First, we performed an analysis 
+of variance (ANOVA) using the Type III sum of squares method to 
+examine whether WLB differs across forms of work. We determined the 
+significance of form of work by examining the F-statistic and associated 
+p-value. We also computed mean WLB values and standard deviations 
+for each form of work to provide a descriptive summary. We obtained 
+R-squared and adjusted R-squared values to evaluate model fit, reflecting 
+
+[[page 13]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 305
+the proportion of variance in WLB explained by form of work. The sig -
+nificance level was set at α = 0.05.
+Second, we implemented fsQCA, developed by Ragin ( 1987, 2000) 
+as a prominent configurational method. FsQCA uses set theory and 
+Boolean algebra to assess the relationship between all possible combi -
+nations of causal conditions and an outcome (Fiss, 2007; Ragin, 2008a). 
+It reveals significant combinations of conditions linked to the outcome 
+and captures conjunctural causation and equifinality, rather than lin -
+ear, additive net effects (Rihoux & Ragin, 2009). FsQCA also distin -
+guishes between necessary and sufficient conditions (Rihoux & 
+Ragin, 2009).
+We conducted the configurational analyses using fsQCA 3.0 (Ragin & 
+Davey, 2016). FsQCA begins by calibrating variables into fuzzy-set mem -
+bership scores ranging from 0 to 1. Following the direct method of cal -
+ibration (Ragin, 2008a), we transformed study variables into sets of fully 
+in (1), neither in nor out (0.5), and fully out (0). Given that all con -
+structs were measured using a five-point Likert scale with clearly inter -
+pretable semantic anchors, we applied theoretically informed fixed 
+calibration thresholds (Cangialosi, 2023; Pappas & Woodside, 2021), set -
+ting 4 as fully in, 3 as the crossover point, and 2 as fully out ( Appendix 
+2, Table 1A ). This approach reflects the substantive meaning of agree -
+ment, neutrality, and disagreement on ordinal survey scales and is widely 
+used in fsQCA research based on Likert-type measures (Ragin, 2007).
+After calibration, we performed a necessity analysis ( Appendix 2 , 
+Table 2A ) to determine whether any condition (or its negation) is nec -
+essary for high WLB. Necessity was assessed using consistency, coverage, 
+and relevance of necessity (RoN). A condition was considered necessary 
+if consistency ≥ 0.90 and both coverage and RoN ≥ 0.50 (Fiss, 2011; 
+Schneider & Wagemann, 2010). Next, we constructed truth tables and 
+derived intermediate solutions for each form of work using consistency 
+and frequency thresholds. We evaluated solution quality using standard 
+fsQCA parameters, including consistency and raw and unique coverage. 
+Full analytical specifications and detailed outputs are provided in 
+Appendix A2 .
+Results
+The results of the between-subjects effects analysis ( Appendix 2 : Tables 
+3A and 4A) shows that there is a statistically significant relationship 
+between the FoW and WLB scores (F(2, 602) = 3.124, p = 0.045). Mean 
+WLB scores for each FoW were as follows: on-site ( M = 3.498, SD = 
+0.786, N = 215), hybrid (M = 3.684, SD = 0.803, N = 227), and remote 
+(M = 3.529, SD = 0.924, N = 163).
+
+[[page 14]]
+306 A. LAMoVŠEK ET AL.
+Table 1. o n-site work design configurations – study 1.
+configurations 1 2 3 4 5
+Job autonomy ● ● ● ● ●
+Task variety ● ● ● ● ●
+Task significance ● ● ● ● ●
+Task identity ● ● ● ● ●
+feedback from job ● ● ● ● ●
+Job complexity ⊗ ● ⊗ ⊗ ●
+Information Processing ● ● ● ● ●
+Problem s olving ● ● ● ● ●
+skill variety ● ● ● ● ●
+specialization ● ● ● ● ●
+social support ● ● ● ● ●
+Interdependence ● ● ●
+Interaction outside 
+organization
+● ● ● ● ●
+feedback (others) ● ● ● ●
+Tech complexity ⊗ ● ● ⊗
+Tech uncertainty ● ● ● ● ●
+Techno o verload ● ● ● ●
+IT Presenteeism ● ● ● ● ●
+raw coverage .238 .116 .200 .195 .116
+unique coverage .030 .005 .007 .004 .004
+consistency .985 .955 .997 .998 .954
+overall solution coverage .453
+overall solution consistency .893
+nB: ( ●) denotes the presence of a characteristic, ( ⊗) indicates the absence of a characteristic. Blank cells 
+reflect not binding characteristics. We included only configurations that include the necessary characteristics 
+for the focal form of work and sufficient raw coverage (> 0.10).
+Table 2. h ybrid work design configurations – study 1.
+configurations 1 2 3 4
+Job autonomy ● ● ● ●
+Task variety ● ● ● ●
+Task significance ● ● ● ●
+Task identity ● ● ● ●
+feedback from job ● ● ● ●
+Job complexity ● ● ⊗
+Information Processing ● ● ● ●
+Problem s olving ● ● ● ●
+skill variety ● ● ● ●
+specialization ● ● ● ●
+social support ● ● ● ●
+Interdependence ● ● ● ●
+Interaction outside 
+organization
+● ● ● ●
+feedback (others) ● ● ●
+Tech complexity ⊗ ⊗ ⊗
+Tech uncertainty ● ●
+Techno o verload ⊗ ⊗ ●
+IT Presenteeism ● ● ● ●
+raw coverage .224 .151 .156 .237
+unique coverage .041 .021 .026 .108
+consistency .907 .935 .942 .923
+overall solution coverage .380
+overall solution consistency .911
+nB: ( ●) denotes the presence of a characteristic, ( ⊗) indicates the absence of a characteristic. Blank cells 
+reflect not binding characteristics. We included only configurations that include the necessary characteristics 
+for the focal form of work and sufficient raw coverage (> 0.10).
+
+[[page 15]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 307
+For fsQCA, we ruled out empirically trivial configurations (cover -
+age < 0.20; Douglas et  al., 2020; Ragin, 2008b) and retained those 
+with raw coverage ≥ .50. In fuzzy-set terms, coverage indicates the 
+proportion of membership in the outcome set that is explained by 
+a solution, not the absolute percentage of empirical cases (Ragin, 
+2000). The resulting solutions ( Tables 1–3) form the basis of our 
+propositions.
+The results for on-site work showed 27 possible configurations that 
+are beneficial for WLB, while five of them met all the requirements. 
+Based on these five configurations, we propose that organizations should 
+enrich on-site work design by elevating most job design characteristics to 
+a high level, while only demanding high levels of job or technology com -
+plexity from employees. Hence, two potential work design options could 
+be considered: non-job complexity enriched work design (i.e. low job 
+complexity but other characteristics high), or non-tech complexity 
+enriched work design (i.e. low technology complexity but other charac -
+teristics high). Nevertheless, there are some possible deviations that man -
+agers could bear in mind:
+Proposition 1 a: To provide on-site employees with the basis for high WLB, orga -
+nizations should offer a non-job complexity enriched work design that allows one 
+of the following job characteristics to be low: tech complexity, techno overload, 
+feedback from others, or interdependence.
+Table 3. r emote work design configurations – study 1.
+configurations 1 2 3
+Job autonomy ● ● ●
+Task variety ● ● ●
+Task significance ● ● ●
+Task identity ● ● ●
+feedback from job ● ● ●
+Job complexity ● ●
+Information Processing ● ● ●
+Problem s olving ● ● ●
+skill variety ● ● ●
+specialization ● ● ●
+social support ● ● ●
+Interdependence ● ● ●
+Interaction outside organization ● ● ●
+feedback (others) ⊗ ● ●
+Tech complexity ⊗ ●
+Tech uncertainty ⊗ ● ●
+Techno o verload ⊗ ●
+IT Presenteeism ● ● ●
+raw coverage .109 .127 .183
+unique coverage .016 .029 .073
+consistency .885 .922 .894
+overall solution coverage .430
+overall solution consistency .851
+nB: ( ●) denotes the presence of a characteristic, ( ⊗) indicates the absence of a characteristic. Blank cells 
+reflect not binding characteristics. We included only configurations that include the necessary characteristics 
+for the focal form of work and sufficient raw coverage (>0.10).
+
+[[page 16]]
+308 A. LAMoVŠEK ET AL.
+Proposition 1 b: To provide on-site employees with the basis for high WLB, orga -
+nizations should offer a non-tech complexity enriched work design, while allowing 
+job characteristic interdependence to be low.
+The Hybrid work yielded four possible configurations, all of which 
+included all necessary characteristics and had raw coverage above .10. 
+Based on these findings, we propose that hybrid work design should 
+generally be non-tech complexity enriched, while keeping in mind some 
+variations:
+Proposition 2 a: Hybrid work design should be non-tech complexity enriched 
+and should therefore avoid tech-complexity unless there is no job complexity.
+Proposition 2 b: Hybrid work design should be non-tech complexity enriched, 
+but should be careful about techno overload, which can be present only if work 
+design is completely enriched and job complexity is low at the same time.
+The results showed 26 possible configurations for remote work , but 
+only three were eligible to be considered for interpretation. We suggest 
+managers should be aware of some potential setbacks that ICT charac -
+teristics and feedback from others may bring, while fully enriching the 
+design of remote work. Thus:
+Proposition 3 a: Remote work design could be fully enriched, balancing all job 
+design resources and demands.
+Proposition 3 b: Remote work design could be enriched, while one configuration 
+shows that high levels of feedback from others, techno-uncertainty and techno 
+overload should be avoided.
+Proposition 3 c: Remote work design could be enriched, while one configuration 
+suggests that tech complexity should be low.
+Across all three work forms, enriched work design was consistently 
+associated with WLB, though with important deviations. Job and tech -
+nology complexity appear interchangeable: only one should be high at a 
+time, as both being high creates excessive demands. Interestingly, both 
+can coexist in remote work provided that other job resources are maxi -
+mized. This may reflect that remote employees face fewer in-office inter -
+ruptions (Block & Stokes, 1989) and have greater autonomy in managing 
+electronic interruptions, such as emails or phone calls (Wajcman & 
+Rose, 2011).
+Work design should carefully consider other ICT characteristics such 
+as tech uncertainty, techno overload, and IT presenteeism and balance 
+them with job characteristics that are considered job resources. Previous 
+research suggests that increased ICT use leads to techno-overload which 
+is characterized by higher volumes of email, telecommunications, and 
+notifications from work scheduling applications (Ragu-Nathan et  al., 
+
+[[page 17]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 309
+2008). Both supervisors and employees experience increased stress and 
+burnout due to it (Wang et  al., 2020), while it has been found to 
+increase WLC and behavioral stress (Molino et al., 2020). Organizational 
+monitoring, in which technology is used to monitor employee perfor -
+mance, further contributes to techno-invasion (Parker et  al., 2020). 
+Furthermore, employees face technical complexity as they have to solve 
+ICT problems independently, which requires time, energy, and cogni -
+tive resources to adapt to new ICT systems in their home environments 
+(Carroll & Conboy, 2020; Garfin, 2020; Molino et  al., 2020). The pan -
+demic has led to several technical work demands resulting from remote 
+work. Remote workers can experience a technological invasion due to 
+the constant connection to work and the expectation of responsiveness 
+during office hours (Wang et  al., 2020). These patterns also align with 
+Information Overload Theory, which explains how excessive informa -
+tion impairs decision-making and increases strain (Eppler & Mengis, 
+2004). They also resonate with Self-Determination Theory, which high -
+lights that when ICT demands undermine autonomy needs, well-being 
+suffers despite the intended flexibility of digital work (Deci & 
+Ryan, 2000).
+The necessity analysis showed that all three forms of work should pro -
+vide employees with a high level of information processing, skill variety, 
+and social support. Additionally, on-site and remote work also need task 
+variety, while hybrid work showed the importance of IT presenteeism. 
+The fact that on-site and remote work share the same necessary charac -
+teristics underscores the fundamental needs of employees, regardless of 
+their physical work location. Hybrid work differs from on-site and remote 
+work in its unique blend of on-site and remote work elements, shifting 
+the focus to certain necessary characteristics. In hybrid work arrange -
+ments, employees often have a mix of on-site and remote workdays, 
+which can lead to a different prioritization than pure on-site or remote 
+work. For example, with hybrid work, the need for task variety may be 
+less important than with on-site or remote work, as employees have dif -
+ferent tasks depending on their location. On-site days may naturally offer 
+more varied tasks due to direct interaction with colleagues, customers, or 
+physical tasks, while remote days may focus more on individual tasks or 
+virtual collaboration.
+Previous studies did not find information processing to be an import -
+ant part of work design for WLB, but the explored importance of skill 
+variety and social support confirmed previous suggestions. Jindal et  al. 
+(2013) already found skill variety, along with autonomy, to be a signifi -
+cant predictor of WLB. Furthermore, the significance of the social sup -
+port is consistent with the previous literature. Erdwins et  al. ( 2001) found 
+
+[[page 18]]
+310 A. LAMoVŠEK ET AL.
+that supportive practices like adaptive scheduling and supportive manag -
+ers, directly influence workers’ sense of control over work and family 
+matters. Social support, whether work-related or family-related, positively 
+influences work and family roles by facilitating the exchange of ideas and 
+the management of problems related to work and personal obligations 
+(Oludayo & Omonijo, 2020). Individuals who perceive and experience 
+greater support from colleagues and their workplace report lower levels 
+of emotional exhaustion, depersonalization, and greater feelings of per -
+sonal fulfillment (Kocatepe et  al., 2024). We debunk some previous 
+research on task variety, which was previously found to be a potentially 
+too demanding job characteristic that is positively related to WLC (Wang 
+& Lin, 2018). Toffoletti and Starr ( 2016) for example, found that many 
+woman individuals in the academic profession struggle to effectively 
+manage their professional and personal lives due to the pressures of hav -
+ing to manage multiple responsibilities and tasks at work. The holistic 
+approach, which combines task variety with other job resources and job 
+demands, may account for the differences in the findings. Hence, their 
+combination suggests a positive influence on WLB. IT presenteeism, the 
+extent to which technology enables employees to be reachable (Ayyagari 
+et  al., 2011), is important for WLB in hybrid work design, which at first 
+glance seems contradictory. Many studies have found that IT presentee -
+ism is a potential source of technostress and promotes an ‘always on’ 
+culture. Potential job resources could buffer this effect, promoting more 
+efficient work processes, increased transparency, employee empowerment, 
+and well-being (Luoma et  al., 2020).
+Lastly, it is important to remember that the job characteristics found to 
+be necessary in all configurations must be accompanied by other beneficial 
+job resources and job demands and that enriched work design is prefera -
+ble. For example, research found that employees with high task autonomy 
+also report higher levels of WLB. These findings highlight the importance 
+of providing employees with diverse tasks and a sense of control over their 
+work to promote a better WLB (Walia, 2014). Despite not being a neces -
+sary condition for WLB, job feedback was present in all configurations in 
+all forms of work. Martineau et  al. ( 2022) underscore the importance of 
+implementing mechanisms in organizations that provide teleworkers with 
+direct feedback on their work. In a telecommuting environment where 
+physical presence and immediate feedback from supervisors or colleagues 
+may be limited, the availability of job feedback is critical. Effective job 
+feedback informs teleworkers about their performance and enables them to 
+better manage the transition between work and personal life.
+Study 1 thus revealed the most salient characteristics; those that differ 
+significantly among different forms of work include job complexity, 
+
+[[page 19]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 311
+interdependence, feedback from others, technological uncertainty, tech -
+nological complexity, and technological overload. Study 2 will serve as an 
+important extension of Study 1, providing a more focused examination 
+of how these characteristics specifically affect WLB. This detailed two-step 
+fsQCA analysis will extend the basic insights gained in Study 1 and pro -
+vide a deeper understanding of the complex ways in which these work 
+characteristics influence workers’ ability to balance professional and per -
+sonal responsibilities. Integrating the findings from both studies will 
+enrich the overall data pool and provide a more rigorous foundation for 
+theoretical, practical/policy implications and formulations aimed at opti -
+mizing the work environment for improving WLB.
+Study 2
+Data collection and sample
+We collected the data in May 2023 in Montenegro. The survey was admin -
+istered as a self-completed online questionnaire (Google Forms) and was 
+open from 22 to 31 May 2023. Participants completed the questionnaire 
+online, independently and at a time and place of their choosing. Data col -
+lection relied on a student-assisted convenience/snowball procedure, in 
+which a cohort of business students acted as fieldwork assistants, and each 
+received a unique participant code. Students were instructed to recruit a 
+minimum of three employed respondents (not necessarily mutually con -
+nected)—one predominantly working on-site, one working in a hybrid 
+arrangement (i.e. at least one day per week from home), and one working 
+fully remotely—who completed the same survey link and entered the stu -
+dent’s code with an A/B/C suffix indicating the work arrangement. The 
+recruiter codes were used solely to monitor completion of the recruitment 
+task and did not compromise respondent anonymity. Participation was vol -
+untary and anonymous; the information sheet emphasized confidentiality 
+and an average completion time of 17–20 min. No incentives were offered 
+to respondents. Because recruitment was decentralized and the number of 
+individuals approached is unknown, a conventional response rate cannot 
+be computed; therefore, the sample should be interpreted as non-probability 
+and not representative of the Montenegrin workforce.
+In total, 1,685 questionnaires were submitted; after data screening (e.g. 
+incomplete questionnaires and cases flagged by embedded control/diag -
+nostic items), 150 responses were excluded and the final data sample 
+consisted of 1,535 respondents aged 20 to 69. Approximately 40% of the 
+respondents were aged between 24 and 35, 58.5% were female, and 59.3% 
+held a bachelor’s degree. Most respondents worked in private organiza -
+tions (68.8%; 25.0% public; 6.3% public–private partnerships) and in 
+for-profit firms (84.6%). They were quite equally distributed across SMEs 
+
+[[page 20]]
+312 A. LAMoVŠEK ET AL.
+and large organizations, and the most-represented industries were finance 
+and insurance (13.1%), information/IT (8.1%), and public administration 
+(7.4%). The sample also included substantial proportions of respondents 
+from professional, scientific and technical services (9.4%) and from var -
+ious other service activities (11.5%). The majority of them (571; 37.2%) 
+worked on-site, while 496 (32.3%) worked hybrid, and 468 (30.5%) 
+worked completely remotely.
+As in Study 1, the same measures for technology-expanded job design 
+characteristics (α = 0.91) and WLB (α = 0.89) were used.
+Data analysis
+Following the same fsQCA procedure as in Study 1, we calibrated all 
+variables (job complexity, interdependence, feedback from others, techno -
+logical uncertainty, technological complexity, techno-overload, and WLB) 
+into fuzzy-set membership scores ranging from 0 to 1. Using the direct 
+calibration method (Ragin, 2008a), percentile-based anchors were applied 
+(90th percentile = full membership; 50th percentile = crossover; 10th per -
+centile = full non-membership) to account for skewed distributions and 
+cross-national variability in the Montenegro sample (Ma et  al., 2024; 
+Mattke et  al., 2022). Necessity analyses indicated that no single condition 
+or its negation met the consistency threshold of 0.90 required for neces -
+sity (Dul, 2016; Fiss, 2011).
+Truth tables were constructed separately for on-site, hybrid, and remote 
+work using frequency thresholds adjusted to sample size and a minimum 
+consistency threshold of 0.80, alongside a proportional reduction in 
+inconsistency (PRI) threshold of 0.75 (Greckhamer et  al., 2013; Pappas & 
+Woodside, 2021). Standard analyses produced complex, parsimonious, 
+and intermediate solutions. Consistent with prior configurational research, 
+we report the intermediate solutions, which balance empirical parsimony 
+and theoretical plausibility (Fiss, 2011; Rihoux & Ragin, 2009). Predictive 
+validity and robustness checks confirmed the stability of the results (see 
+Appendix 3 ).
+Given the use of self-report data, we applied established procedural 
+and statistical remedies to address common method bias; full details are 
+reported in Appendix 3 .
+Results
+The between-subjects effects analysis ( Appendix 3, Tables 10A and 11A ) 
+shows that there is a marginally significant relationship between the FoW 
+and WLB scores (F[2, 1532] = 2.796, p = 0.061). Mean WLB scores for each 
+FoW were as follows: on-site ( M = 3.7704, SD = 0.6957, N = 587), hybrid 
+
+[[page 21]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 313
+(M = 3.8335, SD =0.673, N = 430), and remote ( M = 3.869, SD =0.6497, 
+N = 430). Overall, the mean WLB score for all forms of work was 3.5760 
+(SD = 0.835, N = 605). Hybrid employees reported the highest WLB, con -
+sistent with boundary and border theories, which suggest that hybrid work 
+allows individuals to flexibly segment or integrate roles depending on sit -
+uational demands (Clark, 2000; Kossek et  al., 2023). Recent findings rein -
+force this explanation. Boccoli et  al. ( 2024) identified four profiles of 
+flexible workers based on psychological job control (i.e. employees’ discre -
+tion over how, when, and where they work) and boundary control (i.e. the 
+ability to manage the permeability of the interface between work and 
+non-work domains; Kossek et  al., 2023). Employees with both high job 
+and boundary control (‘flexible dividers’) consistently exhibited the stron -
+gest WLB and wellbeing outcomes. Hybrid arrangements may be particu -
+larly conducive to this profile, as they allow employees to combine flexibility 
+in when and where they work with the ability to manage social boundaries 
+Table 5. h ybrid work design configurations – study 2.
+configurations 1 2 3 4 5 6
+Job complexity ⊖ ⊖ ⊖ ⊖ o
+Interdependence ⊖ ⊖ o o
+others f eedback ⊗ o ⊗ o ⊗
+Tech uncertainty ᴓ ᴓ ● ● ● ●
+Tech c omplexity ⊗ ⊗ ⊗ ⊗ ⊗ o
+Techno o verload ⊖ ⊖ 0 o
+raw coverage .294 .261 .296 .292 .260 .292
+unique coverage .062 .032 .054 .023 .009 .097
+consistency .817 .859 .827 818 .767 .780
+overall solution coverage .666
+overall solution 
+consistency
+.760
+nB: ( ●) denotes the presence of a core characteristic, ( ᴓ) = denotes the absence of core characteristic; (o)= 
+denotes the presence of a peripheral characteristic; ( ⊖) = denotes the absence of a peripheral characteristic; 
+(⊗) indicates the absence of this characteristic is core to the outcome. Blank cells reflect not binding char -
+acteristics or ‘don’t care’ situation, a condition may be present or absent.
+Table 4. o n-site work design configurations – study 2.
+configurations 1 2 3 4 5
+Job complexity ⊗ o ⊗ o
+Interdependence o o ⊖ ⊖ ⊖
+others f eedback ● ● ᴓ ᴓ ᴓ
+Tech uncertainty ● ● ᴓ ● ●
+Tech c omplexity ⊗ ⊗ ⊗ o
+Techno o verload o o ⊗ o ⊗
+raw coverage .292 .290 .241 .226 .220
+unique coverage .031 .033 .071 .041 .033
+consistency .853 .818 .877 835 815
+overall solution coverage .539
+overall solution 
+consistency
+.790
+nB: ( ●) denotes the presence of a core characteristic, ( ᴓ) = denotes the absence of core characteristic; (o)= 
+denotes the presence of a peripheral characteristic; ( ⊖) = denotes the absence of a peripheral characteristic; 
+(⊗) indicates the absence of this characteristic is core to the outcome. Blank cells reflect not binding char -
+acteristics or ‘don’t care’ situation, a condition may be present or absent.
+
+[[page 22]]
+314 A. LAMoVŠEK ET AL.
+effectively. We proceeded to identify the configurations of the most salient 
+job and technology characteristics for each FoW ( Tables 4–6).
+On-site yielded five possible configurations with overall solution cov -
+erage of 0.539 and model/solution consistency of 0.790, hybrid yielded 
+six possible configurations with overall solution coverage of 0.666 and 
+model/solution consistency of 0.790, and remote work yielded four 
+Table 6. r emote work design configurations – study 2.
+configurations 1 2 3 4
+Job complexity ⊗ ⊗ o o
+Interdependence ⊗ ⊗ o ⊗
+others f eedback ⊗ ⊗ o ⊗
+Tech uncertainty ● ᴓ ᴓ ●
+Tech c omplexity ⊗ o ⊗ o
+Techno o verload ⊗ ⊗ ⊗ o
+raw coverage .223 .228 .229 .215
+unique coverage .059 .046 .076 .068
+consistency .874 .845 .870 845
+overall solution coverage .457
+overall solution consistency .814
+nB: ( ●) denotes the presence of a core characteristic, ( ᴓ) = denotes the absence of core characteristic; (o)= 
+denotes the presence of a peripheral characteristic; ( ⊖) = denotes the absence of a peripheral characteristic; 
+(⊗) indicates the absence of this characteristic is core to the outcome. Blank cells reflect not binding char -
+acteristics or ‘don’t care’ situation, a condition may be present or absent.
+Table 7. c onfigurations of most salient work and technology design characteristics.
+on-site hybrid remote
+o1: f eedback and technological uncertainty 
+are prioritized, technological simplicity is 
+maintained, with job complexity being a 
+flexible factor.
+h1: l ess interdependence and 
+technological stress, with a 
+stable and straightforward 
+technological environment.
+r1: simplified job roles with 
+minimal dependence on others 
+and reduced technology stress, 
+paired with some technological 
+uncertainty.
+o2: The absence of job complexity is key, 
+while having interdependence and 
+technological overload as peripheral 
+factors and ensuring the presence of 
+core elements like feedback and 
+technological certainty.
+h2: m inimizing job complexity 
+and technological 
+challenges while ensuring 
+technological predictability.
+r2: l ess complexity and 
+interdependence, with 
+predictable technology use, 
+even if technology is 
+somewhat complex.
+o3: m inimizing job complexity and 
+interdependence, reducing feedback 
+and technological uncertainty, while 
+ensuring the absence of technological 
+complexity and overload.
+h3: r educed complexity in 
+jobs and technology, 
+combined with minimal 
+reliance on feedback and 
+interdependence.
+r3: m inor presence of job 
+complexity, interdependence, 
+and feedback, combined with 
+stable and simple Ic T 
+demands.
+o4: m inimizing job and technological 
+complexity, reducing feedback, and 
+embracing some level of technological 
+uncertainty with less emphasis on 
+interdependence and technological 
+overload.
+h4: Technological stability 
+and simplicity with some 
+level of interdependence 
+and feedback.
+r4: s ome job complexity without 
+much interdependence and 
+feedback, amidst certain 
+technological challenges and 
+uncertainties.
+o5: Job complexity and technological 
+complexity are peripheral, feedback is 
+minimally present, and technological 
+uncertainty is emphasized, with a 
+significant reduction in technological 
+overload.
+h5: simple, predictable work 
+and technological 
+environments, with 
+moderate interdependence 
+and minimal feedback.
+h6: m anaging job and 
+technological complexities 
+without overwhelming 
+feedback and maintaining 
+technological certainty.
+
+[[page 23]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 315
+possible configurations with overall solution coverage of 0.457 and model/
+solution consistency of 0.814.
+Table 7 presents summary statements that highlight key configurations 
+derived from the most salient work and technology design characteristics.
+For on-site work, job complexity is not a binding characteristic in the 
+first configuration (O1), while interdependence and technological overload 
+are peripheral characteristics, suggesting that they have some influence. 
+Feedback from others and technological uncertainty on the other side are 
+core characteristics that seem to be crucial for WLB, while the absence of 
+technological complexity is essential for achieving WLB. The second con -
+figuration (O2) shows that the absence of job complexity is crucial, while 
+interdependence and technological overload are again peripheral. Feedback 
+from others and technological uncertainty remain core characteristics, with 
+technological complexity being a non-binding factor.
+The third configuration (O3) shows job complexity as a peripheral 
+characteristic, whereas the absence of interdependence is also peripheral. 
+The absence of feedback from others and technological uncertainty is 
+central for WLB, with the absence of technological complexity and over -
+load being crucial. The absence of job complexity and technological 
+complexity in the fourth configuration (O4) seems to be central to the 
+WLB. The absence of interdependence is peripheral, while the absence of 
+feedback is a core characteristic. Technological uncertainty is a core char -
+acteristic that should be present, while technological overload being a 
+peripheral influence. The fifth configuration (O5) shows that job com -
+plexity and technological complexity are peripheral characteristics, sug -
+gesting they have some influence on WLB. The absence of interdependence 
+is peripheral, while the absence of feedback from others is a core char -
+acteristic. Technological uncertainty is again a core characteristic, with 
+the absence of technological overload being essential.
+The five on-site configurations show that WLB in traditional settings 
+depends primarily on predictable technology and clear interpersonal 
+feedback, whereas task and technology complexity must remain low or 
+manageable. Even when some demands (e.g. interdependence, overload) 
+are present, employees sustain balance when core resources such as stable 
+feedback and low technological uncertainty are in place.
+Turning to the hybrid work environment, this first configuration (H1) 
+suggests that where there is flexibility regarding job complexity and a 
+deliberate reduction in interdependence and technological overload, it 
+helps maintain WLB. The critical absence of technological uncertainty 
+and complexity indicates that predictability and simplicity in technology 
+use are essential for employees to manage their work and personal lives 
+effectively. In the second configuration (H2), the absence of job 
+
+[[page 24]]
+316 A. LAMoVŠEK ET AL.
+complexity and technological overload, along with technological stability 
+(the absence of technological uncertainty), points towards an environ -
+ment where employees can better manage WLB. The non-binding nature 
+of interdependence and the absence of technological complexity highlight 
+that clear, uncomplicated technological interactions are beneficial. In the 
+third configuration (H3), the peripheral absence of job complexity and 
+interdependence suggests that less emphasis on these aspects can aid in 
+balancing work and life. The central absence of feedback and technolog -
+ical complexity, coupled with technological certainty (absence of uncer -
+tainty), implies that less external input and simpler technology usage 
+contribute to a better WLB.
+The fourth configuration (H4) shows job complexity and the presence 
+of interdependence and feedback, as peripheral characteristics. This indi -
+cates that while these factors are present, they are less important and do 
+not heavily affect WLB. The core presence of technological uncertainty 
+and the absence of technological complexity suggest that predictable, yet 
+straightforward technology usage, is key to managing work and life effec -
+tively. The fifth configuration (H5) suggests that minimizing job com -
+plexity and technological complexity, while allowing for some 
+interdependence and technological overload fosters a favorable environ -
+ment for WLB in hybrid forms of work - especially when technological 
+uncertainty is minimized. The non-essential nature of feedback suggests 
+that too much external input is not required to achieve balance. The 
+sixth configuration (H6) reports the presence of job complexity, techno -
+logical complexity, and technological overload as peripheral characteris -
+tics implying that while these factors exist, they are managed in a way 
+that does not negatively impact WLB in hybrid forms of work. The 
+absence of feedback as a core factor, as well as and the presence of tech -
+nological certainty, are crucial for employees to feel in control of their 
+work and personal lives.
+Across the six hybrid configurations, WLB is strongest when employ -
+ees work with simple, stable, and predictable technology while managing 
+only moderate social and task-related demands. Hybrid work appears 
+most conducive to WLB when employees face low technological com -
+plexity and uncertainty, allowing them to shift smoothly between loca -
+tions without accumulating cognitive load.
+For remote work, first configuration (R1) indicates that the absence of 
+job complexity, interdependence, feedback from others, technological 
+complexity, and technological overload is crucial for WLB in remote 
+work settings. This implies that minimizing these factors facilitates the 
+achievement of WLB. On the other hand, technological uncertainty is a 
+core characteristic that needs to be present, implying that a certain level 
+
+[[page 25]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 317
+of unpredictability in technology is somehow integral to this configura -
+tion’s positive outcome. The second configuration (R2) underscores the 
+importance of eliminating job complexity, interdependence, feedback 
+from others, and technological overload for WLB. This aligns with the 
+first configuration, suggesting that reducing complexity and reliance on 
+others can enhance WLB. The absence of technological uncertainty is 
+highlighted as a core characteristic. Technological complexity, however, is 
+noted as a present peripheral characteristic.
+The third configuration (R3) identifies the presence of job complexity, 
+interdependence, and feedback from others as a peripheral characteristic. 
+As a core characteristic, technological uncertainty should be absent, 
+aligning with the second configuration in valuing predictability. The 
+absence of technological complexity and overload is core to the outcome, 
+reinforcing the idea that simpler ICT demands are beneficial. The fourth 
+configuration (R4) indicates that job complexity is a peripheral charac -
+teristic that should be present. The absence of interdependence and feed -
+back from others is critical to achieving the desired outcome, which 
+suggests that more isolated work could be beneficial in this scenario. 
+Technological uncertainty is a core characteristic that should be present, 
+contrasting with the third configuration. Technological complexity and 
+overload are peripheral characteristics that should be present.
+Across the four remote configurations, WLB is primarily supported by 
+low job and technology complexity, low interdependence, and minimized 
+overload. Remote employees appear to benefit most from autonomy and 
+digital simplicity, with predictable ICT systems reducing coordination strain 
+and allowing clearer separation between work and personal boundaries.
+Cross-form patterns
+The configurational results highlight both distinct patterns and shared 
+dynamics across on-site, hybrid, and remote work. Four cross-form 
+insights stand out.
+First, enriched work design supports WLB across all forms, though 
+the enabling and constraining conditions differ. Second, job and techno -
+logical complexity act as interchangeable demands: having one high is 
+manageable, but when both are high WLB suffers. This aligns with 
+Information Overload Theory, which holds that excessive or complex 
+ICT inflates cognitive strain (Eppler & Mengis, 2004).
+Third, social interdependence and feedback from others display asym -
+metry. In some contexts, they enhance WLB, but in others, particularly 
+remote, their absence is more conducive to balance. This resonates with 
+Self-Determination Theory, as ICT-enabled interdependence may under -
+mine autonomy needs if not carefully managed (Deci & Ryan, 2000).
+
+[[page 26]]
+318 A. LAMoVŠEK ET AL.
+Fourth, technological overload consistently undermines WLB across all 
+forms, reinforcing evidence of techno-stress effects on burnout and WLC 
+(Gupta et  al., 2022; Molino et  al., 2020; Tarafdar et  al., 2011). This 
+underscores the importance of strategies that limit digital interruptions 
+and avoid ‘always-on’ cultures.
+Beyond these shared dynamics, some differences emerged. In on-site 
+contexts, job complexity is often peripheral or even absent, while in 
+remote work it plays a minor role. Hybrid arrangements display greater 
+variation, suggesting that hybrid work represents a ‘middle ground’ where 
+complexity can either enable or hinder balance depending on the config -
+uration. Interdependence shows a similar pattern: generally peripheral in 
+on-site and remote work, but more variable in hybrid contexts, reflecting 
+the blended collaboration needs of these settings. Technological uncer -
+tainty also varies: less salient on-site, but central in remote and hybrid 
+environments, where stability and predictability in ICT use directly affect 
+employees’ ability to maintain WLB.
+Taken together, these findings emphasize that while enriched work 
+design is universally valuable, the mix of job and ICT demands and 
+resources must be carefully tailored to on-site, hybrid, and remote 
+contexts.
+Discussion and conclusion
+Theoretical contributions
+Our two studies address the challenge of determining work design con -
+figurations beneficial for employees’ WLB across various forms of work. 
+We aim to resolve the practice-relevant issue of designing work environ -
+ments that best support WLB and address the theoretical need to mod -
+ernize traditional work design theories to fit technologically advanced 
+work environments. This paper responds to calls from previous studies 
+on WLB (e.g. Chan et  al., 2023; Chatterjee et  al., 2021) by examining the 
+phenomenon through the lens of work design.
+For instance, Chan et  al. ( 2023) identified that the boundaries between 
+work and personal life have become increasingly permeable, making 
+behavioral and time-related WLCs among the most challenging outcomes 
+to manage. In addition to these challenges, workers face increased tech -
+nical demands, including technological invasion, overload, and complex -
+ity. Furthermore, they are subjected to heightened psychological and 
+emotional demands. Our study aligns with the recommendation for 
+multi-level and multi-agency interventions to address the layered demands 
+of modern working life, as proposed by the aforementioned study. 
+Additionally, this research responds to Chatterjee et  al. ( 2021) call to 
+
+[[page 27]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 319
+investigate whether new work designs enhance or compromise humanis -
+tic outcomes, such as WLB.
+Our findings indicate that WLB varies across different forms of work. 
+The results indicate that hybrid workers report the highest average WLB 
+scores, followed by on-site and remote workers. The work design has the 
+greatest impact on the WLB of on-site workers due to the direct and 
+immediate interaction between their physical work environment and 
+daily tasks. In contrast to hybrid or remote workers, who have greater 
+flexibility, on-site workers are inherently constrained by their workplace’s 
+structure and conditions. Consequently, work environment design is of 
+critical importance to their WLB.
+We build upon previous research (e.g. Haar & Brougham, 2022; 
+Lamovšek et  al., 2023) by comparing the work design configurations that 
+are most beneficial for WLB across different work forms. Our results 
+indicate that work design has a significant impact on WLB across all 
+forms of work, particularly for on-site workers. This finding corroborates 
+previous studies indicating that the average impact of remote work on 
+WLB is not statistically significant. This is because other factors, such as 
+individual preferences and contextual elements, play a crucial role 
+(Bellmann & Hübler, 2020).
+While enriched work design benefits WLB across all work forms, our 
+necessity analysis highlighted the importance of information processing, task 
+variety, and social support. Previous research has not placed a significant 
+emphasis on the importance of information processing for WLB. However, 
+our findings suggest that this job design characteristic is significant. 
+Information processing, which involves attention to and processing of data 
+or information, is consistent with the motivational approach due to the 
+inherent complexity of enriched work (Morgeson & Humphrey, 2006). 
+Further research is necessary to elucidate the mechanisms and benefits of 
+information processing in promoting WLB. Furthermore, our findings con -
+firm the importance of skill variety (e.g. Jindal et  al., 2013) and social sup -
+port (e.g. Erdwins et  al., 2001; Oludayo & Omonijo, 2020) as pivotal job 
+resources that can mitigate challenging job demands (Kocatepe et  al., 2024).
+Contrary to previous studies associating task diversity with increased 
+WLC (e.g. Toffoletti & Starr, 2016; Wang & Lin, 2018), our holistic 
+approach, considering task variety alongside other job resources and 
+demands, challenges these findings. Task variety is critical for both 
+on-site and remote work arrangements, as it contributes to diverse job 
+experiences and promotes engagement. Our findings highlight the multi -
+faceted nature of work design and the importance of considering multi -
+ple factors to promote WLB effectively.
+Our research also examines the phenomenon of IT presenteeism, often 
+viewed negatively due to its association with increased technostress and an 
+
+[[page 28]]
+320 A. LAMoVŠEK ET AL.
+‘always-on’ culture (Luoma et  al., 2020). However, our findings suggest that 
+IT presenteeism during work hours is beneficial for hybrid workers, as it 
+facilitates prompt and responsive communication, thereby reducing con -
+cerns about after-hours work. Company culture and WLB policies can mit -
+igate the potential negative impacts of IT presenteeism by establishing clear 
+boundaries and expectations for after-hours communication.
+Additionally, we extended work design research (Morgeson & Humphrey, 
+2006; Reiche, 2023) by considering new ICT characteristics, including IT 
+complexity, IT presenteeism, Techno-uncertainty, and technology overload. 
+All of the proposed ICT characteristics were found to be noteworthy for 
+work design, while techno complexity seems to interact with job complex -
+ity, implying that these two job demands should not be at a high level at 
+the same time. In the context of hybrid work, the presence of IT presen -
+teeism, where employees are available during established work hours and 
+actively participate in virtual communication, emerges as a key factor to 
+consider when optimizing work design for WLB. These findings shed light 
+on the specific design elements that can enhance the work experience 
+across different work forms and inform organizations in their efforts to 
+create effective and supportive work environments. Organizations must 
+recognize the unique challenges and opportunities associated with each 
+FoW and consider tailored strategies to improve WLB accordingly. With 
+that we also complement the recent research by Martineau et  al. ( 2022) 
+who examined the influence of two job design characteristics (autonomy 
+and job feedback) independently on WLC.
+Next, by applying fsQCA in our study we also contribute to the con -
+versation by Farivar et  al. ( 2022) that explored WLC using fsQCA. We 
+provide different configurations for each FoW that should (in theory) 
+provide the best WLB. Overall, the results suggest that enriched work 
+design contributes positively to achieving desirable WLB in all three 
+FoW, albeit with minor but significant differences that deserve attention. 
+In particular, there appears to be an interchangeable effect between job 
+complexity and techno complexity, suggesting that it is advisable to 
+maintain a balance between these factors. Demanding high levels of job 
+complexity and techno complexity from the employee at the same time 
+can lead to excessive demands and hinder the achievement of optimal 
+WLB. Hence, it is recommended to prioritize and emphasize either job 
+complexity or techno complexity while ensuring that the other character -
+istics remains at a high level to promote employees’ ability to achieve 
+their desired WLB.
+By adopting a configurational perspective, this study extends JD–R the -
+orizing beyond the dominant variable-based logic that treats job demands 
+and resources as independent and additive predictors of employee out -
+comes (Bakker & Demerouti, 2007, 2017). Traditional JD–R applications 
+
+[[page 29]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 321
+typically estimate average net effects, implicitly assuming linear and sym -
+metric relationships. In contrast, our fsQCA findings demonstrate that 
+work–life balance emerges from specific combinations of job and ICT 
+characteristics, reflecting conjunctural causation, equifinality, and causal 
+asymmetry (Fiss, 2011; Misangyi et  al., 2017; Ragin, 2008a). In particular, 
+the interchangeable effects observed between job complexity and 
+techno-complexity illustrate JD–R mechanisms of demand accumulation 
+and resource substitution: when demands intensify in one domain, relative 
+simplicity or stability in another can function as a compensatory resource 
+that preserves balance. Conversely, configurations in which multiple cogni -
+tive demands co-occur reveal the limits of JD–R buffering effects, as 
+resources cannot fully offset simultaneous high demands. By empirically 
+demonstrating these non-linear and compensatory patterns across different 
+forms of work, our study complements and advances JD–R theory by sit -
+uating it within a configurational logic that is better suited to capturing 
+the causal complexity of digitally mediated work environments.
+Our novel two-step fsQCA approach enabled us to investigate intricate 
+causal relationships in work design, thereby offering invaluable insights 
+into the influence of work and technological characteristics on WLB 
+across different work forms. Our findings emphasize the importance of 
+managing job complexity, ensuring appropriate levels of interdependence, 
+and addressing technological challenges to enhance WLB. The hybrid 
+model, with its flexibility, stands out for its ability to merge characteris -
+tics from on-site and remote work, offering a tailored approach to bal -
+ancing these factors. By understanding the interrelationship of job 
+characteristics in each work environment, organizations can devise tar -
+geted strategies to enhance WLB. This underscores the need for adapt -
+ability and context-specific approaches in today’s diverse work landscape. 
+By adopting a configurational lens, this study advances HRM research on 
+digital-era work design. Rather than treating job demands and resources 
+as independent and additive, as is common in traditional JD–R applica -
+tions, our findings demonstrate that WLB emerges from specific combi -
+nations of job and ICT characteristics. This configurational approach 
+reveals non-linear, asymmetric, and compensatory patterns that remain 
+invisible to linear models. As organizations continue to navigate complex 
+FoW, our results provide a theoretically grounded and practically action -
+able framework for designing work environments that promote sustain -
+able work–life balance in the digital age.
+Interestingly, both studies revealed convergent configurations. This 
+similarity is theoretically meaningful. The alignment across France and 
+Montenegro may reflect the global diffusion of digital work practices, 
+increasing standardization of ICT-enabled collaboration, and shared chal -
+lenges associated with boundary management in hybrid and remote 
+
+[[page 30]]
+322 A. LAMoVŠEK ET AL.
+settings. Despite differences in institutional HRM maturity and digital 
+infrastructure, employees in both contexts appear to rely on similar com -
+binations of job and ICT characteristics to sustain WLB. This conver -
+gence underscores that the dynamics of digitally mediated work transcend 
+national contexts, while still leaving room for future research to explore 
+boundary conditions in more institutionally diverse settings.
+Practical implications
+WLB programs are strategically valuable for promoting employee reten -
+tion, reducing turnover costs, and minimizing absenteeism (Eby et  al., 
+2005; Hyman & Summers, 2004). Our findings emphasize that work 
+design is a central lever for improving WLB, with its influence strongest 
+in on-site work, followed by hybrid and remote arrangements. This 
+underscores that WLB is not solely an individual responsibility but 
+requires careful organizational design and support.
+Our study complements Chan et  al. ( 2023) multi-level framework by 
+focusing on team- and organizational-level HR strategies. Rather than 
+offering generic guidelines, we provide concrete configurational insights: 
+combinations of job and ICT characteristics that are most beneficial for 
+WLB in on-site, hybrid, and remote work. This configurational perspec -
+tive can help HR leaders and managers diagnose and redesign roles to 
+align resources and demands more effectively.
+Three cross-form insights stand out. First, enriched work design is 
+universally beneficial, but managers must balance job and technology 
+complexity: having one high is manageable, but both high simultaneously 
+leads to overload. Second, core resources (information processing, skill 
+variety, and social support) should be strengthened across all work forms, 
+as they consistently emerged as necessary for WLB. Third, form-specific 
+priorities should guide interventions. On-site work should prioritize task 
+variety alongside enriched job resources, as WLB is tightly linked to the 
+immediate design of the physical workplace. Hybrid workers should 
+manage ICT demands by fostering healthy IT presenteeism; ensuring 
+employees are reachable during work hours while setting clear after-hours 
+boundaries to avoid ‘always-on’ cultures. In remote work, they should 
+minimize technological complexity and overload, and provide mecha -
+nisms for structured feedback to counteract isolation.
+To translate our configurational findings into actionable guidance for 
+organizations, we developed a set of concrete work design recommenda -
+tions tailored to on-site, hybrid, and remote work arrangements ( Table 
+8). These recommendations synthesize the core and peripheral conditions 
+identified in the fsQCA analysis into practical levers that HR practi -
+tioners and managers can use when designing work in digitally mediated 
+
+[[page 31]]
+ThE INTERNATIoNAL JoURNAL oF hUMAN RESoURCE MANAgEMENT 323
+environments. For on-site work, the emphasis is on maintaining techno -
+logical simplicity, reducing unnecessary interdependence, and providing 
+structured feedback. Hybrid work benefits most from stable ICT environ -
+ments, balanced levels of job and technology complexity, and clear norms 
+around availability during working hours. Remote work requires mini -
+mizing coordination demands, reducing unnecessary check-ins, providing 
+predictable asynchronous communication channels, reducing job and 
+ICT complexity, and ensuring predictable digital infrastructures.
+Taken together, these findings suggest that HR practitioners should 
+adopt a contingency approach to work design: while enriched work 
+design is a common foundation, the optimal balance of job and ICT 
+characteristics depends on the FoW. Organizations that proactively tailor 
+job design to these contextual differences will be better positioned to 
+promote sustainable WLB, enhance employee well-being, and achieve 
+stronger organizational performance outcomes.
+Managers play a pivotal role in shaping the work design configurations 
+identified in our study. Work design is not self-organizing; rather, it 
+emerges through a combination of structural policies and day-to-day man -
+agerial practices. Managerial involvement determines how job complexity 
+Table 8. summary of work design recommendations across forms of work.
+on-site hybrid remote
+• use simple, easy-to-navigate Ic T 
+tools that require minimal 
+training
+• avoid introducing multiple new 
+platforms at once to prevent 
+cumulative complexity
+• limit digital notifications during 
+core work hours to reduce 
+techno-overload
+• ensure that work systems (e.g. 
+scheduling, reporting) operate 
+reliably without frequent 
+updates
+• Provide regular, structured 
+feedback conversations (e.g. 
+weekly check-ins) rather than ad 
+hoc comments
+• minimize coordination-heavy 
+workflows; keep 
+team-dependencies focused and 
+clearly defined
+• Design tasks so that job 
+complexity increases gradually 
+and only where necessary
+• avoid requiring employees to 
+switch constantly between 
+high-focus and routine tasks
+• offer on-site technical support 
+to immediately resolve 
+IcT-related disruptions
+• standardize the digital toolkit 
+across home and office (same 
+apps, same login processes)
+• Provide clear technological 
+protocols (e.g. which tools for 
+meetings vs. async communica -
+tion)
+• stabilize Ic T systems by avoiding 
+major software updates during 
+peak hybrid days
+• encourage IT presenteeism 
+during working hours via shared 
+availability norms (e.g. slack 
+status rules)
+• clarify expectations for 
+responsiveness to avoid 
+after-hours pressure
+• review job roles to ensure 
+neither job complexity nor Ic T 
+complexity peaks simultaneously
+• structure hybrid schedules so 
+collaboration-heavy tasks align 
+with in-office days
+• Keep interdependence 
+intentional by mapping who 
+needs to coordinate with whom
+• limit mandatory synchronous 
+meetings; rely more on 
+asynchronous updates
+• reduce unnecessary feedback 
+loops by simplifying approval 
+workflows
+• simplify job tasks with clear, 
+self-contained responsibilities 
+that reduce coordination 
+needs
+• standardize Ic T tools to a 
+minimal, essential set to 
+prevent cognitive overload
+• avoid frequent check-ins; use 
+predictable communication 
+windows instead
+• Provide explicit expectations 
+for asynchronous communica -
+tion to reduce interruption 
+cycles
+• ensure Ic T systems remain 
+stable—limit rollouts, 
+updates, or new tools that 
+require retraining
+• offer optional, not mandatory, 
+digital social interactions to 
+reduce extra communication 
+demands
+• use structured handoff 
+documents to compensate for 
+low interdependence
+• assign work in clearly defined 
+blocks to reduce 
+task-switching between 
+systems
+• Provide helpdesk availability 
+tailored to remote employees 
+to address Ic T issues quickly
+
+[[page 32]]
+324 A. LAMoVŠEK ET AL.
+is allocated, how interdependence is coordinated, and how feedback flows 
+across teams. Similarly, managers strongly influence ICT-related demands 
+and resources through decisions about tool adoption, communication 
+norms, availability expectations, and the pacing of technological change. 
+Prior research shows that managerial behaviors, such as clarifying expecta -
+tions, providing autonomy support, and setting communication boundar -
+ies, substantially shape employees’ perceptions of both demands and 
+resources (Bakker & Demerouti, 2007; Parker, 2014). Our configurational 
+findings reinforce this view: in each FoW, balance-supportive configura -
+tions emerge when managers deliberately calibrate job and ICT character -
+istics rather than allowing them to accumulate unintentionally. Managerial 
+involvement is thus essential in translating optimal configurations into 
+everyday practice, ensuring that technology use, feedback routines, and 
+coordination patterns remain aligned with employees’ capacity to maintain 
+work–life balance.
+Limitations and future research directions
+Although our research makes significant theoretical contributions and 
+offers practical implications, several limitations must be acknowledged. 
+First, our study focused primarily on ICT characteristics conceptualized 
+as job demands, potentially overlooking ICT-related factors that may 
+serve as job resources (e.g. digital collaboration tools that enhance auton -
+omy or social support). Future research should incorporate such resource- 
+oriented ICT characteristics to provide a more balanced understanding of 
+how technology shapes WLB.
+The potential for gender-based differences was not addressed in our 
+study. Research indicates that men and women utilize flexible work 
+options differently, resulting in varied outcomes in well-being, WLB,

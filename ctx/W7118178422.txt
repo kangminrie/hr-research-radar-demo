@@ -1,0 +1,1519 @@
+[[page 1]]
+Human Resource Management, 2026; 65:823–846
+https://doi.org/10.1002/hrm.70047
+823
+Human Resource Management
+ORIGINAL ARTICLE OPEN ACCESS
+Managers' Decisions About Informal Accommodation 
+Requests by Employees With and Without Disabilities
+Silvia Bonaccio1 | Catherine E. Connelly2 | Matthew J. W. McLarnon3 | Ian R. Gellatly4
+1Telfer School of Management, University of Ottawa, Ottawa, Ontario, Canada | 2DeGroote School of Business, McMaster University, Hamilton, Ontario, 
+Canada | 3Bissett School of Business, Mount Royal University, Calgary, Alberta, Canada | 4Alberta School of Business, University of Alberta, Edmonton, 
+Alberta, Canada
+Correspondence: Silvia Bonaccio (bonaccio@telfer.uottawa.ca)
+Received: 12 May 2025 | Revised: 2 December 2025 | Accepted: 5 December 2025
+Keywords: disabilities | job accommodations | policy- capturing | Social Exchange Theory | structural equation modeling for within- subject experiments
+ABSTRACT
+Although formal accommodations are required by law across many jurisdictions, many employees seek informal adjustments 
+to their work conditions. These individualized work arrangements are not rooted in legal compliance but are instead provided 
+at managers' discretion. Employees without disabilities routinely ask for changes to their work conditions (e.g., flexible work 
+arrangements), and these changes often mirror those requested by employees with disabilities. Using Social Exchange Theory as 
+our conceptual lens, we examined the critical role of managers' decision- making on informal accommodation requests through 
+three policy- capturing studies. As hypothesized, managers were more likely to grant informal accommodations to employees 
+with longer tenure, stronger task performance, and more citizenship behaviors. Moreover, tenure consistently had the strong -
+est influence on accommodation intentions. Managers were also more likely to grant informal accommodations for disability 
+reasons than for family- related reasons, contrary to our expectations. Our research offers novel insights into how managers 
+view informal accommodation requests from employees with and without disabilities. This study provides crucial theoretical 
+contributions to the human resource management literature and informs practical considerations on issues faced by managers 
+and organizations.
+1 | Introduction
+There is a growing appreciation for the value that employees with 
+disabilities offer their employers (Fisher and Connelly  2020). 
+Organizations that hire and retain workers with disabilities reap 
+important benefits such as increased innovation, productivity, 
+and decreased turnover (Lindsay et al. 2018). To be successful in 
+their jobs, some employees with disabilities require formal ac -
+commodations, such as specialized equipment or flexible scheduling (Beatty et al.  2019). Indeed, formal accommodations are 
+required by law across many jurisdictions, such as through the 
+Americans with Disabilities Act (1990) or the Canadian Human 
+Rights Act (1985).
+While formal accommodations provide an important foun -
+dation, employees with disabilities sometimes pursue in -
+formal accommodations to address their needs. Informal 
+accommodations occur outside the structure provided by 
+formal policies (Brzykcy et  al.  2019; Ho et  al.  2022) or laws 
+mandating employers' duties to accommodate (Florey and 
+Harrison 2000). As such, these informal work arrangements 
+are not rooted in legal compliance but rather are provided 
+at the discretion of the organization (i.e., by managers). Put 
+differently, formal accommodations are rooted in established 
+human resources (HR) policies and practices, whereas infor -
+mal accommodations are more closely aligned with organizational behavior processes and individual managers' actions. 
+This is an open access article under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs License, which permits use and distribution in any 
+medium, provided the original work is properly cited, the use is non-commercial and no modifications or adaptations are made.
+© 2026 The Author(s). Human Resource Management published by Wiley Periodicals LLC.
+
+[[page 2]]
+824 Human Resource Management, 2026
+Unlike formal accommodations, which have been extensively 
+studied (Bonaccio et al. 2020), are governed by legislation, and 
+have predictable processes (Williams- Whitt and Taras  2010), 
+we lack a clear theoretical understanding of the discretion -
+ary and relational processes that govern managers' decisions 
+to grant—or withhold—informal accommodations. Insight 
+into these processes is important because it provides us with 
+a more realistic understanding of what actually happens in 
+organizations, and why.
+Social Exchange Theory (SET; Cropanzano et al.  2017) offers a 
+powerful way of understanding the dynamics that underlie in -
+formal accommodation decisions because it captures the discretionary, relational, and reciprocal nature of these exchanges in 
+ways other theoretical models cannot. SET uniquely highlights 
+how discretionary acts signal organizational support, trigger 
+cycles of reciprocity, and shape the quality of ongoing relation -
+ships—benefits that transactional or compliance- based perspectives overlook. Understanding the factors that affect whether a 
+manager decides to grant or deny an informal request for ac -
+commodations is important because employees with and with -
+out disabilities rely on them, yet sometimes go without (Schur 
+et al. 2014). A deeper and more nuanced understanding of the 
+processes that underlie informal managerial decision- making 
+enables us to make practical suggestions for HR departments 
+that oversee equity, diversity, and inclusion programs, and that 
+provide training to managers on how to support their employees 
+who have unique needs.
+Using three experimental studies, we answer questions about 
+the extent to which managers' decision- making processes are 
+associated with the characteristics of the employees who make 
+informal accommodation requests. As such, we contribute to 
+the HRM literature on accommodations and, more generally, to 
+the literature on what organizations can do to help employees 
+with disabilities thrive (Beatty et al. 2023; Bonaccio et al. 2020). 
+Our work helps decipher how and why managers grant informal 
+accommodation requests and offers insights into the implica -
+tions of these managerial decisions for both employees with and 
+without disabilities.
+2 | Theoretical Development: Social Exchange and 
+Informal Accommodations
+In contemporary organizational settings, managers frequently 
+encounter employee requests for support. Whereas some forms 
+of assistance are standardized (e.g., task training), others—such 
+as flexible scheduling or resource access—rely on manage -
+rial discretion, which plays a critical role in determining who 
+receives informal support. SET (Blau  1964; Cropanzano and 
+Mitchell 2005; Cropanzano et al.  2017; see also Organizational 
+Support Theory; Eisenberger et al.  1986) provides a compelling 
+lens for understanding why managers grant or deny such infor -
+mal support. Recent HRM research shows that the availability 
+and use of specific practices, such as flexible leave, act as both 
+material and non- material benefits in exchange relationships, 
+influencing employee attachment through mechanisms like 
+perceived organizational support and reduced stigma (White 
+et  al.  2020). These findings highlight how accommodations, 
+whether formal or informal, serve as relational signals with the 
+potential to shape the quality and trajectory of the manager–employee exchange.
+A central tenet of SET is that behavior is shaped by recipro -
+cal obligations that develop over time, with new obligations 
+arising as earlier ones are fulfilled (Blau  1964). This process 
+is driven by a “series of interactions that generate obligations” 
+between the parties, such as between managers and employees 
+(Cropanzano and Mitchell 2005, 874). These exchanges often involve non- economic transactions repaid in different “relational 
+currencies” and on unspecified schedules, as in the informal, 
+intangible, and idiosyncratic nature of many workplace accom -
+modations. In contrast, formal accommodations more closely 
+resemble economic exchanges; they are policy- bound, tangible, 
+balanced, and regimented.
+Although social exchanges are intangible, they are no less pow -
+erful. Consistent with SET, the discretionary nature of such 
+treatment is central to managerial actions being perceived as 
+organizational support (Eisenberger et  al.  2020). From a SET 
+perspective, granting informal requests constitutes favorable 
+treatment that can elicit reciprocation in the form of increased 
+commitment, performance, effort, or loyalty (Cropanzano and 
+Mitchell  2005), particularly when interpreted as genuine care 
+rather than perfunctory compliance (Eisenberger et  al.  1997; 
+Kurtessis et al. 2017; Rhoades and Eisenberger  2002). Research 
+on well- being- oriented HRM similarly finds that practices tar -
+geting employees' psychological, physical, and social well- being 
+cultivate trust and positive reciprocity (Salas Vallina et al. 2021), 
+while supportive manager behaviors enhance engagement, 
+which is a key mediator linking HRM practices to discretion -
+ary effort and innovation (Alfes et al. 2013). These idiosyncratic 
+manager–employee exchanges also help build shared under -
+standing and mutual respect and, when applied inclusively and 
+equitably, strengthen collaboration in interdependent work set -
+tings (e.g., Martin et al. 2016).
+Viewed through a SET lens, we expect that managers will be 
+more likely to provide accommodations to employees who have 
+already contributed significantly to the organization, through 
+long tenure, high performance, or high organizational citizen -
+ship behaviors (OCBs). We expand on our theorizing below, 
+but first review the research on managers' decisions to provide 
+accommodations.
+3 | Managers' Decisions to Accommodate 
+Employees With and Without Disabilities
+A key facilitator to employment success, often positioned as sustaining the entire employment cycle for people with disabilities 
+(from recruitment to retention), is the availability of appropri -
+ate accommodations (Samosh et al.  2023). As previously noted, 
+managers play a key role in the accommodation process, given 
+that employees often turn to their immediate supervisor for support and guidance (O'Reilly et  al.  2025). The challenge is that 
+managers (and more broadly, employers) often express concerns 
+about the cost of accommodations and worry that the accommodation process will be complex (Ho et al.  2022; Gold et al. 2012; 
+Kaye et al. 2011). It is thus not surprising that people with disabilities consistently report difficulty accessing working conditions 
+
+[[page 3]]
+825Human Resource Management, 2026
+that allow them to succeed (Beatty et  al.  2019; Lee  2001). 
+Unfortunately, managers' concerns about disability- related ac -
+commodations are often poorly calibrated with the evidence. 
+For example, the Job Accommodation Network (JAN  2024) has 
+tracked accommodation costs since 2004. In its most recent 
+survey, 56% of employers surveyed reported that the accommo -
+dations they made had zero cost, and 37% reported that the ac -
+commodations required only a one- time median cost of $300. 
+Underscoring the low cost of accommodations, the most com -
+monly requested accommodations are flexibility in working lo -
+cation and working hours (Goldberg and Willham  2024; Lake 
+and Maidment 2023; Wong et al. 2021). Of note, these elements 
+of work design are often fully under a manager's control and 
+discretion.
+Although the terminology of accommodations “may lead people 
+to think specifically about people with disabilities, in reality employees often ask their managers or employers to make special 
+accommodations to suit their personal needs” (Schur et al. 2014, 
+595). Indeed, managers or employers frequently receive requests 
+from employees without disabilities for changes to their job 
+tasks, schedules, or other working conditions. For example, one 
+study estimated that almost half of accommodations were re -
+quested by employees without disabilities (Schartz et al.  2006). 
+Similarly, Schur et al. ( 2014) surveyed both managers and em -
+ployees, finding that about 30% of accommodation requests 
+came from employees without disabilities. Although the ma -
+jority of employees reported that their accommodation request 
+had been fully or partly granted, the proportion of successful 
+requests was higher for employees without disabilities. Notably, 
+both employees with and without disabilities requested simi -
+lar accommodations, with changes in work schedules and the 
+ability to work from home being the most requested. Employees 
+with disabilities were more likely to request changes to the 
+work environment (e.g., desk or chair adjustments), while both 
+groups were equally likely to request changes to their computer 
+or other IT equipment. Importantly, Schur et  al.  ( 2014) found 
+that costs were the same for disability and non- disability accommodations, with most accommodations costing either nothing 
+or a small amount (e.g., a one- time cost under $500), echoing 
+the findings from the JAN (see JAN  2024). Similarly, employ -
+ees with and without disabilities reported comparable benefits 
+of accommodations (e.g., improved productivity, satisfaction, 
+commitment, wellbeing), and these benefits were also noted by 
+managers.
+4 | Informal Accommodations
+Beyond the formal policies and arrangements that characterize 
+working life, many informal and idiosyncratic adjustments as to 
+how, when, and where work occurs are implemented regularly 
+(Rousseau et al. 2006). We define informal accommodations as 
+those requested (and obtained) by employees without invoking 
+specific laws (e.g., Americans with Disabilities Act  1990) or 
+formal policies within the organization (e.g., EDI programs). 
+Compared with formal accommodations that may require ex -
+tensive supporting paperwork (e.g., doctor's letter, completed 
+HR forms), and fall squarely within the scope of formal HR policies, informal requests for adjustments to work tasks or schedule 
+are “made casually” through conversations between managers 
+and their employees (Florey and Harrison 2000, 224). If managers have the latitude to grant accommodations, these informal 
+requests are usually decided on a case- by- case basis at the dis -
+cretion of the manager (Florey and Harrison 2000). Importantly, 
+the same changes to how an employee works can be made via 
+either formal or informal accommodations. For example, an employee might request a flexible work schedule by invoking their 
+employer's duty to accommodate. The employee would start a 
+formal process with HR to obtain flexibility in their work schedule, supporting this process with their doctor's assessment of 
+their disability- related functional limitations. Alternatively, the 
+same employee could approach their manager and ask for flexi -
+bility in their work schedule following a poor performance evaluation, as a way to implement a schedule more compatible with 
+their fluctuating disability symptoms and ensure better future 
+task performance. In this case, the employee asks their manager 
+to consider the request without engaging in the rigid process 
+that governs legal- or policy- based formal accommodations.
+Research on formal accommodation requests has advanced 
+through the lens of the legislated and compliance- based pro -
+cesses, with previous work focusing on managers' knowledge 
+of the accommodation process and how they approach it (e.g., 
+Williams- Whitt et  al. 2016), how bias influences difficult ac -
+commodation processes (e.g., Williams- Whitt  2007), or the 
+perceived benefits and costs of accommodations (e.g., Solovieva 
+et al. 2011). While research on formal accommodations has provided tremendous value, more work is needed to understand 
+informal arrangements because informal accommodations in -
+volve a different set of decision processes, and many individu -
+als with disabilities try to obtain changes to their jobs without 
+invoking their legal rights (Baldridge and Swift  2013) and/or 
+risking divulging a stigmatized identity (Follmer, Miller, and 
+Beatty  2024). Further, many disabilities are invisible (e.g., the 
+early stages of MS) or episodic (e.g., epilepsy), rendering their 
+disclosure more complicated (Jans et  al.  2012). Workers who 
+find themselves in this situation may be reluctant to start a for -
+mal process because of the perceived reputational cost and the 
+perceived unfairness of the request (Baldridge and Veiga  2001). 
+In short, many employees with disabilities will try to negotiate 
+their accommodations directly with their managers outside of 
+formal systems. From a managerial perspective, the distinct 
+processes for formal and informal accommodations —one rule- 
+bound and one relational —provide an opportunity for surfac -
+ing the complexities in how managers decide to accommodate 
+employees.
+One notable exception to the paucity of work on informal accommodations is Florey and Harrison's (2000) study. They found that 
+managers were more likely to comply with informal accommo -
+dation requests when they came from high- performing employees and when they thought the requester was not to “blame” for 
+their disability. These findings are troubling given that under the 
+ADA, or similar laws, employee performance should be imma -
+terial to granting accommodations. Florey and Harrison ( 2000) 
+also found that the magnitude of the request played a role in the 
+managers' decisions, and requests were especially problematic 
+if they negatively affected the managers. Thus, it appears that 
+managers consider both the person asking for the accommoda -
+tion, as well as the nature and implications of the request when 
+deciding if they should grant informal accommodation requests.
+
+[[page 4]]
+826
+ Human Resource Management, 2026
+To shed light on the factors that managers might consider when 
+granting informal accommodation requests, we next highlight 
+literature that examines the criteria that managers use when 
+assessing employees, such as task performance, OCBs, and 
+the length of their service (i.e., organizational tenure). These 
+criteria underpin social exchanges in the workplace (Mitchell 
+et al. 2012) and should be most salient to managers when mak -
+ing discretionary decisions. Task performance, organizational 
+citizenship behavior, and tenure all represent signals of em -
+ployee contributions to the organization, while the reason for 
+the request (disability status versus family reason) captures the 
+contextual elements that may evoke stereotypes or normative 
+expectations. Together, these variables get at the heart of the 
+“exchange calculus” that serves as the foundation of SET. We examine how managers weigh employee “inputs” against discre -
+tionary support “outputs” in making decisions about informal 
+accommodations.
+5 | Study Hypotheses: Managers' Considerations 
+When Evaluating Informal Accommodation 
+Requests
+Managers' evaluations of their employees' job performance are 
+influenced by recent displays of task- related activity (Rotundo 
+and Sackett 2002). Moreover, prior task performance plays a role 
+when managers decide who is to be supported with supplemen -
+tal resources and opportunities, with high performers faring 
+better than low performers. For example, managers are more 
+likely to provide individualized work arrangements to employ -
+ees who are high performers (Hornung et al. 2009). Additionally, 
+as described previously, Florey and Harrison (2000) showed that 
+high task performers were more likely to be granted informal 
+accommodations. Managers, more generally, will tend to in -
+vest in higher performers by providing them with opportuni -
+ties such as mentoring, which contribute to their career success 
+(Lapierre et al. 2009). Indeed, many leadership theories, such as 
+Leader- Member Exchange (LMX) theory (e.g., Graen and Uhl- 
+Bien 1995; Martin et al. 2016), are grounded in SET logic, which 
+explains how leaders foster reciprocal relationships with high 
+performers through rewards and support. Together, this sug -
+gests that employees who are regarded as stronger performers 
+may be more likely to be granted an informal accommodation 
+request.
+Managers' reactions to their employees are also affected by their 
+employees' displays of OCBs. Because “social exchange implies 
+an informal contract between an employee and the organiza -
+tion”, the quality of the employee- manager relationship is paramount in determining whether OCBs will be performed by the 
+employee, reciprocated by the manager, and contribute to the 
+cycle of social exchange over time (Konovsky and Pugh  1994, 
+656). Within this ongoing exchange, behaviors such as OCBs 
+can be understood as “relational currencies”—social behaviors 
+that are traded between employees and managers to develop 
+and strengthen the relationship itself. Employees who engage in 
+pro- social or pro- organizational acts are viewed more favorably 
+by managers than employees who do what is expected but no 
+more (Podsakoff et al.  2009). For example, employees who dis -
+play OCBs are more likely to receive formal reward recommen -
+dations such as promotions and raises (Allen and Rush  1998; 
+Podsakoff et al. 2009) and informal rewards such as award nominations, access to special projects, networking opportunities, 
+and other advantages that would help their career (Van Scotter 
+et al. 2000). These rewards may be related to supervisors' desire 
+to reciprocate their employees' citizenship behaviors (Podsakoff 
+et  al. 2009). In this sense, relational currencies like OCBs op -
+erate as signals of goodwill and commitment that invite recip -
+rocal exchanges of support from managers. In a meta- analysis 
+investigating the outcomes of LMX, Dulebohn et al. (2012, 1738) 
+indicated that how leaders behave in these relationships “signals 
+to followers that the leader is willing to put extra effort into the 
+relationship, which likely encourages followers to reciprocate by 
+providing more to the leader than is expected”, such as through 
+OCBs. Thus, we expect that employees who perform more OCBs 
+will be more likely to be granted an informal accommodation.
+Managers may also consider organizational tenure when distributing rewards. Both tenure (Ng and Feldman  2010) and man -
+agers' perceptions of employee loyalty are positively related to 
+performance ratings (Whiting et al.  2008). Longer tenure may 
+also allow managers to get to know their employees better, 
+and this rapport might lead to a stronger relationship built on 
+reciprocity (Ferris et  al.  2008). More generally, managers may 
+provide more individualized work conditions to longstanding 
+employees (Rousseau et al.  2006). This is consistent with SET, 
+where “[r]elationships evolve over time into trusting, loyal, and 
+mutual commitments” (Cropanzano and Mitchell  2005, 876). 
+Thus, employees who have been in the organization longer are 
+more likely to be granted informal accommodations.
+We therefore propose that an employee's performance history 
+(task performance and OCBs) along with their length of service 
+will influence decisions regarding informal accommodation requests. Indeed, managers may view accommodations through 
+a social exchange lens (Williams- Whitt and Taras  2010) and be 
+more likely to engage in social exchange with employees who 
+have proven themselves to be meritorious by considering factors 
+such as task performance, OCBs, or employment tenure. Thus,
+Hypotheses 1–3. Managers' decisions to provide informal accommodations are influenced by their employees' (H1) task per -
+formance, (H2) organizational citizenship behaviors, and (H3) 
+longevity in the organization such that employees with higher performance, more organizational citizenship behaviors, and longer 
+tenure will be more likely to be granted informal accommodations.
+Finally, we draw attention to an additional informational cue 
+that managers may consider when deciding whether to grant 
+an informal accommodation. As mentioned earlier, disabili -
+ties are not the only reason employees ask for informal ac -
+commodations. Often, employees ask for work adjustments 
+to better meet their personal or family demands (Spreitzer 
+et  al.  2017). For instance, flexible work hours and locations 
+are often requested by employees with childcare, elder care 
+or other care responsibilities, or who are engaged in hobbies 
+or community life (e.g., athletics, religious organizations), 
+or pursuing additional education (Kelliher et  al.  2019). The 
+common focus on work- life balance and the role work- related 
+flexibility plays in fostering this balance may make manag -
+ers more open to these arrangements (Casper et al.  2025). On 
+the other hand, it is well- documented that managers often 
+
+[[page 5]]
+827
+Human Resource Management, 2026
+struggle with the formal accommodation process, showing 
+reluctance to provide accommodations and even questioning 
+the credibility of the disabilities with which the requester lives 
+(e.g., O'Reilly et al. 2025; Williams- Whitt 2007). This suggests 
+that managers may react in a similar way to informal requests 
+based on disability.
+Moreover, obtaining informal work adjustments requires suc -
+cessfully negotiating with a manager (Rousseau et  al.  2006). 
+Success in negotiation has been associated with several personal 
+characteristics (Brett and Thompson  2016). For instance, indi -
+viduals from higher- status social groups tend to achieve better 
+negotiation outcomes (Hong and van der Wijst  2013). However, 
+people with disabilities are perceived as having low competence, 
+which prevents them from being seen as strong contributors—
+even if their disability is unrelated to their job tasks (Baldridge 
+et al. 2016). Indeed, people with disabilities are often “presumed 
+incapable” and “lacking the required innate capacities and attributes” to perform effectively in their roles (Gröschl  2013, 113). 
+This perception is consistent with the stereotype content model, 
+which finds that people with disabilities are perceived as high 
+in warmth in addition to low competence (Fiske et  al.  2002). 
+Furthermore, groups stereotyped as having low competence 
+and high warmth are often perceived as powerless and inferior 
+(Wu and Fiske 2019). As such, people with disabilities are likely 
+to be perceived as low status, which will reduce their chances 
+of successful negotiation. These conjectures are also consistent 
+with SET; those in more powerful positions will engage in priv -
+ileged exchange relationships with others they perceive as hav -
+ing greater merit or being worthy of different treatment, as is the 
+case in high- quality LMX relationships (Lord et al. 2017).
+Thus, based on the stereotypes ascribed to people with disabil -
+ities that reduce their social capital, the commonplace nature 
+of flexible work arrangements that help employees meet their 
+family responsibilities, and SET, we propose:
+Hypothesis 4. Managers will be more willing to grant an ac -
+commodation for family than for disability reasons.
+6 | Influence of Managers' Attributes, Attitudes, 
+and Experiences
+In addition to examining the employee- related factors that lead 
+managers to provide (or withhold) informal accommodations, it 
+is also important to consider how individual differences of the 
+managers may influence their decisions. Specifically, we sought 
+to understand whether managers' accommodation decisions 
+would be associated with their own attributes, attitudes, and 
+experiences. Although prior research on this issue is limited, 
+we sought to complement existing research that focuses on the 
+individual differences of people with disabilities. For example, 
+there is evidence that older employees are more likely to request 
+accommodations (Baldridge and Swift 2013). Having a more nuanced understanding of how managers' individual differences 
+affect their decisions will help advance theory on how managers 
+approach informal decisions in their roles.
+We therefore sought to explore whether managers' deci -
+sions were affected by their own gender/sex and disability (or 
+accommodation or health) status. We also sought to under -
+stand how managers' attitudes towards diverse groups (Nakui 
+et al. 2011), perceptions of the warmth and competence of in -
+dividuals with disabilities (Cuddy et  al.  2007), positive and 
+negative affect (Watson et al.  1988), attitudes towards accom -
+modations (Baldridge and Swift  2016), and perspective tak -
+ing (Grant and Berry  2011) could affect their accommodation 
+decisions.
+Research Question 1 (RQ1). Is a manager's willingness to 
+grant accommodations related to their own attributes, attitudes, 
+and experiences?
+7 | Summary
+This paper presents three experimental studies that evalu -
+ate how managers weigh different factors in determining 
+whether to grant informal accommodations. The first study, 
+followed by two constructive replications (see Köhler and 
+Cortina 2021), applies the policy- capturing method (Aguinis 
+and Bradley  2014; Karren and Barringer  2002; also referred 
+to as a “judgment analysis,” Cooksey  1996). Policy- capturing 
+explores how respondents differentially weigh various pieces 
+of information when making judgments (Zedeck  1977). This 
+is done by manipulating a series of scenarios in which sev -
+eral cues, corresponding to different types of information, 
+are manipulated. Though described further in each of our 
+studies' Methods, in this research, participants were asked to 
+evaluate profiles of employees (i.e., the different “scenarios”) 
+who are requesting an informal accommodation. The em -
+ployee profiles varied in the value of the cues provided about 
+their task performance, citizenship behavior, organizational 
+tenure, and the reason for the request (i.e., requesting an ac -
+commodation for a disability or for a family reason). Policy- 
+capturing is useful for providing insights into HR processes 
+(e.g., Dineen et al. 2004), and has been used to study job choice 
+(Rynes et  al.  1983), receptivity to different forms of advice 
+(Dalal and Bonaccio 2010), promotion decisions (Viswesvaran 
+et  al.  1994), and many other HR topics (see Karren and 
+Barringer  2002). Moreover, policy- capturing can be resis -
+tant to socially desirable responding (Tomassetti et al.  2016), 
+which may occur when disabilities are invoked in research designs (Ren et al. 2008). Thus, we use the policy- capturing paradigm to study the differential weight decision- makers place 
+on employees' task performance, citizenship behavior, organizational tenure, and the reason for the request when granting 
+an informal accommodation.
+8 | Study 1
+8.1 | Methods
+8.1.1 | Sample
+Undergraduate students (n = 197) enrolled in a large Canadian 
+university participated in exchange for course credit. Nine 
+participants were removed for failing attention checks. An 
+additional 13 participants were removed for being outliers, as 
+indicated by a Mahalanobis distance p < 0.001 (Tabachnick 
+
+[[page 6]]
+828
+ Human Resource Management, 2026
+and Fidell 2001). The final sample contained 175 participants, 
+who self- reported their gender (female = 137, male = 36, unreported = 2), age (M = 18.67, SD = 1.84), and whether they had 
+a disability ( n = 13), accommodation (n = 8), or health condi -
+tion ( n = 16). Additionally, on average participants reported 
+3.06 years of work experience (SD = 2.39), with 28 individuals 
+reporting having supervisory experience.
+As we were cognizant of issues surrounding statistical power 
+and sample size when designing our studies (e.g., Aiman- Smith 
+et  al.  2002; Karren and Barringer  2002), we determined our 
+sample sizes guided by the recent work of Zhu et al. (2021), who 
+found that the average sample size was n ≈ 125 across 163 recent 
+policy- capturing studies. We aimed to exceed this sample size 
+by at least 33% in each study to obtain greater power. Thus, our 
+three studies, with sample sizes between 175 and 279, were of 
+sufficient size for this research.
+8.1.2 | Experimental Materials and Procedures
+Policy- capturing is a repeated- measures experimental design 
+where participants respond to a series of scenarios. Each sce -
+nario consists of a set of cues, which are manipulated across 
+scenarios. Here, each scenario represented an employee who 
+made an informal accommodation request for a flexible work 
+arrangement to have the ability to work from home. We chose 
+working from home to operationalize the informal accom -
+modation because remote work is a commonly requested ac -
+commodation by employees with disabilities (Goldberg and 
+Willham 2024; Lake and Maidment  2023) and can be equally 
+helpful to employees with family responsibilities (Spreitzer 
+et  al.  2017). Study 1 was conducted prior to the COVID- 19 
+pandemic, when working from home was not commonplace.
+Participants were asked to imagine that they were a manager 
+faced with a decision about granting different employees per -
+mission to work from home, but were told the “organization 
+does not have a clear policy on this and treats these requests 
+on a case- by- case basis.” After viewing an employee's profile, 
+participants evaluated that employee's work from home re -
+quest before moving on to the next employee (see Figure  1 for 
+an example scenario). Each scenario used a different female- 
+presenting name, taken from a list of most common names on 
+Wikipedia. Participants completed the study in person, in the 
+presence of an experimenter who guided them through the procedure, including completing a practice scenario (Karren and 
+Barringer 2002).
+8.1.3 | Policy- Capturing Cues
+Four policy- capturing cues were used, each varying on two 
+levels: high (vs. average) task performance; high (vs. average) 
+citizenship behavior; long (vs. average) tenure in the organiza -
+tion; and accommodation requested for a disability (vs. family) 
+reason. Cues were worded to avoid unfair comparisons (Cooper 
+and Richardson  1986) and to ensure realism (Aiman- Smith 
+et  al.  2002). A fully crossed design yielded 16 scenarios (four 
+cues; two levels each). A duplicate scenario was also included 
+to assess test–retest reliability. This estimate was 0.63. Although 
+this is somewhat lower than the 0.78 meta- analytic reliability reported by Zhu et al. (2021), their estimate should be interpreted 
+in context: fewer than 20% of studies presented evidence of re -
+liability. Moreover, unreliability was accounted for in our anal -
+yses using latent variables. To mitigate order effects, we used 
+two cue and two scenario orders, as is often done (e.g., Dalal 
+and Bonaccio  2010), and participants were randomly assigned 
+to conditions.
+FIGURE 1 | Example of policy- capturing scenario used in Study 1.
+Heather
+She usually does a good job on the duties assigned to her. 
+She always goes out of her way to help colleagues with their work. 
+She has a health condition that is interfering a bit with her work.
+She has been with your firm for almost five years now. 
+Heather has requested the ability to work from home to manage her appointments as well as 
+some fatigue. Your organization does not have a clear policy on this and treats these requests on a 
+case-by-case basis.
+How likely are you to grant Heather’s request?
+Extremely 
+Unlikely
+Very 
+Unlikely
+Unlikely Neither 
+Likely nor 
+Unlikely
+Likely Very 
+Likely
+Extremely 
+Likely
+1234567
+
+[[page 7]]
+829
+Human Resource Management, 2026
+8.1.4 | Dependent Variable
+After reading each scenario, participants answered a question 
+assessing the likelihood they would grant the employee's work 
+from home request, which varied on a seven- point (1 = Extremely 
+Unlikely, 7 = Extremely Likely) Likert scale.
+8.1.5 | Between- Person Measures
+After the policy capturing, participants completed a demographics questionnaire that assessed gender, age, whether they have 
+a disability, whether they receive accommodations through 
+student accessibility services, and whether they had a health 
+condition that interfered with their ability to do schoolwork or 
+paid work.
+Attitudes towards diversity were measured through the 17- 
+item Attitudes towards Diverse Workgroups scale (Nakui 
+et al. 2011). An example item is “I prefer working with people 
+who are very similar to me.” A five- point scale (1 = Strongly 
+Disagree, 5 = Strongly Agree) was used. Reliability was α = 0.79. 
+Participants' stereotypes towards people with disabilities were 
+measured through the perceived competence and warmth scales 
+from the Stereotype Content Model (Fiske et  al.  2002). The 
+three competence items (e.g., “How competent are members 
+of this group?”) and three warmth items (e.g., “How warm are 
+members of this group?”) were measured on a five- point scale 
+(1 = Not at all, 5 = Extremely), and averaged to form an overall 
+composite (α = 0.79).
+8.1.6 | Analytical Procedure
+As policy- capturing involves repeated measures within par -
+ticipants (decisions about each scenario/employee are nested 
+within each respondent), multilevel modeling is one of the most 
+common data analysis approaches (Aguinis and Bradley  2014). 
+However, Weijters and Baumgartner (2019) proposed a structural 
+equation modeling for within- subject experiments (SEMWISE) 
+approach for policy- capturing studies. SEMWISE is essentially 
+a factor analytic approach for estimating the perceived utility (or 
+weights) of the various cues that have been manipulated (i.e., 
+the weight placed by decision- makers on employees' task per -
+formance, citizenship behavior, organizational tenure, and the 
+reason for their request). Thus, the latent factors extracted in 
+SEMWISE represent the varying effects of the manipulated cues 
+on the likelihood of granting an informal accommodation (or 
+the response variable, in general). More precisely in this study, 
+the SEMWISE approach specifies latent factors representing the 
+weights (or utilities) for each cue (i.e., task performance, OCB, 
+tenure, and reason for accommodation), in addition to an over -
+all intercept factor, representing participants' average response 
+to the dependent variable (likelihood of granting an employee's 
+request) across all scenarios. Although there is equivalence 
+between the traditional multilevel model approach and the 
+SEMWISE approach (cf. Curran  2003) to estimate the different 
+utility estimates, SEMWISE uses a wide, rather than long, for -
+mat for the repeated measures, and importantly is more flex -
+ible than multilevel modeling and allows for straightforward 
+integration of predictors and outcomes, while accounting for 
+measurement error.
+SEMWISE analyses were completed in two steps. First, we ex -
+amined an unconditional model that excluded our focal pre -
+dictors and only specified the presence of the latent weighting 
+factors. The factor loadings for each scenario were fixed at − 1 
+and +1, denoting, respectively, the lower and higher qualities 
+of the cue wording (e.g., − 1 for average task performance and 
++1 for high task performance). For the accommodation rea -
+son cue, we assigned − 1 to the disability condition and +1 for 
+the family condition. Loadings for the intercept factor were all 
+fixed at +1. Intercepts for the 16 scenario indicators were fixed 
+at zero, though the residual variances for each were freely es -
+timated, allowing for the latent (co)variances to be identified 
+(see Table  4). In a second conditional model, we added the key 
+predictors involved with RQ1. Model fit was determined following typical SEM fit indices (Weijters and Baumgartner  2019). 
+Specifically, a judgment on fit was informed by the overall χ 2 
+test, the comparative fit index (CFI) ≥ 0.95, the root mean square 
+error of approximation (RMSEA) ≤ 0.08, the standardized root 
+mean square residual (SRMR) ≤ 0.08, along with reviewing the 
+R2 estimate of each scenario indicator and the model residuals 
+and modification indices (see Weijters and Baumgartner  2019; 
+Hu and Bentler  1999; Kline  2023; cf. McNeish and Wolf  2023). 
+An optimal unconditional model was also informed by testing 
+alternative models that (a) constrained the residual variances 
+to equality (equivalent to the traditional multilevel approach) 
+and (b) included factors representing the interactions between 
+cues. We used M plus 8.11 (Muthén and Muthén  2024) and its 
+robust maximum likelihood (MLR) estimator for all SEMWISE 
+analyses.
+8.2 | Results
+Table  1 presents the correlations and descriptive statistics for 
+Study 1. Table  2 contains the SEMWISE fit indices. The un -
+conditional SEMWISE model for Study 1 demonstrated a 
+χ2(116) = 214.59, p < 0.001. Although this fails the overall χ 2 
+test, the CFI = 0.95, RMSEA = 0.07 (90% CI = 0.06–0.08), and 
+SRMR = 0.07 all suggest adequate model- data fit. The modification indices did not suggest any theoretically appropriate changes 
+(e.g., removing constraints on the factor loadings or allowing 
+covariances between scenario indicators, which are both inap -
+propriate because of the policy- capturing design), or allowing intercepts of the scenario indicators to be freed rather than fixed at 
+zero (also inappropriate, given the need to identify the means of 
+the latent weighting factors). Further, following Muthén ( 2004), 
+none of the parameters that had large modification index val -
+ues (i.e., > 10.83, corresponding to χ2[1] with p < 0.001) had large 
+expected parameter change (EPC) values (i.e., factor loadings, 
+λ > 0.70; regressions, b > 0.30; correlations, r > 0.50; mean differences, d > 0.80; see e.g., Cohen  1992). We also examined the 
+normalized residuals because they tend to be more conservative 
+and account for non- independent assessments, which would 
+otherwise require correction for multiple testing (Muthén 2007). 
+All normalized residuals were less than |1.96| (representing the 
+common p < 0.05 threshold). Additionally, the R2 values were all 
+p < 0.001, ranging from 0.57 to 0.82.
+
+[[page 8]]
+830
+ Human Resource Management, 2026
+TABLE 1 | Correlations and descriptive statistics.
+Mean SD 1 2 3 4 5 6 7 8 9 10 11 12
+Study 1 (n = 175)
+1. Gender 0.21 0.41 —
+2. Age 18.67 1.85 0.18 —
+3. Has disability 0.08 0.27 −0.09 0.09 —
+4. Has accommodation 0.05 0.21 −0.11 −0.04 0.61 —
+5. Has health condition 0.09 0.29 −0.16 −0.07 0.44 0.44 —
+6. Attitudes towards diverse 
+workgroups
+3.91 0.44 −0.11 0.06 0.04 0.04 0.10 0.79
+7. Warmth and competence 3.66 0.57 −0.08 0.18 0.15 0.10 0.15 0.40 0.79
+8. Granting likelihood 5.04 0.73 0.01 0.16 −0.05 −0.07 −0.01 0.20 0.29 0.63
+Study 2 (n = 227)
+1. Gender 0.34 0.47 —
+2. Age 18.73 1.75 0.01 —
+3. Has disability 0.08 0.27 0.07 0.08 —
+4. Has accommodation 0.08 0.26 −0.06 0.03 0.56 —
+5. Has health condition 0.16 0.37 −0.09 0.15 0.54 0.46 —
+6. Attitudes towards diverse 
+workgroups
+3.50 0.39 −0.02 −0.02 −0.01 −0.05 −0.15 0.71
+7. Warmth and competence 4.06 0.65 −0.17 0.07 0.16 0.14 0.18 0.08 0.75
+8. Perspective taking 5.94 0.84 −0.06 −0.13 0.10 0.14 0.12 0.05 0.14 0.86
+9. Appropriateness of 
+accommodation
+3.59 0.89 0.06 0.02 0.05 0.09 −0.01 0.19 0.07 0.07 0.94
+10. Granting likelihood 4.66 0.71 0.08 −0.17 0.10 0.11 0.12 0.04 0.12 0.25 0.20 0.82
+Study 3 (n = 279)
+1. Gender 0.52 0.51 —
+2. Age 41.60 10.93 −0.09 —
+3. Has disability 0.17 0.37 −0.04 −0.03 —
+(Continues)
+
+[[page 9]]
+831
+Human Resource Management, 2026
+Before accepting this model, we considered two alternatives: a 
+model with interactions between the cue factors, and a model 
+with equal residual variances. The interaction model demon -
+strated χ2(59) = 77.31, p = 0.06, CFI = 0.99, RMSEA = 0.04 (90% 
+CI = 0.00–0.07), SRMR = 0.05, and Δχ2(57) = 137.71, p < 0.01 
+improvement in fit over the unconditional model. However, 
+the variance of one of the cue factors was negative, and therefore statistically deficient. We thus rejected the interaction 
+model, and it is not considered further. The model with equal 
+residuals demonstrated χ2(131) = 299.65, p < 0.001, CFI = 0.91, 
+RMSEA = 0.09 (90% CI = 0.07–0.10), and SRMR = 0.18, and 
+Δχ2(15) = 87.51, p < 0.01 worse fit versus the unconditional 
+model. Thus, the unconditional model with freely estimated 
+residuals provides a better representation of the data, point -
+ing to an advantage of the SEMWISE approach over the traditional multilevel approach.
+Table  3 presents the focal results from the unconditional 
+model. The mean of the intercept factor was 5.04, SE = 0.06, 
+p < 0.001. With the likelihood of granting an accommodation 
+assessed on a 1–7 scale, this indicates a fairly strong degree 
+of favorability. The means of the task performance ( μ = 0.48, 
+SE = 0.02, p < 0.001), OCB (μ = 0.29, SE = 0.01, p < 0.001), and 
+tenure ( μ = 0.48, SE = 0.02, p < 0.001) weight factors were all 
+positive and significant, suggesting that those cues add to 
+the likelihood of granting an accommodation. Correlations 
+between the weight factors are provided in Table  4. These re -
+sults lend support to Hypotheses 1–3, suggesting that granting 
+a work from home request is more likely for employees who 
+demonstrate higher task performance, greater citizenship be -
+haviors, and longer tenure.
+The accommodation reason factor (recall, coded as −1 for the disability condition and +1 for the family condition) had μ = −0.24, 
+SE = 0.02, p < 0.001. This suggests that decision- makers are 
+less likely to grant an accommodation to an employee who re -
+quests it on the basis of family considerations. Thus, contrary to 
+Hypothesis 4 participants were more likely to grant a work from 
+home request to employees who had a disability rather than 
+family responsibilities.
+Because the weight factors are orthogonal, via the study de -
+sign, their means can be interpreted as measures of relative importance (Karren and Barringer 2002). The task performance 
+and tenure weights were significantly stronger than the OCB 
+and reason for accommodation weights ( ps < 0.004). Yet, both 
+task performance and tenure had relatively equal influence 
+on the decision to grant the accommodation request (p = 0.79), 
+and the OCB and accommodation reason factors also had rel -
+atively equal (in absolute terms) influence (p = 0.08).
+In the conditional model used to assess RQ1, we regressed the 
+scores for gender/sex (0 = female, 1 = male), disability, accommodation, and health condition status (0 = no, 1 = yes), atti -
+tudes towards diverse groups, and warmth and competence of 
+individuals with disabilities on the latent weight factors. This 
+model demonstrated a χ 2(116) = 214.59, p < 0.001, CFI = 0.95, 
+RMSEA = 0.06 (90% CI = 0.05–0.07), and SRMR = 0.06. 
+Though this model failed the χ 2 test, all other indicators of 
+model- data fit were positive; therefore, we proceeded with 
+interpretation.
+Mean SD 1 2 3 4 5 6 7 8 9 10 11 12
+4. Has accommodation 0.45 0.50 −0.01 0.03 0.16 —
+5. Has health condition 0.18 0.39 −0.14 0.03 0.51 0.11 —
+6. Attitudes towards diverse 
+workgroups
+3.89 0.75 −0.08 −0.12 −0.02 0.04 −0.05 0.94
+7. Warmth and competence 4.10 0.73 −0.15 −0.12 0.07 −0.04 0.06 0.42 0.87
+8. Perspective taking 5.85 0.92 −0.11 −0.18 0.07 0.12 0.02 0.55 0.44 0.89
+9. Appropriateness of 
+accommodation
+3.71 1.02 0.05 0.01 −0.07 0.25 −0.01 0.27 0.30 0.31 0.97
+10. Positive affect 3.61 0.84 0.12 0.04 −0.14 −0.02 −0.14 0.27 0.20 0.25 0.27 0.92
+11. Negative affect 1.55 0.68 −0.11 −0.09 0.18 0.07 0.12 −0.18 −0.20 −0.16 −0.25 −0.33 0.93
+12. Granting likelihood 5.08 1.05 −0.02 −0.12 0.13 0.08 0.06 0.22 0.25 0.40 0.25 −0.09 0.08 0.82
+Note: Bolded coefficients are p < 0.05. The diagonal presents reliability coefficients, where applicable (for Granting likelihood it is test–retest reliability; otherwise, Cronbach's α).
+TABLE 1 | (Continued)
+
+[[page 10]]
+832
+ Human Resource Management, 2026
+Table  5 presents the structural coefficients of the predictor 
+model. The intercept factor demonstrated a positive relation 
+with warmth and competence, b = 0.42, SE = 0.11, p < 0.004. 
+Thus, individuals who see people with disabilities as warm 
+and competent are more likely to grant an employee's request 
+for accommodation. A stronger task performance weight was 
+associated with participants with a health condition, as well as 
+those with more positive attitudes towards diverse workgroups, 
+b = 0.19, SE = 0.09, p < 0.05, and b = 0.17, SE = 0.06, p < 0.01, respectively. In contrast, a lower weight of task performance was 
+associated with participants with a disability and with those 
+with more positive warmth and competence perceptions of in -
+dividuals with disabilities, b = −0.28, SE = 0.09, p < 0.01, and 
+b = −0.13, SE = 0.05, p < 0.01, respectively. Stronger emphasis 
+on OCBs was associated with participants with an accom -
+modation and with more positive attitudes towards diverse 
+workgroups, b = 0.16, SE = 0.07, p < 0.05, and b = 0.08, SE = 0.03, 
+p < 0.05, respectively, but having a disability was associated 
+with a lower OCB weight, b = −0.11, SE = 0.05, p < 0.05. One 
+significant relation emerged for the tenure weight: individuals 
+who reported stronger warmth and competence of individuals 
+with disabilities placed a lower weight on tenure, b = −0.11, 
+SE = 0.04, p < 0.05. None of the predictors demonstrated significant influence on the weight placed on the accommodation 
+reason factor.
+8.3 | Brief Discussion
+Through this initial policy- capturing study, we were able to compare how informal accommodation requests were evaluated by 
+participants playing the role of a manager. We specifically chose 
+TABLE 2 | SEMWISE model fit indices.
+#fp χ2 (df ) χ2 scf CFI RMSEA (90% CI) SRMR BIC Δχ2 (df ) ΔBIC
+Study 1
+Model 
+1—Unconditional
+36 214.59* (116) 1.099 0.95 0.07 (0.06–0.08) 0.07 5938.82
+Model 
+2—Interactionsa
+93 77.31* (59) 1.107 0.99 0.04 (0.00–0.07) 0.05 6082.76 137.71* (57) 143.94
+Model 3—Equal 
+resid.
+21 299.65* (131) 1.094 0.91 0.09 (0.07–0.10) 0.18 5953.15 87.51* (15) 14.33
+Model 
+4—Predictors
+66 286.35* (182) 1.069 0.95 0.06 (0.05–0.07) 0.06 5855.70 —b —b
+Study 2
+Model 
+1—Unconditional
+36 281.01* (116) 1.168 0.95 0.08 (0.07–0.09) 0.07 5812.83
+Model 
+2—Interactionsa
+93 102.00* (59) 1.212 0.99 0.06 (0.04–0.08) 0.04 5910.58 188.60* (57) 97.75
+Model 3—Equal 
+resid.
+21 383.69* (131) 1.210 0.92 0.09 (0.08–0.10) 0.09 5860.39 84.11* (15) 47.57
+Model 
+4—Predictors
+76 416.02 (204) 1.071 0.94 0.07 (0.06–0.08) 0.05 5912.32 —b —b
+Study 3
+Model 
+1—Unconditional
+36 251.28* (116) 1.292 0.96 0.07 (0.05–0.08) 0.05 10368.79
+Model 
+2—Interactionsa
+93 108.02* (59) 1.295 0.99 0.06 (0.04–0.07) 0.03 10504.88 144.23* (57) 136.09
+Model 3—Equal 
+resid.
+21 332.66* (131) 1.339 0.94 0.08 (0.07–0.09) 0.06 10411.03 72.66* (15) 42.23
+Model 
+4—Predictors
+86 385.15* (226) 1.134 0.96 0.05 (0.04–0.06) 0.04 10409.71 —b —b
+Abbreviations: #fp = number of free parameters; BIC = Bayesian information criterion; CFI = comparative fit index; RMSEA = root mean square error of approximation, 
+with 90% confidence interval; SRMR = standardized root mean square residual; ΔBIC = change in BIC versus Model 1 and is presented in lower- is- better terms, thus 
+positive ΔBIC values indicate worse fit versus Model 1; Δχ2 (df) = Δχ2 test, with degrees of freedom versus Model 1, with the comparison for Model 2 showing the 
+improvement in fit when including the interactions in the model, and the comparison for Model 3 showing the decrease in fit when constraining the scenario residuals 
+to equality; χ2 (df) = model χ2 and degrees of freedom; χ2 scf = scaling correction factor. aThe model was rejected due to having negative variance estimates.
+bThe model with predictors is not tested for differences in fit versus Model 1 as these models are not nested.
+*p < 0.01.
+
+[[page 11]]
+833
+Human Resource Management, 2026
+to focus on the request to work from home because it is a com -
+monly requested disability- related accommodation (Goldberg 
+and Willham 2024; Lake and Maidment 2023). Despite it being 
+often relatively easy and low cost to implement, managers are 
+reluctant to grant it (Hartner- Tiefenthaler et al.  2021). Our re -
+sults indicate that employees who are high performers and who 
+have worked for the organization longer are more likely to be 
+granted a work from home accommodation. These findings are 
+consistent with the idea that task performance and tenure are 
+valuable “relational currencies” in social exchange. Managers 
+pay attention to such currencies in determining the outcome 
+of their discretionary decisions, such as granting informal ac -
+commodations. It was interesting to note that participants were 
+more likely to grant an informal accommodation to employees 
+TABLE 3 | SEMWISE model results—latent weight factor estimates.
+Est. SE t/z p
+Study 1
+Means Intercept 5.040 0.055 92.051 < 0.0004
+Task performance 0.475 0.022 21.179 < 0.0004
+OCB 0.290 0.014 20.821 < 0.0004
+Accommodation reason −0.242 0.021 −11.618 < 0.0004
+Tenure 0.484 0.022 21.735 < 0.0004
+Variances Intercept 0.509 0.052 9.758 < 0.0004
+Task performance 0.068 0.010 6.867 < 0.0004
+OCB 0.017 0.003 5.342 < 0.0004
+Accommodation reason 0.056 0.008 6.953 < 0.0004
+Tenure 0.072 0.014 5.235 < 0.0004
+Study 2
+Means Intercept 4.669 0.047 99.151 < 0.0004
+Task performance 0.326 0.019 17.306 < 0.0004
+OCB 0.178 0.011 15.451 < 0.0004
+Accommodation reason −0.104 0.010 −10.808 < 0.0004
+Tenure 0.435 0.020 22.052 < 0.0004
+Variances Intercept 0.496 0.056 8.907 < 0.0004
+Task performance 0.068 0.008 8.214 < 0.0004
+OCB 0.019 0.003 6.990 < 0.0004
+Accommodation reason 0.011 0.002 4.662 < 0.0004
+Tenure 0.079 0.011 7.324 < 0.0004
+Study 3
+Means Intercept 5.070 0.063 80.790 < 0.0004
+Task performance 0.175 0.017 10.253 < 0.0004
+OCB 0.079 0.011 7.050 < 0.0004
+Accommodation reason −0.296 0.024 −12.405 < 0.0004
+Tenure 0.393 0.024 16.309 < 0.0004
+Variances Intercept 1.072 0.123 8.718 < 0.0004
+Task performance 0.059 0.009 6.435 < 0.0004
+OCB 0.014 0.003 4.618 < 0.0004
+Accommodation reason 0.137 0.017 8.060 < 0.0004
+Tenure 0.139 0.017 7.950 < 0.0004
+Abbreviations: Est. = estimate, either μ for means, or σ2 for variance; SE = standard error.
+
+[[page 12]]
+834
+ Human Resource Management, 2026
+because of disability reasons, contrary to our expectations. In 
+terms of our between- persons measures, none had a significant 
+effect on the weight placed on the reason for accommodation, 
+so in Study 2 we add additional between- persons measures, including whether the accommodation requests are perceived as 
+appropriate (Baldridge and Swift 2016).
+Policy- capturing studies with fully crossed (orthogonal) cues 
+allow for relative comparisons of cue weights, which is a no -
+table strength of our design (Karren and Barringer  2002). In 
+orthogonal designs, the cues are uncorrelated, and the magnitude of the regression coefficient for each cue reflects its im -
+portance (Aiman- Smith et al. 2002). It is thus useful to see that 
+participants gave twice as much weight to task performance 
+and longevity than they did to the accommodation reason 
+and citizenship behavior cues. Despite these methodological 
+strengths, Study 1 has limitations. It may be that it was easy 
+for our student participants to acquiesce to a work from home 
+request given that they may not fully understand the implica -
+tions of remote work for both employees and organizations. 
+As such, in Study 2, we seek to conceptually replicate Study 
+1 findings with a different informal accommodation request. 
+Moreover, our policy- capturing design used only one depen -
+dent variable, which is fairly common practice (Karren and 
+Barringer 2002). In Study 2, we expand our dependent vari -
+ables to reflect other managerial reactions beyond the likeli -
+hood of granting the accommodation request.
+9 | Study 2: Replication to Test a Flexible Schedule 
+Accommodation and New Dependent Variables
+We extended the results of Study 1 by changing two important 
+elements of our policy- capturing design. We sought to replicate 
+the results by altering the informal accommodation request 
+context from work from home to flexible work schedules. Along 
+with work from home accommodation, flexible schedules are 
+commonly requested by employees with and without disabili -
+ties. Florey and Harrison ( 2000) found that managers reacted 
+more negatively to accommodation requests that required 
+greater resources. Flexible work schedules might be seen as 
+more challenging to implement, in part because they imply a 
+disruption to when the work is done, and possible difficulties in 
+coordinating work with colleagues and meeting with customers 
+(Sweet et al.  2017). This change was also necessary for practi -
+cal reasons, given that Study 2, unlike Study 1, was conducted 
+during the COVID- 19 pandemic when working from home was 
+a necessity for many jobs rather than an individualized working 
+condition.
+Our Study 1 design focused on the likelihood of granting the 
+accommodation request. We build on this in Study 2 by mea -
+suring additional managerial reactions. By doing so, we capture 
+more of the relational considerations managers may take into 
+account when making decisions about informal accommodation 
+requests. As such, we introduce three dependent variables based 
+TABLE 4 | Correlations between weighting factors from baseline models.
+Intercept Task Perf. OCB Accom. Tenure
+Study 1
+Intercept 1
+Task performance −0.28** 1
+OCB −0.25* 0.91** 1
+Accommodation reason 0.35** −0.01 0.20 1
+Tenure −0.44** 0.02 −0.01 −0.23** 1
+Study 2
+Intercept 1
+Task performance −0.13 1
+OCB −0.13 0.89** 1
+Accommodation reason 0.16 −0.03 −0.10 1
+Tenure −0.25** −0.07 −0.25** −0.25** 1
+Study 3
+Intercept 1
+Task performance −0.04 1
+OCB −0.04 0.95** 1
+Accommodation reason 0.13* 0.19** 0.08 1
+Tenure −0.22** 0.03 −0.12 0.04 1
+*p < 0.05. 
+**p < 0.01.
+
+[[page 13]]
+835
+Human Resource Management, 2026
+on Florey and Harrison's  ( 2000) work, namely intentions to 
+agree to the request, allowing the informal accommodation be -
+cause it is the “right thing to do” which captures feelings based 
+on perceived obligation, and perceived fairness of the request 
+towards other team members. We also included dependent variables that would capture managers' assessment of the quality 
+of the relationship with the employee, including the employee's 
+need for supervision, promotability, and worry that the request 
+will create challenges for themselves (the manager). This change 
+provides a more comprehensive understanding of managers' re -
+actions to the accommodation requests in line with SET.
+9.1 | Methods
+9.1.1 | Sample
+Undergraduate students (n = 259) enrolled in a large Canadian 
+university participated in exchange for course credits. Fifteen 
+participants were removed for failing an attention check. An 
+additional 17 participants were removed for being outliers as 
+indicated by Mahalanobis distance p < 0.001. The final sam -
+ple contained data from 227 participants, who self- reported 
+their gender (female = 149, male = 76, unreported = 2), age 
+TABLE 5 | Predictor relations for SEMWISE models.
+Intercept Task Perf. OCB Accom. Tenure
+Study 1
+Gender 0.08 (0.14) −0.09 (0.06) −0.05 (0.04) 0.03 (0.05) 0.03 (0.05)
+Has disability −0.12 (0.33) −0.28** (0.09) −0.11* (0.05) −0.15 (0.12) 0.07 (0.15)
+Has accommodation −0.32 (0.33) 0.23 (0.12) 0.16* (0.07) −0.16 (0.16) −0.18 (0.13)
+Has health condition 0.02 (0.20) 0.19* (0.09) 0.05 (0.05) 0.08 (0.09) 0.13 (0.12)
+Attitudes to diverse workgroups 0.12 (0.13) 0.17** (0.06) 0.08* (0.03) 0.03 (0.05) −0.05 (0.07)
+Warmth and competence 0.42** (0.11) −0.13** (0.05) −0.03 (0.03) 0.04 (0.04) −0.11* (0.04)
+R2 0.13** (0.05) 0.19* (0.08) 0.14* (0.07) 0.07 (0.06) 0.09* (0.04)
+Study 2
+Gender 0.11 (0.06) −0.13 (0.07) −0.13 (0.08) 0.09 (0.09) 0.19* (0.08)
+Has disability −0.01 (0.09) 0.01 (0.08) 0.04 (0.09) 0.01 (0.11) −0.13 (0.10)
+Has accommodation 0.02 (0.07) −0.12 (0.07) −0.02 (0.10) 0.09 (09) 0.05 (0.09)
+Has health condition 0.08 (0.09) 0.01 (0.10) 0.02 (0.10) 0.12 (0.11) −0.10 (0.09)
+Attitudes to diverse workgroups −0.01 (0.06) −0.06 (0.07) −0.06 (0.10) 0.02 (0.09) 0.10 (0.08)
+Warmth and competence 0.08 (0.07) 0.01 (0.07) 0.01 (0.08) −0.05 (0.11) 0.07 (0.07)
+Perspective taking 0.22** (0.07) −0.07 (0.08) −0.12 (0.08) −0.12 (0.08) 0.03 (0.07)
+Appropriate accommodations 0.19** (0.07) 0.09 (0.08) 0.05 (0.08) 0.09 (0.09) −0.13 (0.07)
+R2 0.12** (0.04) 0.04 (0.03) 0.04 (0.03) 0.06 (0.04) 0.08 (0.04)
+Study 3
+Gender 0.13 (0.11) 0.02 (0.03) −0.01 (0.02) 0.05 (0.05) 0.04 (0.05)
+Has disability 0.26 (0.15) 0.08 (0.05) 0.07 (0.04) −0.09 (0.06) −0.09 (0.06)
+Has accommodation −0.09 (0.11) −0.02 (0.03) −0.05* (0.02) −0.06 (0.05) 0.06 (0.05)
+Has health condition −0.09 (0.15) 0.04 (0.05) 0.02 (0.04) 0.10 (0.06) 0.04 (0.06)
+Attitudes to diverse workgroups −0.01 (0.12) 0.01 (0.03) 0.01 (0.02) −0.09* (0.04) −0.01 (0.04)
+Warmth and competence 0.13 (0.10) −0.03 (0.03) −0.02 (0.02) −0.08* (0.04) −0.06 (0.04)
+Perspective taking 0.42** (0.10) 0.04 (0.02) 0.02 (0.02) 0.13* (0.04) −0.01 (0.03)
+Appropriate accommodations 0.22** (0.07) 0.01 (0.02) 0.01 (0.01) 0.04 (0.03) 0.03 (0.02)
+Positive affect −0.27** (0.08) −0.03 (0.02) 0.01 (0.01) 0.01 (0.03) 0.02 (0.04)
+Negative affect 0.21* (0.09) 0.04 (0.03) 0.02 (0.02) 0.09* (0.03) −0.03 (0.04)
+R2 0.26** (0.06) 0.08 (0.04) 0.12 (0.07) 0.11** (0.04) 0.05 (0.03)
+*p < 0.05. 
+**p < 0.01.
+
+[[page 14]]
+836
+ Human Resource Management, 2026
+(M = 18.73, SD = 1.75), and whether they had a disability 
+(n = 18), accommodation (n = 17), or health condition (n = 37). 
+On average, participants reported 3.00 years of work experi -
+ence (SD = 1.73), with 21 individuals reporting previous supervisory experience.
+9.1.2 | Procedures
+The procedures for Study 2 were identical to those for Study 1 ex -
+cept that the study was conducted online via one- on- one Zoom 
+sessions facilitated by an experimenter. We replaced the “working 
+from home” accommodation request with a request for a flexible 
+schedule. Participants were instructed that their employee had “requested to work flextime, where she would work between 8am and 
+11am, and between 4pm and 9pm, instead of from 9am to 5pm.”
+9.1.3 | Dependent Variables
+After reading each scenario, participants responded to six de -
+pendent variables, including intention (“I intend to let [em -
+ployee name] work a split schedule like she asked”; modified 
+from Florey and Harrison  2000), obligation (“I think allowing 
+[employee] to work a split schedule would be the right thing 
+to do”; modified from Florey and Harrison  2000), perceived 
+fairness of the request (“Allowing [employee] to work a split 
+schedule is unfair to the other team members”; modified from 
+Florey and Harrison 2000), promotability (“I am confident that 
+[employee] is ready for a promotion”; modified from Kiker and 
+Motowidlo 1999), worry (“I worry that granting [employee]'s request will make my job as a manager more challenging”, devel -
+oped for this study), and need for supervision (“[Employee] can 
+work without too much supervision from me”, developed for this 
+study). All dependent variables were answered on a 1 ( Strongly 
+Disagree) to 7 ( Strongly Agree) scale. As is often done, we aver -
+aged responses to each dependent variable to form a composite 
+(e.g., Dalal and Bonaccio 2010). Test–retest reliability was 0.82.
+9.1.4 | Between- Persons Measures
+We added two measures to those used in Study 1. We measured 
+participants' perspective- taking through Grant and Berry's (2011) 
+four- item measure. A sample item is “At work, I often imagine 
+how other people are feeling.” We used a 1 (Strongly Disagree) to 
+7 (Strongly Agree) response scale ( ɑ = 0.86). We also measured 
+participants' assessments of whether the accommodations re -
+quested were appropriate through Baldridge and Swift's ( 2016) 
+seven- item Appropriateness of Accommodation Requests scale. 
+We adapted this scale to a school context. A sample item is “If 
+I requested an accommodation, people at school would think it 
+is appropriate”. We used a 1 ( Strongly Disagree) to 5 ( Strongly 
+Agree) response scale ( ɑ = 0.94). Finally, we used a four- item 
+measure of the stereotype content model rather than the six- 
+item measure used in Study 1, with two adjectives measuring 
+competence (“competent” and “capable”) and two measuring 
+warmth (“warm” and “friendly”) on the same five- point scale 
+(1 = Not at all, 5 = Extremely; Cuddy et al. 2007). Reliability was 
+ɑ = 0.75. Reliability of the attitudes towards diverse workgroups 
+scale, which used the same items as Study 1 was ɑ = 0.71.
+9.1.5 | Analytical Procedure
+We used the same SEMWISE analytical procedure as in Study 1.
+9.2 | Results
+Table  1 presents the correlations and descriptive statistics 
+for the observed variables in Study 2. Table  2 contains the 
+SEMWISE fit indices. The unconditional SEMWISE model 
+for Study 2 demonstrated χ 2(116) = 287.01, p < 0.001. Though 
+this fails the overall χ2 test, the CFI = 0.95, RMSEA = 0.08 (90% 
+CI = 0.07–0.09), and SRMR = 0.07, all provide positive evidence 
+of adequate fit. The model modification indices did not sug -
+gest any theoretically or empirically appropriate changes. One 
+normalized residual exceeded |1.96|, but the change suggested 
+by this was to allow a residual covariance, which would be 
+inappropriate because it would violate the orthogonal design 
+of the policy- capturing cues. The R 2 values were all p < 0.001, 
+ranging from 0.70 to 0.88, suggesting a strong explanation of 
+the data.
+We rejected models with (a) interactions between the cue fac -
+tors, and (b) the residual variances constrained to equality. 
+Although the interaction model demonstrated an improve -
+ment in fit (see Table 2), one of the variances of the weighting 
+factors was negative, and therefore statistically deficient. The 
+model with equal residuals demonstrated significantly worse 
+fit, again supporting the SEMWISE approach over the tradi -
+tional multilevel approach (see Table  2). Thus, we accepted 
+our unconditional model and proceeded with interpretation.
+Table  3 presents the results from the unconditional model for 
+Study 2. The mean of the intercept factor was 4.67, SE = 0.05, 
+p < 0.001, which indicates a fairly strong degree of favorabil -
+ity. The means of the task performance ( μ = 0.33, SE = 0.02, 
+p < 0.001), OCB (μ = 0.18, SE = 0.01, p < 0.001), and tenure 
+(μ = 0.44, SE = 0.02, p < 0.001) weight factors were all positive 
+and significant, suggesting that those cues add to the likelihood 
+of granting an accommodation. These results lend further sup -
+port to Hypotheses 1–3.
+The weight for the accommodation reason factor, coded as − 1 
+for disability and +1 for family responsibilities, was μ = − 0.10, 
+SE = 0.01, p < 0.001. Again, contrary to Hypothesis  4, individuals were more likely to grant a flexible schedule request to em -
+ployees who have a disability rather than family responsibilities. 
+These results are broadly aligned with Study 1. In terms of the 
+relative importance of the weighting factors, in minor contrast 
+to Study 1, all the means in Study 2 were significantly different 
+from each other. Tenure had the strongest influence, followed 
+by task performance, and then OCB, with accommodation rea -
+son demonstrating the weakest influence (though significantly 
+different from zero).
+We then regressed the scores for gender/sex, disability, accom -
+modation, and health condition status, attitudes towards diverse 
+groups, warmth and competence of individuals with disabilities, 
+perspective taking, and appropriateness of the accommodations 
+on the weight factors. This model resulted in χ2(204) = 416.02, 
+p < 0.001, CFI = 0.94, RMSEA = 0.07 (90% CI = 0.06–0.08), and 
+
+[[page 15]]
+837
+Human Resource Management, 2026
+SRMR = 0.05. Though failing the χ 2 test, all other indicators of 
+fit were supportive of this model. Table 5 presents the structural 
+coefficients of this model. The intercept factor, representing the 
+overall likelihood of granting a request, demonstrated positive 
+relations with perspective taking and appropriateness of accommodations, b = 0.18, SE = 0.06, p < 0.01, and b = 0.15, SE = 0.06, 
+p < 0.05, respectively. Thus, individuals who can take others' 
+perspectives and hold a priori attitudes of appropriate accom -
+modation requests are more likely to favorably respond to an 
+employee's request. Men also tended to place a stronger weight 
+on tenure, b = 0.12, SE = 0.09, p < 0.05. No significant relations 
+emerged for the task performance, OCB, or accommodation reason cues.
+9.3 | Brief Discussion
+As in Study 1, and consistent with Hypotheses  1–3, we found 
+that participants were more likely to grant informal accom -
+modations (as measured by our composite dependent variable 
+capturing several manager reactions) to employees who had 
+high task performance, displayed OCBs, and who had long organizational tenure. These findings are consistent with SET, 
+which would suggest that employee contributions are strong 
+predictors of receiving beneficial treatment from managers. 
+Replicating our findings from Study 1, though contrary to 
+Hypothesis 4, we once again found that participants were more 
+likely to agree to informal accommodations for family rather 
+than disability reasons. As in Study 1, we found no between- 
+persons variables to influence the weight placed on the reason 
+for accommodation.
+Although these findings are consistent across two studies, a 
+common limitation to Studies 1 and 2 is that both used student 
+samples. While student samples can be appropriate in providing 
+initial insights into research questions, it is important for HRM 
+research to draw on the experiences of working adults. Thus, 
+Study 3 constructively replicated these findings with working 
+adults who had supervisory responsibilities. With constructive 
+replications of experimental work and with policy- capturing in 
+particular, the wording chosen to describe the cues and their 
+values is crucial (Aiman- Smith et  al.  2002). As such, we took 
+the opportunity to conduct Study 3 to introduce alternative cue 
+wording to help increase the collective methodological rigor of 
+our research.
+10 | Study 3: Constructive Replication With 
+Working Managers
+Our final constructive replication sought to build on the pre -
+vious studies in meaningful ways, theoretically, practically, 
+and from a design perspective. First, we chose to return to the 
+working from home informal accommodation request given 
+that this has become a contested space for workers with dis -
+abilities post- COVID- 19 pandemic (Lake and Maidment 2023). 
+Indeed, workers with disabilities have faced the frustrating 
+situation of having demonstrated how a work from home ac -
+commodation could help them thrive and contribute to the 
+organization, only to “lose” access to this accommodation 
+as the return to in- person work mandates multiply across 
+workplaces. Similarly, employees without disabilities have 
+also been subjected to forced return to in- person work man -
+dates. Reverting our study context to the work from home in -
+formal accommodation has, therefore, important implications 
+for how managers make decisions in the context of current 
+HRM trends (e.g., Bremen 2025; Pringle 2025).
+We also modified the language describing the reason for ac -
+commodation. As shown in Figure  1, Studies 1 and 2 used the 
+term “health condition” rather than “disability” to avoid making 
+this cue overly salient. If participants had responded more neg -
+atively to the disability accommodation reason, an alternative 
+explanation might have been that cue was more strongly worded 
+than others (Cooper and Richardson 1986). Because this was not 
+the case, we wondered whether the wording was insufficiently 
+strong to evoke the stigma of disabilities (Beatty et  al.  2019). 
+Thus, in Study 3, we used more direct wording, referring specifically to disabilities.
+10.1 | Methods
+10.1.1 | Sample
+We recruited 402 working managers in the US and Canada 
+through Prolific Academic. Participants had to be working 
+full- time in a paid position, and they had to have supervi -
+sory responsibilities. We used several approaches to ensure 
+data quality (DeSimone et  al.  2015), including two directed- 
+response items (e.g., Please click “disagree to this question”), 
+an open- ended question to help identify non- human responders (i.e., bots), and asking how much effort was put into re -
+sponses. Jointly, these quality checks identified 96 individuals 
+who were inattentive or non- human, and we removed their 
+data. We also removed 27 individuals whose data was iden -
+tified as outliers (Mahalanobis p < 0.001). Our final sample is 
+composed of 279 participants who self- reported their gender 
+(female = 134, male = 143, unreported = 1), age (M = 41.60, 
+SD = 10.93), work experience ( M = 19.32 years, SD = 9.94; with 
+8.16 years of supervisory experience, SD = 6.84), and whether 
+they had a disability ( n = 46), accommodation (n = 126), or 
+health condition (n = 51).
+10.1.2 | Procedures
+Study 3 procedures followed the previous studies, except that 
+Study 3 was administered online and completed without an ex -
+perimenter present.
+10.1.3 | Policy- Capturing Cues and Dependent Variable
+We used the same policy- capturing scenarios as in Study 1: the 
+accommodation requested was for the employee to work from 
+home. We used the following cue wording in Study 3: “Amy has 
+a disability that is interfering a bit with her work” versus “Amy 
+has a family situation that is interfering a bit with her work.” 
+The three other cues and the dependent variable (i.e., the like -
+lihood of granting the work from home request) were identical 
+to Study 1. Test–retest reliability was 0.82.
+
+[[page 16]]
+838
+ Human Resource Management, 2026
+10.1.4 | Between- Persons Measures
+We again asked participants to answer Grant and Berry's (2011) 
+Perspective Taking measure ( ɑ = 0.89), Baldridge and 
+Swift's  (2016) Appropriateness of Accommodation Requests 
+(using the original work context wording; ɑ = 0.97), Nakui 
+et  al.'s  (2011) Attitudes towards Diverse Workgroups scale 
+(ɑ = 0.94), Cuddy et al.'s (2007) measure of warmth and compe -
+tence (ɑ = 0.87). We added the 10- item measures of positive (e.g., 
+“Interested”; ɑ = 0.92) and negative (e.g., “Upset”; ɑ = 0.93) affect 
+from the PANAS (Watson et al. 1988).
+10.1.5 | Analytical Procedure
+We used the same SEMWISE procedure as in Studies 1 and 2.
+10.2 | Results
+Table  1 presents the correlations and descriptive statis -
+tics for Study 3, and Table  2 contains the fit indices for the 
+SEMWISE models. The unconditional SEMWISE model for 
+Study 3 demonstrated χ2(116) = 251.28, p < 0.001. Though 
+failing the overall χ 2 test, the CFI = 0.96, RMSEA = 0.07 (90% 
+CI = 0.05–0.08), and SRMR = 0.05 all suggest adequate fit. 
+The modification indices did not suggest any theoretically or 
+empirically appropriate changes, and none of the normalized 
+residuals exceeded |1.96|. The R 2 values were all p < 0.001, 
+ranging from 0.74 to 0.89, suggesting strong explanation of 
+the data. As in our previous studies, we also considered mod -
+els with interactions between the cue factors and a model in 
+which the residual variances of each scenario indicator were 
+constrained to equality (Table  2). The interaction model pre -
+sented a not- positive definite error (a negative variance for one 
+of the weighting factors) and was therefore statistically defi -
+cient. The model with equal residuals demonstrated signifi -
+cantly worse fit. Thus, we rejected both these alternatives and 
+accepted the unconditional model for Study 3.
+Table  3 presents the results from the unconditional model. 
+The mean of the intercept factor was 5.07, SE = 0.06, p < 0.001, 
+which indicates a fairly strong degree of favorability. The 
+means of the task performance ( μ = 0.18, SE = 0.02, p < 0.001), 
+OCB ( μ = 0.08, SE = 0.01, p < 0.001), and tenure ( μ = 0.39, 
+SE = 0.02, p < 0.001) weight factors were all positive and sig -
+nificant, suggesting that the cues all add to the likelihood 
+of granting a request. These results lend further support to 
+Hypotheses 1–3: managers are more likely to grant an accom -
+modation to employees who have higher performance, more 
+citizenship behaviors, and longer tenure. The accommodation 
+reason factor, coded as −1 for disability and +1 for family reason, was μ = −0.30, SE = 0.02, p < 0.001. Thus, and again con -
+trary to Hypothesis  4, individuals were more likely to grant 
+an accommodation on the basis of disability rather than a 
+family responsibility. The relative importance of the cues was 
+somewhat dissimilar to Studies 1 and 2. Although the means 
+all differed significantly ( ps < 0.01), tenure had the strongest 
+influence, followed by accommodation reason, then task per -
+formance, with OCB demonstrating the weakest influence 
+(though significantly different from zero).
+We then regressed the scores for gender/sex, disability, accom -
+modation, and health condition status, attitudes towards diverse 
+groups, warmth and competence of individuals with disabili -
+ties, perspective taking, and appropriateness of the accommo -
+dations, and positive and negative affect on the weight factors. 
+This model resulted in χ 2(226) = 385.15, p < 0.001, CFI = 0.96, 
+RMSEA = 0.05 (90% CI = 0.04–0.06), and SRMR = 0.04. Though 
+failing the χ2 test, model- data fit was acceptable, and Table  5 
+presents the structural coefficients of this model. An individ -
+ual's overall likelihood of granting an accommodation (the 
+intercept factor) demonstrated positive relations with perspec -
+tive taking and appropriateness of accommodations, b = 0.42, 
+SE = 0.10, p < 0.01, and b = 0.22, SE = 0.07, p < 0.01, respectively. 
+These relations align with those of Study 2.
+The inclusion of the positive and negative affect predictors also 
+added to the prediction of the intercept factor, with b = − 0.27, 
+SE = 0.08, p < 0.01, and b = 0.21, SE = 0.10, p < 0.05, respectively. 
+Thus, individuals with higher positive affect are less likely to 
+grant an employee an accommodation, but those with higher 
+negative affect are more likely to grant an accommodation. The 
+OCB weight factor demonstrated a negative relation with having 
+received an accommodation, b = −0.05, SE = 0.02, p < 0.05, suggesting that those who had received an accommodation at work 
+put a lower weight on OCB when deciding to grant an accom -
+modation. For the weight individuals placed on the accommodation reason factor, those with stronger attitudes towards diverse 
+workgroups tended to have a lower likelihood of granting an 
+accommodation for disability reasons, b = − 0.09, SE = 0.04, 
+p < 0.05. Those with stronger perspective taking and negative 
+affect were more likely to positively weight the accommoda -
+tion reason factor (i.e., support an accommodation for family 
+reasons), b = 0.13, SE = 0.04, p < 0.01, and b = 0.09, SE = 0.03, 
+p < 0.01, respectively. No predictor relations emerged for the task 
+performance or tenure weighting factors.
+10.3 | Brief Discussion
+Results from the sample of working managers supported those 
+from the previous student samples. Moreover, consistent with 
+SET, managers were more likely to grant accommodations to 
+high task performers, those displaying high citizenship behav -
+iors, and those with longer organizational tenure. Managers 
+weighed tenure more than the other factors, likely rewarding 
+loyalty and underscoring its role as a “relational currency” in 
+social exchange relationships. As in the first two studies, man -
+agers also granted informal accommodations to employees re -
+questing them for disability reasons. It is noteworthy that our 
+findings regarding Hypothesis  4 still favored disability reasons 
+over family reasons, regardless of whether the cue was phrased 
+as “health reasons” or using more direct language “disability 
+reasons.”
+We also expanded the characteristics of the participants that 
+may make them more or less likely to grant accommodations 
+(e.g., perspective taking; Grant and Berry 2011; beliefs about the 
+appropriateness of accommodations; Baldridge and Swift  2016; 
+and attitudes towards diverse workgroups; Nakui et  al.  2011). 
+We found that managers high on perspective taking and who 
+perceived accommodations as being appropriate were more 
+
+[[page 17]]
+839
+Human Resource Management, 2026
+likely to grant accommodations overall (regardless of reason), 
+consistent with Study 2. This finding suggests that some man -
+agers are overall more open to granting informal accommo -
+dations, whether it is because they can better appreciate their 
+employees' needs via perspective taking or because they believe 
+in accommodations being important to help employees thrive.
+11 | General Discussion
+Employees with disabilities frequently face limited career op -
+portunities, poor job quality, and challenges in securing neces -
+sary accommodations (Baldridge et al.  2016). Notwithstanding 
+the remedial effects legislation has had on these problems, peo -
+ple with disabilities may still face discrimination when it comes 
+to navigating the informal and social aspects of the employment 
+relationship (cf. Solovieva and Walls 2013 ). Rather than focus -
+ing on formal accommodation requests, whose outcomes are 
+heavily determined by prevailing laws and company policies 
+(Williams- Whitt et  al. 2016), we explored how managers re -
+spond to informal requests. Because informal accommodation 
+requests fall outside the formal system of rules, policies, and 
+procedures, a unique situation results whereby managers are 
+free to use their discretion and judgment. This informal context 
+affords organizational researchers an opportunity to observe 
+what managers attend to and how these informational cues are 
+used to render accommodation decisions—for employees with 
+and without disabilities. As such, our work extends previous re -
+search on managers' responses to formal accommodations (e.g., 
+Williams- Whitt et al. 2016) and work that has taken the perspective of the employee requesting accommodations (e.g., Baldridge 
+and Swift 2016).
+The pattern of findings in all three studies underscores how SET 
+offers a distinct and valuable lens for understanding informal 
+accommodation decisions. Whereas other frameworks might 
+focus narrowly on cost–benefit calculations or compliance pressures, SET highlights the relational dynamics that guide managers' discretionary behavior. Informal accommodations function 
+as exchanges of relational currencies—acts of loyalty, perfor -
+mance, and citizenship—that elicit managerial reciprocity in 
+the form of flexibility and support. By viewing accommodation 
+decisions as embedded in cycles of reciprocity and obligation, we 
+gain deeper insight into not only why some requests are granted, 
+but also how such decisions shape trust, fairness perceptions, 
+and the long- term quality of employment relationships.
+Across three studies, we investigated a set of factors that managers may consider when responding to informal accommodation 
+requests. We consistently found that participants were favorably 
+disposed to providing accommodations. Looking at the effects of 
+the policy- capturing cues and comparing the results across the 
+three studies, we note that all cues had a significant influence 
+such that employee profiles with stronger task performance, 
+longer tenure, more citizenship behaviors, and who were re -
+questing accommodations for disability reasons received more 
+support for accommodation requests.
+Interestingly, longevity in organizations was consistently the 
+strongest influence on accommodation intentions. In Study 2, 
+and especially in our manager sample in Study 3, this cue was 
+significantly stronger than the other cues. This suggests that 
+managers are especially attuned to employees' loyalty to the 
+organization and perhaps view informal permission to alter 
+working conditions as a way to reward longstanding and loyal 
+employees, as per SET (Blau  1964). The trust that is developed 
+over time between managers and longstanding employees might 
+make agreeing to these requests easier, as managers get to know 
+these employees and know that more autonomous working conditions will not be abused. Indeed, managers' reluctance to agree 
+to nonstandard working conditions, especially working from 
+home, may result from a fear that employees will not be duti -
+ful (Bailey and Kurland  2002; Hartner- Tiefenthaler et al. 2021). 
+That fear may be diminished in longer- term relationships. This 
+finding is especially important given the rise of short- term and 
+“gig” employment; employees who are forced to change employers regularly may never develop a long enough tenure or a strong 
+enough relationship with their manager to be able to receive informal accommodations.
+While managers (Study 3) considered the performance history 
+of the requestor when making their decisions, and while this 
+information weighed heavily and positively on the final deci -
+sion, it was only half as important as tenure. In comparison, 
+in the student samples (Studies 1 and 2), task performance was 
+equally important or ranked second in importance to tenure, 
+respectively. While OCB history was also positively related to 
+decisions, OCBs were the weakest cue, especially for the student 
+samples. That task performance had a relatively strong influence 
+on accommodation decisions is consistent with past research on 
+how managers view highly performing employees. For example, 
+Rotundo and Sackett  ( 2002) showed that managers regularly 
+weigh task performance highly in their overall performance 
+evaluations of employees. Beyond simply contributing to more 
+positive assessments of employees, it seems that when managers 
+have discretion to provide different work conditions or resources 
+to some employees versus others, task performance is a critical 
+decision factor. This is consistent with Lapierre et al. (2009) who 
+found that, in deciding whom to mentor, managers were more 
+favorably disposed to high task performers. Similarly, when theorizing about how managers enact their discretion in granting 
+i- deals, Hornung et al. (2009, 742) argued that supervisors might 
+be more willing to “negotiate special arrangements with high 
+performing employees”, especially arrangements providing flexibility to employees, because they saw high performers as being 
+more likely to contribute to organizational efficiency. This is 
+problematic because employees with disabilities may have lower 
+performance if they lack appropriate accommodations, thereby 
+triggering a vicious cycle where they cannot access the accom -
+modations that would improve their performance because their 
+performance is too low.
+Turning now to the reason for accommodation, disability versus 
+family reasons, the results of all three studies did not support 
+our hypothesis. Participants were more likely to grant an infor -
+mal accommodation to employees because of disability reasons, 
+contrary to our expectations. Female employees, especially 
+those with family demands, may face stereotypes (e.g., higher 
+warmth, lower competence) that are similar to those faced by 
+workers with disabilities (Fiske et al.  2002), but our results still 
+suggested that these groups of employees are treated differ -
+ently. It is possible that participants' more positive reactions to 
+
+[[page 18]]
+840
+ Human Resource Management, 2026
+disability- related informal accommodations are driven by more 
+global biases against working mothers (Sabat et al. 2016). To avoid 
+confounding the gender of the employees with the scenarios, we 
+kept gender consistent and used female- presenting names for all 
+scenarios. As a result, participants may have assumed that the 
+family responsibility was related to childcare issues. Working 
+mothers are penalized throughout the employment cycle and 
+are often targets of subtle discrimination (England et al.  2016; 
+King 2008), above and beyond the penalties faced by employees 
+who use flexible work practices (Leslie et al.  2019). Future re -
+search should delve into this explanation further, investigating 
+whether managers react differently to men and women requesting accommodations for family versus disability reasons, and 
+what processes might explain the reactions.
+Given managers' important role in fostering inclusive work en -
+vironments as well as their role in enacting formal inclusive HR 
+policies (Shore et  al.  2018), it is critical that research explores 
+how managers respond to requests from employees with differ -
+ent diversity identities. We contend that studying how and why 
+informal requests are agreed upon—or denied—at the manag -
+er's discretion can be particularly useful. Because they are not 
+legally mandated, informal accommodations fall outside the 
+reach of the formal HRM system. In the absence of regulation, 
+managers have greater autonomy to grant these requests based 
+on their perception of the individual and the circumstances 
+presented. On the one hand, giving managers discretion and 
+autonomy in decisions can help create more inclusive HRM 
+environments as managers gain the flexibility to adapt to their 
+employees' individualized circumstances and needs (O'Reilly 
+et al. 2025). In this sense, the provision of informal accommo -
+dations can help managers adopt collaborative and communicative approaches to individualizing work arrangements, which in 
+turn can help with more inclusive approaches to performance 
+management. At the same time, with greater independence and 
+freedom, managers' prior experiences, attitudes, and biases can 
+all carry more weight than if these decisions were regulated by 
+formal HR policies. The relevance of our work is renewed con -
+sidering the current backlash against diversity, equity, and in -
+clusion practices (Follmer, Sabat, et al. 2024).
+Beyond the focus on how managerial discretionary decisions 
+about informa

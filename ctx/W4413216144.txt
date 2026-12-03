@@ -1,0 +1,1205 @@
+[[page 1]]
+The International Journal of Human Resource
+Management
+ISSN: 0958-5192 (Print) 1466-4399 (Online) Journal homepage: www.tandfonline.com/journals/rijh20
+Leverage Generative AI for human resource
+management: integrated risk analysis approach
+Ying Jiang, Ziming Cai & Xiaojun Wang
+To cite this article: Ying Jiang, Ziming Cai & Xiaojun Wang (2025) Leverage Generative AI for
+human resource management: integrated risk analysis approach, The International Journal of
+Human Resource Management, 36:11, 1929-1959, DOI: 10.1080/09585192.2025.2544972
+To link to this article: https://doi.org/10.1080/09585192.2025.2544972
+© 2025 The Author(s). Published by Informa
+UK Limited, trading as Taylor & Francis
+Group
+Published online: 11 Aug 2025.
+Submit your article to this journal 
+Article views: 14937
+View related articles 
+View Crossmark data
+Citing articles: 41 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=rijh20
+
+[[page 2]]
+The InTernaTIonal Journal of human resource m anagemenT
+2025, Vol. 36, no . 11, 1929–1959
+Leverage Generative AI for human resource 
+management: integrated risk analysis approach
+Ying Jiang a, Ziming Cai b and Xiaojun Wang c
+asinotrans container lines co., ltd., shanghai, P. r. china; bnottingham university Business s chool, 
+nottingham university, nottingham, uK; cBirmingham Business s chool, university of Birmingham, 
+Birmingham, uK
+ABSTRACT
+Generative Artificial Intelligence (GenAI) is rapidly transform -
+ing human resource management (HRM) by enhancing effi -
+ciency and decision-making across HR practices. However, 
+the integration of GenAI in HRM introduces significant risks, 
+such as ethical concerns, bias, privacy issues, and potential 
+disruptions to traditional HR roles, which could undermine 
+the intended benefits unless properly managed. This paper 
+proposes an integrated risk analysis approach, leveraging 
+Leavitt’s Diamond model to systematically identify, assess, 
+and manage the risks associated with the use of GenAI in 
+HRM. Through a comprehensive literature review and the 
+Delphi method involving HR professionals, we construct a 
+detailed risk map that highlights critical risks. Actionable risk 
+mitigation strategies are proposed using an integrated GenAI 
+risk management model that effectively synthesizes risk pri -
+oritizing, controlling, and monitoring. This research contrib -
+utes to the understanding of how to effectively deploy 
+GenAI in HRM while safeguarding organisational integrity 
+and employee well-being, offering valuable insights for aca -
+demics, HR practitioners, and policymakers.
+1.  Introduction
+Generative Artificial Intelligence (GenAI) has rapidly emerged a trans -
+formative force in business and management, making a significant shift 
+from traditional AI tools through its ability to generate content, such 
+as text, images, and code (Choudhary et  al., 2025; Doshi et  al., 2025). 
+GenAI’s unique capability highlights its versatility, rapid advancement, 
+and broader impact on labour markets, particularly in reshaping demand 
+for human skills both in the short and long term (Demirci et  al., 2025). 
+© 2025 The a uthor(s). Published by Informa uK limited, trading as Taylor & f rancis group
+CONTACT Xiaojun Wang x.wang.18@bham.ac.uk Birmingham Business s chool, university of 
+Birmingham, 116 e dgbaston Park r oad, Birmingham, B15 2TY, uK
+https://doi.org/10.1080/09585192.2025.2544972
+This is an o pen a ccess article distributed under the terms of the c reative c ommons a ttribution license ( http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided the orig -
+inal work is properly cited. The terms on which this article has been published allow the posting of the a ccepted m anuscript 
+in a repository by the author(s) or with their consent.
+KEYWORDS
+Generative AI; human 
+resource management; 
+ChatGPT; risk analysis; risk 
+mitigation strategy
+
+[[page 3]]
+1930 Y. JIANG ET AL.
+By introducing new paradigms in decision-making, creativity, and user 
+interaction, GenAI is redefining various aspects of organisational prac -
+tices (Noy & Zhang, 2023). In the field of Human Resource Management 
+(HRM), GenAI tools, such as ChatGPT by OpenAI and Gemini by 
+Google, offer significant potential to improve efficiency, support 
+decision-making, and accelerate innovation across HR processes 
+(Böhmer & Schinnenburg, 2023; Budhwar et  al., 2023; Chowdhury 
+et  al., 2024). For instance, generative conversational AI improve 
+decision-making efficiency by enhancing the quality and accessibility of 
+information (Brown et  al., 2024) and enabling managers to make more 
+informed decisions (Kshetri et  al., 2024). Moreover, integrating GenAI 
+into organisational decision-making not only streamlines processes but 
+also drives innovation by enabling the development of novel solutions 
+and strategic approaches (Holmström & Carroll, 2024; Sedkaoui & 
+Benaichouba, 2024).
+However, the integration of GenAI tools into organisational processes 
+can lead to adverse outcomes if the associated risks are not adequately 
+identified and managed. For instance, GenAI systems may disseminate 
+inaccurate information about company policies or job roles, leading to 
+confusion and potential legal liabilities (David, 2023). Additionally, these 
+systems can inadvertently reinforce existing biases, resulting in unfair 
+hiring or promotion decisions. A notable example is Amazon discontin -
+uation of its AI-driven hiring tool after discovering it was biased against 
+female candidates, favouring white male applicants based on historical 
+performance data dominated by men (Tambe et  al., 2019). The existing 
+literature highlights risks, such as misinformation, perpetuation of biases, 
+privacy breaches, and challenges in maintaining authenticity in AI inter -
+actions (Budhwar et  al., 2023; Chowdhury et  al., 2024; Soleimani et  al., 
+2025). These concerns demand careful consideration to prevent legal, 
+ethical, and trust issues. Despite growing awareness there remains a lack 
+of systematic approaches for assessing and managing the risks of GenAI 
+in HRM. As organizations increasingly adopt GenAI in HRM, there is a 
+critical need for a transparent, structured risk management framework 
+that ensures the seamless and responsible integration of these tools into 
+existing HR practices. Against this backdrop, this research addresses the 
+following research question: How can organizations effectively identify, 
+assess, and manage the risks associated with GenAI in HRM ?
+To achieve this, we propose an integrated risk analysis approach for 
+adopting GenAI tools in HRM. Relevant risks are first identified through 
+a systematic literature review guided by Leavitt’s Diamond model (Leavitt, 
+1965), which offers a holistic framework for examining the interdepen -
+dencies among people, tasks, structure, and technology. These risks are 
+then evaluated by HR professionals using the Delphi method to assess 
+
+[[page 4]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1931
+their impact and likelihood, enabling consensus through iterative ques -
+tionnaires. Follow-up interviews with Delphi study participants provide 
+deeper insights into how organisations perceive and manage these risks 
+in practice. The findings inform the development of a comprehensive 
+risk map and an empirically grounded GenAI Risk Management model, 
+which outlines targeted strategies for mitigating the multi-dimensional 
+risks associated with GenAI adoption in HRM.
+This research makes several key contributions. First, it introduces a 
+hybrid risk evaluation method using Leavitt’s Diamond model to system -
+atically identify and categorize GenAI-related risks across people, tasks, 
+structure, and technology, addressing the lack of integrated frameworks 
+in prior work on AI ethics, bias, and governance in HRM (Budhwar 
+et al., 2023; Chowdhury et al., 2024). Second, it incorporates expert-driven 
+insights through the Delphi method, grounding the risk assessment in 
+real-world HR practices and revealing how interdependencies among eth -
+ical, privacy, and trust risks can amplify organisational challenges, an 
+area previously underexplored. Third, it proposes an Integrated GenAI 
+Risk Management model that bridges theory and practice by combining 
+risk prioritisation, control, and monitoring strategies. Unlike earlier stud -
+ies (Humphreys et  al., 2024; Jabagi et  al., 2025) that often address AI 
+risks in isolation, our approach offers a holistic, context-sensitive frame -
+work to guide ethical and sustainable GenAI adoption in HRM.
+The rest of the paper is organised as follows. After reviewing the rel -
+evant literature in Section 2 , an integrated risk analysis approach for 
+adopting GenAI tools in HRM in Section 3 . Section 4 describes data 
+collection and analysis methods. Section 5 presents the main findings, 
+including a risk map and GenAI Risk Management Model. After the dis -
+cussion of theoretical and practical implications, the study is concluded 
+by outlining future research directions.
+2.  Literature review
+GenAI is increasingly integrated into various managerial practices, par -
+ticularly in decision-making and innovation. The technology presents 
+significant opportunities for transforming HRM, offering tools to enhance 
+efficiency, improve decision-making, and support employee development 
+(Budhwar et  al., 2023; Chowdhury et  al., 2024; Gong et  al., 2025).
+2.1.  GenAI in HRM
+Recent literature highlights the strategic and operational transformation 
+of HRM practices driven by GenAI adoption. Budhwar et  al. ( 2023) 
+stress that HR professionals must adapt to the disruptive impact of 
+
+[[page 5]]
+1932 Y. JIANG ET AL.
+GenAI on HR planning, processes, and productivity. AI-powered tools 
+are increasingly used to streamline tasks, such as drafting job descrip -
+tions and handling employee inquiries, enhancing both efficiency and 
+responsiveness (Ali & Rafi, 2024; Kim et  al., 2025). These technologies 
+also help reduce burnout by shifting HR professionals’ focus toward 
+higher-value strategic activities, including workforce planning, talent 
+development, and employee engagement (Aguinis et al., 2024; Chowdhury 
+et  al., 2023; Ruel & Njoku, 2021).
+In recruitment and selection, GenAI tools streamline candidate screen -
+ing by automating resume reviews and generating tailored job descrip -
+tions to attract suitable candidates (Aguinis et  al., 2024). GenAI can 
+assist in developing interview questions for candidate evaluation and 
+automate initial interactions, such as employee onboarding automation 
+(Choudhary et  al., 2025). Additionally, AI supports diversity initiatives by 
+reducing biases in job postings and candidate evaluations (Ardichvili 
+et  al., 2024; Kelan, 2024; Wilkens et  al., 2025). GenAI also enhances the 
+candidate experience by enabling timely and personalised interactions 
+throughout the recruitment process. In training and development, GenAI 
+enhances personalized learning experiences by analysing employee per -
+formance data and dynamically adjusting training content to meet indi -
+vidual learning needs (Chowdhury et  al., 2024).
+Rahman and Singh ( 2025) highlight the role of AI in enabling contin -
+uous learning through virtual mentors and personalised content, foster -
+ing a more skilled and adaptable workforce. In performance management, 
+GenAI tools support the setting of metrics, real-time feedback, and reg -
+ular reviews (Ardichvili et  al., 2024; Ooi et  al., 2025). Pei et  al. ( 2024) 
+further demonstrate that well-delivered AI-generated negative feedback 
+can enhance performance by reducing social discomfort and increasing 
+perceived fairness. Collectively, these tools contribute to a more objective, 
+consistent, and engaging performance evaluation process, which is essen -
+tial for sustaining employee motivation and productivity (Marimon 
+et  al., 2025).
+2.2.  Challenges in implementing GenAI in HRM
+While the benefits of GenAI in HRM are significant, several challenges 
+must be addressed to ensure successful implementation. Some challenges 
+stem from the inherent technological limitations of GenAI. For instance, 
+Ardichvili et  al. ( 2024) found in their experimental study that while tools 
+like ChatGPT are valued for initial planning and brainstorming in HR 
+development interventions, they often produce generic responses and 
+lack the contextual understanding required for more complex tasks. 
+Moreover, GenAI systems are prone to ‘hallucinations’, where AI 
+
+[[page 6]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1933
+generates inaccurate or nonsensical outputs (Chowdhury et  al., 2024; Ooi 
+et  al., 2025). This unreliability can be problematic in HRM, where deci -
+sions based on incorrect data can negatively impact employee morale 
+and group dynamics (Ooi et  al., 2025). Robertson et  al. ( 2024) argue the 
+importance to have a well-defined protocol for GenAI use within organ -
+isations and to have proper verification processes in place to ensure the 
+accuracy and reliability of AI-generated content.
+GenAI systems depend on large volumes of personal data, raising 
+critical concerns around data security, privacy, and potential misuse. 
+Since AI models are shaped by the data they are trained on, vigilance 
+is required to prevent the reproduction of biases in outputs (Soleimani 
+et  al., 2025). While some studies suggest that GenAI can reduce bias in 
+job postings and candidate evaluations (Ardichvili et  al., 2024; Kelan, 
+2024), others warn that models trained on biased data may inadver -
+tently reinforce existing inequalities, resulting in unfair hiring or pro -
+motion outcomes (Aguinis et  al., 2024; Chowdhury et  al., 2024). To 
+address this, Soleimani et  al. ( 2025) propose a grounded, integrative 
+approach that combines technical solutions with organisational safe -
+guards. Similarly, Wilkens et  al. ( 2025) demonstrate that AI tools can 
+support more diverse hiring decisions, but stress that their effectiveness 
+hinges on the organisational context and the level of trust users place 
+in these systems.
+Concerns about job displacement, along with skepticism around the 
+accuracy and fairness of AI-driven decisions, continue to hinder the 
+adoption of AI-based HRM solutions (Lozie et  al., 2024; Pei et  al., 2024). 
+Hui et  al. ( 2024) highlight that GenAI can act as a net substitute for 
+labour in the short term, affecting even high-skilled employees and sig -
+nalling broader organisational disruption. Jabagi et  al. ( 2025) show that 
+gig workers are particularly sensitive to the perceived impartiality and 
+accountability of algorithmic decisions, underscoring the importance of 
+perceived fairness. Heidemann et  al. ( 2024) emphasize the trade-off 
+between predictive performance and transparency in machine learning 
+models, advocating for balanced system design. Similarly, Rahman and 
+Singh ( 2025) stress the importance of interpretability to build user trust 
+and promote equitable treatment in AI-enabled HR processes.
+Implementing and maintaining GenAI systems requires specialised 
+technical expertise, which many organisations lack, often resulting in 
+reliance on external vendors. Integrating these tools with existing HR 
+systems is complex and resource-intensive, demanding careful planning 
+and execution (Chowdhury et  al., 2024). Marimon et  al. ( 2025) under -
+score the multifaceted factors, such as technology readiness, user experi -
+ence, trust, and engagement, that shape employee performance in 
+GenAI-enabled environments. Clavel et  al. ( 2025) empirically examine 
+
+[[page 7]]
+1934 Y. JIANG ET AL.
+how AI interviewers with social skills influence applicants’ perceptions, 
+experiences, and reactions, raising questions about the quality of 
+AI-human interaction. While GenAI can enhance strategic and opera -
+tional HR tasks, Aguinis et  al. ( 2024) stress that its success ultimately 
+depends on the competence of HR professionals using it effectively.
+As AI-human collaboration research is still in its early stages amid 
+rapid AI adoption, Rabenu and Baruch ( 2025) highlight the need for 
+future studies to identify best HR practices, promote effective collabora -
+tion, and address both operational and strategic challenges associated 
+with AI integration. Similarly, Kim et  al. ( 2025) emphasise the impor -
+tance of rethinking strategic HRM frameworks to align AI capabilities 
+with long-term organisational goals. Despite growing interest in GenAI, 
+research on its challenges and unintended consequences in HRM remains 
+limited (Budhwar et  al., 2022). Addressing this gap requires robust, sys -
+tematic methods to assess GenAI-related risks, reviewing existing knowl -
+edge, identifying potential hazards, and translating risk insights into 
+actionable mitigation strategies. Such an approach is essential to ensure 
+the responsible and effective integration of GenAI into HR practices.
+3.  Integrated risk analysis framework
+To meet the need discussed in the previous section, this study introduces 
+an integrated risk analysis framework designed to evaluate the adoption of 
+GenAI in HRM. The framework consists of three stages: risk identifica -
+tion, risk assessment, and risk management, as outlined in Figure 1 . At 
+Stage 1, a comprehensive list of relevant risks is generated through a sys -
+tematic literature review on the effects of GenAI on HRM, using the the -
+oretical lens of Leavitt’s Diamond model. In Stage 2, a group of HR 
+professionals is invited to assess the likelihood and severity of the identi -
+fied risks, and the Delphi method is used to obtain reliable consensus 
+through a series of intensive questionnaires. At Stage 3, the identified risks 
+are positioned on a risk map according to their likelihood and severity. 
+Developing risk maps helps identify risk exposures and enables visualising 
+all risks in one place, which is crucial for developing appropriate risk mit -
+igation strategies and actions. The proposed risk analysis approach in this 
+work builds on the Human-AI and Delphi risk analysis hybrid paradigm 
+used in previous studies (Capuder et  al., 2020; Wirtz et  al., 2022). The 
+details of each stage are described in the following subsections.
+3.1.  Risk identification
+Risk identification involves determining significant events that may adversely 
+affect the ability to achieve strategic objectives. Identifying all the relevant 
+risks is challenging with GenAI technologies that are still emerging or 
+
+[[page 8]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1935
+under development. A common approach to assist the identification pro -
+cess is to base it on prior knowledge. In this research, we comprehensively 
+review the existing HR literature on AI applications. Pan and Froese ( 2023) 
+emphasise the importance of a theoretical foundation for guiding future 
+research and practice in the emerging field of AI-HRM. To support risk 
+identification, this research adopts Leavitt’s Diamond model, which focuses 
+on the interaction between four interdependent components of organisa -
+tional change: People, Tasks, Structure, and Technology (Leavitt, 1965). 
+Leavitt’s Diamond model asserts that any change in one component will 
+inevitably affect the others, creating a ripple effect across the organisation. 
+Risks association to GenAI in HRM are inherently systemic, arising from 
+the interplay between people (e.g. employees and HR professionals), tasks 
+(e.g. decision-making processes), organizational structures (e.g. governance 
+and policies), and technology (e.g. AI systems). Leavitt’s Diamond model is 
+uniquely suited to address such challenges due to its holistic approach and 
+the interconnectedness of the four dimensions. This Leavitt’s Diamond the -
+ory has been widely applied to organizational change processes involving 
+new technologies in the workplace (Ivanov, 2024; Petter et  al., 2013), mak -
+ing it a robust and validated framework for the identification of GenAI 
+risks in HRM. Moreover, comparing to alternative frameworks, such as the 
+Technology-Organization-Environment framework (N’Dri & Su, 2024; 
+Tornatzky & Fleischer, 1990) and the Socio-Technical Systems approach 
+(Bostrom & Heinen, 1977; Guest et  al., 2022), Leavitt’s Diamond model 
+offers a balanced and comprehensive lens to address the multi-dimensional 
+nature of GenAI risks. The holistic approach and intuitive structure of 
+Leavitt’s Diamond model make it an effective instrument for systematically 
+identifying the risks of using GenAI in HRM practices.
+Figure 1. Integrated risk analysis framework of evaluating g enaI in hrm.
+
+[[page 9]]
+1936 Y. JIANG ET AL.
+3.2.  Risk assessment
+Risk assessment involves evaluating how the identified risk factors could 
+impact organisations. This process includes quantitatively measuring 
+these risks by assessing their likelihood of occurrence and their impact 
+on predefined objectives, using scales for both severity and likelihood 
+(see Tables 1 and 2). These scales are then translated into a brief, struc -
+tured questionnaire to evaluate each identified risk. We use the Delphi 
+method, a structured and iterative survey process, involving feedback 
+from a panel of domain experts, to conduct our risk assessment. This 
+approach involves multiple rounds of expert surveys. After each round, 
+the aggregated results are anonymously shared with the participants, 
+encouraging reflection and allowing for revised responses in subsequent 
+rounds, to achieve a consensus on future developments in the area under 
+study. With its distinct characteristics including anonymity, iteration, 
+controlled feedback, and statistical aggregation of group responses, the 
+Delphi method has proven to be an effective tool for exploring uncharted, 
+complex, and interdisciplinary topics (De Lima & Seuring, 2023; 
+Strohmeier, 2020). Therefore, the Delphi method is well-suited for eval -
+uating the risks and potential impacts of GenAI in HRM.
+3.3.  Risk management
+The risk mapping procedure helps decision-makers develop a compre -
+hensive risk management strategy. Risks evaluated based on their 
+impact and likelihood are typically ranked and presented in risk maps, 
+which help decision-makers visualise the broader risk landscape and 
+identify relationships among various risk types (Capuder et  al., 2020; 
+Wirtz et  al., 2022). The value of the integrated risk analysis approach 
+lies in its ability to consolidate all risks and determine total risk expo -
+sure. The resulting risk map makes it easy to identify which risks: (a) 
+Table 1. r isk impact/severity scale.
+level metric Description
+1 negligible low impact on hr practices
+2 minor Impact on hr practices is small and limited
+3 moderate may cause some moderate impact on hr practices
+4 significant serious impact on hr practices
+5 severe catastrophic effect on hr practices
+Table 2. likelihood of occurrence scale.
+level metric Description
+1 extremely low likelihood ≤5% probability of occurrence
+2 low likelihood >5 and <25% probability of occurrence
+3 medium likelihood >25 and <65% probability of occurrence
+4 high likelihood >65 and <95% probability of occurrence
+5 extremely high likelihood ≥95% probability of occurrence
+
+[[page 10]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1937
+require prioritising, (b) require controlling, and (c) need monitoring. 
+Risk management strategies often include risk avoidance, mitigation, 
+transfer, and passive acceptance. It is essential to designate risk owners 
+who are responsible and accountable for managing risks within their 
+specific areas. Additionally, a risk response plan should be created for 
+significant risks with a high likelihood of occurring and/or severe 
+impact. Ideally, this process should lead to a comprehensive risk man -
+agement strategy that considers the interconnections between all iden -
+tified risks.
+4.  Data collection and analysis
+4.1.  Systematic literature review
+The empirical inquiry was conducted in three stages, as outlined in the 
+previous section. In Stage 1, the authors conducted a literature review on 
+the effects of GenAI on people, tasks, structure, and technology to iden -
+tify relevant risks, following the components in Leavitt’s Diamond model. 
+The literature review was designed to identify and analyse existing 
+research on GenAI applications in HRM and associated risks. A system -
+atic search was conducted across multiple academic databases, including 
+Scopus, Web of Science, and Google Scholar. Key search terms included 
+‘Generative AI in HRM’, ‘AI bias in HR’, ‘AI governance’, ‘AI ethical con -
+cerns’, and ‘AI risk management’. To enhance transparency and relevance, 
+we applied the following inclusion criteria: (1) peer-reviewed journal arti -
+cles and scholarly books published between 2014 and 2025 to capture the 
+most recent research in this fast-evolving field, and (2) a clear focus on 
+organisational or governance implications of AI in HRM contexts. Studies 
+that addressed only the technical or algorithmic development of AI, 
+without clear linkage to HRM practices or organisational impacts, were 
+excluded. This approach aligns with established guidelines for systematic 
+reviews in applied organisational research (Budhwar et  al., 2023; Pan & 
+Froese, 2023). Titles and abstracts were reviewed to identify relevance, 
+followed by a full-text review of shortlisted papers. To ensure consistency, 
+two authors independently screened articles, resolving disagreements 
+through discussion. As illustrated in Table 3 , 23 risk items were identi -
+fied across five categories. Note that the cascading risk category includes 
+items whose negative effects are triggered by the interaction of multiple 
+factors from other components in Leavitt’s Diamond model.
+4.2.  Delphi study and sample
+Next, we used the Delphi method to conduct the risk assessment. Twelve 
+HR professionals participated in the study, and they were selected using 
+
+[[page 11]]
+1938 Y. JIANG ET AL.
+purposive sampling to ensure their expertise and relevance to the study’s 
+focus. We considered criteria, such as professional role, industry diver -
+sity, and experience. The participants were chosen for their firsthand 
+experience in managing HR functions. They were actively involved in 
+projects or decision-making related to digital transformation, making 
+them well-equipped to evaluate the specific risks and impacts of GenAI 
+in HRM. Table 4 summarises participant roles, industry sectors, years of 
+experience, and educational qualifications. As shown in the table, partic -
+ipants held senior HR positions, such as HR directors, managers, busi -
+ness partners, and recruitment managers, and represented a range of 
+industries, from small to medium-sized enterprises (SMEs) to large 
+organisations, across multiple sectors including manufacturing, shipping 
+and logistics, telecommunications, public service, and technology. All 
+participants had a minimum of five years of professional experience, and 
+most of them held advanced degrees.
+The Delphi process involved two rounds of questionnaires. In the first 
+round, the risk list developed through the literature review was incorpo -
+rated into a questionnaire with 23 risk items from five categories, repre -
+senting specific content on risk assessment for deploying GenAI in HRM. 
+The questionnaires were distributed via e-mail, and participants were 
+asked to rate the likelihood and severity of each risk item. For each item, 
+participants were provided with linguistic classifications for the two risk 
+factors. A blank space was included for additional comments. To ensure 
+timely completion, participants were asked to return the questionnaires 
+within one week. In the second round, a revised version of the question -
+naire was sent, incorporating changes from the first round. A report 
+detailing the results of the first round was attached to assist participants 
+in refining their judgements. The revised questionnaire also included 
+open-ended questions for each risk item, allowing participants to provide 
+any further appraisals. The purpose of this round was 2-fold: to inform 
+the experts of the initial results and to consolidate and revalidate the 
+findings from the first questionnaire.
+4.3.  Interviews
+Follow-up interviews were conducted with two HR professionals who had 
+participated in the Delphi study. These interviews allowed participants to 
+elaborate on their risk assessments and highlight additional considerations 
+for managing the identified risks. One HR professional represented a mul -
+tinational shipping and logistics firm, while the other was from a large 
+public service organisation. To gain broader insights, additional interviews 
+were also conducted with one senior manager and two employees from 
+each of the HR professionals’ respective organizations. Before each 
+
+[[page 12]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1939
+Table 3. summary of risk items regarding g enaI in hrm.
+leavitt’s Diamond 
+theory risk items Description references
+Task Task automation change with aI-driven hr task 
+automation and aI-augmented hr 
+decisions.
+Böhmer & s chinnenburg, 
+2023
+Task complexity Introduce task complexity in 
+understanding and using 
+aI-generated insights effectively.
+aguinis et  al., 2024; 
+Tambe et  al., 2019
+Task transparency lack of transparency in 
+decision-making can damage trust 
+on g enaI systems and 
+organisations.
+Budhwar et  al., 2022; 
+heidemann et  al., 2024
+Verification process overlook crucial details and 
+misinterpret g enaI output can 
+lead to misguided decisions, 
+costly errors, and possibly 
+irreparable damage.
+aguinis et  al., 2024; noy 
+& Zhang, 2023
+People Job redefinition a shift in job responsibilities due to 
+aI enabled routine tasks 
+automation.
+aguinis et  al., 2024; l ozie 
+et  al., 2024
+Job security The threat of job replacement by aI. Budhwar et  al., 2023; 
+lozie et  al., 2024
+upskilling retraining existing employees with 
+skills, such as data literacy, 
+understanding of aI tools, and the 
+ability to interpret aI-generated 
+insights.
+Böhmer & s chinnenburg, 
+2023; humphreys 
+et  al., 2024; o oi et  al., 
+2025
+employee well-being employees’ psychological distress and 
+decrease their sense of well-being.
+Budhwar et  al., 2023; 
+Vrontis et  al., 2022
+employee 
+engagement
+The negative impact on employee 
+engagement due to possibility of 
+job displacement or redefinition 
+of roles.
+halim et  al., 2020; m alik 
+et  al., 2023; m arimon 
+et  al., 2025
+Professional 
+development
+negative impact on long-term effects 
+on hrm professionals’ expertise, 
+learning, and performance.
+ardichvili et  al., 2024; 
+njoku et  al., 2019
+resistance to change employees resist to aI adoption due 
+to fears of job displacement and 
+technological uncertainty.
+Prasad a grawal, 2024; 
+Tambe et  al., 2019
+structure Business model 
+disruption
+Pressure to integrate g enaI into 
+operations can challenge the 
+current business model
+chowdhury et  al., 2024; 
+malik et  al., 2023
+communication 
+pattern change
+Incapability of g enaI in human 
+communication, context 
+understanding, and personalised 
+recommendations.
+ardichvili et  al., 2024; 
+choudhury et  al., 2019
+governance governance to ensure fairness, 
+transparency, and accountability 
+in using g enaI tools in hrm.
+ooi et  al., 2025; r ahman 
+& singh, 2025
+Workforce 
+transformation
+challenge in balancing g enaI 
+advancements with the human 
+aspects and widening skill gaps.
+chowdhury et  al., 2024; 
+noy & Zhang, 2023
+Technology system integration Integrate new aI tools with existing 
+hr systems.
+chowdhury et  al., 2024; 
+malik et  al., 2023
+Technical constraints require regular updates and 
+maintenance of aI tools.
+n’Dri & su, 2024; r ahman 
+& singh, 2025
+Technology 
+dependency
+over dependence on technology may 
+lead to a devaluation of human 
+judgement and creativity.
+chowdhury et  al., 2024; 
+humphreys et  al., 2024
+Privacy and cyber 
+security
+concerns about potential privacy 
+breaches and adversarial attacks 
+on g enaI models manipulating 
+outputs.
+chowdhury et  al., 2024; 
+humphreys et  al., 
+2024; Vrontis et  al., 
+2022
+(Continued)
+
+[[page 13]]
+1940 Y. JIANG ET AL.
+interview, participants were provided with a brief introduction to the study, 
+including an overview of the research ethics code of practice. The inter -
+views followed a structured plan, focusing on participants’ perceptions of 
+GenAI risks and how their organizations address these challenges. The 
+details of interview questions provided in Appendix A . Where consent was 
+granted, interviews were audio-recorded, and key discussion points were 
+documented on the same day whenever possible. To ensure accuracy, the 
+notes were validated with participants via email. These additional inter -
+views provided valuable insights into how organizations perceive and 
+actively manage GenAI-related risks, enhancing the depth of our findings.
+4.4.  Data analysis
+This subsection outlines the data analysis methods applied to the various 
+data collection techniques used in this study, including the systematic 
+leavitt’s Diamond 
+theory risk items Description references
+cascading factor ethical concern Potential for g enaI to amplify biases; 
+creating realistic yet entirely 
+fabricated content.
+andrieux et  al., 2024; 
+Budhwar et  al., 2022
+Trust The trust of g enaI from user 
+experience to engagement at 
+work.
+marimon et  al., 2025; 
+Tambe et  al., 2019
+resource constraint resource required for capability 
+building via g enaI.
+Böhmer & s chinnenburg, 
+2023; Tambe et  al., 
+2019
+Barrier to innovation over-dependence and instant 
+gratification for quick solutions 
+discourage creative 
+problem-solving and hinder 
+original thinking.
+ardichvili et  al., 2024
+Table 3. continued.
+Table 4. The participant information.
+Participants role size
+Work 
+experience 
+(years) education sectors
+1 hr director medium >10 Bachelor’s degree manufacturing
+2 hr manager Very large 6–10 master’s degree shipping and logistics
+3 hr manager large >10 Bachelor’s degree manufacturing
+4 hr director medium >10 master’s degree Technology
+5 hr coordinator large >10 master’s degree Telecommunication
+6 recruitment 
+manager
+large 6–10 master’s degree Telecommunication
+7 hr coordinator medium 1–5 no degree manufacturing
+8 hr director large >10 Bachelor’s degree shipping and logistics
+9 recruitment 
+manager
+Very large 6–10 master’s degree Public service
+10 Business partner large 6–10 master’s degree Public service
+11 hr manager medium 6–10 Bachelor’s degree manufacturing
+12 hr manager medium >10 Bachelor’s degree Technology
+
+[[page 14]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1941
+literature review, Delphi study, and interviews. For the systematic litera -
+ture review, a thematic analysis was conducted to categorize risks associ -
+ated with GenAI in HRM. These risks were systematically categorized 
+into the components of Leavitt’s Diamond model (i.e. People, Tasks, 
+Structure, and Technology) to develop a comprehensive risk analysis 
+framework. This process ensured that our risk categorization was both 
+structured and theoretically grounded. In the Delphi study, multiple sta -
+tistical measures were used to assess consensus among participants. In 
+addition to the mean and standard deviation (SD), we calculated the 
+mode to determine the most frequently selected risk rating and percent -
+age agreement (PA) to measure the proportion of participants who main -
+tained consistent ratings across Delphi rounds. These metrics provided a 
+robust assessment of agreement levels and highlighted areas where expert 
+opinions converged or diverged. For interviews, recorded data were tran -
+scribed and coded based on the identified risk items to capture key 
+stakeholder perceptions and organizational approaches to risk mitigation. 
+This coding process enabled a structured analysis of how different firms 
+and employees perceive and manage GenAI risks. By synthesizing these 
+insights, we constructed a coherent narrative that reflects both organiza -
+tional and employee perspectives, enhancing the depth and contextual 
+relevance of our findings.
+5.  Findings
+5.1.  From Delphi results to risk map
+After the risk evaluation, the quantitative data on participants’ ratings of 
+likelihood and impact severity were analysed. This provided a quantita -
+tive basis for evaluating the identified risks associated with GenAI in 
+HRM. We measured the convergence rate, assessing whether the stan -
+dard deviations decreased and percentages of agreement increased in the 
+second round compared to the first round. This process helped analyse 
+the level of agreement among experts regarding the risk evaluation of 
+GenAI in HRM. There were some slight changes in participants’ evalua -
+tion between the two rounds of risk assessment, while major changes of 
+opinion did not occur.
+The results from the Delphi study are presented in Table 5 , detailing 
+the participants’ evaluations of the likelihood and severity of each iden -
+tified risk related to GenAI in HRM. The table includes metrics, such as 
+mean, mode, SD, and PA across two rounds of risk assessment. It is 
+evident from Table 5 that risks, such as privacy and cybersecurity, ethical 
+concerns, and trust, consistently received high mean and mode scores for 
+both likelihood and severity across the two rounds. There was also an 
+increase in consensus (as shown by higher PA and reduced SD) 
+
+[[page 15]]
+1942 Y. JIANG ET AL.Table 5. r isk evaluation results.
+risk items
+round 1 round 2
+likelihood severity likelihood severity
+mean mode SD Pa (%) mean mode SD Pa (%) mean mode SD Pa (%) mean mode SD
+Pa 
+(%)
+r1 Task automation 2.7 2 1.0 42 1.8 1 0.9 42 2.7 3 0.8 58 1.5 1 0.7 58
+r2 Task complexity 2.3 2 0.6 58 2.9 3 0.7 58 2.3 2 0.5 67 2.8 3 0.6 67
+r3 Task transparency 3.2 4 0.8 42 3.2 3 0.6 67 3.5 4 0.7 58 3.0 3 0.6 67
+r4 Verification process 2.6 2 0.7 50 3.4 4 0.9 42 2.4 2 0.5 58 3.7 4 0.8 58
+r5 Job redefinition 3.0 3 0.7 50 2.6 2 0.9 58 2.9 3 0.7 58 2.3 2 0.5 67
+r6 Job security 2.9 3 0.7 58 3.2 4 0.8 42 2.7 3 0.5 67 3.4 4 0.8 58
+r7 upskilling 2.8 3 0.9 50 2.6 3 0.7 50 2.6 3 0.5 58 2.4 2 0.5 58
+r8 employee well-being 2.2 2 0.9 67 3.2 4 0.8 42 1.9 2 0.5 75 3.3 4 0.9 50
+r9 employee engagement 1.9 2 0.8 67 2.4 3 0.7 50 1.8 2 0.6 67 2.5 3 0.7 58
+r10 Professional development 2.0 2 0.4 83 2.5 2 0.5 50 1.8 2 0.4 83 2.3 2 0.5 67
+r11 resistance to change 2.8 3 0.6 67 2.7 3 0.7 50 2.8 3 0.6 67 2.6 3 0.5 58
+r12 Business model disruption 2.8 3 0.8 42 3.2 3 0.8 58 2.8 3 0.6 58 3.3 3 0.8 67
+r13 communication pattern change 1.8 2 0.6 58 1.6 1 0.7 50 1.6 2 0.5 58 1.4 1 0.5 58
+r14 governance 2.7 3 0.7 50 3.2 3 0.6 67 2.6 3 0.5 58 2.8 3 0.6 67
+r15 Workforce transformation 3.2 4 0.8 42 2.5 2 0.7 58 3.4 4 0.8 58 2.4 2 0.5 58
+r16 system integration 2.4 2 0.7 67 2.8 3 0.8 58 2.3 2 0.7 75 2.7 3 0.5 67
+r17 Technical constraints 2.6 2 0.7 50 2.5 2 0.5 50 2.4 2 0.5 58 2.4 2 0.5 58
+r18 Technology dependency 2.8 3 0.6 58 2.7 3 0.7 50 2.7 3 0.5 67 2.4 2 0.5 58
+r19 Privacy and cyber security 3.0 3 0.4 83 3.9 5 1.0 33 2.9 3 0.3 92 4.3 5 0.9 50
+r20 ethical concern 3.7 4 0.7 50 3.9 4 0.5 75 3.7 4 0.5 67 3.9 4 0.5 75
+r21 Trust 4.1 4 0.8 42 3.8 3 0.8 42 4.4 5 0.8 58 3.8 4 0.6 67
+r22 resource constraint 2.5 3 0.5 50 2.8 3 0.8 42 2.6 3 0.5 58 2.5 2 0.7 58
+r23 Barrier to innovation 3.0 3 0.7 50 3.5 4 1.0 50 2.9 3 0.7 58 3.8 4 0.6 58
+Note: SD is standard deviation; and P a is percentage of agreement.
+
+[[page 16]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1943
+regarding these critical risks. In contrast, risk items, such as communi -
+cation pattern changes and task automation received lower mean and 
+mode ratings, indicating that participants considered these risks less 
+critical.
+Based on these results, a risk map was constructed using the mean 
+values, as shown in Figure 2 . Different colour schemes were used to 
+indicate risk levels: risks in the ‘red’ zone required prioritisation, risks in 
+the ‘orange’ zone required management, and risks in the ‘green’ zone 
+required monitoring. For example, high-likelihood, high-impact risks 
+(e.g. ethical concerns, privacy and cybersecurity, trust issues) are posi -
+tioned in the ‘red’ zone due to their criticality, as evidenced by high 
+consensus among participants regarding their widespread occurrence 
+and/or severe consequences. Ethical concerns were emphasized as a 
+recurring theme in participant feedback, given their direct impact on 
+fairness and trust in HRM practices. Privacy risks were highlighted due 
+to increasing regulatory scrutiny and the potential for significant reputa -
+tional damage in case of breaches. Risks, such as employee well-being 
+and verification process fall in the ‘orange’ zone, reflecting moderate like -
+lihood and significant impact, often dependent on organizational readi -
+ness and support systems (Ruel et  al., 2021). Lower-likelihood risks with 
+relatively less impacts (e.g. communication pattern changes, task automa -
+tion) are positioned in the ‘green’ zone, as they were deemed less press -
+ing by participants.
+5.2.  Risk comparison and characterisation
+5.2.1.  Red zone risks
+Ethical concerns, privacy and cyber security, and trust issues were iden -
+tified as top priority risk of GenAI integration in HRM by the HR pro -
+fessionals participated in the Delphi study and were further verified 
+through interviews with two HR professionals and their colleagues. While 
+challenges related to ethics, privacy, and trust have been acknowledged 
+in HRM literature (Budhwar et  al., 2023; Chowdhury et  al., 2024; Jabagi 
+et  al., 2025), our study confirms their critical importance in GenAI 
+implementation.
+Ethical concerns, such as bias and accountability, arise from how AI 
+systems are designed, implemented, and utilised in decision-making pro -
+cesses (Chowdhury et  al., 2024). GenAI can perpetuate or amplify exist -
+ing biases within organisations. If AI models are trained on biased data, 
+they may produce discriminatory outcomes, particularly in recruitment, 
+performance evaluations, and promotions (Soleimani et  al., 2025). For 
+instance, a GenAI system might unintentionally favour certain demo -
+graphic groups based on historical hiring data reflecting past biases. The 
+
+[[page 17]]
+1944 Y. JIANG ET AL.
+lack of transparency in AI-driven decision-making poses significant eth -
+ical challenges, as it hinders employees’ ability to understand, assess, or 
+contest AI-generated decisions, which complicates accountability and 
+trust in HR processes (Budhwar et  al., 2023; Manroop et  al., 2024). It is 
+especially concerning in HRM, where decisions can significantly impact 
+individuals’ careers and livelihoods. Unsurprisingly, trust emerges as 
+another critical risk in our evaluation. GenAI systems can sometimes 
+produce ‘hallucinations’ or outputs that are incorrect or misleading 
+(Chowdhury et  al., 2024; Ooi et  al., 2025). This unreliability can nega -
+tively impact trust in the technology, especially if it leads to decisions 
+that adversely affect employees or the organisation. Even if GenAI sys -
+tems are designed to be objective, employees may perceive them as 
+unfair, particularly if AI-driven decisions seem impersonal or fail to 
+account for context. Trust can also be compromised if employees feel 
+that AI systems are replacing human judgement rather than augmenting it.
+Furthermore, privacy and cyber security are among the highest-priority 
+risks. The extensive data collection and processing required for training 
+and operating GenAI models raise significant privacy concerns, as 
+employees may feel uneasy knowing that their personal and 
+performance-related data is being analysed by AI-driven systems. 
+Moreover, HR systems must comply with key General Data Protection 
+Regulation (GDPR) principles, including lawfulness, fairness, and trans -
+parency (i.e. ensuring that employees are informed about how their data 
+is collected and used), purpose limitation (i.e. restricting data use to spe -
+cific, legitimate HR functions), and data minimization (i.e. only 
+Figure 2. r isk map for g enaI in hrm.
+
+[[page 18]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1945
+collecting the minimum amount of data necessary) (GDPR, 2016). 
+Additionally, confidentiality principles mandate strong cyber security 
+measures to prevent unauthorized data breaches. This result aligns with 
+the findings of Humphreys et  al. ( 2024) that critical cybersecurity risks 
+posed by GenAI models could expose sensitive employee data and lead 
+to the emergence of ‘poisoned’ models that generate inaccurate or mis -
+leading outputs. The risks related to privacy and cyber security also con -
+tribute to HR professionals’ heightened concerns about ethical issues and 
+trust, as compliance failures could erode employee confidence.
+5.2.2.  Orange zone risks
+The orange zone highlights several risks that need to be controlled prop -
+erly. Risks, such as employee well-being and job security are directly 
+related to people, while others, like task transparency and verification 
+processes, are associated with tasks. Additional risks include barriers to 
+innovation, business model disruption, governance, resistance to change, 
+and work transformation, all of which relate to organisational structure 
+and strategy.
+As GenAI automates routine HR tasks and enhances decision-making 
+processes, HR professionals’ roles are likely to shift from traditional 
+administrative functions to more strategic and analytical responsibilities 
+(Ali & Rafi, 2024; Prikshat et  al., 2023). While this redefinition presents 
+opportunities for skill development and career advancement, it also raises 
+concerns about job security. Additional interviews further support this 
+concern, revealing that uncertainty regarding potential job displacement 
+causes resistance to GenAI adoption within the workforce. Moreover, 
+increased reliance on AI can obscure task transparency, as the rationale 
+behind AI-driven decisions may not be fully understood by HR profes -
+sionals or employees. The transition to managing advanced AI systems 
+can increase cognitive load and stress, affecting employee well-being, 
+especially if the change is not supported with adequate resources 
+(Budhwar et  al., 2023). Additionally, verifying AI-generated outputs is 
+complex and requires specialised knowledge to ensure accuracy, fairness, 
+and alignment with organisational goals, posing a challenge for HR teams 
+that may lack technical expertise.
+The introduction of AI also risks disrupting traditional HR models by 
+shifting the value proposition from human-centric to technology-centric 
+services, potentially leading to job displacement and altering employee 
+expectations, which could undermine the perceived value of HR profes -
+sionals. As GenAI transforms work processes, significant changes in work 
+performance can cause uncertainty and disruption (Chowdhury et  al., 
+2024). This transformation often meets resistance, as employees may feel 
+threatened by new technologies that alter established workflows and 
+
+[[page 19]]
+1946 Y. JIANG ET AL.
+roles. While AI can drive innovation, it may also create barriers, such as 
+dependence on external vendors, skill gaps within HR teams, and resis -
+tance to change, which can hinder further innovation and lead to 
+over-reliance on AI (Ardichvili et  al., 2024). Governance challenges also 
+arise in establishing effective frameworks to oversee AI use, ensuring 
+accountability and transparency, and balancing innovation with control. 
+Without strong governance, organisations face ethical and legal risks, 
+particularly in maintaining transparency and accountability for AI-driven 
+decisions in sensitive HR areas.
+5.2.3.  Green zone risks
+The Delphi study results indicate that risks in the green zone are per -
+ceived as less significant, primarily in comparison to the more critical 
+high-priority risks discussed earlier. However, qualitative insights from 
+employee interviews indicate the growing concern of job redefinition, 
+professional development, upskilling, communication, and employee 
+engagement in adapting to AI-driven transformations. Meanwhile, man -
+agers emphasize resource and technical constraints, along with system 
+integration challenges, as other considerations for ensuring the seamless 
+adoption of GenAI in HRM. These perspectives suggest that while green 
+zone risks may not require immediate intervention, they play a crucial 
+role in shaping long-term workforce adaptability and organizational read -
+iness for AI integration.
+While AI automation can significantly enhance efficiency, it also pres -
+ents challenges that may impact job satisfaction and employee engage -
+ment, particularly if employees perceive their roles as being devalued. 
+Several studies (Chowdhury et  al., 2024; Kim et  al., 2025) emphasize 
+both the benefits and risks of automating HR functions, highlighting 
+their potential influence on job motivation and workplace satisfaction. 
+Additionally, traditional communication patterns within organizations 
+may shift as AI-driven systems reshape employee interactions, potentially 
+affecting overall engagement and organizational culture (Malik et  al., 
+2023). A key concern is that the focus on automation and operational 
+efficiency may divert attention from professional development opportuni -
+ties, as the urgency to adapt to new AI tools could overshadow long-term 
+career growth for HR professionals. Maintaining a balance between 
+AI-driven efficiency and human-centric approaches is crucial to sustain -
+ing employee motivation and fostering continuous development (Marimon 
+et  al., 2025; Vrontis et  al., 2022). Moreover, resource and technical con -
+straints pose additional challenges to effective GenAI integration, as 
+organizations may struggle to align AI implementation costs with the 
+need for ongoing training and system support. This is further supported 
+by Chowdhury et  al. ( 2024) and Humphreys et  al. ( 2024), who discuss 
+
+[[page 20]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1947
+the difficulties that organizations face in integrating GenAI tools with 
+existing HR infrastructure and the technical resources required for 
+long-term maintenance and updates.
+5.3.  From risk analysis to mitigation
+Now, we introduce a GenAI Risk Management model as displayed in 
+Figure 3 , which integrates risk analysis results and risk mitigation strat -
+egies. The left side of the model is structured to show how risks are 
+positioned in different risk zones (i.e. red, orange, and green) and high -
+light interdependencies across different categories. The high-priority risks 
+can have cascading effects on other categories and therefore require pri -
+oritisation. Risks at orange and green zone can evolve to high-priority 
+risks when regulatory requirement and organisational context change. 
+The right side of the model presents the three-step mitigation approach 
+to provide a structured pathway for organizations to effectively manage 
+risks of GenAI in HRM, ensuring ethical, transparent, and responsible 
+AI adoption.
+For Step 1, it is important to establish AI ethics framework tailored to 
+HRM with foundational principles to safeguard fairness, privacy, and 
+transparency in AI-driven HR processes. This framework should include 
+algorithmic fairness techniques, model auditing practices, robust data 
+privacy measures, and transparency in decision-making processes, which 
+are essential in mitigating high-priority risks, such as ethical concerns, 
+privacy and cyber security, and trust issues.
+To ensure unbiased HR decisions, various algorithmic fairness tech -
+niques can be implemented at three key stages: pre-processing, 
+in-processing, and post-processing (Wang et  al., 2022). Pre-processing 
+techniques focus on eliminating bias in training data through rebalanc -
+ing, adversarial de-biasing, and fair representation learning. In-processing 
+methods integrate fairness constraints into model training to ensure that 
+AI systems treat all demographic groups equitably. Post-processing 
+approaches include re-ranking outputs to promote equity and 
+human-in-the-loop oversight to review AI-driven HR decisions. These 
+techniques can help organizations reduce discriminatory outcomes in 
+recruitment, promotions, and performance evaluations. For example, to 
+address historical biases in hiring data, LinkedIn deployed rebalancing 
+techniques designed to counteract biased recommendations by ensuring 
+a more representative distribution of users across gender before finalizing 
+search results (Wall & Schellmann, 2021).
+Moreover, model auditing practices provide a structured approach to 
+continuously monitor and mitigate bias in HR AI systems. 
+Pre-deployment audits assess dataset fairness, test algorithmic 
+
+[[page 21]]
+1948 Y. JIANG ET AL.
+decision-making using fairness metrics, and ensure compliance with 
+regulatory frameworks like GDPR and the Equal Employment 
+Opportunity Commission guidelines. Continuous monitoring involves 
+periodic fairness audits, real-time bias detection, and performance drift 
+analysis to identify emerging biases. External oversight mechanisms, 
+such as third-party fairness audits and fairness certifications, can add 
+an additional layer of accountability. IBM used AI Fairness 360, its 
+own open-source toolkit, to help audit AI models for potential bias and 
+recommend adjustments to mitigate discriminatory outcomes (Bellamy 
+et  al., 2019; Johnson et  al., 2023).
+Privacy protocols must be strengthened to safeguard employee data, 
+ensuring that personal information processed by GenAI systems is 
+securely managed and fully compliant with global data protection regu -
+lations, including the GDPR in the European Union and the US Data 
+Privacy Guide in the United States. A key principle of these regulations 
+is data minimization, which mandates that organizations collect only the 
+necessary information, and therefore, reduce the risk of excessive data 
+retention and potential security breaches (Manroop et  al., 2024). To 
+ensure compliance and accountability, organizations must implement 
+robust encryption techniques, access controls, and data anonymization 
+methods to protect sensitive employee information from unauthorized 
+access or misuse. Additionally, GDPR’s right to access and rectification 
+empowers employees to review and correct AI-generated data, enhancing 
+transparency and accuracy in HR decision-making.
+Figure 3. Integrated risk management model for g enaI in hrm.
+
+[[page 22]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1949
+Furthermore, organisations should implement transparent communica -
+tion protocols to keep employees informed regarding AI-driven decisions 
+and how their data is used. Establishing feedback loops where employees 
+can express concerns about AI-related resolutions is crucial. These should 
+be combined with clear explanations of AI outputs and a strong empha -
+sis on human oversight to ensure that GenAI recommendations are 
+reviewed by HR managers. For example, Unilever incorporates AI for 
+initial resume screening in recruitment but ensures that final hiring deci -
+sions are made by HR professionals, balancing AI’s efficiency with human 
+judgment (Van Esch & Black, 2019). This approach builds trust and 
+ensures AI is seen as a tool to enhance, rather than replace, human 
+judgement in HR processes.
+Addressing these most critical risks requires a proactive and systemic 
+approach to AI governance. Building on the above discussion and the 
+literature that emphasises fairness, transparency, and accountability in AI 
+systems (e.g. Budhwar et  al., 2023; Jabagi et  al., 2025; Manroop et  al., 
+2024), we propose the following:
+Proposition 1: Implementing a structured AI ethics framework, incorporating 
+algorithmic fairness techniques, model auditing practices, and data privacy safe -
+guard, reduces employees’ concerns about ethical risks, trust, and privacy viola -
+tions associated with GenAI use in HRM.
+For Step 2, targeted programmes can be implemented to address 
+GenAI risks requiring prioritisation and careful control. For instance, 
+task transparency can be improved by integrating explainable AI tools, 
+helping HR teams and employees understand how AI-driven decisions 
+are made. Budhwar et  al. ( 2023) and Ardichvili et  al. ( 2024) discuss the 
+importance of explainable AI in maintaining trust and mitigating risks 
+associated with unclear decision-making processes. Training HR profes -
+sionals to interpret and communicate AI outputs effectively is critical to 
+maintaining clarity and trust in AI processes (Aguinis et  al., 2024; 
+Böhmer & Schinnenburg, 2023). An effective governance structure is to 
+ensure fairness, accountability, and alignment of GenAI systems with 
+organizational goals (Rahman & Singh, 2025; Strohmeier, 2020). This 
+should include a cross-functional team responsible for monitoring AI 
+deployment and adapting governance policies as AI evolves. The team 
+should comprise representatives from HR, IT, legal, and ethics depart -
+ments to provide diverse perspectives on AI use and its implications. 
+Additionally, rigorous verification protocols must ensure that AI-generated 
+outputs are accurate, fair, and aligned with organisational goals. HR pro -
+fessionals should be responsible for questioning the results by GenAI 
+tools, challenging their assumptions, identifying their strengths and 
+weaknesses, and considering alternative methods (Ardichvili et  al., 2024). 
+
+[[page 23]]
+1950 Y. JIANG ET AL.
+A specialised HR team should oversee ongoing verification and updates 
+of AI systems, ensuring continuous alignment with best practices and 
+ethical standards.
+To address concerns related to job security, work transformation, and 
+employee well-being, organisations should be proactive in implementing 
+targeted programmes. This is supported by the existing studies (e.g. Lozie 
+et  al., 2024; Malik et  al., 2023) that discuss how job roles are reshaped 
+by AI integration and require proactive strategies to address employee 
+concerns. The targeted upskilling and reskilling programmes should help 
+HR professionals adapt to the evolving AI landscape by developing stra -
+tegic and analytical skills that complement AI-driven processes. Support 
+systems, such as counselling and stress management programmes can 
+also help mitigate cognitive load and stress associated with transitioning 
+to AI-enhanced roles. Clear communication about AI’s strategic role in 
+the organisation and its benefits to HR professionals can reduce resis -
+tance to change and encourage employees to view AI as a tool for per -
+sonal and professional growth.
+Therefore, targeted interventions, such as training, clear communica -
+tion, and psychological support, are vital for managing orange zone risks 
+related to GenAI integration, particularly those impacting people and 
+tasks. Prior studies (e.g. Ardichvili et  al., 2024; Böhmer & Schinnenburg, 
+2023; Malik et  al., 2023) show that employee trust, engagement, and 
+adaptability improve when organisations proactively address the human 
+and procedural challenges of AI adoption. Thus, we propose the following:
+Proposition 2: The adoption of targeted organisational programmes, such as 
+explainable AI tools, upskilling initiatives, verification protocols, and mental health 
+support, moderates the negative impact of GenAI on employee well-being, job 
+security perceptions, and resistance to change in HRM.
+For Step 3, to manage the potential disruption of traditional HR mod -
+els, it is critical for organisations to foster a culture of continuous inno -
+vation and adaptability with an emphasis of long-term sustainability by 
+adapting GenAI in HRM. This can be achieved by encouraging 
+cross-functional collaboration and experimentation with GenAI tools 
+while maintaining a balance between innovation and control. Regular 
+training sessions, workshops, and seminars can help HR teams remain 
+updated on AI developments and best practices, ensuring they are 
+equipped to manage the complexities of GenAI integration effectively 
+(Prikshat et  al., 2023). Compared to other risk categories, green zone 
+risks (e.g. skill gaps, system integration, employee engagement) may 
+appear less urgent but can escalate over time if left unaddressed. Fostering 
+innovation and adaptability creates the organisational capacity to evolve 
+with technological changes and support the responsible GenAI 
+
+[[page 24]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1951
+integration in HRM (e.g. Chowdhury et  al., 2024; Prikshat et  al., 2023; 
+Vrontis et  al., 2022). Accordingly, we propose the following:
+Proposition 3: Fostering a culture of continuous innovation and adaptability, 
+through cross-functional collaboration, experimentation with GenAI tools, and 
+ongoing training, enhances organisational readiness and long-term resilience to 
+emerging GenAI-related risks in HRM.
+By adopting the measures outlined in the integrated risk management 
+model in a structured order, organisations can navigate the challenges of 
+GenAI implementation in HRM while protecting employee interests and 
+maintaining organisational integrity. This integrated approach ensures 
+that organizations proactively address GenAI-related risks in HRM while 
+fostering a workplace culture that embraces innovation, adaptability, and 
+ethical AI governance.
+6.  Discussion
+The integration of GenAI into HRM offers transformative potential, 
+enhancing efficiency, decision-making, and innovation across HR prac -
+tices. However, as organisations increasingly adopt these advanced tech -
+nologies, they face significant risks that, if not properly managed, could 
+undermine the expected benefits of GenAI tools. It requires a compre -
+hensive risk analysis to ensure that the deployment of GenAI aligns with 
+organisational goals and safeguards employee well-being. This paper pro -
+poses an integrated risk analysis approach that captures the intercon -
+nected risks associated with people, tasks, structures, and technology. 
+The integrated risk management model then emphasises the critical need 
+for proactive risk mitigation strategies to fully leverage the potentials of 
+GenAI in HRM.
+6.1.  Theoretical implications
+This study makes several important theoretical contributions to the HRM 
+literature, particularly in the emerging domain of GenAI adoption in 
+HRM. First, we propose a hybrid risk evaluation method for analysing 
+the risks associated with GenAI implementation in HRM. While prior 
+studies have identified ethical concerns, bias, and governance challenges 
+in AI-driven HR processes (Budhwar et  al., 2023; Chowdhury et  al., 
+2024), there has been limited systematic examination of these risks using 
+an integrated theoretical framework. Our study addresses this gap by 
+employing Leavitt’s Diamond model (Leavitt, 1965) to provide a struc -
+tured approach for identifying and categorizing risks across four key 
+dimensions: People, Tasks, Structure, and Technology. This framework 
+
+[[page 25]]
+1952 Y. JIANG ET AL.
+allows for a thorough evaluation of how GenAI adoption affects work -
+force dynamics, HRM processes, and organizational structures, contribut -
+ing to the broader literature on AI-driven transformation in HRM (Gong 
+et  al., 2025; Kim et  al., 2025; Prikshat et  al., 2023). This comprehensive 
+framing enhances the theoretical understanding of how GenAI affects 
+HRM systems holistically and interdependently.
+Additionally, our research extends existing literature by incorporating 
+expert-driven risk assessment through the Delphi method, ensuring that 
+risk management is grounded in real-world HR practices. This approach 
+complements prior studies that have primarily relied on conceptual anal -
+yses and case-based research (Brown et  al., 2024; Vrontis et  al., 2022). By 
+systematically integrating HR professional perspectives, our study 
+enhances the empirical depth of GenAI risk evaluation, offering practical 
+insights into how HR professionals perceive and manage GenAI-related 
+risks. The Delphi study results indicate that ethical concerns, privacy, 
+and trust issues are among top-priority risks, complementing findings 
+from previous research on AI ethics and bias in HRM (Kelan, 2024; 
+Soleimani et  al., 2025; Wilkens et  al., 2025). However, our study further 
+demonstrates that these risks are highly interdependent, meaning that 
+poor governance in one area (e.g. AI transparency) can exacerbate trust 
+and ethical dilemmas, a relationship that has not been extensively mapped 
+in previous HRM literature. By synthesising practitioner input with the -
+oretical constructs, we contribute a practice-informed theoretical model 
+that captures how GenAI risks are perceived and prioritised by HR 
+professionals.
+Moreover, unlike prior frameworks that focus primarily on AI gover -
+nance and compliance (Wirtz et  al., 2022), our study offers a risk miti -
+gation mechanism through an Integrated GenAI Risk Management 
+model. This model differentiates between high-priority (red zone), mod -
+erate (orange zone), and lower-priority (green zone) risks, and aligns 
+each zone with targeted organisational responses, bridging the gap 
+between analytical risk analysis and actionable mitigation strategies. 
+Compared to studies (Humphreys et  al., 2024; Jabagi et  al., 2025) that 
+examine AI risks in isolation (e.g. bias in hiring algorithms or privacy 
+concerns in HR data management), our research provides a holistic, 
+multi-dimensional approach that accounts for organizational context, 
+workforce adaptation, and technological constraints. We further articulate 
+three testable propositions based on this model, offering a foundation for 
+future empirical validation.
+Finally, our findings expand the discourse on AI-human collaboration 
+in HRM (Rabenu & Baruch, 2025) by demonstrating how ethical, tech -
+nical, and organisational risks interact and evolve over time. Importantly, 
+we show that risks, such as trust, privacy, and ethical concern are not 
+
+[[page 26]]
+THE INTERNATIoNAL JouRNAL of HuMAN REsouRCE MANAGEMENT 1953
+only critical in isolation but also exert cascading effects across other HR 
+functions. This insight introduces the concept of risk interdependency 
+into the AI-HRM literature, which has been largely overlooked. Together, 
+these contributions position our work as a foundation for a more inte -
+grated, empirically grounded, and theory-informed approach to under -
+standing and managing GenAI risk in HRM. We encourage future 
+research to build on this framework by testing the propositions and 
+exploring how risk mitigation strategies influence AI adoption outcomes 
+in diverse organisational settings.
+6.2.  Practical implications
+The proposed GenAI Risk Management model can be directly applied by 
+HR practitioners to identify, assess, and mitigate risks associated with 
+GenAI implementation. For example, the comprehensive risk list gener -
+ated through the literature review can serve as a reference point for 
+organisations to identify the potential risks of deploying GenAI tools in 
+HRM. The integrated risk analysis approach can be a practical guide for 
+academics, HR professionals, and regulators interested in understanding 
+the risks of applying GenAI in HRM. The risk map enables organiza -
+tions to prioritize high-impact risks (e.g. privacy, ethical concerns) while 
+allocating resources effectively to control and monitor other identified 
+risks. Our findings can assist organisations in anticipating challenges and 
+identifying the key factors necessary for the successful adoption of 
+GenAI in HRM. The proposed integrated risk management model for 
+GenAI in HRM provides actionable strategies for ensuring compliance 
+with ethical, legal, and operational standards. This empowers 
+decision-makers to adopt a proactive rather than reactive approach to 
+risk management. Practical recommendations, such as establishing AI 
+ethics framework, implementing algorithmic fairness techniques, adopting 
+explainable AI tools, conducting bias audits, and creating cross-functional 
+governance teams, are emphasized as tangible steps that organizations 
+can take to build trust and accountability in AI-driven HR processes.
+7.  Conclusion
+This research systematically identified risks related to people, tasks, struc -
+ture, and technology, as well as the cascading risks that arise from these 
+relationships when implementing GenAI in HRM. A thorough literature 
+review generated a comprehensive list of risks related to the application 
+of GenAI in HRM. The identified risks were then evaluated by a group 
+of HR professionals, who quantified the likelihoods and impacts through 
+a Delphi study, resulting in a risk map that highlights the most 
+
+[[page 27]]
+1954 Y. JIANG ET AL.
+significant obstacles to realising the benefits of GenAI in HRM. The 
+findings from the Delphi study and follow up interviews are discussed, 
+focusing on strategies and actions to address the most critical risks, as 
+well as those that require careful controlling or ongoing monitoring. Our 
+findings provide valuable managerial insights into the factors that influ -
+ence the successful adoption of GenAI in HRM and underline the impor -
+tance of incorporating a risk analysis perspective into decision-making 
+processes.
+This research can be extended in several directions. First, although the 
+Delphi method is effective in exploring uncharted and complex topics, it 
+has limitation of reliance on a small group of participants, which may 
+result in limited generalizability. Future research could expand the par -
+ticipant pool and incorporate mixed methods, such as large-scale sur -
+veys, to enhance the robustness and applicability of the findings. Second, 
+longitudinal case studies should be considered to understand the 
+long-term impact of GenAI on HR practices, including the long-term 
+effectiveness of GenAI risk management in HRM as well as its effects on 
+employee productivity and overall organisational performance. Moreover, 
+it will be valuable to explore hybrid AI-human models that combine the 
+strengths of GenAI with human expertise, providing a balanced approach 
+to HRM. Empirical research on such models could enhance 
+decision-making by leveraging GenAI’s analytical capabilities while main -
+taining the critical human element in HR practices. Finally, as GenAI is 
+increasingly used in other business areas, future research could extend 
+this study to other management domains, such as finance, marketing, 
+and supply chain management.
+Disclosure statement
+No potential conflict of interest was reported by the author(s).
+Data availability statement
+The data that support the findings of this study are available from the corresponding 
+author upon reasonable request.
